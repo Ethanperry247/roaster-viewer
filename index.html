@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roaster Digital Twin</title>
+<style>
+  :root {
+    --bg: #f4f2ee; --panel: #ffffff; --ink: #1f2328; --muted: #646b73; --line: #dcd8d0;
+    --accent: #b5452f; --pass: #2f7d4f; --fail: #b5452f; --chip: #efece6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #15171a; --panel: #1d2024; --ink: #e6e3dd; --muted: #9aa0a6; --line: #30343a;
+      --accent: #e0765e; --pass: #5fbf86; --fail: #e0765e; --chip: #262a2f;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #15171a; --panel: #1d2024; --ink: #e6e3dd; --muted: #9aa0a6; --line: #30343a;
+    --accent: #e0765e; --pass: #5fbf86; --fail: #e0765e; --chip: #262a2f;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink);
+    font: 13px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  #app { display: grid; grid-template-columns: 300px 1fr 320px; height: 100vh; }
+  aside { background: var(--panel); border-right: 1px solid var(--line); overflow-y: auto; padding: 14px 16px; }
+  aside.right { border-right: 0; border-left: 1px solid var(--line); }
+  h1 { font-size: 15px; margin: 0 0 2px; letter-spacing: .01em; }
+  h2 { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted);
+    margin: 18px 0 8px; font-weight: 600; }
+  .sub { color: var(--muted); margin: 0 0 6px; }
+  label.row { display: flex; align-items: center; gap: 8px; padding: 3px 0; cursor: pointer; }
+  label.row small { color: var(--muted); margin-left: auto; }
+  .seg { display: flex; flex-wrap: wrap; gap: 4px; }
+  .seg button { border: 1px solid var(--line); background: var(--chip); color: var(--ink); border-radius: 6px;
+    padding: 4px 8px; font: inherit; cursor: pointer; }
+  .seg button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  input[type=range] { width: 100%; }
+  #viewport { position: relative; min-width: 0; }
+  #viewport canvas { display: block; }
+  #legend { position: absolute; left: 12px; bottom: 12px; background: var(--panel); border: 1px solid var(--line);
+    border-radius: 8px; padding: 8px 10px; font-size: 12px; max-width: 320px; }
+  #legend .bar { height: 10px; border-radius: 3px; margin: 4px 0 2px; }
+  #legend .ends { display: flex; justify-content: space-between; color: var(--muted); }
+  #legend .sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+  #status { position: absolute; top: 12px; left: 12px; color: var(--muted); }
+  .label3d { font: 11px/1.2 system-ui, sans-serif; background: var(--panel); color: var(--ink);
+    border: 1px solid var(--line); border-radius: 4px; padding: 2px 5px; white-space: nowrap; pointer-events: none; }
+  .label3d b { color: var(--accent); }
+  dl { display: grid; grid-template-columns: 92px 1fr; gap: 4px 8px; margin: 0; }
+  dt { color: var(--muted); } dd { margin: 0; word-break: break-word; }
+  .check { padding: 6px 0; border-bottom: 1px solid var(--line); }
+  .check .tag { font-weight: 600; font-size: 11px; }
+  .check .tag.pass { color: var(--pass); } .check .tag.fail { color: var(--fail); }
+  .check .note { color: var(--muted); font-size: 12px; }
+  .pill { display: inline-block; background: var(--chip); border-radius: 10px; padding: 0 7px; margin: 0 4px 4px 0; font-size: 11px; }
+  @media (max-width: 900px) {
+    #app { grid-template-columns: 1fr; grid-template-rows: auto 60vh auto; height: auto; }
+    aside { border: 0; border-bottom: 1px solid var(--line); }
+  }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="app">
+  <aside>
+    <h1>Roaster digital twin</h1>
+    <p class="sub">1–5 lb gas hot-air drum roaster · generated from <code>params.py</code></p>
+
+    <h2>Layers</h2>
+    <div id="layers"></div>
+
+    <h2>Color by</h2>
+    <div class="seg" id="colormode">
+      <button data-mode="material" class="on">Material</button>
+      <button data-mode="thermal">Thermal</button>
+      <button data-mode="fidelity">Fidelity</button>
+      <button data-mode="source">Source</button>
+    </div>
+
+    <h2>Overlays</h2>
+    <label class="row"><input type="checkbox" id="ov-air" checked> Airflow (animated)</label>
+    <label class="row"><input type="checkbox" id="ov-sensors" checked> Sensors &amp; tags</label>
+    <label class="row"><input type="checkbox" id="ov-cables" checked> Cables (by class)</label>
+    <label class="row"><input type="checkbox" id="ov-xray"> X-ray (semi-transparent)</label>
+
+    <h2>Section cut</h2>
+    <label class="row"><input type="checkbox" id="cut-on"> Cut through the cart (front half removed)</label>
+    <input type="range" id="cut" min="0" max="610" value="305">
+
+    <h2>Explode</h2>
+    <input type="range" id="explode" min="0" max="100" value="0">
+  </aside>
+
+  <div id="viewport">
+    <div id="status">Loading model…</div>
+    <div id="legend"></div>
+  </div>
+
+  <aside class="right">
+    <h2 style="margin-top:0">Selected part</h2>
+    <div id="info" class="sub">Click a part.</div>
+    <h2>Fidelity</h2>
+    <div id="fidelity"></div>
+    <h2>Heights</h2>
+    <div id="heights"></div>
+    <h2>Design checks</h2>
+    <div id="checks"></div>
+  </aside>
+</div>
+
+<script type="module">
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { CSS2DRenderer, CSS2DObject } from "three/addons/renderers/CSS2DRenderer.js";
+
+const LAYER_NAMES = {
+  structure: "Cart & frame", drum: "Drum & drive", heat: "Heat & gas", air: "Process air",
+  cooling: "Cooling tray", controls: "Controls", fuel: "Fuel",
+};
+const FIDELITY_COLORS = { L0: 0xc0392b, L1: 0xd4a017, L2: 0x3d8b5a, L3: 0x2f6fb5 };
+const FIDELITY_NAMES = { L0: "L0 envelope / placeholder", L1: "L1 datasheet-parametric, unverified",
+  L2: "L2 verified (drawing / measurement)", L3: "L3 fab-ready or vendor-exact" };
+const SOURCE_COLORS = { "fab-shop": 0xb5452f, laser: 0xd08a2c, buy: 0x3b6fb6, make: 0x6c8f3d };
+
+const vp = document.getElementById("viewport");
+const status = document.getElementById("status");
+const dark = () => getComputedStyle(document.documentElement).getPropertyValue("--bg").trim();
+
+// ---------- renderer / scene ----------
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.localClippingEnabled = true;
+vp.appendChild(renderer.domElement);
+const labels = new CSS2DRenderer();
+labels.domElement.style.position = "absolute";
+labels.domElement.style.top = "0";
+labels.domElement.style.pointerEvents = "none";
+vp.appendChild(labels.domElement);
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(35, 1, 0.01, 100);
+camera.position.set(-1.6, 2.2, 3.4);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.target.set(0.6, 1.0, -0.3);
+controls.enableDamping = true;
+
+scene.add(new THREE.HemisphereLight(0xffffff, 0x8a8170, 1.6));
+const sun = new THREE.DirectionalLight(0xffffff, 1.8);
+sun.position.set(-2, 4, 3);
+scene.add(sun);
+const grid = new THREE.GridHelper(4, 16, 0x999999, 0xcccccc);
+grid.material.opacity = 0.35; grid.material.transparent = true;
+grid.position.set(0.6, 0, -0.3);
+scene.add(grid);
+
+// Overlay data is in the CAD frame (mm, Z up). The glTF root applies the same Z-up -> Y-up turn,
+// so overlays go in a group with that rotation and a mm -> m scale.
+const world = new THREE.Group();
+world.rotation.x = -Math.PI / 2;
+world.scale.setScalar(0.001);
+scene.add(world);
+
+function resize() {
+  const w = vp.clientWidth, h = vp.clientHeight;
+  renderer.setSize(w, h); labels.setSize(w, h);
+  camera.aspect = w / h; camera.updateProjectionMatrix();
+}
+new ResizeObserver(resize).observe(vp);
+
+// ---------- state ----------
+let meta, parts = new Map();           // name -> { obj, meta, meshes, baseMaterial, home }
+const state = { layers: new Set(Object.keys(LAYER_NAMES)), mode: "material", xray: false, cut: false };
+const cutPlane = new THREE.Plane(new THREE.Vector3(0, 0, -1), 0);
+let selected = null;
+
+// ---------- load ----------
+const [gltf, metaJson] = await Promise.all([
+  new GLTFLoader().loadAsync("build/roaster.glb"),
+  fetch("build/roaster.meta.json").then(r => r.json()),
+]).catch(e => { status.textContent = "Could not load build/roaster.glb — run `roaster-twin build` first. " + e; throw e; });
+meta = metaJson;
+scene.add(gltf.scene);
+gltf.scene.updateMatrixWorld(true);
+
+gltf.scene.traverse(o => {
+  if (!meta.parts[o.name] || parts.has(o.name)) return;
+  const meshes = [];
+  o.traverse(m => { if (m.isMesh) meshes.push(m); });
+  meshes.forEach(m => {
+    m.material = m.material.clone();
+    m.material.metalness = 0.25; m.material.roughness = 0.55;
+    m.userData.baseColor = m.material.color.clone();
+    m.material.clippingPlanes = [];
+  });
+  parts.set(o.name, { obj: o, meta: meta.parts[o.name], meshes, home: o.position.clone() });
+});
+status.textContent = `${parts.size} parts`;
+setTimeout(() => (status.textContent = ""), 2500);
+
+// ---------- layers ----------
+const layersEl = document.getElementById("layers");
+for (const [key, label] of Object.entries(LAYER_NAMES)) {
+  const n = [...parts.values()].filter(p => p.meta.layers.includes(key)).length;
+  const row = document.createElement("label");
+  row.className = "row";
+  row.innerHTML = `<input type="checkbox" checked data-layer="${key}"> ${label} <small>${n}</small>`;
+  layersEl.appendChild(row);
+}
+layersEl.addEventListener("change", e => {
+  const k = e.target.dataset.layer;
+  e.target.checked ? state.layers.add(k) : state.layers.delete(k);
+  applyVisibility();
+});
+function applyVisibility() {
+  for (const p of parts.values()) p.obj.visible = p.meta.layers.some(l => state.layers.has(l));
+}
+
+// ---------- color modes ----------
+function thermalColor(tc) {
+  // inferno-like ramp, 20 C -> 900 C on a log-ish scale
+  const stops = [[0, 0x000004], [0.25, 0x420a68], [0.5, 0x932667], [0.7, 0xdd513a], [0.85, 0xfca50a], [1, 0xfcffa4]];
+  const t = Math.min(1, Math.max(0, Math.log(tc / 20) / Math.log(900 / 20)));
+  for (let i = 1; i < stops.length; i++) {
+    if (t <= stops[i][0]) {
+      const [t0, c0] = stops[i - 1], [t1, c1] = stops[i];
+      return new THREE.Color(c0).lerp(new THREE.Color(c1), (t - t0) / (t1 - t0));
+    }
+  }
+  return new THREE.Color(stops.at(-1)[1]);
+}
+function applyColors() {
+  for (const p of parts.values()) {
+    for (const m of p.meshes) {
+      let c = m.userData.baseColor;
+      if (state.mode === "thermal") c = p.meta.design_temp_c == null ? new THREE.Color(0x8a8f96) : thermalColor(p.meta.design_temp_c);
+      if (state.mode === "fidelity") c = new THREE.Color(FIDELITY_COLORS[p.meta.fidelity]);
+      if (state.mode === "source") c = new THREE.Color(SOURCE_COLORS[p.meta.source] ?? 0x888888);
+      m.material.color.copy(c);
+      m.material.emissive.setHex(p === selected ? 0x553311 : 0x000000);
+      m.material.transparent = state.xray;
+      m.material.opacity = state.xray ? 0.28 : 1;
+      m.material.depthWrite = !state.xray;
+      m.material.clippingPlanes = state.cut ? [cutPlane] : [];
+      m.material.side = state.cut ? THREE.DoubleSide : THREE.FrontSide;
+      m.material.needsUpdate = true;
+    }
+  }
+  renderLegend();
+}
+document.getElementById("colormode").addEventListener("click", e => {
+  if (!e.target.dataset.mode) return;
+  state.mode = e.target.dataset.mode;
+  document.querySelectorAll("#colormode button").forEach(b => b.classList.toggle("on", b === e.target));
+  applyColors();
+});
+const legend = document.getElementById("legend");
+function renderLegend() {
+  const sw = (c, t) => `<div><span class="sw" style="background:#${new THREE.Color(c).getHexString()}"></span>${t}</div>`;
+  if (state.mode === "thermal") {
+    const g = [0, .25, .5, .7, .85, 1].map(t => "#" + thermalColor(20 * Math.pow(900 / 20, t)).getHexString());
+    legend.innerHTML = `<b>Design max surface temperature</b><div class="bar" style="background:linear-gradient(90deg,${g})"></div>
+      <div class="ends"><span>20 °C</span><span>900 °C</span></div>
+      <div class="sub" style="margin-top:4px">From the thermal model where a part has a model node (firebrick, oven, duct, drum, housing, skin); assumed elsewhere. Click a part for its source.</div>`;
+  } else if (state.mode === "fidelity") {
+    const counts = {};
+    for (const p of parts.values()) counts[p.meta.fidelity] = (counts[p.meta.fidelity] || 0) + 1;
+    legend.innerHTML = "<b>Geometry fidelity (decision 0014)</b>" + Object.entries(FIDELITY_COLORS)
+      .map(([k, c]) => sw(c, `${FIDELITY_NAMES[k]} · ${counts[k] || 0}`)).join("");
+  } else if (state.mode === "source") {
+    legend.innerHTML = "<b>Where it comes from</b>" + Object.entries(SOURCE_COLORS).map(([k, c]) => sw(c, k)).join("");
+  } else {
+    legend.innerHTML = "<b>Material</b> colors from CAD";
+  }
+}
+
+// ---------- overlays: airflow ----------
+const airGroup = new THREE.Group(); world.add(airGroup);
+const flows = [];
+function addFlow(points, colorA, colorB, count, speed) {
+  const pts = points.map(p => new THREE.Vector3(...p));
+  const cum = [0];
+  for (let i = 1; i < pts.length; i++) cum.push(cum[i - 1] + pts[i].distanceTo(pts[i - 1]));
+  const total = cum.at(-1);
+  const line = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts),
+    new THREE.LineBasicMaterial({ color: colorA, transparent: true, opacity: 0.35 }));
+  airGroup.add(line);
+  const geo = new THREE.SphereGeometry(9, 8, 6);
+  const mesh = new THREE.InstancedMesh(geo, new THREE.MeshBasicMaterial(), count);
+  const ca = new THREE.Color(colorA), cb = new THREE.Color(colorB);
+  airGroup.add(mesh);
+  flows.push({ pts, cum, total, mesh, count, speed, ca, cb });
+}
+function at(f, s) {
+  let i = 1;
+  while (i < f.cum.length - 1 && f.cum[i] < s) i++;
+  const t = (s - f.cum[i - 1]) / Math.max(1e-6, f.cum[i] - f.cum[i - 1]);
+  return f.pts[i - 1].clone().lerp(f.pts[i], Math.min(1, t));
+}
+addFlow(meta.overlays.air_path.process, 0xff5a1f, 0xffc15a, 70, 260);
+addFlow(meta.overlays.air_path.dilution, 0x4aa3ff, 0x9fd0ff, 14, 220);
+const m4 = new THREE.Matrix4();
+function animateFlows(t) {
+  for (const f of flows) {
+    for (let k = 0; k < f.count; k++) {
+      const s = ((k / f.count) * f.total + t * f.speed) % f.total;
+      m4.makeTranslation(at(f, s));
+      f.mesh.setMatrixAt(k, m4);
+      f.mesh.setColorAt(k, f.ca.clone().lerp(f.cb, s / f.total));
+    }
+    f.mesh.instanceMatrix.needsUpdate = true;
+    f.mesh.instanceColor.needsUpdate = true;
+  }
+}
+
+// ---------- overlays: sensors ----------
+const sensorGroup = new THREE.Group(); world.add(sensorGroup);
+for (const s of meta.overlays.sensors) {
+  const dot = new THREE.Mesh(new THREE.SphereGeometry(14, 12, 8), new THREE.MeshBasicMaterial({ color: 0x2f7dd1 }));
+  dot.position.set(...s.pos);
+  const div = document.createElement("div");
+  div.className = "label3d";
+  div.innerHTML = `<b>${s.tag}</b> ${s.name}`;
+  const lab = new CSS2DObject(div);
+  lab.position.set(0, 0, 30);
+  dot.add(lab);
+  sensorGroup.add(dot);
+}
+
+// ---------- overlays: field cables (0013), coloured by class ----------
+const cableGroup = new THREE.Group(); world.add(cableGroup);
+const CABLE_COLORS = { signal: 0x2f9e44, control: 0xe8a33d, power: 0x3b5bdb, noisy: 0xd6336c };
+for (const c of meta.overlays.cables ?? []) {
+  const pts = c.pts.map(p => new THREE.Vector3(...p));
+  const path = new THREE.CurvePath();
+  for (let k = 0; k < pts.length - 1; k++) path.add(new THREE.LineCurve3(pts[k], pts[k + 1]));
+  const geo = new THREE.TubeGeometry(path, Math.max(8, pts.length * 6), c.od / 2, 6, false);
+  const mesh = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: CABLE_COLORS[c.cls] ?? 0x888888,
+    transparent: c.stage > 1, opacity: c.stage > 1 ? 0.45 : 1 }));
+  mesh.userData.tag = c.tag;
+  cableGroup.add(mesh);
+}
+document.getElementById("ov-cables").onchange = e => (cableGroup.visible = e.target.checked);
+
+document.getElementById("ov-air").onchange = e => (airGroup.visible = e.target.checked);
+document.getElementById("ov-sensors").onchange = e => {
+  sensorGroup.visible = e.target.checked;
+  sensorGroup.traverse(o => { if (o.isCSS2DObject) o.element.style.display = e.target.checked ? "" : "none"; });
+};
+document.getElementById("ov-xray").onchange = e => { state.xray = e.target.checked; applyColors(); };
+
+// ---------- section cut (cart Y maps to three -Z) ----------
+const cutSlider = document.getElementById("cut");
+function applyCut() { cutPlane.constant = -cutSlider.value / 1000; }
+document.getElementById("cut-on").onchange = e => { state.cut = e.target.checked; applyCut(); applyColors(); };
+cutSlider.oninput = applyCut;
+
+// ---------- explode by subsystem ----------
+const center = new THREE.Box3().setFromObject(gltf.scene).getCenter(new THREE.Vector3());
+const subsystems = {};
+for (const p of parts.values()) (subsystems[p.meta.subsystem] ??= []).push(p);
+const subDir = {};
+for (const [k, list] of Object.entries(subsystems)) {
+  const box = new THREE.Box3();
+  list.forEach(p => box.expandByObject(p.obj));
+  const d = box.getCenter(new THREE.Vector3()).sub(center);
+  d.y = Math.max(d.y, 0) + (k === "cart" ? -0.4 : 0.15);
+  subDir[k] = k === "cart" ? new THREE.Vector3(0, -0.6, 0) : d;
+}
+document.getElementById("explode").oninput = e => {
+  const f = e.target.value / 100;
+  const q = new THREE.Quaternion();
+  for (const p of parts.values()) {
+    p.obj.parent.getWorldQuaternion(q);
+    const delta = subDir[p.meta.subsystem].clone().multiplyScalar(f * 1.2).applyQuaternion(q.invert());
+    p.obj.position.copy(p.home).add(delta);
+  }
+};
+
+// ---------- picking ----------
+const ray = new THREE.Raycaster();
+renderer.domElement.addEventListener("click", ev => {
+  const r = renderer.domElement.getBoundingClientRect();
+  ray.setFromCamera(new THREE.Vector2(((ev.clientX - r.left) / r.width) * 2 - 1, -((ev.clientY - r.top) / r.height) * 2 + 1), camera);
+  const hits = ray.intersectObjects(gltf.scene.children, true).filter(h => {
+    if (!h.object.visible) return false;
+    if (state.cut && cutPlane.distanceToPoint(h.point) < 0) return false;
+    let o = h.object; while (o && !o.visible) o = null;
+    return true;
+  });
+  let o = hits[0]?.object;
+  while (o && !parts.has(o.name)) o = o.parent;
+  selected = o ? parts.get(o.name) : null;
+  showInfo();
+  applyColors();
+});
+function showInfo() {
+  const el = document.getElementById("info");
+  if (!selected) { el.textContent = "Click a part."; return; }
+  const m = selected.meta, bb = m.bbox_mm;
+  const size = [bb[3] - bb[0], bb[4] - bb[1], bb[5] - bb[2]].map(v => (v / 25.4).toFixed(1)).join(" × ");
+  el.innerHTML = `<div style="font-weight:600;font-size:14px;margin-bottom:6px">${m.name}</div>
+    <div>${m.layers.map(l => `<span class="pill">${LAYER_NAMES[l]}</span>`).join("")}</div>
+    <dl>
+      <dt>Subsystem</dt><dd>${m.subsystem}</dd>
+      <dt>Fidelity</dt><dd>${FIDELITY_NAMES[m.fidelity] || m.fidelity}${m.evidence ? `<br><span class="sub">${m.evidence}</span>` : ""}</dd>
+      <dt>Source</dt><dd>${m.source}</dd>
+      <dt>Material</dt><dd>${m.material}</dd>
+      <dt>Envelope</dt><dd>${size} in</dd>
+      <dt>Design temp</dt><dd>${m.design_temp_c == null ? "—" : m.design_temp_c + " °C"}<br><span class="sub">${m.temp_source || (m.design_temp_c == null ? "" : "assumed")}</span></dd>
+      <dt>Mass</dt><dd>${m.mass_kg == null ? "—" : m.mass_kg.toFixed(2) + " kg"}</dd>
+      <dt>Catalog</dt><dd>${m.catalog || "—"}</dd>
+      <dt>Note</dt><dd>${m.note || "—"}</dd>
+    </dl>`;
+}
+
+// ---------- checks + heights ----------
+if (meta.fidelity) {
+  const f = meta.fidelity, b = f.baseline;
+  const lv = Object.keys(FIDELITY_COLORS).map(k => `<span class="pill" style="background:#${new THREE.Color(FIDELITY_COLORS[k]).getHexString()};color:#fff">${k} ${f.by_level[k]}</span>`).join("");
+  document.getElementById("fidelity").innerHTML = `<div>${lv}</div><dl>
+    <dt>Verified parts</dt><dd>${f.catalog_verified} of ${f.catalog_total}</dd>
+    <dt>Typed masses</dt><dd>${f.typed_masses} <span class="sub">(baseline ${b.typed_masses})</span></dd>
+    <dt>Assumed params</dt><dd>${f.params_assumed} <span class="sub">(baseline ${b.params_assumed})</span></dd>
+    <dt>Physics</dt><dd>${f.physics.map(m => `${m.level} ${m.key} <span class="sub">${m.coupling}</span>`).join("<br>")}</dd></dl>`;
+}
+document.getElementById("heights").innerHTML = `<dl>
+  <dt>Assembled</dt><dd>${meta.heights_in.overall.toFixed(1)} in</dd>
+  <dt>Top parts off</dt><dd>${meta.heights_in.without_top_parts.toFixed(1)} in</dd></dl>`;
+document.getElementById("checks").innerHTML = meta.checks.map(c => `<div class="check">
+  <span class="tag ${c.passed ? "pass" : "fail"}">${c.passed ? "PASS" : "FAIL"}</span> ${c.name}
+  <div>${Number(c.value).toPrecision(3)} ${c.unit} <span class="note">(limit ${c.limit})</span></div>
+  ${c.note ? `<div class="note">${c.note}</div>` : ""}</div>`).join("");
+
+// ---------- go ----------
+applyVisibility(); applyColors(); resize();
+const clock = new THREE.Clock();
+renderer.setAnimationLoop(() => {
+  controls.update();
+  if (airGroup.visible) animateFlows(clock.getElapsedTime());
+  scene.background = new THREE.Color(dark() || "#f4f2ee");
+  renderer.render(scene, camera);
+  labels.render(scene, camera);
+});
+</script>
+</body>
+</html>
