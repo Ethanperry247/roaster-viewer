@@ -81,12 +81,17 @@
       <button data-mode="thermal">Thermal</button>
       <button data-mode="fidelity">Fidelity</button>
       <button data-mode="source">Source</button>
+      <button data-mode="stress">Stress</button>
     </div>
 
     <h2>Overlays</h2>
     <label class="row"><input type="checkbox" id="ov-air" checked> Airflow (animated)</label>
     <label class="row"><input type="checkbox" id="ov-sensors" checked> Sensors &amp; tags</label>
     <label class="row"><input type="checkbox" id="ov-cables" checked> Cables (by class)</label>
+    <label class="row"><input type="checkbox" id="ov-bed"> Bean bed in the drum (use with X-ray)</label>
+    <div class="seg" id="bedbatch" style="margin:2px 0 6px 22px">
+      <button data-lb="1lb">1 lb</button><button data-lb="3lb">3 lb</button><button data-lb="5lb" class="on">5 lb</button>
+    </div>
     <label class="row"><input type="checkbox" id="ov-xray"> X-ray (semi-transparent)</label>
 
     <h2>Section cut</h2>
@@ -235,11 +240,19 @@ function thermalColor(tc) {
   }
   return new THREE.Color(stops.at(-1)[1]);
 }
+function sfColor(sf) {
+  // safety factor vs yield: red <= 1.5, orange 3 (the rule), green >= 6
+  const t = Math.min(1, Math.max(0, (sf - 1.5) / 4.5));
+  return t < 1 / 3 ? new THREE.Color(0xd62728).lerp(new THREE.Color(0xff9f1c), t * 3)
+                   : new THREE.Color(0xff9f1c).lerp(new THREE.Color(0x2ca02c), (t - 1 / 3) * 1.5);
+}
+const partTemp = m => m.surface_temp_c ?? m.design_temp_c;
 function applyColors() {
   for (const p of parts.values()) {
     for (const m of p.meshes) {
       let c = m.userData.baseColor;
-      if (state.mode === "thermal") c = p.meta.design_temp_c == null ? new THREE.Color(0x8a8f96) : thermalColor(p.meta.design_temp_c);
+      if (state.mode === "thermal") c = partTemp(p.meta) == null ? new THREE.Color(0x8a8f96) : thermalColor(partTemp(p.meta));
+      if (state.mode === "stress") c = p.meta.frame_sf == null ? new THREE.Color(0xd9d9d9) : sfColor(p.meta.frame_sf);
       if (state.mode === "fidelity") c = new THREE.Color(FIDELITY_COLORS[p.meta.fidelity]);
       if (state.mode === "source") c = new THREE.Color(SOURCE_COLORS[p.meta.source] ?? 0x888888);
       m.material.color.copy(c);
@@ -265,9 +278,15 @@ function renderLegend() {
   const sw = (c, t) => `<div><span class="sw" style="background:#${new THREE.Color(c).getHexString()}"></span>${t}</div>`;
   if (state.mode === "thermal") {
     const g = [0, .25, .5, .7, .85, 1].map(t => "#" + thermalColor(20 * Math.pow(900 / 20, t)).getHexString());
-    legend.innerHTML = `<b>Design max surface temperature</b><div class="bar" style="background:linear-gradient(90deg,${g})"></div>
+    legend.innerHTML = `<b>Surface temperature, roasting at the design point</b><div class="bar" style="background:linear-gradient(90deg,${g})"></div>
       <div class="ends"><span>20 °C</span><span>900 °C</span></div>
-      <div class="sub" style="margin-top:4px">From the thermal model where a part has a model node (firebrick, oven, duct, drum, housing, skin); assumed elsewhere. Click a part for its source.</div>`;
+      <div class="sub" style="margin-top:4px">Computed by the heat network from the CAD (PHY-63) for most parts; gas path from the airflow model; drum, housing and oven from the thermal model. Click a part for its value and source.</div>`;
+  } else if (state.mode === "stress") {
+    const g = [1.5, 2.25, 3, 4.5, 6].map(v => "#" + sfColor(v).getHexString());
+    const n = [...parts.values()].filter(p => p.meta.frame_sf != null).length;
+    legend.innerHTML = `<b>Frame safety factor vs yield</b> (3D frame model, STR-4)<div class="bar" style="background:linear-gradient(90deg,${g})"></div>
+      <div class="ends"><span>1.5</span><span>3 (rule)</span><span>6+</span></div>
+      <div class="sub" style="margin-top:4px">${n} tube members. Worst of: 2 g bump on the casters, 1 g + 0.5 g braking, 1 g + 0.5 g cornering. Grey: not a frame member. Click a member for its stress.</div>`;
   } else if (state.mode === "fidelity") {
     const counts = {};
     for (const p of parts.values()) counts[p.meta.fidelity] = (counts[p.meta.fidelity] || 0) + 1;
@@ -355,6 +374,45 @@ document.getElementById("ov-sensors").onchange = e => {
 };
 document.getElementById("ov-xray").onchange = e => { state.xray = e.target.checked; applyColors(); };
 
+// ---------- overlay: tumbling bean bed + probe tip (bed model, PHY-44) ----------
+const bedGroup = new THREE.Group(); world.add(bedGroup); bedGroup.visible = false;
+let bedBatch = "5lb";
+function drawBed() {
+  bedGroup.clear();
+  const B = meta.overlays.bed; if (!B) return;
+  const b = B.batches[bedBatch], [ay, az] = B.axis_yz_mm, [x0, x1] = B.x_mm;
+  const shape = new THREE.Shape(b.poly_yz_mm.map(([y, z]) => new THREE.Vector2(y, z)));
+  const geo = new THREE.ExtrudeGeometry(shape, { depth: x1 - x0 - 30, bevelEnabled: false });
+  const mesh = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: 0x8b5a2b, transparent: true, opacity: 0.8 }));
+  mesh.matrixAutoUpdate = false;                // shape (y, z) in the drum section, extruded along the drum axis (x)
+  mesh.matrix.makeBasis(new THREE.Vector3(0, 1, 0), new THREE.Vector3(0, 0, 1), new THREE.Vector3(1, 0, 0));
+  mesh.matrix.setPosition(x0 + 15, ay, az);
+  bedGroup.add(mesh);
+  const [py, pz] = b.probe_yz_mm;
+  const tip = new THREE.Mesh(new THREE.SphereGeometry(9, 12, 8),
+    new THREE.MeshBasicMaterial({ color: b.covered ? 0x2ca02c : 0xd62728 }));
+  tip.position.set(x0 + 40, ay + py, az + pz);
+  const div = document.createElement("div");
+  div.className = "label3d";
+  div.innerHTML = `<b>Bean probe</b> ${b.covered ? "covered" : "not covered"} (${b.probe_cover_in > 0 ? "+" : ""}${b.probe_cover_in} in)<br>${b.curtain_pct}% of the batch in the flight curtain`;
+  const lab = new CSS2DObject(div); lab.position.set(0, 0, 40); tip.add(lab);
+  bedGroup.add(tip);
+}
+drawBed();
+document.getElementById("ov-bed").onchange = e => {
+  bedGroup.visible = e.target.checked;
+  bedGroup.traverse(o => { if (o.isCSS2DObject) o.element.style.display = e.target.checked ? "" : "none"; });
+};
+bedGroup.traverse(o => { if (o.isCSS2DObject) o.element.style.display = "none"; });
+document.getElementById("bedbatch").addEventListener("click", e => {
+  if (!e.target.dataset.lb) return;
+  bedBatch = e.target.dataset.lb;
+  document.querySelectorAll("#bedbatch button").forEach(x => x.classList.toggle("on", x === e.target));
+  drawBed();
+  const on = document.getElementById("ov-bed").checked;
+  bedGroup.traverse(o => { if (o.isCSS2DObject) o.element.style.display = on ? "" : "none"; });
+});
+
 // ---------- section cut (cart Y maps to three -Z) ----------
 const cutSlider = document.getElementById("cut");
 function applyCut() { cutPlane.constant = -cutSlider.value / 1000; }
@@ -413,7 +471,8 @@ function showInfo() {
       <dt>Source</dt><dd>${m.source}</dd>
       <dt>Material</dt><dd>${m.material}</dd>
       <dt>Envelope</dt><dd>${size} in</dd>
-      <dt>Design temp</dt><dd>${m.design_temp_c == null ? "—" : m.design_temp_c + " °C"}<br><span class="sub">${m.temp_source || (m.design_temp_c == null ? "" : "assumed")}</span></dd>
+      <dt>Temperature</dt><dd>${partTemp(m) == null ? "—" : Math.round(partTemp(m)) + " °C"}<br><span class="sub">${m.surface_temp_source || m.temp_source || (m.design_temp_c == null ? "" : "assumed")}${m.surface_temp_c != null && m.design_temp_c != null ? ` · design rating ${m.design_temp_c} °C` : ""}</span></dd>
+      ${m.frame_sf != null ? `<dt>Frame</dt><dd>safety factor ${m.frame_sf.toFixed(2)} · ${m.frame_stress_mpa} MPa<br><span class="sub">worst case: ${m.frame_case}</span></dd>` : ""}
       <dt>Mass</dt><dd>${m.mass_kg == null ? "—" : m.mass_kg.toFixed(2) + " kg"}</dd>
       <dt>Catalog</dt><dd>${m.catalog || "—"}</dd>
       <dt>Note</dt><dd>${m.note || "—"}</dd>

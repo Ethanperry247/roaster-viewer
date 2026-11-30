@@ -23,7 +23,12 @@
    "mass_kg": 1.32,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.1,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 4.8,
+   "frame_stress_mpa": 42.7,
+   "frame_case": "corner"
   },
   "base_end_rail_rear": {
    "name": "base_end_rail_rear",
@@ -48,7 +53,12 @@
    "mass_kg": 1.32,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 6.5,
+   "frame_stress_mpa": 31.5,
+   "frame_case": "corner"
   },
   "base_long_rail_left": {
    "name": "base_long_rail_left",
@@ -73,7 +83,12 @@
    "mass_kg": 2.12,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 3.8,
+   "frame_stress_mpa": 53.9,
+   "frame_case": "brake"
   },
   "base_long_rail_right": {
    "name": "base_long_rail_right",
@@ -98,7 +113,12 @@
    "mass_kg": 2.12,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 7.73,
+   "frame_stress_mpa": 26.5,
+   "frame_case": "brake"
   },
   "base_cross_1": {
    "name": "base_cross_1",
@@ -123,7 +143,12 @@
    "mass_kg": 1.19,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 14.69,
+   "frame_stress_mpa": 14.0,
+   "frame_case": "brake"
   },
   "base_cross_2": {
    "name": "base_cross_2",
@@ -148,7 +173,12 @@
    "mass_kg": 1.19,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 13.31,
+   "frame_stress_mpa": 15.4,
+   "frame_case": "brake"
   },
   "post_0": {
    "name": "post_0",
@@ -173,7 +203,12 @@
    "mass_kg": 0.76,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.3,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 1.62,
+   "frame_stress_mpa": 126.5,
+   "frame_case": "transport"
   },
   "post_1": {
    "name": "post_1",
@@ -198,7 +233,12 @@
    "mass_kg": 0.76,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.2,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 2.31,
+   "frame_stress_mpa": 88.7,
+   "frame_case": "transport"
   },
   "post_2": {
    "name": "post_2",
@@ -223,7 +263,12 @@
    "mass_kg": 0.76,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.3,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 2.95,
+   "frame_stress_mpa": 69.4,
+   "frame_case": "transport"
   },
   "post_3": {
    "name": "post_3",
@@ -248,7 +293,12 @@
    "mass_kg": 0.76,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.2,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 4.17,
+   "frame_stress_mpa": 49.1,
+   "frame_case": "transport"
   },
   "corner_plate_0": {
    "name": "corner_plate_0",
@@ -273,7 +323,9 @@
    "mass_kg": 1.44,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "post_bracket_a_0": {
    "name": "post_bracket_a_0",
@@ -298,7 +350,9 @@
    "mass_kg": 0.18,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.2,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "post_bracket_b_0": {
    "name": "post_bracket_b_0",
@@ -323,7 +377,9 @@
    "mass_kg": 0.22,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.2,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "corner_plate_1": {
    "name": "corner_plate_1",
@@ -348,7 +404,9 @@
    "mass_kg": 1.44,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "post_bracket_a_1": {
    "name": "post_bracket_a_1",
@@ -373,7 +431,9 @@
    "mass_kg": 0.18,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.1,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "post_bracket_b_1": {
    "name": "post_bracket_b_1",
@@ -398,7 +458,9 @@
    "mass_kg": 0.22,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.1,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "corner_plate_2": {
    "name": "corner_plate_2",
@@ -423,7 +485,9 @@
    "mass_kg": 1.44,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "post_bracket_a_2": {
    "name": "post_bracket_a_2",
@@ -448,7 +512,9 @@
    "mass_kg": 0.18,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.2,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "post_bracket_b_2": {
    "name": "post_bracket_b_2",
@@ -473,7 +539,9 @@
    "mass_kg": 0.22,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.2,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "corner_plate_3": {
    "name": "corner_plate_3",
@@ -498,7 +566,9 @@
    "mass_kg": 1.44,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "post_bracket_a_3": {
    "name": "post_bracket_a_3",
@@ -523,7 +593,9 @@
    "mass_kg": 0.18,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.1,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "post_bracket_b_3": {
    "name": "post_bracket_b_3",
@@ -548,7 +620,9 @@
    "mass_kg": 0.22,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.1,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "base_tee_1_0": {
    "name": "base_tee_1_0",
@@ -573,7 +647,9 @@
    "mass_kg": 0.29,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "base_tee_1_1": {
    "name": "base_tee_1_1",
@@ -598,7 +674,9 @@
    "mass_kg": 0.29,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "base_tee_2_0": {
    "name": "base_tee_2_0",
@@ -623,7 +701,9 @@
    "mass_kg": 0.29,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "base_tee_2_1": {
    "name": "base_tee_2_1",
@@ -648,7 +728,9 @@
    "mass_kg": 0.29,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_base"
+   "group": "cart_base",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "caster_0": {
    "name": "caster_0",
@@ -678,7 +760,9 @@
      "source": "net"
     }
    ],
-   "catalog": "caster"
+   "catalog": "caster",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "caster_wheel_0": {
    "name": "caster_wheel_0",
@@ -708,7 +792,9 @@
      "source": "net"
     }
    ],
-   "catalog": "caster"
+   "catalog": "caster",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "caster_1": {
    "name": "caster_1",
@@ -738,7 +824,9 @@
      "source": "net"
     }
    ],
-   "catalog": "caster"
+   "catalog": "caster",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "caster_wheel_1": {
    "name": "caster_wheel_1",
@@ -768,7 +856,9 @@
      "source": "net"
     }
    ],
-   "catalog": "caster"
+   "catalog": "caster",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "caster_2": {
    "name": "caster_2",
@@ -798,7 +888,9 @@
      "source": "net"
     }
    ],
-   "catalog": "caster"
+   "catalog": "caster",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "caster_wheel_2": {
    "name": "caster_wheel_2",
@@ -828,7 +920,9 @@
      "source": "net"
     }
    ],
-   "catalog": "caster"
+   "catalog": "caster",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "caster_3": {
    "name": "caster_3",
@@ -858,7 +952,9 @@
      "source": "net"
     }
    ],
-   "catalog": "caster"
+   "catalog": "caster",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "caster_wheel_3": {
    "name": "caster_wheel_3",
@@ -888,7 +984,9 @@
      "source": "net"
     }
    ],
-   "catalog": "caster"
+   "catalog": "caster",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "deck_long_rail_left": {
    "name": "deck_long_rail_left",
@@ -913,7 +1011,12 @@
    "mass_kg": 3.79,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "cart_deck"
+   "group": "cart_deck",
+   "surface_temp_c": 21.3,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 2.98,
+   "frame_stress_mpa": 68.8,
+   "frame_case": "transport"
   },
   "deck_long_rail_right": {
    "name": "deck_long_rail_right",
@@ -938,7 +1041,12 @@
    "mass_kg": 3.79,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "cart_deck"
+   "group": "cart_deck",
+   "surface_temp_c": 21.4,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 6.99,
+   "frame_stress_mpa": 29.3,
+   "frame_case": "brake"
   },
   "deck_end_rail_front": {
    "name": "deck_end_rail_front",
@@ -963,7 +1071,12 @@
    "mass_kg": 1.17,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "cart_deck"
+   "group": "cart_deck",
+   "surface_temp_c": 22.4,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 4.66,
+   "frame_stress_mpa": 44.0,
+   "frame_case": "transport"
   },
   "deck_end_rail_rear": {
    "name": "deck_end_rail_rear",
@@ -988,7 +1101,12 @@
    "mass_kg": 1.17,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "cart_deck"
+   "group": "cart_deck",
+   "surface_temp_c": 20.5,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 7.03,
+   "frame_stress_mpa": 29.2,
+   "frame_case": "corner"
   },
   "deck_cross_1": {
    "name": "deck_cross_1",
@@ -1013,7 +1131,12 @@
    "mass_kg": 1.19,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "cart_deck"
+   "group": "cart_deck",
+   "surface_temp_c": 20.5,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 4.46,
+   "frame_stress_mpa": 45.9,
+   "frame_case": "transport"
   },
   "deck_cross_2": {
    "name": "deck_cross_2",
@@ -1038,7 +1161,12 @@
    "mass_kg": 1.19,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "cart_deck"
+   "group": "cart_deck",
+   "surface_temp_c": 20.5,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 4.62,
+   "frame_stress_mpa": 44.4,
+   "frame_case": "transport"
   },
   "deck_cross_3": {
    "name": "deck_cross_3",
@@ -1063,7 +1191,12 @@
    "mass_kg": 1.18,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "cart_deck"
+   "group": "cart_deck",
+   "surface_temp_c": 36.1,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 10.61,
+   "frame_stress_mpa": 19.3,
+   "frame_case": "corner"
   },
   "deck_corner_0": {
    "name": "deck_corner_0",
@@ -1088,7 +1221,9 @@
    "mass_kg": 0.43,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_deck"
+   "group": "cart_deck",
+   "surface_temp_c": 21.5,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "deck_corner_1": {
    "name": "deck_corner_1",
@@ -1113,7 +1248,9 @@
    "mass_kg": 0.51,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_deck"
+   "group": "cart_deck",
+   "surface_temp_c": 20.8,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "deck_corner_2": {
    "name": "deck_corner_2",
@@ -1138,7 +1275,9 @@
    "mass_kg": 0.43,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_deck"
+   "group": "cart_deck",
+   "surface_temp_c": 21.6,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "deck_corner_3": {
    "name": "deck_corner_3",
@@ -1163,7 +1302,9 @@
    "mass_kg": 0.51,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_deck"
+   "group": "cart_deck",
+   "surface_temp_c": 20.8,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "deck_pins": {
    "name": "deck_pins",
@@ -1187,7 +1328,9 @@
    ],
    "mass_kg": 0.19,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "deck_tee_1_0": {
    "name": "deck_tee_1_0",
@@ -1212,7 +1355,9 @@
    "mass_kg": 0.45,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_deck"
+   "group": "cart_deck",
+   "surface_temp_c": 20.9,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "deck_tee_1_1": {
    "name": "deck_tee_1_1",
@@ -1237,7 +1382,9 @@
    "mass_kg": 0.45,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_deck"
+   "group": "cart_deck",
+   "surface_temp_c": 21.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "deck_tee_2_0": {
    "name": "deck_tee_2_0",
@@ -1262,7 +1409,9 @@
    "mass_kg": 0.45,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_deck"
+   "group": "cart_deck",
+   "surface_temp_c": 20.9,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "deck_tee_2_1": {
    "name": "deck_tee_2_1",
@@ -1287,7 +1436,9 @@
    "mass_kg": 0.45,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_deck"
+   "group": "cart_deck",
+   "surface_temp_c": 21.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "deck_tee_3_0": {
    "name": "deck_tee_3_0",
@@ -1312,7 +1463,9 @@
    "mass_kg": 0.45,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_deck"
+   "group": "cart_deck",
+   "surface_temp_c": 25.7,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "deck_tee_3_1": {
    "name": "deck_tee_3_1",
@@ -1337,7 +1490,9 @@
    "mass_kg": 0.45,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "cart_deck"
+   "group": "cart_deck",
+   "surface_temp_c": 25.7,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "outrigger_0": {
    "name": "outrigger_0",
@@ -1361,7 +1516,9 @@
    ],
    "mass_kg": 0.74,
    "mass_items": [],
-   "catalog": "outrigger_arm"
+   "catalog": "outrigger_arm",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "leveling_foot_0": {
    "name": "leveling_foot_0",
@@ -1385,7 +1542,9 @@
    ],
    "mass_kg": 0.4,
    "mass_items": [],
-   "catalog": "leveling_foot"
+   "catalog": "leveling_foot",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "outrigger_1": {
    "name": "outrigger_1",
@@ -1409,7 +1568,9 @@
    ],
    "mass_kg": 0.74,
    "mass_items": [],
-   "catalog": "outrigger_arm"
+   "catalog": "outrigger_arm",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "leveling_foot_1": {
    "name": "leveling_foot_1",
@@ -1433,7 +1594,9 @@
    ],
    "mass_kg": 0.4,
    "mass_items": [],
-   "catalog": "leveling_foot"
+   "catalog": "leveling_foot",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "outrigger_2": {
    "name": "outrigger_2",
@@ -1457,7 +1620,9 @@
    ],
    "mass_kg": 0.74,
    "mass_items": [],
-   "catalog": "outrigger_arm"
+   "catalog": "outrigger_arm",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "leveling_foot_2": {
    "name": "leveling_foot_2",
@@ -1481,7 +1646,9 @@
    ],
    "mass_kg": 0.4,
    "mass_items": [],
-   "catalog": "leveling_foot"
+   "catalog": "leveling_foot",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "outrigger_3": {
    "name": "outrigger_3",
@@ -1505,7 +1672,9 @@
    ],
    "mass_kg": 0.74,
    "mass_items": [],
-   "catalog": "outrigger_arm"
+   "catalog": "outrigger_arm",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "leveling_foot_3": {
    "name": "leveling_foot_3",
@@ -1529,7 +1698,9 @@
    ],
    "mass_kg": 0.4,
    "mass_items": [],
-   "catalog": "leveling_foot"
+   "catalog": "leveling_foot",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "cart_bolts_post0_a": {
    "name": "cart_bolts_post0_a",
@@ -2898,7 +3069,9 @@
    ],
    "mass_kg": 16.77,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 32.3,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "ceramic_spacer_0": {
    "name": "ceramic_spacer_0",
@@ -2923,7 +3096,9 @@
    ],
    "mass_kg": 0.03,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 23.2,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "ceramic_spacer_1": {
    "name": "ceramic_spacer_1",
@@ -2948,7 +3123,9 @@
    ],
    "mass_kg": 0.03,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 23.2,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "ceramic_spacer_2": {
    "name": "ceramic_spacer_2",
@@ -2973,7 +3150,9 @@
    ],
    "mass_kg": 0.03,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 23.2,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "ceramic_spacer_3": {
    "name": "ceramic_spacer_3",
@@ -2998,7 +3177,9 @@
    ],
    "mass_kg": 0.03,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 23.2,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "oven_shell": {
    "name": "oven_shell",
@@ -3022,7 +3203,9 @@
    ],
    "mass_kg": 20.43,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 64.3,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "oven_board": {
    "name": "oven_board",
@@ -3046,7 +3229,9 @@
    ],
    "mass_kg": 8.7,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 22.6,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "oven_liner": {
    "name": "oven_liner",
@@ -3096,7 +3281,9 @@
    ],
    "mass_kg": 0.14,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 55.6,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "secondary_air_shutter": {
    "name": "secondary_air_shutter",
@@ -3121,7 +3308,9 @@
    ],
    "mass_kg": 0.2,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 52.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "rollout_switch": {
    "name": "rollout_switch",
@@ -3146,7 +3335,9 @@
    ],
    "mass_kg": 0.05,
    "mass_items": [],
-   "catalog": "rollout_switch"
+   "catalog": "rollout_switch",
+   "surface_temp_c": 62.1,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "air_switch_tap": {
    "name": "air_switch_tap",
@@ -3171,7 +3362,9 @@
    ],
    "mass_kg": 0.02,
    "mass_items": [],
-   "catalog": "airflow_switch"
+   "catalog": "airflow_switch",
+   "surface_temp_c": 62.5,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "oven_baffle": {
    "name": "oven_baffle",
@@ -3274,7 +3467,9 @@
    ],
    "mass_kg": 2.28,
    "mass_items": [],
-   "catalog": "draw_latch"
+   "catalog": "draw_latch",
+   "surface_temp_c": 31.6,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "firebrick_door_board": {
    "name": "firebrick_door_board",
@@ -3298,7 +3493,9 @@
    ],
    "mass_kg": 0.63,
    "mass_items": [],
-   "catalog": "fiber_board"
+   "catalog": "fiber_board",
+   "surface_temp_c": 24.5,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "burner_tubes": {
    "name": "burner_tubes",
@@ -3353,7 +3550,9 @@
    ],
    "mass_kg": 0.04,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 63.2,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "burner_manifold": {
    "name": "burner_manifold",
@@ -3377,7 +3576,9 @@
    ],
    "mass_kg": 0.68,
    "mass_items": [],
-   "catalog": "gas_fittings"
+   "catalog": "gas_fittings",
+   "surface_temp_c": 87.3,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "igniter_flame_rod": {
    "name": "igniter_flame_rod",
@@ -3402,7 +3603,9 @@
    ],
    "mass_kg": 0.1,
    "mass_items": [],
-   "catalog": "igniter_flame_rod"
+   "catalog": "igniter_flame_rod",
+   "surface_temp_c": 51.2,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "dilution_damper": {
    "name": "dilution_damper",
@@ -3427,7 +3630,9 @@
    ],
    "mass_kg": 1.2,
    "mass_items": [],
-   "catalog": "damper"
+   "catalog": "damper",
+   "surface_temp_c": 58.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "damper_actuator_reserved": {
    "name": "damper_actuator_reserved",
@@ -3475,7 +3680,9 @@
    ],
    "mass_kg": 0.15,
    "mass_items": [],
-   "catalog": "sight_glass"
+   "catalog": "sight_glass",
+   "surface_temp_c": 54.8,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "oven_thermowells": {
    "name": "oven_thermowells",
@@ -3500,7 +3707,9 @@
    ],
    "mass_kg": 0.2,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 58.2,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "gas_pipe": {
    "name": "gas_pipe",
@@ -3524,7 +3733,9 @@
    ],
    "mass_kg": 0.53,
    "mass_items": [],
-   "catalog": "gas_fittings"
+   "catalog": "gas_fittings",
+   "surface_temp_c": 28.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "gas_needle_valve": {
    "name": "gas_needle_valve",
@@ -3549,7 +3760,9 @@
    ],
    "mass_kg": 0.4,
    "mass_items": [],
-   "catalog": "needle_valve"
+   "catalog": "needle_valve",
+   "surface_temp_c": 57.8,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "gas_combination_valve": {
    "name": "gas_combination_valve",
@@ -3580,7 +3793,9 @@
      "source": "shipping"
     }
    ],
-   "catalog": "gas_valve"
+   "catalog": "gas_valve",
+   "surface_temp_c": 32.9,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "gas_regulator": {
    "name": "gas_regulator",
@@ -3610,7 +3825,9 @@
      "source": "shipping"
     }
    ],
-   "catalog": "gas_regulator"
+   "catalog": "gas_regulator",
+   "surface_temp_c": 24.1,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "gas_sediment_trap": {
    "name": "gas_sediment_trap",
@@ -3634,7 +3851,9 @@
    ],
    "mass_kg": 0.2,
    "mass_items": [],
-   "catalog": "gas_fittings"
+   "catalog": "gas_fittings",
+   "surface_temp_c": 27.5,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "gas_shutoff_valve": {
    "name": "gas_shutoff_valve",
@@ -3658,7 +3877,9 @@
    ],
    "mass_kg": 0.4,
    "mass_items": [],
-   "catalog": "gas_fittings"
+   "catalog": "gas_fittings",
+   "surface_temp_c": 26.6,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "gas_qd_inlet": {
    "name": "gas_qd_inlet",
@@ -3683,7 +3904,9 @@
    ],
    "mass_kg": 0.3,
    "mass_items": [],
-   "catalog": "gas_qd_hose"
+   "catalog": "gas_qd_hose",
+   "surface_temp_c": 27.6,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "drum_deck_standoffs": {
    "name": "drum_deck_standoffs",
@@ -3709,7 +3932,9 @@
    ],
    "mass_kg": 0.18,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 48.7,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "drum_deck_legs": {
    "name": "drum_deck_legs",
@@ -3734,7 +3959,9 @@
    ],
    "mass_kg": 1.24,
    "mass_items": [],
-   "catalog": "frame_tube"
+   "catalog": "frame_tube",
+   "surface_temp_c": 34.3,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "housing_shell": {
    "name": "housing_shell",
@@ -3760,7 +3987,7 @@
    "mass_kg": 6.83,
    "mass_items": [],
    "catalog": null,
-   "temp_source": "thermal model, empty machine, 250 C inlet, 80 SCFM"
+   "temp_source": "thermal model, empty machine, 250 C inlet, design air"
   },
   "housing_blanket": {
    "name": "housing_blanket",
@@ -3784,7 +4011,9 @@
    ],
    "mass_kg": 1.11,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 26.2,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "housing_skin": {
    "name": "housing_skin",
@@ -3809,7 +4038,9 @@
    "mass_kg": 4.37,
    "mass_items": [],
    "catalog": null,
-   "temp_source": "thermal model, empty machine, 250 C inlet, 80 SCFM"
+   "temp_source": "thermal model, empty machine, 250 C inlet, design air",
+   "surface_temp_c": 33.9,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "housing_front_flange": {
    "name": "housing_front_flange",
@@ -3834,7 +4065,9 @@
    "mass_kg": 2.74,
    "mass_items": [],
    "catalog": null,
-   "temp_source": "thermal model, empty machine, 250 C inlet, 80 SCFM"
+   "temp_source": "thermal model, empty machine, 250 C inlet, design air",
+   "surface_temp_c": 109.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "rear_bulkhead": {
    "name": "rear_bulkhead",
@@ -3860,7 +4093,9 @@
    "mass_kg": 7.38,
    "mass_items": [],
    "catalog": null,
-   "temp_source": "thermal model, empty machine, 250 C inlet, 80 SCFM"
+   "temp_source": "thermal model, empty machine, 250 C inlet, design air",
+   "surface_temp_c": 59.9,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "faceplate": {
    "name": "faceplate",
@@ -3884,7 +4119,9 @@
    ],
    "mass_kg": 6.73,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 66.5,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "drop_door": {
    "name": "drop_door",
@@ -3908,7 +4145,9 @@
    ],
    "mass_kg": 0.7,
    "mass_items": [],
-   "catalog": "hinge"
+   "catalog": "hinge",
+   "surface_temp_c": 47.2,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "drop_door_hinge": {
    "name": "drop_door_hinge",
@@ -3932,7 +4171,9 @@
    ],
    "mass_kg": 0.15,
    "mass_items": [],
-   "catalog": "hinge"
+   "catalog": "hinge",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "sight_glass_bezel": {
    "name": "sight_glass_bezel",
@@ -3956,7 +4197,9 @@
    ],
    "mass_kg": 0.23,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 64.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "sight_glass": {
    "name": "sight_glass",
@@ -3986,7 +4229,9 @@
      "source": "shipping"
     }
    ],
-   "catalog": "sight_glass"
+   "catalog": "sight_glass",
+   "surface_temp_c": 58.7,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "trier_sleeve": {
    "name": "trier_sleeve",
@@ -4010,7 +4255,9 @@
    ],
    "mass_kg": 0.1,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 50.3,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "trier": {
    "name": "trier",
@@ -4034,7 +4281,9 @@
    ],
    "mass_kg": 0.88,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 41.6,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "bean_probe_port_0": {
    "name": "bean_probe_port_0",
@@ -4059,7 +4308,9 @@
    ],
    "mass_kg": 0.04,
    "mass_items": [],
-   "catalog": "probes"
+   "catalog": "probes",
+   "surface_temp_c": 64.4,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "bean_probe_port_1": {
    "name": "bean_probe_port_1",
@@ -4084,7 +4335,9 @@
    ],
    "mass_kg": 0.04,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 65.1,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "faceplate_knobs": {
    "name": "faceplate_knobs",
@@ -4108,7 +4361,9 @@
    ],
    "mass_kg": 0.5,
    "mass_items": [],
-   "catalog": "hand_knob"
+   "catalog": "hand_knob",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "exhaust_hood": {
    "name": "exhaust_hood",
@@ -4181,7 +4436,9 @@
    ],
    "mass_kg": 0.19,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 33.2,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "drum_pipe": {
    "name": "drum_pipe",
@@ -4206,7 +4463,7 @@
    "mass_kg": 7.07,
    "mass_items": [],
    "catalog": null,
-   "temp_source": "thermal model, empty machine, 250 C inlet, 80 SCFM"
+   "temp_source": "thermal model, empty machine, 250 C inlet, design air"
   },
   "drum_rear_plate": {
    "name": "drum_rear_plate",
@@ -4233,7 +4490,7 @@
    "mass_items": [],
    "catalog": null,
    "perforation_holes": 2613,
-   "temp_source": "thermal model, empty machine, 250 C inlet, 80 SCFM"
+   "temp_source": "thermal model, empty machine, 250 C inlet, design air"
   },
   "drum_front_lip": {
    "name": "drum_front_lip",
@@ -4258,7 +4515,7 @@
    "mass_kg": 2.21,
    "mass_items": [],
    "catalog": null,
-   "temp_source": "thermal model, empty machine, 250 C inlet, 80 SCFM"
+   "temp_source": "thermal model, empty machine, 250 C inlet, design air"
   },
   "drum_rear_ring": {
    "name": "drum_rear_ring",
@@ -4283,7 +4540,7 @@
    "mass_kg": 1.55,
    "mass_items": [],
    "catalog": null,
-   "temp_source": "thermal model, empty machine, 250 C inlet, 80 SCFM"
+   "temp_source": "thermal model, empty machine, 250 C inlet, design air"
   },
   "drum_flight_0": {
    "name": "drum_flight_0",
@@ -4331,7 +4588,7 @@
      "covered": true
     }
    ],
-   "temp_source": "thermal model, empty machine, 250 C inlet, 80 SCFM"
+   "temp_source": "thermal model, empty machine, 250 C inlet, design air"
   },
   "drum_flight_1": {
    "name": "drum_flight_1",
@@ -4379,7 +4636,7 @@
      "covered": true
     }
    ],
-   "temp_source": "thermal model, empty machine, 250 C inlet, 80 SCFM"
+   "temp_source": "thermal model, empty machine, 250 C inlet, design air"
   },
   "drum_flight_2": {
    "name": "drum_flight_2",
@@ -4427,7 +4684,7 @@
      "covered": true
     }
    ],
-   "temp_source": "thermal model, empty machine, 250 C inlet, 80 SCFM"
+   "temp_source": "thermal model, empty machine, 250 C inlet, design air"
   },
   "drum_hub": {
    "name": "drum_hub",
@@ -4452,7 +4709,7 @@
    "mass_kg": 1.29,
    "mass_items": [],
    "catalog": null,
-   "temp_source": "thermal model, empty machine, 250 C inlet, 80 SCFM"
+   "temp_source": "thermal model, empty machine, 250 C inlet, design air"
   },
   "drum_fasteners": {
    "name": "drum_fasteners",
@@ -4477,7 +4734,7 @@
    "mass_kg": 0.23,
    "mass_items": [],
    "catalog": "fasteners",
-   "temp_source": "thermal model, empty machine, 250 C inlet, 80 SCFM"
+   "temp_source": "thermal model, empty machine, 250 C inlet, design air"
   },
   "drum_shaft": {
    "name": "drum_shaft",
@@ -4531,7 +4788,9 @@
      "source": "net"
     }
    ],
-   "catalog": "pillow_block"
+   "catalog": "pillow_block",
+   "surface_temp_c": 104.8,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "bearing_front_heat_break": {
    "name": "bearing_front_heat_break",
@@ -4556,7 +4815,9 @@
    ],
    "mass_kg": 0.1,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 59.3,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "bearing_front_bolts": {
    "name": "bearing_front_bolts",
@@ -4610,7 +4871,9 @@
      "source": "net"
     }
    ],
-   "catalog": "pillow_block"
+   "catalog": "pillow_block",
+   "surface_temp_c": 104.8,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "bearing_rear_heat_break": {
    "name": "bearing_rear_heat_break",
@@ -4635,7 +4898,9 @@
    ],
    "mass_kg": 0.1,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 59.3,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "bearing_rear_bolts": {
    "name": "bearing_rear_bolts",
@@ -4689,7 +4954,9 @@
      "source": "net"
     }
    ],
-   "catalog": "coupling"
+   "catalog": "coupling",
+   "surface_temp_c": 107.2,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "drum_gearbox": {
    "name": "drum_gearbox",
@@ -4719,7 +4986,9 @@
      "source": "net"
     }
    ],
-   "catalog": "drum_gearmotor"
+   "catalog": "drum_gearmotor",
+   "surface_temp_c": 37.4,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "drum_motor": {
    "name": "drum_motor",
@@ -4750,7 +5019,9 @@
      "source": "net"
     }
    ],
-   "catalog": "drum_gearmotor"
+   "catalog": "drum_gearmotor",
+   "surface_temp_c": 24.3,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "drive_stand": {
    "name": "drive_stand",
@@ -4775,7 +5046,9 @@
    ],
    "mass_kg": 18.06,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 31.7,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "drive_stand_bolts": {
    "name": "drive_stand_bolts",
@@ -4825,7 +5098,7 @@
    "mass_kg": 0.53,
    "mass_items": [],
    "catalog": "duct_4in",
-   "temp_source": "thermal model, empty machine, 250 C inlet, 80 SCFM"
+   "temp_source": "thermal model, empty machine, 250 C inlet, design air"
   },
   "firewall_board": {
    "name": "firewall_board",
@@ -4850,7 +5123,8 @@
    "mass_kg": 2.0,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 150
+   "surface_temp_c": 30.1,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "drum_deck_plate": {
    "name": "drum_deck_plate",
@@ -4876,7 +5150,9 @@
    ],
    "mass_kg": 14.69,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 37.9,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "exhaust_duct": {
    "name": "exhaust_duct",
@@ -4978,7 +5254,9 @@
    ],
    "mass_kg": 4.6,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 49.9,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "fan_inlet_duct": {
    "name": "fan_inlet_duct",
@@ -5090,7 +5368,12 @@
    "mass_kg": 2.57,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 21.7,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 4.59,
+   "frame_stress_mpa": 44.7,
+   "frame_case": "transport"
   },
   "frame_foot_0": {
    "name": "frame_foot_0",
@@ -5115,7 +5398,9 @@
    "mass_kg": 0.28,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 21.9,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_post_1": {
    "name": "frame_post_1",
@@ -5140,7 +5425,12 @@
    "mass_kg": 2.56,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 21.0,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 5.53,
+   "frame_stress_mpa": 37.1,
+   "frame_case": "brake"
   },
   "frame_foot_1": {
    "name": "frame_foot_1",
@@ -5165,7 +5455,9 @@
    "mass_kg": 0.28,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 20.7,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_post_2": {
    "name": "frame_post_2",
@@ -5190,7 +5482,12 @@
    "mass_kg": 2.57,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 20.4,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 5.68,
+   "frame_stress_mpa": 36.1,
+   "frame_case": "corner"
   },
   "frame_foot_2": {
    "name": "frame_foot_2",
@@ -5215,7 +5512,9 @@
    "mass_kg": 0.28,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 21.3,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_post_3": {
    "name": "frame_post_3",
@@ -5240,7 +5539,12 @@
    "mass_kg": 2.56,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 20.2,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 5.38,
+   "frame_stress_mpa": 38.1,
+   "frame_case": "brake"
   },
   "frame_foot_3": {
    "name": "frame_foot_3",
@@ -5265,7 +5569,9 @@
    "mass_kg": 0.28,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 20.3,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_rail_left": {
    "name": "frame_rail_left",
@@ -5290,7 +5596,12 @@
    "mass_kg": 2.13,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 31.3,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 6.46,
+   "frame_stress_mpa": 31.7,
+   "frame_case": "brake"
   },
   "frame_rail_right": {
    "name": "frame_rail_right",
@@ -5315,7 +5626,12 @@
    "mass_kg": 2.13,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 20.5,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 7.63,
+   "frame_stress_mpa": 26.9,
+   "frame_case": "brake"
   },
   "frame_rail_front": {
    "name": "frame_rail_front",
@@ -5340,7 +5656,12 @@
    "mass_kg": 1.02,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 20.5,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 9.84,
+   "frame_stress_mpa": 20.8,
+   "frame_case": "corner"
   },
   "frame_rail_rear": {
    "name": "frame_rail_rear",
@@ -5365,7 +5686,12 @@
    "mass_kg": 1.02,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 20.3,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 9.53,
+   "frame_stress_mpa": 21.5,
+   "frame_case": "corner"
   },
   "frame_gusset_y0": {
    "name": "frame_gusset_y0",
@@ -5390,7 +5716,9 @@
    "mass_kg": 0.53,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 26.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_gusset_x0": {
    "name": "frame_gusset_x0",
@@ -5415,7 +5743,9 @@
    "mass_kg": 0.53,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 21.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_gusset_y1": {
    "name": "frame_gusset_y1",
@@ -5440,7 +5770,9 @@
    "mass_kg": 0.53,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 25.7,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_gusset_x1": {
    "name": "frame_gusset_x1",
@@ -5465,7 +5797,9 @@
    "mass_kg": 0.53,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 20.6,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_gusset_y2": {
    "name": "frame_gusset_y2",
@@ -5490,7 +5824,9 @@
    "mass_kg": 0.53,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 20.4,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_gusset_x2": {
    "name": "frame_gusset_x2",
@@ -5515,7 +5851,9 @@
    "mass_kg": 0.53,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 20.4,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_gusset_y3": {
    "name": "frame_gusset_y3",
@@ -5540,7 +5878,9 @@
    "mass_kg": 0.53,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 20.3,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_gusset_x3": {
    "name": "frame_gusset_x3",
@@ -5565,7 +5905,9 @@
    "mass_kg": 0.53,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 20.2,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_cross_0": {
    "name": "frame_cross_0",
@@ -5590,7 +5932,12 @@
    "mass_kg": 1.02,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 22.7,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 13.07,
+   "frame_stress_mpa": 15.7,
+   "frame_case": "transport"
   },
   "frame_tee_0_left": {
    "name": "frame_tee_0_left",
@@ -5615,7 +5962,9 @@
    "mass_kg": 0.54,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 27.5,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_tee_0_right": {
    "name": "frame_tee_0_right",
@@ -5640,7 +5989,9 @@
    "mass_kg": 0.54,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 21.1,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_hanger_00": {
    "name": "frame_hanger_00",
@@ -5665,7 +6016,12 @@
    "mass_kg": 0.66,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 26.6,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 11.07,
+   "frame_stress_mpa": 18.5,
+   "frame_case": "corner"
   },
   "frame_hanger_top_00": {
    "name": "frame_hanger_top_00",
@@ -5690,7 +6046,9 @@
    "mass_kg": 0.21,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 24.5,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_hanger_01": {
    "name": "frame_hanger_01",
@@ -5715,7 +6073,12 @@
    "mass_kg": 0.66,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 20.9,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 34.62,
+   "frame_stress_mpa": 5.9,
+   "frame_case": "transport"
   },
   "frame_hanger_top_01": {
    "name": "frame_hanger_top_01",
@@ -5740,7 +6103,9 @@
    "mass_kg": 0.21,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 21.7,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_cross_1": {
    "name": "frame_cross_1",
@@ -5765,7 +6130,12 @@
    "mass_kg": 1.02,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 22.7,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 13.37,
+   "frame_stress_mpa": 15.3,
+   "frame_case": "transport"
   },
   "frame_tee_1_left": {
    "name": "frame_tee_1_left",
@@ -5790,7 +6160,9 @@
    "mass_kg": 0.54,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 27.5,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_tee_1_right": {
    "name": "frame_tee_1_right",
@@ -5815,7 +6187,9 @@
    "mass_kg": 0.54,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 21.1,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_hanger_10": {
    "name": "frame_hanger_10",
@@ -5840,7 +6214,12 @@
    "mass_kg": 0.66,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 26.6,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 11.15,
+   "frame_stress_mpa": 18.4,
+   "frame_case": "corner"
   },
   "frame_hanger_top_10": {
    "name": "frame_hanger_top_10",
@@ -5865,7 +6244,9 @@
    "mass_kg": 0.21,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 24.5,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_hanger_11": {
    "name": "frame_hanger_11",
@@ -5890,7 +6271,12 @@
    "mass_kg": 0.66,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 20.9,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 37.24,
+   "frame_stress_mpa": 5.5,
+   "frame_case": "transport"
   },
   "frame_hanger_top_11": {
    "name": "frame_hanger_top_11",
@@ -5915,7 +6301,9 @@
    "mass_kg": 0.21,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 21.7,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_shelf_beam_0": {
    "name": "frame_shelf_beam_0",
@@ -5940,7 +6328,12 @@
    "mass_kg": 0.96,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 40.3,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 12.92,
+   "frame_stress_mpa": 15.9,
+   "frame_case": "transport"
   },
   "frame_hanger_foot_00": {
    "name": "frame_hanger_foot_00",
@@ -5965,7 +6358,9 @@
    "mass_kg": 0.33,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 32.7,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_hanger_foot_10": {
    "name": "frame_hanger_foot_10",
@@ -5990,7 +6385,9 @@
    "mass_kg": 0.33,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 32.7,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_shelf_beam_1": {
    "name": "frame_shelf_beam_1",
@@ -6015,7 +6412,12 @@
    "mass_kg": 0.96,
    "mass_items": [],
    "catalog": "frame_tube",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 20.5,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 119.97,
+   "frame_stress_mpa": 1.7,
+   "frame_case": "transport"
   },
   "frame_hanger_foot_01": {
    "name": "frame_hanger_foot_01",
@@ -6040,7 +6442,9 @@
    "mass_kg": 0.33,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 20.7,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_hanger_foot_11": {
    "name": "frame_hanger_foot_11",
@@ -6065,7 +6469,9 @@
    "mass_kg": 0.33,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 20.7,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "blower_shelf": {
    "name": "blower_shelf",
@@ -6090,7 +6496,9 @@
    "mass_kg": 1.8,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 56.6,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "rear_guard": {
    "name": "rear_guard",
@@ -6115,7 +6523,9 @@
    "mass_kg": 8.88,
    "mass_items": [],
    "catalog": null,
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 20.2,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_handle_bracket_0": {
    "name": "frame_handle_bracket_0",
@@ -6140,7 +6550,9 @@
    "mass_kg": 0.34,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 20.8,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "frame_handle_bracket_1": {
    "name": "frame_handle_bracket_1",
@@ -6165,7 +6577,9 @@
    "mass_kg": 0.34,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "group": "top_frame"
+   "group": "top_frame",
+   "surface_temp_c": 20.2,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "push_handle": {
    "name": "push_handle",
@@ -6189,7 +6603,9 @@
    ],
    "mass_kg": 2.65,
    "mass_items": [],
-   "catalog": "frame_tube"
+   "catalog": "frame_tube",
+   "surface_temp_c": 20.3,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "stack": {
    "name": "stack",
@@ -6238,7 +6654,9 @@
    ],
    "mass_kg": 2.5,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 24.2,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "hopper_chute": {
    "name": "hopper_chute",
@@ -6267,7 +6685,9 @@
     90.0
    ],
    "bend_mitred": false,
-   "tube_od_mm": 60
+   "tube_od_mm": 60,
+   "surface_temp_c": 30.4,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "front_shelf_arms": {
    "name": "front_shelf_arms",
@@ -6292,7 +6712,9 @@
    ],
    "mass_kg": 2.53,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 25.1,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "front_shelf_plate": {
    "name": "front_shelf_plate",
@@ -6317,7 +6739,9 @@
    ],
    "mass_kg": 8.08,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 41.1,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "cooling_plenum": {
    "name": "cooling_plenum",
@@ -6365,7 +6789,9 @@
    ],
    "mass_kg": 1.2,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 33.5,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "cooling_tray": {
    "name": "cooling_tray",
@@ -6413,7 +6839,9 @@
    ],
    "mass_kg": 0.8,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 24.5,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "agitator_shaft": {
    "name": "agitator_shaft",
@@ -6437,7 +6865,9 @@
    ],
    "mass_kg": 0.28,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 27.5,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "agitator_gearmotor": {
    "name": "agitator_gearmotor",
@@ -6473,7 +6903,9 @@
      "source": "net"
     }
    ],
-   "catalog": "agitator_motor"
+   "catalog": "agitator_motor",
+   "surface_temp_c": 31.7,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "cooling_fan": {
    "name": "cooling_fan",
@@ -6504,7 +6936,9 @@
      "source": "shipping"
     }
    ],
-   "catalog": "cooling_fan"
+   "catalog": "cooling_fan",
+   "surface_temp_c": 23.8,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "drop_chute": {
    "name": "drop_chute",
@@ -6554,7 +6988,9 @@
    ],
    "mass_kg": 6.63,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "controls_enclosure": {
    "name": "controls_enclosure",
@@ -6634,7 +7070,9 @@
      "source": "estimate"
     }
    ],
-   "catalog": "enclosure"
+   "catalog": "enclosure",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "cable_tray_power": {
    "name": "cable_tray_power",
@@ -6659,7 +7097,9 @@
    ],
    "mass_kg": 0.61,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 20.8,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "cable_tray_signal": {
    "name": "cable_tray_signal",
@@ -6684,7 +7124,9 @@
    ],
    "mass_kg": 0.41,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 21.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "wireway_burner_side": {
    "name": "wireway_burner_side",
@@ -6708,7 +7150,9 @@
    ],
    "mass_kg": 0.35,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 33.4,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "wireway_sensor_side": {
    "name": "wireway_sensor_side",
@@ -6732,7 +7176,9 @@
    ],
    "mass_kg": 0.43,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "surface_temp_c": 32.5,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "cable_posts": {
    "name": "cable_posts",
@@ -6757,7 +7203,9 @@
    ],
    "mass_kg": 1.39,
    "mass_items": [],
-   "catalog": "cable_clips"
+   "catalog": "cable_clips",
+   "surface_temp_c": 20.6,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "asm_bolts_rear_deck_plate": {
    "name": "asm_bolts_rear_deck_plate",
@@ -9891,7 +10339,547 @@
      ]
     ]
    }
-  ]
+  ],
+  "bed": {
+   "axis_yz_mm": [
+    355.6,
+    1219.9
+   ],
+   "x_mm": [
+    160.0,
+    363.2
+   ],
+   "batches": {
+    "1lb": {
+     "poly_yz_mm": [
+      [
+       28.4,
+       -171.5
+      ],
+      [
+       32.2,
+       -170.8
+      ],
+      [
+       36.0,
+       -170.1
+      ],
+      [
+       39.8,
+       -169.2
+      ],
+      [
+       43.6,
+       -168.3
+      ],
+      [
+       47.3,
+       -167.3
+      ],
+      [
+       51.0,
+       -166.2
+      ],
+      [
+       54.7,
+       -165.0
+      ],
+      [
+       58.4,
+       -163.7
+      ],
+      [
+       62.1,
+       -162.4
+      ],
+      [
+       65.7,
+       -161.0
+      ],
+      [
+       69.3,
+       -159.4
+      ],
+      [
+       72.8,
+       -157.9
+      ],
+      [
+       76.3,
+       -156.2
+      ],
+      [
+       79.8,
+       -154.4
+      ],
+      [
+       83.2,
+       -152.6
+      ],
+      [
+       86.6,
+       -150.7
+      ],
+      [
+       89.9,
+       -148.8
+      ],
+      [
+       93.2,
+       -146.7
+      ],
+      [
+       96.5,
+       -144.6
+      ],
+      [
+       99.7,
+       -142.4
+      ],
+      [
+       102.9,
+       -140.1
+      ],
+      [
+       106.0,
+       -137.8
+      ],
+      [
+       109.0,
+       -135.4
+      ],
+      [
+       112.0,
+       -132.9
+      ],
+      [
+       115.0,
+       -130.4
+      ],
+      [
+       117.8,
+       -127.8
+      ],
+      [
+       120.7,
+       -125.1
+      ],
+      [
+       123.4,
+       -122.4
+      ],
+      [
+       126.1,
+       -119.6
+      ],
+      [
+       128.8,
+       -116.8
+      ],
+      [
+       131.4,
+       -113.9
+      ],
+      [
+       133.9,
+       -110.9
+      ],
+      [
+       136.3,
+       -107.9
+      ],
+      [
+       138.7,
+       -104.8
+      ],
+      [
+       141.0,
+       -101.7
+      ],
+      [
+       143.2,
+       -98.5
+      ],
+      [
+       145.4,
+       -95.3
+      ],
+      [
+       147.5,
+       -92.0
+      ],
+      [
+       149.5,
+       -88.7
+      ],
+      [
+       151.5,
+       -85.3
+      ]
+     ],
+     "curtain_pct": 47.4,
+     "probe_yz_mm": [
+      82.5,
+      -116.8
+     ],
+     "probe_port": 0,
+     "probe_cover_in": -0.54,
+     "covered": false
+    },
+    "3lb": {
+     "poly_yz_mm": [
+      [
+       -28.3,
+       -171.5
+      ],
+      [
+       -21.6,
+       -172.5
+      ],
+      [
+       -14.9,
+       -173.2
+      ],
+      [
+       -8.2,
+       -173.6
+      ],
+      [
+       -1.5,
+       -173.8
+      ],
+      [
+       5.2,
+       -173.8
+      ],
+      [
+       12.0,
+       -173.4
+      ],
+      [
+       18.7,
+       -172.8
+      ],
+      [
+       25.3,
+       -172.0
+      ],
+      [
+       32.0,
+       -170.9
+      ],
+      [
+       38.6,
+       -169.5
+      ],
+      [
+       45.1,
+       -167.9
+      ],
+      [
+       51.6,
+       -166.0
+      ],
+      [
+       57.9,
+       -163.9
+      ],
+      [
+       64.2,
+       -161.5
+      ],
+      [
+       70.5,
+       -158.9
+      ],
+      [
+       76.6,
+       -156.1
+      ],
+      [
+       82.5,
+       -153.0
+      ],
+      [
+       88.4,
+       -149.7
+      ],
+      [
+       94.1,
+       -146.2
+      ],
+      [
+       99.7,
+       -142.4
+      ],
+      [
+       105.1,
+       -138.4
+      ],
+      [
+       110.4,
+       -134.3
+      ],
+      [
+       115.5,
+       -129.9
+      ],
+      [
+       120.5,
+       -125.3
+      ],
+      [
+       125.2,
+       -120.6
+      ],
+      [
+       129.8,
+       -115.6
+      ],
+      [
+       134.2,
+       -110.5
+      ],
+      [
+       138.4,
+       -105.2
+      ],
+      [
+       142.3,
+       -99.8
+      ],
+      [
+       146.1,
+       -94.2
+      ],
+      [
+       149.6,
+       -88.5
+      ],
+      [
+       152.9,
+       -82.6
+      ],
+      [
+       156.0,
+       -76.6
+      ],
+      [
+       158.9,
+       -70.6
+      ],
+      [
+       161.5,
+       -64.4
+      ],
+      [
+       163.9,
+       -58.1
+      ],
+      [
+       166.0,
+       -51.7
+      ],
+      [
+       167.9,
+       -45.2
+      ],
+      [
+       169.5,
+       -38.7
+      ],
+      [
+       170.9,
+       -32.1
+      ]
+     ],
+     "curtain_pct": 15.8,
+     "probe_yz_mm": [
+      82.5,
+      -116.8
+     ],
+     "probe_port": 0,
+     "probe_cover_in": 0.74,
+     "covered": true
+    },
+    "5lb": {
+     "poly_yz_mm": [
+      [
+       -59.7,
+       -163.3
+      ],
+      [
+       -51.7,
+       -166.0
+      ],
+      [
+       -43.7,
+       -168.3
+      ],
+      [
+       -35.6,
+       -170.2
+      ],
+      [
+       -27.4,
+       -171.7
+      ],
+      [
+       -19.1,
+       -172.8
+      ],
+      [
+       -10.8,
+       -173.5
+      ],
+      [
+       -2.4,
+       -173.8
+      ],
+      [
+       5.9,
+       -173.7
+      ],
+      [
+       14.3,
+       -173.3
+      ],
+      [
+       22.6,
+       -172.4
+      ],
+      [
+       30.8,
+       -171.1
+      ],
+      [
+       39.0,
+       -169.4
+      ],
+      [
+       47.1,
+       -167.3
+      ],
+      [
+       55.1,
+       -164.9
+      ],
+      [
+       63.0,
+       -162.0
+      ],
+      [
+       70.7,
+       -158.8
+      ],
+      [
+       78.2,
+       -155.2
+      ],
+      [
+       85.6,
+       -151.3
+      ],
+      [
+       92.8,
+       -147.0
+      ],
+      [
+       99.7,
+       -142.4
+      ],
+      [
+       106.4,
+       -137.4
+      ],
+      [
+       112.9,
+       -132.2
+      ],
+      [
+       119.1,
+       -126.6
+      ],
+      [
+       125.1,
+       -120.7
+      ],
+      [
+       130.7,
+       -114.6
+      ],
+      [
+       136.1,
+       -108.2
+      ],
+      [
+       141.1,
+       -101.5
+      ],
+      [
+       145.8,
+       -94.6
+      ],
+      [
+       150.2,
+       -87.5
+      ],
+      [
+       154.2,
+       -80.2
+      ],
+      [
+       157.9,
+       -72.7
+      ],
+      [
+       161.2,
+       -65.0
+      ],
+      [
+       164.2,
+       -57.2
+      ],
+      [
+       166.7,
+       -49.2
+      ],
+      [
+       168.9,
+       -41.2
+      ],
+      [
+       170.7,
+       -33.0
+      ],
+      [
+       172.1,
+       -24.8
+      ],
+      [
+       173.1,
+       -16.5
+      ],
+      [
+       173.6,
+       -8.1
+      ],
+      [
+       173.8,
+       0.2
+      ]
+     ],
+     "curtain_pct": 9.5,
+     "probe_yz_mm": [
+      82.5,
+      -116.8
+     ],
+     "probe_port": 0,
+     "probe_cover_in": 1.71,
+     "covered": true
+    }
+   }
+  }
  },
  "heights_in": {
   "overall": 84.29056692913385,
@@ -9914,7 +10902,7 @@
   "typed_masses": 26,
   "catalog_verified": 1,
   "catalog_total": 88,
-  "params_assumed": 61,
+  "params_assumed": 67,
   "physics": [
    {
     "key": "checks",
@@ -10006,7 +10994,7 @@
    "mass_L0_frac": 0.2392,
    "typed_masses": 26,
    "catalog_verified": 1,
-   "params_assumed": 61,
+   "params_assumed": 67,
    "physics_cad_coupled": 3,
    "joints_unmodelled": 16,
    "fasteners_unsized": 25,
@@ -10041,20 +11029,28 @@
    "note": "fill 3.5 %; real tumbling bed differs"
   },
   {
-   "name": "Bean probe covered by a resting min batch",
-   "value": -1.2071388013267774,
-   "unit": "in",
-   "limit": "> 0.25 in below the bed surface",
-   "passed": false,
-   "note": "probe at 4.60 in below the axis, bed surface at 5.81 in; static estimate only, the tumbling bed tilts up the rising side (PHY-44)"
+   "name": "Drum Froude number in the drum-roaster band",
+   "value": 0.4858161575588434,
+   "unit": "-",
+   "limit": "0.2-0.6",
+   "passed": true,
+   "note": "0.31-0.49 at 40-50 rpm"
   },
   {
-   "name": "Bean probe covered by a resting max batch",
-   "value": 0.8931937719418539,
+   "name": "Bean probe covered by the tumbling min batch (bed model)",
+   "value": -0.5395840684868899,
    "unit": "in",
-   "limit": "> 0.25 in below the bed surface",
+   "limit": ">= 0.25 in",
+   "passed": false,
+   "note": "port 0 on the rising side, bed tilted 35 deg (PHY-44)"
+  },
+  {
+   "name": "Flights keep a curtain at the max batch",
+   "value": 9.472864042815848,
+   "unit": "% of the batch",
+   "limit": ">= 5 %",
    "passed": true,
-   "note": "probe at 4.60 in below the axis, bed surface at 3.71 in; static estimate only, the tumbling bed tilts up the rising side (PHY-44)"
+   "note": "3 flights x 1.5 in"
   },
   {
    "name": "Air speed in drum at fan max",
@@ -10455,6 +11451,110 @@
    "limit": "<= 29 in (32 in door)",
    "passed": true,
    "note": ""
+  },
+  {
+   "name": "Frame model in equilibrium (reactions = weight)",
+   "value": 100.00000000574042,
+   "unit": "%",
+   "limit": "100 +/- 1 %",
+   "passed": 1.0,
+   "note": "362 kg on the casters"
+  },
+  {
+   "name": "Frame members at the transport factor (3D frame model)",
+   "value": 1.6211892210763634,
+   "unit": "x vs yield",
+   "limit": ">= 3.0",
+   "passed": 0.0,
+   "note": "worst post_0: 126 MPa (transport; cases: 2 g vertical, 1 g + 0.5 g braking / cornering)"
+  },
+  {
+   "name": "Deck long rails at the transport factor (3D frame model)",
+   "value": 2.9795644192251114,
+   "unit": "x vs yield",
+   "limit": ">= 3.0",
+   "passed": 0.0,
+   "note": "deck_long_rail_left: 69 MPa (transport)"
+  },
+  {
+   "name": "Frame static deflection (3D frame model)",
+   "value": 0.8767136311864937,
+   "unit": "mm",
+   "limit": "<= 3 mm",
+   "passed": 1.0,
+   "note": "at deck_cross_2, 1 g"
+  },
+  {
+   "name": "Top-frame sway under braking / cornering (3D frame model)",
+   "value": 4.409949847393337,
+   "unit": "mm",
+   "limit": "<= h/150 = 9 mm",
+   "passed": 1.0,
+   "note": "brake 4.4 mm, corner 3.0 mm at 0.5 g"
+  },
+  {
+   "name": "First frame mode above road / trailer excitation (3D frame model)",
+   "value": 6.24728611831622,
+   "unit": "Hz",
+   "limit": ">= 10 Hz",
+   "passed": false,
+   "note": "modes: 6.2, 7.5, 19.3"
+  },
+  {
+   "name": "Housing skin: heat network agrees with the thermal model",
+   "value": 33.85718679658517,
+   "unit": "C",
+   "limit": "51 +/- 20 C",
+   "passed": true,
+   "note": "two independent estimates of the same surface (network: blanket conduction + room losses)"
+  },
+  {
+   "name": "Touchable frame and guard surfaces below the brief-contact limit",
+   "value": 40.25284985445449,
+   "unit": "C",
+   "limit": "<= 60 C",
+   "passed": true,
+   "note": "hottest: frame_shelf_beam_0"
+  },
+  {
+   "name": "Push handle below the grip limit",
+   "value": 20.321506943529602,
+   "unit": "C",
+   "limit": "<= 43 C",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "name": "Casters below their temperature limit",
+   "value": 20.023076025219112,
+   "unit": "C",
+   "limit": "<= 70 C",
+   "passed": true,
+   "note": "hottest: caster_2"
+  },
+  {
+   "name": "Drum bearings below the grease limit (heat network)",
+   "value": 104.7697747400092,
+   "unit": "C",
+   "limit": "<= 120 C",
+   "passed": true,
+   "note": "through the shaft and the glass-mica heat breaks"
+  },
+  {
+   "name": "Virtual turning point vs real gas drums, 5lb",
+   "value": 74.2622081748678,
+   "unit": "C",
+   "limit": "63-83 C (logs 73-73)",
+   "passed": 1.0,
+   "note": "at 51 s; probe fit (CTL-16)"
+  },
+  {
+   "name": "Virtual turning point vs real gas drums, 1lb",
+   "value": 93.61448122299151,
+   "unit": "C",
+   "limit": "85-126 C (logs 95-116)",
+   "passed": 1.0,
+   "note": "at 42 s; probe fit (CTL-16)"
   }
  ]
 }
