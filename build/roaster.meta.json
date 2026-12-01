@@ -26,8 +26,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 4.87,
-   "frame_stress_mpa": 42.1,
+   "frame_sf": 4.88,
+   "frame_stress_mpa": 42.0,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -131,8 +131,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.44,
-   "frame_stress_mpa": 27.5,
+   "frame_sf": 7.43,
+   "frame_stress_mpa": 27.6,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -166,7 +166,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 10.23,
+   "frame_sf": 10.22,
    "frame_stress_mpa": 20.0,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -201,7 +201,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 12.77,
+   "frame_sf": 12.76,
    "frame_stress_mpa": 16.1,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -236,8 +236,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 4.37,
-   "frame_stress_mpa": 46.9,
+   "frame_sf": 4.36,
+   "frame_stress_mpa": 47.0,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -306,8 +306,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 6.73,
-   "frame_stress_mpa": 30.4,
+   "frame_sf": 6.72,
+   "frame_stress_mpa": 30.5,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -923,7 +923,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 13.45,
+   "frame_sf": 13.44,
    "frame_stress_mpa": 15.2,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -1600,7 +1600,7 @@
    "group": "cart_deck",
    "surface_temp_c": 20.8,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.55,
+   "frame_sf": 7.54,
    "frame_stress_mpa": 27.2,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -1635,7 +1635,7 @@
    "group": "cart_deck",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.12,
+   "frame_sf": 7.11,
    "frame_stress_mpa": 28.8,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -1810,7 +1810,7 @@
    "group": "cart_deck",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 16.12,
+   "frame_sf": 16.11,
    "frame_stress_mpa": 12.7,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -5534,7 +5534,7 @@
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air",
-   "surface_temp_c": 77.0,
+   "surface_temp_c": 76.9,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "housing_front_ring": {
@@ -5722,10 +5722,10 @@
     578.7,
     1443.0
    ],
-   "mass_kg": 6.73,
+   "mass_kg": 6.72,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 53.9,
+   "surface_temp_c": 53.6,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drop_door": {
@@ -5751,7 +5751,7 @@
    "mass_kg": 0.7,
    "mass_items": [],
    "catalog": "hinge",
-   "surface_temp_c": 39.9,
+   "surface_temp_c": 39.7,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
    "cat_model": "304 lift-off hinge",
@@ -5813,7 +5813,7 @@
    "mass_kg": 0.23,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 52.1,
+   "surface_temp_c": 51.8,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "sight_glass": {
@@ -5845,12 +5845,43 @@
     }
    ],
    "catalog": "sight_glass",
-   "surface_temp_c": 48.3,
+   "surface_temp_c": 48.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Loring",
    "cat_model": "1009080",
    "cat_desc": "Roaster sight-glass disc (in our 304 bezel)",
    "cat_usd": 19.45,
+   "cat_verified": false
+  },
+  "quench_port": {
+   "name": "quench_port",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "water quench port: 1/4 in NPT 304 bulkhead, ball valve, sprayer quick-connect (0040)",
+   "design_temp_c": 150,
+   "bbox_mm": [
+    30.2,
+    419.5,
+    1202.5,
+    122.0,
+    469.5,
+    1229.0
+   ],
+   "mass_kg": 0.23,
+   "mass_items": [],
+   "catalog": "quench_port",
+   "surface_temp_c": 48.7,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "any",
+   "cat_model": "1/4 NPT 304",
+   "cat_desc": "Water quench port: 1/4 in NPT 304 bulkhead + ball valve + sprayer quick-connect (0040)",
+   "cat_usd": 35,
    "cat_verified": false
   },
   "trier_sleeve": {
@@ -5876,7 +5907,7 @@
    "mass_kg": 0.19,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 38.7,
+   "surface_temp_c": 38.5,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "trier": {
@@ -5902,7 +5933,7 @@
    "mass_kg": 1.12,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 32.5,
+   "surface_temp_c": 32.4,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "bean_probe_port_0": {
@@ -5929,7 +5960,7 @@
    "mass_kg": 0.05,
    "mass_items": [],
    "catalog": "probes",
-   "surface_temp_c": 52.0,
+   "surface_temp_c": 51.7,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Omega",
    "cat_model": "KQXL-18U-6 + 1/16 in EJ",
@@ -5961,7 +5992,7 @@
    "mass_kg": 0.04,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 52.9,
+   "surface_temp_c": 52.6,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "faceplate_knobs": {
@@ -6067,7 +6098,7 @@
    "mass_kg": 0.19,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 27.1,
+   "surface_temp_c": 27.0,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drum_pipe": {
@@ -6744,7 +6775,7 @@
    "mass_kg": 6.62,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 40.4,
+   "surface_temp_c": 40.3,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drive_pedestal_gearbox": {
@@ -8387,8 +8418,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.75,
-   "frame_stress_mpa": 26.4,
+   "frame_sf": 7.74,
+   "frame_stress_mpa": 26.5,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -8585,8 +8616,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 6.99,
-   "frame_stress_mpa": 29.3,
+   "frame_sf": 6.98,
+   "frame_stress_mpa": 29.4,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -12614,19 +12645,19 @@
  "fidelity": {
   "by_level": {
    "L0": 0,
-   "L1": 194,
+   "L1": 195,
    "L2": 139,
    "L3": 0
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 330.7,
+   "L1": 330.9,
    "L2": 65.4,
    "L3": 0.0
   },
   "typed_masses": 21,
   "catalog_verified": 10,
-  "catalog_total": 95,
+  "catalog_total": 97,
   "params_assumed": 80,
   "physics": [
    {
@@ -13227,27 +13258,27 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 15.664524774445212,
+   "value": 15.663362739927951,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 30.0 in high, 398 kg; push-to-tip 866 N at the handle"
+   "note": "worst left (-Y); CoM 30.0 in high, 399 kg; push-to-tip 867 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 15.664524774445212,
+   "value": 15.663362739927951,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 30.0 in high, 398 kg; push-to-tip 866 N at the handle"
+   "note": "worst left (-Y); CoM 30.0 in high, 399 kg; push-to-tip 867 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 16.823059146690735,
+   "value": 16.820605192616863,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 28.6 in high, 373 kg; push-to-tip 832 N at the handle"
+   "note": "worst left (-Y); CoM 28.6 in high, 373 kg; push-to-tip 833 N at the handle"
   },
   {
    "name": "Overall width rolling (incl. caster swivel)",
@@ -13259,7 +13290,7 @@
   },
   {
    "name": "Frame model in equilibrium (reactions = weight)",
-   "value": 99.99999999686753,
+   "value": 99.99999999659224,
    "unit": "%",
    "limit": "100 +/- 1 %",
    "passed": 1.0,
@@ -13267,7 +13298,7 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.0228061867864624,
+   "value": 3.0223918555892806,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -13275,7 +13306,7 @@
   },
   {
    "name": "Deck long rails at the transport factor (3D frame model)",
-   "value": 3.7579388445522026,
+   "value": 3.7578856178083964,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -13283,7 +13314,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.4999591535572254,
+   "value": 0.5000531495396051,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
@@ -13291,7 +13322,7 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 15.054955739059952,
+   "value": 15.0503596694115,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -13299,7 +13330,7 @@
   },
   {
    "name": "Housing skin: heat network agrees with the thermal model",
-   "value": 27.42638886614967,
+   "value": 27.414679981154375,
    "unit": "C",
    "limit": "51 +/- 20 C",
    "passed": false,
@@ -13307,7 +13338,7 @@
   },
   {
    "name": "Touchable frame and guard surfaces below the brief-contact limit",
-   "value": 26.645651630776236,
+   "value": 26.58667064878621,
    "unit": "C",
    "limit": "<= 60 C",
    "passed": true,
@@ -13315,7 +13346,7 @@
   },
   {
    "name": "Push handle below the grip limit",
-   "value": 20.03644008450732,
+   "value": 20.036440082482994,
    "unit": "C",
    "limit": "<= 43 C",
    "passed": true,
@@ -13323,7 +13354,7 @@
   },
   {
    "name": "Casters below their temperature limit",
-   "value": 20.088053790202842,
+   "value": 20.08805379015534,
    "unit": "C",
    "limit": "<= 70 C",
    "passed": true,
@@ -13331,7 +13362,7 @@
   },
   {
    "name": "Drum bearings below the grease limit (heat network)",
-   "value": 105.75193725895998,
+   "value": 105.7516245036119,
    "unit": "C",
    "limit": "<= 120 C",
    "passed": true,
