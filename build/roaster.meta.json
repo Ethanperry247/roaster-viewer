@@ -8,9 +8,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "cut 28.00 in; open ends = outrigger sockets",
+   "note": "cut 28.00 in; open ends = outrigger sockets (painted)",
    "design_temp_c": 40,
    "bbox_mm": [
     -0.0,
@@ -20,19 +20,19 @@
     711.2,
     200.0
    ],
-   "mass_kg": 1.32,
+   "mass_kg": 1.64,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 4.95,
-   "frame_stress_mpa": 41.4,
+   "frame_sf": 7.91,
+   "frame_stress_mpa": 40.1,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "base_end_rail_rear": {
@@ -43,9 +43,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "cut 28.00 in; open ends = outrigger sockets",
+   "note": "cut 28.00 in; open ends = outrigger sockets (painted)",
    "design_temp_c": 40,
    "bbox_mm": [
     1663.7,
@@ -55,19 +55,19 @@
     711.2,
     200.0
    ],
-   "mass_kg": 1.32,
+   "mass_kg": 1.64,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.44,
-   "frame_stress_mpa": 24.3,
+   "frame_sf": 15.09,
+   "frame_stress_mpa": 21.0,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "base_long_rail_left": {
@@ -78,9 +78,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "cut 64.00 in, 188 thou wall",
+   "note": "cut 64.00 in (painted)",
    "design_temp_c": 40,
    "bbox_mm": [
     38.1,
@@ -90,19 +90,19 @@
     38.1,
     200.0
    ],
-   "mass_kg": 8.1,
+   "mass_kg": 3.75,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 20.1,
+   "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 3.92,
-   "frame_stress_mpa": 52.3,
+   "frame_sf": 3.62,
+   "frame_stress_mpa": 87.5,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "base_long_rail_right": {
@@ -113,9 +113,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "cut 64.00 in, 188 thou wall",
+   "note": "cut 64.00 in (painted)",
    "design_temp_c": 40,
    "bbox_mm": [
     38.1,
@@ -125,19 +125,19 @@
     711.2,
     200.0
    ],
-   "mass_kg": 8.1,
+   "mass_kg": 3.75,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 20.1,
+   "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 9.61,
-   "frame_stress_mpa": 21.3,
-   "frame_case": "transport",
+   "frame_sf": 8.68,
+   "frame_stress_mpa": 36.5,
+   "frame_case": "corner",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "base_cross_1": {
@@ -148,9 +148,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "cut 25.00 in",
+   "note": "cut 25.00 in (painted)",
    "design_temp_c": 40,
    "bbox_mm": [
     548.2,
@@ -160,19 +160,19 @@
     673.1,
     200.0
    ],
-   "mass_kg": 1.19,
+   "mass_kg": 1.47,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 9.56,
-   "frame_stress_mpa": 21.4,
+   "frame_sf": 20.68,
+   "frame_stress_mpa": 15.3,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "base_cross_2": {
@@ -183,9 +183,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "cut 25.00 in",
+   "note": "cut 25.00 in (painted)",
    "design_temp_c": 40,
    "bbox_mm": [
     1115.5,
@@ -195,19 +195,19 @@
     673.1,
     200.0
    ],
-   "mass_kg": 1.19,
+   "mass_kg": 1.47,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 12.52,
-   "frame_stress_mpa": 16.4,
+   "frame_sf": 24.16,
+   "frame_stress_mpa": 13.1,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "post_0": {
@@ -218,9 +218,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "cut 14.44 in, 11 ga wall (0028); deck rail on top (0031)",
+   "note": "cut 14.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)",
    "design_temp_c": 40,
    "bbox_mm": [
     -0.0,
@@ -230,19 +230,19 @@
     38.1,
     566.7
    ],
-   "mass_kg": 1.22,
+   "mass_kg": 0.84,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 20.2,
+   "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 4.34,
-   "frame_stress_mpa": 47.2,
+   "frame_sf": 5.37,
+   "frame_stress_mpa": 59.0,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "post_1": {
@@ -253,9 +253,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "cut 14.44 in, 11 ga wall (0028); deck rail on top (0031)",
+   "note": "cut 14.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)",
    "design_temp_c": 40,
    "bbox_mm": [
     1663.7,
@@ -265,19 +265,19 @@
     38.1,
     566.7
    ],
-   "mass_kg": 1.22,
+   "mass_kg": 0.84,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 20.2,
+   "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 4.9,
-   "frame_stress_mpa": 41.8,
+   "frame_sf": 6.99,
+   "frame_stress_mpa": 45.4,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "post_2": {
@@ -288,9 +288,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "cut 14.44 in, 11 ga wall (0028); deck rail on top (0031)",
+   "note": "cut 14.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)",
    "design_temp_c": 40,
    "bbox_mm": [
     -0.0,
@@ -300,19 +300,19 @@
     711.2,
     566.7
    ],
-   "mass_kg": 1.22,
+   "mass_kg": 0.84,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 20.2,
+   "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 6.54,
-   "frame_stress_mpa": 31.3,
+   "frame_sf": 8.25,
+   "frame_stress_mpa": 38.4,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "post_3": {
@@ -323,9 +323,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "cut 14.44 in, 11 ga wall (0028); deck rail on top (0031)",
+   "note": "cut 14.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)",
    "design_temp_c": 40,
    "bbox_mm": [
     1663.7,
@@ -335,19 +335,19 @@
     711.2,
     566.7
    ],
-   "mass_kg": 1.22,
+   "mass_kg": 0.84,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 20.2,
+   "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 6.96,
-   "frame_stress_mpa": 29.5,
+   "frame_sf": 9.05,
+   "frame_stress_mpa": 35.0,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "corner_plate_0": {
@@ -358,9 +358,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "1/4 in 304 corner plate: bolted under both rails, carries the caster (4 x M8)",
+   "note": "1/4 in mild steel corner plate: bolted under both rails, carries the caster (4 x M8) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     0.0,
@@ -370,7 +370,7 @@
     170.0,
     161.9
    ],
-   "mass_kg": 1.44,
+   "mass_kg": 1.42,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
@@ -378,8 +378,8 @@
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "post_bracket_a_0": {
@@ -390,28 +390,28 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "3/16 in 304 bent angle: post to long rail",
+   "material": "painted",
+   "source": "make",
+   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to long rail (0046) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     38.1,
     0.0,
     200.0,
-    108.1,
+    101.6,
     38.1,
-    260.0
+    263.5
    ],
-   "mass_kg": 0.18,
+   "mass_kg": 0.17,
    "mass_items": [],
-   "catalog": "frame_gusset",
+   "catalog": "frame_angle",
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "SendCutSend / OSH Cut",
-   "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_maker": "local metal supplier",
+   "cat_model": "A36 angle",
+   "cat_desc": "Stock steel angle 2-1/2 x 2-1/2 x 3/16 in and 3 x 3 x 3/16 in (A36), ~4 ft total, saw-cut into the post brackets and clips (0046: were bent laser parts)",
+   "cat_usd": 35,
    "cat_verified": false
   },
   "post_bracket_b_0": {
@@ -422,28 +422,28 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "3/16 in 304 bent angle: post to end rail",
+   "material": "painted",
+   "source": "make",
+   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to end rail (0046) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     0.0,
     38.1,
     200.0,
     38.1,
-    140.0,
-    260.0
+    101.6,
+    263.5
    ],
-   "mass_kg": 0.22,
+   "mass_kg": 0.17,
    "mass_items": [],
-   "catalog": "frame_gusset",
+   "catalog": "frame_angle",
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "SendCutSend / OSH Cut",
-   "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_maker": "local metal supplier",
+   "cat_model": "A36 angle",
+   "cat_desc": "Stock steel angle 2-1/2 x 2-1/2 x 3/16 in and 3 x 3 x 3/16 in (A36), ~4 ft total, saw-cut into the post brackets and clips (0046: were bent laser parts)",
+   "cat_usd": 35,
    "cat_verified": false
   },
   "corner_plate_1": {
@@ -454,9 +454,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "1/4 in 304 corner plate: bolted under both rails, carries the caster (4 x M8)",
+   "note": "1/4 in mild steel corner plate: bolted under both rails, carries the caster (4 x M8) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1531.8,
@@ -466,7 +466,7 @@
     170.0,
     161.9
    ],
-   "mass_kg": 1.44,
+   "mass_kg": 1.42,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
@@ -474,8 +474,8 @@
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "post_bracket_a_1": {
@@ -486,28 +486,28 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "3/16 in 304 bent angle: post to long rail",
+   "material": "painted",
+   "source": "make",
+   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to long rail (0046) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    1593.7,
+    1600.2,
     0.0,
     200.0,
     1663.7,
     38.1,
-    260.0
+    263.5
    ],
-   "mass_kg": 0.18,
+   "mass_kg": 0.17,
    "mass_items": [],
-   "catalog": "frame_gusset",
+   "catalog": "frame_angle",
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "SendCutSend / OSH Cut",
-   "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_maker": "local metal supplier",
+   "cat_model": "A36 angle",
+   "cat_desc": "Stock steel angle 2-1/2 x 2-1/2 x 3/16 in and 3 x 3 x 3/16 in (A36), ~4 ft total, saw-cut into the post brackets and clips (0046: were bent laser parts)",
+   "cat_usd": 35,
    "cat_verified": false
   },
   "post_bracket_b_1": {
@@ -518,28 +518,28 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "3/16 in 304 bent angle: post to end rail",
+   "material": "painted",
+   "source": "make",
+   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to end rail (0046) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1663.7,
     38.1,
     200.0,
     1701.8,
-    140.0,
-    260.0
+    101.6,
+    263.5
    ],
-   "mass_kg": 0.22,
+   "mass_kg": 0.17,
    "mass_items": [],
-   "catalog": "frame_gusset",
+   "catalog": "frame_angle",
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "SendCutSend / OSH Cut",
-   "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_maker": "local metal supplier",
+   "cat_model": "A36 angle",
+   "cat_desc": "Stock steel angle 2-1/2 x 2-1/2 x 3/16 in and 3 x 3 x 3/16 in (A36), ~4 ft total, saw-cut into the post brackets and clips (0046: were bent laser parts)",
+   "cat_usd": 35,
    "cat_verified": false
   },
   "corner_plate_2": {
@@ -550,9 +550,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "1/4 in 304 corner plate: bolted under both rails, carries the caster (4 x M8)",
+   "note": "1/4 in mild steel corner plate: bolted under both rails, carries the caster (4 x M8) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     0.0,
@@ -562,7 +562,7 @@
     711.2,
     161.9
    ],
-   "mass_kg": 1.44,
+   "mass_kg": 1.42,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
@@ -570,8 +570,8 @@
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "post_bracket_a_2": {
@@ -582,28 +582,28 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "3/16 in 304 bent angle: post to long rail",
+   "material": "painted",
+   "source": "make",
+   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to long rail (0046) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     38.1,
     673.1,
     200.0,
-    108.1,
+    101.6,
     711.2,
-    260.0
+    263.5
    ],
-   "mass_kg": 0.18,
+   "mass_kg": 0.17,
    "mass_items": [],
-   "catalog": "frame_gusset",
+   "catalog": "frame_angle",
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "SendCutSend / OSH Cut",
-   "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_maker": "local metal supplier",
+   "cat_model": "A36 angle",
+   "cat_desc": "Stock steel angle 2-1/2 x 2-1/2 x 3/16 in and 3 x 3 x 3/16 in (A36), ~4 ft total, saw-cut into the post brackets and clips (0046: were bent laser parts)",
+   "cat_usd": 35,
    "cat_verified": false
   },
   "post_bracket_b_2": {
@@ -614,28 +614,28 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "3/16 in 304 bent angle: post to end rail",
+   "material": "painted",
+   "source": "make",
+   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to end rail (0046) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     0.0,
-    571.2,
+    609.6,
     200.0,
     38.1,
     673.1,
-    260.0
+    263.5
    ],
-   "mass_kg": 0.22,
+   "mass_kg": 0.17,
    "mass_items": [],
-   "catalog": "frame_gusset",
+   "catalog": "frame_angle",
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "SendCutSend / OSH Cut",
-   "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_maker": "local metal supplier",
+   "cat_model": "A36 angle",
+   "cat_desc": "Stock steel angle 2-1/2 x 2-1/2 x 3/16 in and 3 x 3 x 3/16 in (A36), ~4 ft total, saw-cut into the post brackets and clips (0046: were bent laser parts)",
+   "cat_usd": 35,
    "cat_verified": false
   },
   "corner_plate_3": {
@@ -646,9 +646,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "1/4 in 304 corner plate: bolted under both rails, carries the caster (4 x M8)",
+   "note": "1/4 in mild steel corner plate: bolted under both rails, carries the caster (4 x M8) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1531.8,
@@ -658,7 +658,7 @@
     711.2,
     161.9
    ],
-   "mass_kg": 1.44,
+   "mass_kg": 1.42,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
@@ -666,8 +666,8 @@
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "post_bracket_a_3": {
@@ -678,28 +678,28 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "3/16 in 304 bent angle: post to long rail",
+   "material": "painted",
+   "source": "make",
+   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to long rail (0046) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    1593.7,
+    1600.2,
     673.1,
     200.0,
     1663.7,
     711.2,
-    260.0
+    263.5
    ],
-   "mass_kg": 0.18,
+   "mass_kg": 0.17,
    "mass_items": [],
-   "catalog": "frame_gusset",
+   "catalog": "frame_angle",
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "SendCutSend / OSH Cut",
-   "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_maker": "local metal supplier",
+   "cat_model": "A36 angle",
+   "cat_desc": "Stock steel angle 2-1/2 x 2-1/2 x 3/16 in and 3 x 3 x 3/16 in (A36), ~4 ft total, saw-cut into the post brackets and clips (0046: were bent laser parts)",
+   "cat_usd": 35,
    "cat_verified": false
   },
   "post_bracket_b_3": {
@@ -710,28 +710,28 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "3/16 in 304 bent angle: post to end rail",
+   "material": "painted",
+   "source": "make",
+   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to end rail (0046) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1663.7,
-    571.2,
+    609.6,
     200.0,
     1701.8,
     673.1,
-    260.0
+    263.5
    ],
-   "mass_kg": 0.22,
+   "mass_kg": 0.17,
    "mass_items": [],
-   "catalog": "frame_gusset",
+   "catalog": "frame_angle",
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "SendCutSend / OSH Cut",
-   "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_maker": "local metal supplier",
+   "cat_model": "A36 angle",
+   "cat_desc": "Stock steel angle 2-1/2 x 2-1/2 x 3/16 in and 3 x 3 x 3/16 in (A36), ~4 ft total, saw-cut into the post brackets and clips (0046: were bent laser parts)",
+   "cat_usd": 35,
    "cat_verified": false
   },
   "base_tee_1_0": {
@@ -742,9 +742,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 T-gusset under a cross-member end (stem clears the controls pan, LAY-7)",
+   "note": "3/16 in mild steel T-gusset under a cross-member end (stem clears the controls pan, LAY-7) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     507.3,
@@ -762,8 +762,8 @@
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "base_tee_1_1": {
@@ -774,9 +774,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 T-gusset under a cross-member end (stem clears the controls pan, LAY-7)",
+   "note": "3/16 in mild steel T-gusset under a cross-member end (stem clears the controls pan, LAY-7) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     507.3,
@@ -794,8 +794,8 @@
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "base_tee_2_0": {
@@ -806,9 +806,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 T-gusset under a cross-member end (stem clears the controls pan, LAY-7)",
+   "note": "3/16 in mild steel T-gusset under a cross-member end (stem clears the controls pan, LAY-7) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1074.5,
@@ -826,8 +826,8 @@
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "base_tee_2_1": {
@@ -838,9 +838,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 T-gusset under a cross-member end (stem clears the controls pan, LAY-7)",
+   "note": "3/16 in mild steel T-gusset under a cross-member end (stem clears the controls pan, LAY-7) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1074.5,
@@ -858,8 +858,8 @@
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "base_ext_rail_left": {
@@ -870,9 +870,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "cut 20.90 in; extension under the cooling tray (0023)",
+   "note": "cut 20.90 in; extension under the cooling tray (0023) (painted)",
    "design_temp_c": 40,
    "bbox_mm": [
     -530.9,
@@ -882,19 +882,19 @@
     38.1,
     200.0
    ],
-   "mass_kg": 0.99,
+   "mass_kg": 1.22,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 20.3,
+   "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 6.91,
-   "frame_stress_mpa": 29.7,
+   "frame_sf": 13.25,
+   "frame_stress_mpa": 23.9,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "base_ext_rail_right": {
@@ -905,9 +905,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "cut 20.90 in; extension under the cooling tray (0023)",
+   "note": "cut 20.90 in; extension under the cooling tray (0023) (painted)",
    "design_temp_c": 40,
    "bbox_mm": [
     -530.9,
@@ -917,19 +917,19 @@
     711.2,
     200.0
    ],
-   "mass_kg": 0.99,
+   "mass_kg": 1.22,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 20.3,
+   "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 12.82,
-   "frame_stress_mpa": 16.0,
-   "frame_case": "corner",
+   "frame_sf": 24.2,
+   "frame_stress_mpa": 13.1,
+   "frame_case": "transport",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "base_ext_end_rail": {
@@ -940,9 +940,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "cut 28.00 in; front of the base extension (0023)",
+   "note": "cut 28.00 in; front of the base extension (0023) (painted)",
    "design_temp_c": 40,
    "bbox_mm": [
     -569.0,
@@ -952,19 +952,19 @@
     711.2,
     200.0
    ],
-   "mass_kg": 1.33,
+   "mass_kg": 1.65,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 14.5,
-   "frame_stress_mpa": 14.1,
+   "frame_sf": 23.87,
+   "frame_stress_mpa": 13.3,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "base_ext_clip_left": {
@@ -975,28 +975,28 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "3/16 in 304 bent angle clip: extension rail to the front end rail (0023)",
+   "material": "painted",
+   "source": "make",
+   "note": "3 x 3 x 3/16 in stock angle clip, 1.5 in long: extension rail to the front end rail (0023, 0046) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    -90.0,
+    -76.2,
     38.1,
     161.9,
     0.0,
-    168.1,
+    114.3,
     200.0
    ],
-   "mass_kg": 0.31,
+   "mass_kg": 0.21,
    "mass_items": [],
-   "catalog": "frame_gusset",
+   "catalog": "frame_angle",
    "group": "cart_base",
-   "surface_temp_c": 20.2,
+   "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "SendCutSend / OSH Cut",
-   "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_maker": "local metal supplier",
+   "cat_model": "A36 angle",
+   "cat_desc": "Stock steel angle 2-1/2 x 2-1/2 x 3/16 in and 3 x 3 x 3/16 in (A36), ~4 ft total, saw-cut into the post brackets and clips (0046: were bent laser parts)",
+   "cat_usd": 35,
    "cat_verified": false
   },
   "ext_corner_plate_0": {
@@ -1007,9 +1007,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "1/4 in 304 corner plate under the extension rails, carries the front caster (4 x M8) (0023)",
+   "note": "1/4 in mild steel corner plate under the extension rails, carries the front caster (4 x M8) (0023) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     -569.0,
@@ -1019,7 +1019,7 @@
     170.0,
     161.9
    ],
-   "mass_kg": 1.45,
+   "mass_kg": 1.42,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
@@ -1027,8 +1027,8 @@
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "base_ext_clip_right": {
@@ -1039,28 +1039,28 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "3/16 in 304 bent angle clip: extension rail to the front end rail (0023)",
+   "material": "painted",
+   "source": "make",
+   "note": "3 x 3 x 3/16 in stock angle clip, 1.5 in long: extension rail to the front end rail (0023, 0046) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    -90.0,
-    543.1,
+    -76.2,
+    596.9,
     161.9,
     0.0,
     673.1,
     200.0
    ],
-   "mass_kg": 0.31,
+   "mass_kg": 0.21,
    "mass_items": [],
-   "catalog": "frame_gusset",
+   "catalog": "frame_angle",
    "group": "cart_base",
-   "surface_temp_c": 20.2,
+   "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "SendCutSend / OSH Cut",
-   "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_maker": "local metal supplier",
+   "cat_model": "A36 angle",
+   "cat_desc": "Stock steel angle 2-1/2 x 2-1/2 x 3/16 in and 3 x 3 x 3/16 in (A36), ~4 ft total, saw-cut into the post brackets and clips (0046: were bent laser parts)",
+   "cat_usd": 35,
    "cat_verified": false
   },
   "ext_corner_plate_2": {
@@ -1071,9 +1071,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "1/4 in 304 corner plate under the extension rails, carries the front caster (4 x M8) (0023)",
+   "note": "1/4 in mild steel corner plate under the extension rails, carries the front caster (4 x M8) (0023) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     -569.0,
@@ -1083,7 +1083,7 @@
     711.2,
     161.9
    ],
-   "mass_kg": 1.45,
+   "mass_kg": 1.42,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
@@ -1091,8 +1091,8 @@
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "caster_0": {
@@ -1103,9 +1103,9 @@
    ],
    "fidelity": "L2",
    "evidence": "Service Caster SCC-SS316TTL20S514-PPUB product page: wheel 127 x 31.8, mounting height 155.6, plate 92.1 x 63.5, bolts 76.2 x 44.45 (data/part_dimensions.json 'caster')",
-   "material": "stainless",
+   "material": "steel",
    "source": "buy",
-   "note": "5 in total-lock plate caster (value: Service Caster SS316; upgrade: Colson 2-series, same plate)",
+   "note": "5 in total-lock plate caster, zinc-plated (0045; was Service Caster SS316, same plate and height; upgrade: Colson 2-series)",
    "design_temp_c": null,
    "bbox_mm": [
     -21.3,
@@ -1127,10 +1127,10 @@
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Service Caster",
-   "cat_model": "SS316 total-lock (PN TBC)",
-   "cat_desc": "5 in total-lock caster, stainless",
-   "cat_usd": 75,
-   "cat_verified": true
+   "cat_model": "zinc total-lock (PN TBC)",
+   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
+   "cat_usd": 28,
+   "cat_verified": false
   },
   "caster_wheel_0": {
    "name": "caster_wheel_0",
@@ -1164,10 +1164,10 @@
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Service Caster",
-   "cat_model": "SS316 total-lock (PN TBC)",
-   "cat_desc": "5 in total-lock caster, stainless",
-   "cat_usd": 75,
-   "cat_verified": true
+   "cat_model": "zinc total-lock (PN TBC)",
+   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
+   "cat_usd": 28,
+   "cat_verified": false
   },
   "caster_1": {
    "name": "caster_1",
@@ -1177,9 +1177,9 @@
    ],
    "fidelity": "L2",
    "evidence": "Service Caster SCC-SS316TTL20S514-PPUB product page: wheel 127 x 31.8, mounting height 155.6, plate 92.1 x 63.5, bolts 76.2 x 44.45 (data/part_dimensions.json 'caster')",
-   "material": "stainless",
+   "material": "steel",
    "source": "buy",
-   "note": "5 in total-lock plate caster (value: Service Caster SS316; upgrade: Colson 2-series, same plate)",
+   "note": "5 in total-lock plate caster, zinc-plated (0045; was Service Caster SS316, same plate and height; upgrade: Colson 2-series)",
    "design_temp_c": null,
    "bbox_mm": [
     1490.0,
@@ -1201,10 +1201,10 @@
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Service Caster",
-   "cat_model": "SS316 total-lock (PN TBC)",
-   "cat_desc": "5 in total-lock caster, stainless",
-   "cat_usd": 75,
-   "cat_verified": true
+   "cat_model": "zinc total-lock (PN TBC)",
+   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
+   "cat_usd": 28,
+   "cat_verified": false
   },
   "caster_wheel_1": {
    "name": "caster_wheel_1",
@@ -1238,10 +1238,10 @@
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Service Caster",
-   "cat_model": "SS316 total-lock (PN TBC)",
-   "cat_desc": "5 in total-lock caster, stainless",
-   "cat_usd": 75,
-   "cat_verified": true
+   "cat_model": "zinc total-lock (PN TBC)",
+   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
+   "cat_usd": 28,
+   "cat_verified": false
   },
   "caster_2": {
    "name": "caster_2",
@@ -1251,9 +1251,9 @@
    ],
    "fidelity": "L2",
    "evidence": "Service Caster SCC-SS316TTL20S514-PPUB product page: wheel 127 x 31.8, mounting height 155.6, plate 92.1 x 63.5, bolts 76.2 x 44.45 (data/part_dimensions.json 'caster')",
-   "material": "stainless",
+   "material": "steel",
    "source": "buy",
-   "note": "5 in total-lock plate caster (value: Service Caster SS316; upgrade: Colson 2-series, same plate)",
+   "note": "5 in total-lock plate caster, zinc-plated (0045; was Service Caster SS316, same plate and height; upgrade: Colson 2-series)",
    "design_temp_c": null,
    "bbox_mm": [
     -21.3,
@@ -1275,10 +1275,10 @@
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Service Caster",
-   "cat_model": "SS316 total-lock (PN TBC)",
-   "cat_desc": "5 in total-lock caster, stainless",
-   "cat_usd": 75,
-   "cat_verified": true
+   "cat_model": "zinc total-lock (PN TBC)",
+   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
+   "cat_usd": 28,
+   "cat_verified": false
   },
   "caster_wheel_2": {
    "name": "caster_wheel_2",
@@ -1312,10 +1312,10 @@
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Service Caster",
-   "cat_model": "SS316 total-lock (PN TBC)",
-   "cat_desc": "5 in total-lock caster, stainless",
-   "cat_usd": 75,
-   "cat_verified": true
+   "cat_model": "zinc total-lock (PN TBC)",
+   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
+   "cat_usd": 28,
+   "cat_verified": false
   },
   "caster_3": {
    "name": "caster_3",
@@ -1325,9 +1325,9 @@
    ],
    "fidelity": "L2",
    "evidence": "Service Caster SCC-SS316TTL20S514-PPUB product page: wheel 127 x 31.8, mounting height 155.6, plate 92.1 x 63.5, bolts 76.2 x 44.45 (data/part_dimensions.json 'caster')",
-   "material": "stainless",
+   "material": "steel",
    "source": "buy",
-   "note": "5 in total-lock plate caster (value: Service Caster SS316; upgrade: Colson 2-series, same plate)",
+   "note": "5 in total-lock plate caster, zinc-plated (0045; was Service Caster SS316, same plate and height; upgrade: Colson 2-series)",
    "design_temp_c": null,
    "bbox_mm": [
     1490.0,
@@ -1349,10 +1349,10 @@
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Service Caster",
-   "cat_model": "SS316 total-lock (PN TBC)",
-   "cat_desc": "5 in total-lock caster, stainless",
-   "cat_usd": 75,
-   "cat_verified": true
+   "cat_model": "zinc total-lock (PN TBC)",
+   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
+   "cat_usd": 28,
+   "cat_verified": false
   },
   "caster_wheel_3": {
    "name": "caster_wheel_3",
@@ -1386,10 +1386,10 @@
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Service Caster",
-   "cat_model": "SS316 total-lock (PN TBC)",
-   "cat_desc": "5 in total-lock caster, stainless",
-   "cat_usd": 75,
-   "cat_verified": true
+   "cat_model": "zinc total-lock (PN TBC)",
+   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
+   "cat_usd": 28,
+   "cat_verified": false
   },
   "caster_4": {
    "name": "caster_4",
@@ -1399,9 +1399,9 @@
    ],
    "fidelity": "L2",
    "evidence": "Service Caster SCC-SS316TTL20S514-PPUB product page: wheel 127 x 31.8, mounting height 155.6, plate 92.1 x 63.5, bolts 76.2 x 44.45 (data/part_dimensions.json 'caster')",
-   "material": "stainless",
+   "material": "steel",
    "source": "buy",
-   "note": "5 in total-lock plate caster (value: Service Caster SS316; upgrade: Colson 2-series, same plate)",
+   "note": "5 in total-lock plate caster, zinc-plated (0045; was Service Caster SS316, same plate and height; upgrade: Colson 2-series)",
    "design_temp_c": null,
    "bbox_mm": [
     -590.4,
@@ -1423,10 +1423,10 @@
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Service Caster",
-   "cat_model": "SS316 total-lock (PN TBC)",
-   "cat_desc": "5 in total-lock caster, stainless",
-   "cat_usd": 75,
-   "cat_verified": true
+   "cat_model": "zinc total-lock (PN TBC)",
+   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
+   "cat_usd": 28,
+   "cat_verified": false
   },
   "caster_wheel_4": {
    "name": "caster_wheel_4",
@@ -1460,10 +1460,10 @@
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Service Caster",
-   "cat_model": "SS316 total-lock (PN TBC)",
-   "cat_desc": "5 in total-lock caster, stainless",
-   "cat_usd": 75,
-   "cat_verified": true
+   "cat_model": "zinc total-lock (PN TBC)",
+   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
+   "cat_usd": 28,
+   "cat_verified": false
   },
   "caster_5": {
    "name": "caster_5",
@@ -1473,9 +1473,9 @@
    ],
    "fidelity": "L2",
    "evidence": "Service Caster SCC-SS316TTL20S514-PPUB product page: wheel 127 x 31.8, mounting height 155.6, plate 92.1 x 63.5, bolts 76.2 x 44.45 (data/part_dimensions.json 'caster')",
-   "material": "stainless",
+   "material": "steel",
    "source": "buy",
-   "note": "5 in total-lock plate caster (value: Service Caster SS316; upgrade: Colson 2-series, same plate)",
+   "note": "5 in total-lock plate caster, zinc-plated (0045; was Service Caster SS316, same plate and height; upgrade: Colson 2-series)",
    "design_temp_c": null,
    "bbox_mm": [
     -590.4,
@@ -1497,10 +1497,10 @@
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Service Caster",
-   "cat_model": "SS316 total-lock (PN TBC)",
-   "cat_desc": "5 in total-lock caster, stainless",
-   "cat_usd": 75,
-   "cat_verified": true
+   "cat_model": "zinc total-lock (PN TBC)",
+   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
+   "cat_usd": 28,
+   "cat_verified": false
   },
   "caster_wheel_5": {
    "name": "caster_wheel_5",
@@ -1534,10 +1534,10 @@
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Service Caster",
-   "cat_model": "SS316 total-lock (PN TBC)",
-   "cat_desc": "5 in total-lock caster, stainless",
-   "cat_usd": 75,
-   "cat_verified": true
+   "cat_model": "zinc total-lock (PN TBC)",
+   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
+   "cat_usd": 28,
+   "cat_verified": false
   },
   "deck_long_rail_left": {
    "name": "deck_long_rail_left",
@@ -1547,9 +1547,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "cut 67.00 in",
+   "note": "cut 67.00 in (painted)",
    "design_temp_c": 60,
    "bbox_mm": [
     -0.0,
@@ -1559,19 +1559,19 @@
     38.1,
     609.6
    ],
-   "mass_kg": 3.16,
+   "mass_kg": 3.92,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
-   "surface_temp_c": 20.8,
+   "surface_temp_c": 20.6,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 3.61,
-   "frame_stress_mpa": 56.8,
+   "frame_sf": 7.06,
+   "frame_stress_mpa": 44.9,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "deck_long_rail_right": {
@@ -1582,9 +1582,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "cut 67.00 in",
+   "note": "cut 67.00 in (painted)",
    "design_temp_c": 60,
    "bbox_mm": [
     -0.0,
@@ -1594,19 +1594,19 @@
     711.2,
     609.6
    ],
-   "mass_kg": 3.16,
+   "mass_kg": 3.92,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
-   "surface_temp_c": 20.8,
+   "surface_temp_c": 20.6,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.96,
-   "frame_stress_mpa": 25.8,
+   "frame_sf": 12.38,
+   "frame_stress_mpa": 25.6,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "deck_end_rail_front": {
@@ -1617,9 +1617,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "cut 24.88 in",
+   "note": "cut 24.88 in (painted)",
    "design_temp_c": 60,
    "bbox_mm": [
     -0.0,
@@ -1629,19 +1629,19 @@
     671.6,
     609.6
    ],
-   "mass_kg": 1.18,
+   "mass_kg": 1.46,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
-   "surface_temp_c": 20.3,
+   "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.27,
-   "frame_stress_mpa": 28.2,
+   "frame_sf": 12.61,
+   "frame_stress_mpa": 25.1,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "deck_end_rail_rear": {
@@ -1652,9 +1652,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "cut 24.88 in",
+   "note": "cut 24.88 in (painted)",
    "design_temp_c": 60,
    "bbox_mm": [
     1663.7,
@@ -1664,19 +1664,19 @@
     671.6,
     609.6
    ],
-   "mass_kg": 1.17,
+   "mass_kg": 1.45,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
-   "surface_temp_c": 20.2,
+   "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 10.41,
-   "frame_stress_mpa": 19.7,
+   "frame_sf": 17.55,
+   "frame_stress_mpa": 18.1,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "deck_cross_1": {
@@ -1687,9 +1687,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "cut 25.00 in",
+   "note": "cut 25.00 in (painted)",
    "design_temp_c": 60,
    "bbox_mm": [
     285.8,
@@ -1699,19 +1699,19 @@
     673.1,
     609.6
    ],
-   "mass_kg": 1.19,
+   "mass_kg": 1.47,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
-   "surface_temp_c": 20.3,
+   "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 5.97,
-   "frame_stress_mpa": 34.3,
+   "frame_sf": 10.93,
+   "frame_stress_mpa": 29.0,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "deck_cross_2": {
@@ -1722,9 +1722,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "cut 25.00 in",
+   "note": "cut 25.00 in (painted)",
    "design_temp_c": 60,
    "bbox_mm": [
     590.6,
@@ -1734,19 +1734,19 @@
     673.1,
     609.6
    ],
-   "mass_kg": 1.19,
+   "mass_kg": 1.47,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
-   "surface_temp_c": 20.4,
+   "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 5.76,
-   "frame_stress_mpa": 35.6,
+   "frame_sf": 10.02,
+   "frame_stress_mpa": 31.6,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "deck_cross_3": {
@@ -1757,9 +1757,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "cut 25.00 in",
+   "note": "cut 25.00 in (painted)",
    "design_temp_c": 60,
    "bbox_mm": [
     951.4,
@@ -1769,19 +1769,19 @@
     673.1,
     609.6
    ],
-   "mass_kg": 1.19,
+   "mass_kg": 1.47,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
-   "surface_temp_c": 36.8,
+   "surface_temp_c": 34.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 5.49,
-   "frame_stress_mpa": 37.3,
+   "frame_sf": 10.12,
+   "frame_stress_mpa": 31.3,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "deck_cross_4": {
@@ -1792,9 +1792,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "cut 25.00 in",
+   "note": "cut 25.00 in (painted)",
    "design_temp_c": 60,
    "bbox_mm": [
     1437.8,
@@ -1804,19 +1804,19 @@
     673.1,
     609.6
    ],
-   "mass_kg": 1.19,
+   "mass_kg": 1.47,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
-   "surface_temp_c": 20.3,
+   "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 16.63,
-   "frame_stress_mpa": 12.3,
+   "frame_sf": 27.47,
+   "frame_stress_mpa": 11.5,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "deck_corner_0": {
@@ -1827,9 +1827,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 bent deck corner: L-plate under both rail ends, sitting on the post top, leg bolted to the post with 2 x M8 (0028, 0031)",
+   "note": "3/16 in mild steel bent deck corner: L-plate under both rail ends, sitting on the post top, leg bolted to the post with 2 x M8 (0028, 0031) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     0.0,
@@ -1839,16 +1839,16 @@
     150.0,
     571.5
    ],
-   "mass_kg": 0.56,
+   "mass_kg": 0.55,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
-   "surface_temp_c": 20.4,
+   "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "deck_corner_1": {
@@ -1859,9 +1859,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 bent deck corner: L-plate under both rail ends, sitting on the post top, leg bolted to the post with 2 x M8 (0028, 0031)",
+   "note": "3/16 in mild steel bent deck corner: L-plate under both rail ends, sitting on the post top, leg bolted to the post with 2 x M8 (0028, 0031) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1551.8,
@@ -1871,16 +1871,16 @@
     150.0,
     571.5
    ],
-   "mass_kg": 0.63,
+   "mass_kg": 0.61,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
-   "surface_temp_c": 20.4,
+   "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "deck_corner_2": {
@@ -1891,9 +1891,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 bent deck corner: L-plate under both rail ends, sitting on the post top, leg bolted to the post with 2 x M8 (0028, 0031)",
+   "note": "3/16 in mild steel bent deck corner: L-plate under both rail ends, sitting on the post top, leg bolted to the post with 2 x M8 (0028, 0031) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     0.0,
@@ -1903,16 +1903,16 @@
     711.2,
     571.5
    ],
-   "mass_kg": 0.56,
+   "mass_kg": 0.55,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
-   "surface_temp_c": 20.4,
+   "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "deck_corner_3": {
@@ -1923,9 +1923,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 bent deck corner: L-plate under both rail ends, sitting on the post top, leg bolted to the post with 2 x M8 (0028, 0031)",
+   "note": "3/16 in mild steel bent deck corner: L-plate under both rail ends, sitting on the post top, leg bolted to the post with 2 x M8 (0028, 0031) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1551.8,
@@ -1935,16 +1935,16 @@
     711.2,
     571.5
    ],
-   "mass_kg": 0.63,
+   "mass_kg": 0.61,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
-   "surface_temp_c": 20.4,
+   "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "deck_tee_1_0": {
@@ -1955,9 +1955,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 T-gusset under a deck cross-member end",
+   "note": "3/16 in mild steel T-gusset under a deck cross-member end (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     244.8,
@@ -1967,16 +1967,16 @@
     100.0,
     571.5
    ],
-   "mass_kg": 0.45,
+   "mass_kg": 0.44,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
-   "surface_temp_c": 20.6,
+   "surface_temp_c": 20.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "deck_tee_1_1": {
@@ -1987,9 +1987,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 T-gusset under a deck cross-member end",
+   "note": "3/16 in mild steel T-gusset under a deck cross-member end (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     244.8,
@@ -1999,16 +1999,16 @@
     711.2,
     571.5
    ],
-   "mass_kg": 0.45,
+   "mass_kg": 0.44,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
-   "surface_temp_c": 20.6,
+   "surface_temp_c": 20.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "deck_tee_2_0": {
@@ -2019,9 +2019,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 T-gusset under a deck cross-member end",
+   "note": "3/16 in mild steel T-gusset under a deck cross-member end (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     549.6,
@@ -2031,16 +2031,16 @@
     100.0,
     571.5
    ],
-   "mass_kg": 0.45,
+   "mass_kg": 0.44,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
-   "surface_temp_c": 20.6,
+   "surface_temp_c": 20.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "deck_tee_2_1": {
@@ -2051,9 +2051,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 T-gusset under a deck cross-member end",
+   "note": "3/16 in mild steel T-gusset under a deck cross-member end (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     549.6,
@@ -2063,16 +2063,16 @@
     711.2,
     571.5
    ],
-   "mass_kg": 0.45,
+   "mass_kg": 0.44,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
-   "surface_temp_c": 20.6,
+   "surface_temp_c": 20.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "deck_tee_3_0": {
@@ -2083,9 +2083,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 T-gusset under a deck cross-member end",
+   "note": "3/16 in mild steel T-gusset under a deck cross-member end (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     910.4,
@@ -2095,16 +2095,16 @@
     100.0,
     571.5
    ],
-   "mass_kg": 0.45,
+   "mass_kg": 0.44,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
-   "surface_temp_c": 25.6,
+   "surface_temp_c": 24.6,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "deck_tee_3_1": {
@@ -2115,9 +2115,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 T-gusset under a deck cross-member end",
+   "note": "3/16 in mild steel T-gusset under a deck cross-member end (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     910.4,
@@ -2127,16 +2127,16 @@
     711.2,
     571.5
    ],
-   "mass_kg": 0.45,
+   "mass_kg": 0.44,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
-   "surface_temp_c": 25.6,
+   "surface_temp_c": 24.6,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "deck_tee_4_0": {
@@ -2147,9 +2147,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 T-gusset under a deck cross-member end",
+   "note": "3/16 in mild steel T-gusset under a deck cross-member end (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1396.8,
@@ -2159,16 +2159,16 @@
     100.0,
     571.5
    ],
-   "mass_kg": 0.45,
+   "mass_kg": 0.44,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
-   "surface_temp_c": 20.6,
+   "surface_temp_c": 20.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "deck_tee_4_1": {
@@ -2179,9 +2179,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 T-gusset under a deck cross-member end",
+   "note": "3/16 in mild steel T-gusset under a deck cross-member end (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1396.8,
@@ -2191,16 +2191,16 @@
     711.2,
     571.5
    ],
-   "mass_kg": 0.45,
+   "mass_kg": 0.44,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
-   "surface_temp_c": 20.6,
+   "surface_temp_c": 20.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "cart_bolts_post0_a": {
@@ -2304,10 +2304,10 @@
    "design_temp_c": null,
    "bbox_mm": [
     11.0,
-    117.0,
+    71.4,
     139.8,
     27.0,
-    133.0,
+    87.4,
     210.1
    ],
    "mass_kg": 0.04,
@@ -2478,10 +2478,10 @@
    "design_temp_c": null,
    "bbox_mm": [
     1674.8,
-    117.0,
+    71.4,
     139.8,
     1690.8,
-    133.0,
+    87.4,
     210.1
    ],
    "mass_kg": 0.04,
@@ -2652,10 +2652,10 @@
    "design_temp_c": null,
    "bbox_mm": [
     11.0,
-    578.2,
+    623.8,
     139.8,
     27.0,
-    594.2,
+    639.8,
     210.1
    ],
    "mass_kg": 0.04,
@@ -2826,10 +2826,10 @@
    "design_temp_c": null,
    "bbox_mm": [
     1674.8,
-    578.2,
+    623.8,
     139.8,
     1690.8,
-    594.2,
+    639.8,
     210.1
    ],
    "mass_kg": 0.04,
@@ -3174,10 +3174,10 @@
    "design_temp_c": null,
    "bbox_mm": [
     -10.1,
-    129.6,
+    80.1,
     173.0,
     50.2,
-    145.6,
+    96.1,
     189.0
    ],
    "mass_kg": 0.03,
@@ -3290,10 +3290,10 @@
    "design_temp_c": null,
    "bbox_mm": [
     -10.1,
-    565.6,
+    615.1,
     173.0,
     50.2,
-    581.6,
+    631.1,
     189.0
    ],
    "mass_kg": 0.03,
@@ -4358,9 +4358,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in steel sub-plate, 780 x 560 mm, 4 x 9 mm holes on the ceramic standoffs, 2 in air gap to the deck",
+   "note": "3/16 in steel sub-plate, 780 x 560 mm, 4 x 9 mm holes on the ceramic standoffs, 2 in air gap to the deck (painted)",
    "design_temp_c": 120,
    "bbox_mm": [
     100.0,
@@ -4370,10 +4370,10 @@
     635.6,
     665.2
    ],
-   "mass_kg": 16.76,
+   "mass_kg": 16.45,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 42.9,
+   "surface_temp_c": 39.6,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "ceramic_spacer_0": {
@@ -4400,7 +4400,7 @@
    "mass_kg": 0.1,
    "mass_items": [],
    "catalog": "ceramic_standoff",
-   "surface_temp_c": 25.8,
+   "surface_temp_c": 25.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
    "cat_model": "steatite standoff M8",
@@ -4432,7 +4432,7 @@
    "mass_kg": 0.1,
    "mass_items": [],
    "catalog": "ceramic_standoff",
-   "surface_temp_c": 25.8,
+   "surface_temp_c": 25.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
    "cat_model": "steatite standoff M8",
@@ -4464,7 +4464,7 @@
    "mass_kg": 0.1,
    "mass_items": [],
    "catalog": "ceramic_standoff",
-   "surface_temp_c": 25.8,
+   "surface_temp_c": 25.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
    "cat_model": "steatite standoff M8",
@@ -4496,7 +4496,7 @@
    "mass_kg": 0.1,
    "mass_items": [],
    "catalog": "ceramic_standoff",
-   "surface_temp_c": 25.8,
+   "surface_temp_c": 25.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
    "cat_model": "steatite standoff M8",
@@ -4527,7 +4527,7 @@
    "mass_kg": 20.36,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 66.8,
+   "surface_temp_c": 66.1,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "oven_board": {
@@ -4605,7 +4605,7 @@
    "mass_kg": 0.14,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 57.6,
+   "surface_temp_c": 57.0,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "secondary_air_shutter": {
@@ -4632,7 +4632,7 @@
    "mass_kg": 0.2,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 53.8,
+   "surface_temp_c": 53.2,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "rollout_switch": {
@@ -4659,7 +4659,7 @@
    "mass_kg": 0.05,
    "mass_items": [],
    "catalog": "rollout_switch",
-   "surface_temp_c": 64.5,
+   "surface_temp_c": 63.7,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "White-Rodgers / Therm-O-Disc class",
    "cat_model": "manual-reset rollout limit (rating TBC)",
@@ -4691,7 +4691,7 @@
    "mass_kg": 0.02,
    "mass_items": [],
    "catalog": "airflow_switch",
-   "surface_temp_c": 65.0,
+   "surface_temp_c": 64.2,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Dwyer",
    "cat_model": "1910-00",
@@ -4806,7 +4806,7 @@
    "mass_kg": 2.28,
    "mass_items": [],
    "catalog": "draw_latch",
-   "surface_temp_c": 32.2,
+   "surface_temp_c": 32.1,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
    "cat_model": "304 draw latch",
@@ -4837,7 +4837,7 @@
    "mass_kg": 0.63,
    "mass_items": [],
    "catalog": "fiber_board",
-   "surface_temp_c": 24.7,
+   "surface_temp_c": 24.6,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any refractory supplier",
    "cat_model": "1 in x 24 x 36 board",
@@ -4904,7 +4904,7 @@
    "mass_kg": 0.06,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 65.2,
+   "surface_temp_c": 64.5,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "burner_manifold": {
@@ -4930,7 +4930,7 @@
    "mass_kg": 0.71,
    "mass_items": [],
    "catalog": "gas_fittings",
-   "surface_temp_c": 85.1,
+   "surface_temp_c": 84.9,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any",
    "cat_model": "1/2 in NPT",
@@ -4962,7 +4962,7 @@
    "mass_kg": 0.1,
    "mass_items": [],
    "catalog": "igniter_flame_rod",
-   "surface_temp_c": 52.9,
+   "surface_temp_c": 52.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "TBD",
    "cat_model": "TBD",
@@ -4994,7 +4994,7 @@
    "mass_kg": 1.2,
    "mass_items": [],
    "catalog": "damper",
-   "surface_temp_c": 59.0,
+   "surface_temp_c": 58.3,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any sanitary supplier",
    "cat_model": "2.0 in tri-clamp butterfly, 304, silicone seat",
@@ -5054,7 +5054,7 @@
    "mass_kg": 0.15,
    "mass_items": [],
    "catalog": "sight_glass",
-   "surface_temp_c": 56.8,
+   "surface_temp_c": 56.2,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Loring",
    "cat_model": "1009080",
@@ -5086,7 +5086,7 @@
    "mass_kg": 0.2,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 60.3,
+   "surface_temp_c": 59.7,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "gas_pipe": {
@@ -5112,7 +5112,7 @@
    "mass_kg": 1.02,
    "mass_items": [],
    "catalog": "gas_fittings",
-   "surface_temp_c": 34.7,
+   "surface_temp_c": 33.8,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any",
    "cat_model": "1/2 in NPT",
@@ -5144,7 +5144,7 @@
    "mass_kg": 0.4,
    "mass_items": [],
    "catalog": "needle_valve",
-   "surface_temp_c": 56.5,
+   "surface_temp_c": 56.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "TBD",
    "cat_model": "brass gas needle",
@@ -5182,7 +5182,7 @@
     }
    ],
    "catalog": "gas_valve",
-   "surface_temp_c": 25.5,
+   "surface_temp_c": 25.2,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Resideo / Honeywell",
    "cat_model": "VR8305 + 396021",
@@ -5213,7 +5213,7 @@
    "mass_kg": 0.2,
    "mass_items": [],
    "catalog": "gas_fittings",
-   "surface_temp_c": 32.6,
+   "surface_temp_c": 31.9,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any",
    "cat_model": "1/2 in NPT",
@@ -5244,7 +5244,7 @@
    "mass_kg": 0.38,
    "mass_items": [],
    "catalog": "gas_shutoff",
-   "surface_temp_c": 32.0,
+   "surface_temp_c": 31.3,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Jomar",
    "cat_model": "T-203 102-303",
@@ -5276,7 +5276,7 @@
    "mass_kg": 0.3,
    "mass_items": [],
    "catalog": "gas_qd_hose",
-   "surface_temp_c": 33.6,
+   "surface_temp_c": 32.8,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Dormont",
    "cat_model": "1650KITCF48",
@@ -5293,9 +5293,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 Z bracket (laser + 2 bends), 2 x M6 to the sub-plate, 1/2 in pipe U-bolt; 1/2 in pipe U-bolt, 1/4-20, two nuts under the shelf",
+   "note": "3/16 in mild steel Z bracket (laser + 2 bends), 2 x M6 to the sub-plate, 1/2 in pipe U-bolt; 1/2 in pipe U-bolt, 1/4-20, two nuts under the shelf (painted)",
    "design_temp_c": 80,
    "bbox_mm": [
     733.8,
@@ -5308,7 +5308,7 @@
    "mass_kg": 0.19,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 39.8,
+   "surface_temp_c": 37.1,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drum_deck_standoffs": {
@@ -5333,10 +5333,10 @@
     458.3,
     995.4
    ],
-   "mass_kg": 0.18,
+   "mass_kg": 0.23,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 65.5,
+   "surface_temp_c": 61.2,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drum_deck_legs": {
@@ -5348,9 +5348,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "1.5 in 304 tube legs under the deck plate's rear edge, bolted to the hot sub-plate; bent clips to the plate (0028, no welds)",
+   "note": "1.5 in mild steel tube legs under the deck plate's rear edge, bolted to the hot sub-plate; bent clips to the plate (0028, no welds) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     845.9,
@@ -5360,15 +5360,15 @@
     515.1,
     995.4
    ],
-   "mass_kg": 1.23,
+   "mass_kg": 1.53,
    "mass_items": [],
    "catalog": "frame_tube",
-   "surface_temp_c": 120.9,
+   "surface_temp_c": 113.9,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "drum_deck_leg_clip_0": {
@@ -5380,25 +5380,25 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "3/16 in 304 bent L-clip: deck leg to the drum deck plate (0028)",
+   "material": "painted",
+   "source": "make",
+   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 44 mm long: deck leg to the drum deck plate (0028, 0046) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    791.2,
+    782.5,
     156.2,
-    925.4,
+    931.9,
     846.0,
     200.2,
     995.4
    ],
    "mass_kg": 0.19,
    "mass_items": [],
-   "catalog": "frame_gusset",
-   "cat_maker": "SendCutSend / OSH Cut",
-   "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "catalog": "frame_angle",
+   "cat_maker": "local metal supplier",
+   "cat_model": "A36 angle",
+   "cat_desc": "Stock steel angle 2-1/2 x 2-1/2 x 3/16 in and 3 x 3 x 3/16 in (A36), ~4 ft total, saw-cut into the post brackets and clips (0046: were bent laser parts)",
+   "cat_usd": 35,
    "cat_verified": false
   },
   "drum_deck_leg_clip_1": {
@@ -5410,25 +5410,25 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "3/16 in 304 bent L-clip: deck leg to the drum deck plate (0028)",
+   "material": "painted",
+   "source": "make",
+   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 44 mm long: deck leg to the drum deck plate (0028, 0046) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    791.2,
+    782.5,
     474.0,
-    925.4,
+    931.9,
     846.0,
     518.0,
     995.4
    ],
    "mass_kg": 0.19,
    "mass_items": [],
-   "catalog": "frame_gusset",
-   "cat_maker": "SendCutSend / OSH Cut",
-   "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "catalog": "frame_angle",
+   "cat_maker": "local metal supplier",
+   "cat_model": "A36 angle",
+   "cat_desc": "Stock steel angle 2-1/2 x 2-1/2 x 3/16 in and 3 x 3 x 3/16 in (A36), ~4 ft total, saw-cut into the post brackets and clips (0046: were bent laser parts)",
+   "cat_usd": 35,
    "cat_verified": false
   },
   "housing_shell": {
@@ -5452,7 +5452,7 @@
     545.6,
     1409.9
    ],
-   "mass_kg": 8.66,
+   "mass_kg": 7.58,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air"
@@ -5477,7 +5477,7 @@
     571.0,
     1435.3
    ],
-   "mass_kg": 1.29,
+   "mass_kg": 1.19,
    "mass_items": [],
    "catalog": null,
    "surface_temp_c": 25.5,
@@ -5503,11 +5503,11 @@
     573.7,
     1438.0
    ],
-   "mass_kg": 5.43,
+   "mass_kg": 4.77,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air",
-   "surface_temp_c": 27.4,
+   "surface_temp_c": 34.3,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "housing_front_flange": {
@@ -5525,16 +5525,16 @@
    "bbox_mm": [
     110.0,
     137.5,
-    1001.8,
+    1249.9,
     114.8,
     573.7,
     1438.0
    ],
-   "mass_kg": 2.74,
+   "mass_kg": 1.29,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air",
-   "surface_temp_c": 76.7,
+   "surface_temp_c": 90.5,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "housing_front_ring": {
@@ -5552,16 +5552,16 @@
    "design_temp_c": 200,
    "bbox_mm": [
     114.8,
-    142.2,
-    1006.5,
+    144.3,
+    1249.9,
     144.8,
-    569.0,
+    566.9,
     1433.3
    ],
-   "mass_kg": 1.35,
+   "mass_kg": 0.54,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 115.5,
+   "surface_temp_c": 127.5,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "rear_bulkhead": {
@@ -5589,7 +5589,7 @@
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air",
-   "surface_temp_c": 66.4,
+   "surface_temp_c": 64.5,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drum_rear_seal_ring": {
@@ -5670,7 +5670,7 @@
    "mass_kg": 0.13,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 60.8,
+   "surface_temp_c": 59.1,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "plenum_spreader_screws": {
@@ -5712,20 +5712,46 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "3/16 in 304, removable on 4 hand knobs; door, sight glass, trier, 2 probe ports, chute",
+   "note": "3/16 in 304 upper faceplate, removable on 4 hand knobs: sight glass and hopper chute (0049)",
    "design_temp_c": 150,
    "bbox_mm": [
     105.2,
     132.5,
-    996.8,
+    1249.9,
     110.0,
     578.7,
     1443.0
    ],
-   "mass_kg": 6.72,
+   "mass_kg": 2.91,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 53.5,
+   "surface_temp_c": 61.1,
+   "surface_temp_source": "heat network (PHY-63)"
+  },
+  "faceplate_lower": {
+   "name": "faceplate_lower",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "3/16 in 304 stepped lower face (2 bends): the stationary front wall the bed rubs against, 3 mm from the drum's front edge; drop door, trier, probe ports, quench port (0049)",
+   "design_temp_c": 200,
+   "bbox_mm": [
+    110.0,
+    170.3,
+    1034.6,
+    197.0,
+    540.9,
+    1274.9
+   ],
+   "mass_kg": 3.33,
+   "mass_items": [],
+   "catalog": null,
+   "surface_temp_c": 58.1,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drop_door": {
@@ -5738,20 +5764,20 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "3/16 in 304 drop door with silicone gasket, top hinge, lift tab + latch",
+   "note": "3/16 in 304 drop door with silicone gasket on the stepped lower face, top hinge, lift tab + latch (0049)",
    "design_temp_c": 150,
    "bbox_mm": [
-    55.5,
+    147.5,
     285.9,
     1067.7,
-    104.2,
+    191.2,
     425.2,
     1162.5
    ],
-   "mass_kg": 0.7,
+   "mass_kg": 0.69,
    "mass_items": [],
    "catalog": "hinge",
-   "surface_temp_c": 39.7,
+   "surface_temp_c": 42.7,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
    "cat_model": "304 lift-off hinge",
@@ -5772,10 +5798,10 @@
    "note": "304 lift-off hinge",
    "design_temp_c": null,
    "bbox_mm": [
-    88.5,
+    175.5,
     303.4,
     1164.0,
-    100.5,
+    187.5,
     407.8,
     1184.0
    ],
@@ -5805,15 +5831,15 @@
    "bbox_mm": [
     97.2,
     401.9,
-    1247.2,
+    1253.5,
     105.2,
     487.1,
-    1332.3
+    1338.7
    ],
    "mass_kg": 0.23,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 51.7,
+   "surface_temp_c": 58.9,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "sight_glass": {
@@ -5831,10 +5857,10 @@
    "bbox_mm": [
     100.2,
     413.9,
-    1259.2,
+    1265.5,
     104.2,
     475.1,
-    1320.3
+    1326.7
    ],
    "mass_kg": 0.14,
    "mass_items": [
@@ -5845,7 +5871,7 @@
     }
    ],
    "catalog": "sight_glass",
-   "surface_temp_c": 48.0,
+   "surface_temp_c": 54.3,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Loring",
    "cat_model": "1009080",
@@ -5866,17 +5892,17 @@
    "note": "water quench port assembled from stock 1/4 in NPT 304 parts: bulkhead, ball valve, sprayer quick-connect (0040)",
    "design_temp_c": 150,
    "bbox_mm": [
-    30.2,
+    117.2,
     419.5,
-    1202.5,
-    122.0,
+    1208.9,
+    209.0,
     469.5,
-    1229.0
+    1235.4
    ],
    "mass_kg": 0.23,
    "mass_items": [],
    "catalog": "quench_port",
-   "surface_temp_c": 48.7,
+   "surface_temp_c": 52.6,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any",
    "cat_model": "1/4 NPT 304",
@@ -5897,17 +5923,17 @@
    "note": "1 in 304 tube sleeve with spring-loaded cap",
    "design_temp_c": 150,
    "bbox_mm": [
-    60.2,
+    147.2,
     252.0,
     1167.1,
     200.0,
     281.4,
     1196.5
    ],
-   "mass_kg": 0.19,
+   "mass_kg": 0.07,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 38.5,
+   "surface_temp_c": 46.1,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "trier": {
@@ -5923,17 +5949,17 @@
    "note": "removable 304 trier (sample scoop) with wood handle",
    "design_temp_c": null,
    "bbox_mm": [
-    -4.8,
+    82.2,
     255.0,
     1170.1,
     340.0,
     278.4,
     1193.5
    ],
-   "mass_kg": 1.12,
+   "mass_kg": 0.82,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 32.3,
+   "surface_temp_c": 39.0,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "bean_probe_port_0": {
@@ -5950,17 +5976,17 @@
    "note": "1/8 in compression fitting + Type K bean probe (TE-101)",
    "design_temp_c": 150,
    "bbox_mm": [
-    45.2,
+    132.2,
     430.1,
     1095.0,
     218.0,
     446.1,
     1111.0
    ],
-   "mass_kg": 0.05,
+   "mass_kg": 0.04,
    "mass_items": [],
    "catalog": "probes",
-   "surface_temp_c": 51.6,
+   "surface_temp_c": 56.6,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Omega",
    "cat_model": "KQXL-18U-6 + 1/16 in EJ",
@@ -5982,17 +6008,17 @@
    "note": "1/8 in compression fitting (spare, plugged)",
    "design_temp_c": 150,
    "bbox_mm": [
-    83.2,
+    170.2,
     265.0,
     1095.0,
-    105.2,
+    192.2,
     281.0,
     1111.0
    ],
    "mass_kg": 0.04,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 52.5,
+   "surface_temp_c": 57.0,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "faceplate_knobs": {
@@ -6010,7 +6036,7 @@
    "bbox_mm": [
     75.2,
     143.5,
-    1007.8,
+    1263.9,
     114.8,
     567.7,
     1432.0
@@ -6098,7 +6124,7 @@
    "mass_kg": 0.19,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 27.0,
+   "surface_temp_c": 33.6,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drum_pipe": {
@@ -6112,7 +6138,7 @@
    "material": "stainless",
    "source": "fab-shop",
    "note": "14 in Sch 5S 304 pipe, faced square; drilled: flight stud slots, countersunk ring screws",
-   "design_temp_c": 221,
+   "design_temp_c": 222,
    "bbox_mm": [
     200.0,
     177.8,
@@ -6138,7 +6164,7 @@
    "material": "stainless",
    "source": "laser",
    "note": "3/16 in 304, 2142 x 1/8 in holes (~25% open annulus); holes omitted in viewer mesh",
-   "design_temp_c": 221,
+   "design_temp_c": 222,
    "bbox_mm": [
     403.2,
     177.8,
@@ -6147,7 +6173,7 @@
     533.4,
     1397.7
    ],
-   "mass_kg": 3.71,
+   "mass_kg": 3.75,
    "mass_items": [],
    "catalog": null,
    "perforation_holes": 2142,
@@ -6164,7 +6190,7 @@
    "material": "stainless",
    "source": "laser",
    "note": "1/2 in 304 ring (waterjet), 8 radial blind tapped M6 holes",
-   "design_temp_c": 221,
+   "design_temp_c": 222,
    "bbox_mm": [
     200.0,
     181.8,
@@ -6189,7 +6215,7 @@
    "material": "stainless",
    "source": "laser",
    "note": "1/2 in 304 clamp ring (waterjet), 8 radial + 8 axial blind tapped M6",
-   "design_temp_c": 221,
+   "design_temp_c": 222,
    "bbox_mm": [
     390.5,
     181.8,
@@ -6214,7 +6240,7 @@
    "material": "stainless",
    "source": "laser",
    "note": "10 ga 304 flight, 30 deg +/- 4; 3 bent tabs with press-in M5 studs (centre = pivot, ends in slots), nuts outside",
-   "design_temp_c": 221,
+   "design_temp_c": 222,
    "bbox_mm": [
     218.0,
     481.3,
@@ -6262,7 +6288,7 @@
    "material": "stainless",
    "source": "laser",
    "note": "10 ga 304 flight, 30 deg +/- 4; 3 bent tabs with press-in M5 studs (centre = pivot, ends in slots), nuts outside",
-   "design_temp_c": 221,
+   "design_temp_c": 222,
    "bbox_mm": [
     218.0,
     220.5,
@@ -6310,7 +6336,7 @@
    "material": "stainless",
    "source": "laser",
    "note": "10 ga 304 flight, 30 deg +/- 4; 3 bent tabs with press-in M5 studs (centre = pivot, ends in slots), nuts outside",
-   "design_temp_c": 221,
+   "design_temp_c": 222,
    "bbox_mm": [
     218.0,
     230.5,
@@ -6353,24 +6379,29 @@
    "layers": [
     "drum"
    ],
-   "fidelity": "L1",
-   "evidence": "",
+   "fidelity": "L2",
+   "evidence": "Ruland OF-SP-16-SS (Zoro G7102510): 1 in bore, 1.75 in OD, 0.5 in wide; OF-SP-16-F listing: mount holes 1/4-28 at 0.68 in from centre",
    "material": "stainless",
-   "source": "fab-shop",
-   "note": "304 flange hub, 2.5 in OD, 3.5 in flange; 6 x M6 through the rear plate (button heads inside, wedge-lock + nut behind); spigot register for concentricity (0018)",
-   "design_temp_c": 221,
+   "source": "buy",
+   "note": "Ruland OF-SP-16-SS mountable two-piece clamp collar (303), 1 in bore, on the plain shaft; 4 x 1/4-28 cap screws through the rear plate (0046)",
+   "design_temp_c": 222,
    "bbox_mm": [
-    352.4,
-    311.1,
-    1175.4,
+    390.5,
+    333.4,
+    1197.7,
     403.2,
-    400.0,
-    1264.3
+    377.8,
+    1242.1
    ],
-   "mass_kg": 1.29,
+   "mass_kg": 0.1,
    "mass_items": [],
-   "catalog": null,
-   "temp_source": "thermal model, empty machine, 250 C inlet, design air"
+   "catalog": "drum_collar",
+   "temp_source": "thermal model, empty machine, 250 C inlet, design air",
+   "cat_maker": "Ruland",
+   "cat_model": "OF-SP-16-SS",
+   "cat_desc": "Mountable two-piece clamp collar, 1 in bore, 303 stainless: the drum hub (0046)",
+   "cat_usd": 45.35,
+   "cat_verified": true
   },
   "drum_fasteners": {
    "name": "drum_fasteners",
@@ -6383,16 +6414,16 @@
    "material": "stainless",
    "source": "buy",
    "note": "A2/A4: M5 press-in studs + wedge-lock + thin nuts (flights), M6 ISO 10642 countersunk (rings), M6 cap screws (rear plate), M6 flange bolts (hub)",
-   "design_temp_c": 221,
+   "design_temp_c": 222,
    "bbox_mm": [
     200.3,
     184.3,
     1040.6,
-    416.0,
+    414.4,
     539.2,
     1391.2
    ],
-   "mass_kg": 0.23,
+   "mass_kg": 0.18,
    "mass_items": [],
    "catalog": "fasteners",
    "temp_source": "thermal model, empty machine, 250 C inlet, design air",
@@ -6410,21 +6441,26 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "steel",
-   "source": "fab-shop",
-   "note": "1.000 in 4140 or 304; journals +0.000/-0.001 in",
+   "material": "stainless",
+   "source": "make",
+   "note": "1.000 in 304 precision-ground stock shafting (h6), saw-cut to 14.37 in, chamfered both ends, one 0.8 mm set-screw flat for the coupling; no keyways (0046)",
    "design_temp_c": 150,
    "bbox_mm": [
-    352.4,
+    387.5,
     342.9,
     1207.2,
     752.4,
     368.3,
     1232.6
    ],
-   "mass_kg": 1.58,
+   "mass_kg": 1.48,
    "mass_items": [],
-   "catalog": null
+   "catalog": "drum_shaft_stock",
+   "cat_maker": "any",
+   "cat_model": "1 in 304 precision shaft",
+   "cat_desc": "1 in 304 precision-ground shafting (h6), 18 in length, cut to size (0046)",
+   "cat_usd": 45,
+   "cat_verified": false
   },
   "bearing_front": {
    "name": "bearing_front",
@@ -6455,7 +6491,7 @@
     }
    ],
    "catalog": "pillow_block",
-   "surface_temp_c": 105.1,
+   "surface_temp_c": 104.6,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "AMI",
    "cat_model": "UCP205-16C4HR5",
@@ -6487,7 +6523,7 @@
    "mass_kg": 0.1,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 61.3,
+   "surface_temp_c": 59.5,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "bearing_front_bolts": {
@@ -6548,7 +6584,7 @@
     }
    ],
    "catalog": "pillow_block",
-   "surface_temp_c": 105.1,
+   "surface_temp_c": 104.6,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "AMI",
    "cat_model": "UCP205-16C4HR5",
@@ -6580,7 +6616,7 @@
    "mass_kg": 0.1,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 61.3,
+   "surface_temp_c": 59.5,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "bearing_rear_bolts": {
@@ -6641,7 +6677,7 @@
     }
    ],
    "catalog": "coupling",
-   "surface_temp_c": 108.9,
+   "surface_temp_c": 107.9,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Lovejoy (Timken)",
    "cat_model": "L-095 + Buna spider",
@@ -6678,7 +6714,7 @@
     }
    ],
    "catalog": "drum_gearmotor",
-   "surface_temp_c": 42.6,
+   "surface_temp_c": 39.8,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
    "cat_model": "NMRV040-30 + IEC71",
@@ -6716,7 +6752,7 @@
     }
    ],
    "catalog": "drum_gearmotor",
-   "surface_temp_c": 25.6,
+   "surface_temp_c": 24.9,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
    "cat_model": "NMRV040-30 + IEC71",
@@ -6733,9 +6769,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/8 in 304 base plate; two formed pedestals bolt on (0028, no welds); bolted to the drum deck",
+   "note": "3/8 in mild steel base plate; two formed pedestals bolt on (0028, no welds); bolted to the drum deck (painted)",
    "design_temp_c": 80,
    "bbox_mm": [
     524.2,
@@ -6745,10 +6781,10 @@
     455.6,
     1011.3
    ],
-   "mass_kg": 5.9,
+   "mass_kg": 5.79,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 40.3,
+   "surface_temp_c": 35.9,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drive_pedestal_bearing": {
@@ -6760,22 +6796,22 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "formed 304 hat channel (3/8 in top, 1/4 in sides, inward feet) under both pillow blocks; 4 x M8 to the base plate (0028)",
+   "material": "painted",
+   "source": "make",
+   "note": "HSS 6 x 6 x 1/4 in, cut 8.56 in, + 1/2 x 6 in flat-bar spacer (+ 0.7 mm shims) under both pillow blocks; 4 x M8 to the base plate (0047) (painted)",
    "design_temp_c": 80,
    "bbox_mm": [
     524.2,
-    275.6,
+    279.4,
     1011.3,
     741.6,
-    435.6,
-    1177.0
+    431.8,
+    1176.4
    ],
-   "mass_kg": 6.62,
+   "mass_kg": 9.54,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 36.4,
+   "surface_temp_c": 32.3,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drive_pedestal_gearbox": {
@@ -6787,22 +6823,22 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "formed 304 hat channel under the gearbox (motor + flange hang toward -Y); 4 x M8 to the base plate (0028)",
+   "material": "painted",
+   "source": "make",
+   "note": "HSS 5 x 5 x 1/4 in, cut 3.94 in, + 1/4 x 5 in flat-bar spacer (+ 0.3 mm shims) under the gearbox; 4 x M8 to the base plate (0047) (painted)",
    "design_temp_c": 80,
    "bbox_mm": [
     794.4,
-    310.6,
+    309.6,
     1011.3,
     894.4,
-    435.6,
-    1144.9
+    436.6,
+    1144.6
    ],
-   "mass_kg": 2.47,
+   "mass_kg": 3.04,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 38.8,
+   "surface_temp_c": 35.1,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drive_stand_bolts": {
@@ -6823,7 +6859,7 @@
     976.3,
     904.4,
     450.6,
-    1160.4
+    1157.2
    ],
    "mass_kg": 0.39,
    "mass_items": [],
@@ -6888,7 +6924,7 @@
    "mass_kg": 1.79,
    "mass_items": [],
    "catalog": "fiber_board",
-   "surface_temp_c": 30.6,
+   "surface_temp_c": 30.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any refractory supplier",
    "cat_model": "1 in x 24 x 36 board",
@@ -6906,9 +6942,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "1/4 in 304 plate: drum housing + drive stand; slot for the plenum inlet",
+   "note": "1/4 in mild steel plate: drum housing + drive stand; slot for the plenum inlet (painted)",
    "design_temp_c": 120,
    "bbox_mm": [
     110.0,
@@ -6918,10 +6954,10 @@
     553.0,
     1001.7
    ],
-   "mass_kg": 15.22,
+   "mass_kg": 14.93,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 72.0,
+   "surface_temp_c": 63.3,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "exhaust_duct": {
@@ -7020,9 +7056,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "11 ga 304 rear deck plate between the deck long rails, on the rear cross member and the end rail, 4 x M6 through-bolts; carries the exhaust tower (0019)",
+   "note": "11 ga mild steel rear deck plate between the deck long rails, on the rear cross member and the end rail, 4 x M6 through-bolts; carries the exhaust tower (0019) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     893.0,
@@ -7032,10 +7068,10 @@
     671.1,
     612.6
    ],
-   "mass_kg": 11.81,
+   "mass_kg": 11.59,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 46.5,
+   "surface_temp_c": 43.6,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "fan_inlet_duct": {
@@ -7276,9 +7312,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "1.5 in 304 tube upright for the push handle, cut 16.24 in (0024)",
+   "note": "1.5 in mild steel tube upright for the push handle, cut 16.24 in (0024) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1663.7,
@@ -7288,19 +7324,19 @@
     80.2,
     1025.2
    ],
-   "mass_kg": 0.77,
+   "mass_kg": 0.95,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
-   "surface_temp_c": 20.1,
+   "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 16.17,
-   "frame_stress_mpa": 12.7,
-   "frame_case": "corner",
+   "frame_sf": 30.82,
+   "frame_stress_mpa": 10.3,
+   "frame_case": "brake",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "handle_upright_foot_0": {
@@ -7311,9 +7347,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 splice plate: handle upright to the deck end rail, 4 x M8 (0024)",
+   "note": "3/16 in mild steel splice plate: handle upright to the deck end rail, 4 x M8 (0024) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1701.8,
@@ -7323,7 +7359,7 @@
     83.1,
     741.5
    ],
-   "mass_kg": 0.28,
+   "mass_kg": 0.27,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
@@ -7331,8 +7367,8 @@
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "handle_bracket_0": {
@@ -7343,9 +7379,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 handle bracket on the upright, 2 x M8, 1 in grip hole (0024)",
+   "note": "3/16 in mild steel handle bracket on the upright, 2 x M8, 1 in grip hole (0024) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1663.7,
@@ -7359,12 +7395,12 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
-   "surface_temp_c": 20.1,
+   "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "handle_upright_1": {
@@ -7375,9 +7411,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "1.5 in 304 tube upright for the push handle, cut 16.24 in (0024)",
+   "note": "1.5 in mild steel tube upright for the push handle, cut 16.24 in (0024) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1663.7,
@@ -7387,19 +7423,19 @@
     669.1,
     1025.2
    ],
-   "mass_kg": 0.77,
+   "mass_kg": 0.95,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
-   "surface_temp_c": 20.1,
+   "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 328.63,
+   "frame_sf": 558.02,
    "frame_stress_mpa": 0.6,
-   "frame_case": "corner",
+   "frame_case": "brake",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "handle_upright_foot_1": {
@@ -7410,9 +7446,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 splice plate: handle upright to the deck end rail, 4 x M8 (0024)",
+   "note": "3/16 in mild steel splice plate: handle upright to the deck end rail, 4 x M8 (0024) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1701.8,
@@ -7422,7 +7458,7 @@
     672.0,
     741.5
    ],
-   "mass_kg": 0.28,
+   "mass_kg": 0.27,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
@@ -7430,8 +7466,8 @@
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "handle_bracket_1": {
@@ -7442,9 +7478,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 handle bracket on the upright, 2 x M8, 1 in grip hole (0024)",
+   "note": "3/16 in mild steel handle bracket on the upright, 2 x M8, 1 in grip hole (0024) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1663.7,
@@ -7458,12 +7494,12 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
-   "surface_temp_c": 20.1,
+   "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "push_handle": {
@@ -7474,9 +7510,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "1 in OD 304 grip tube, cut to length, end plugs; through the two handle brackets (0024)",
+   "note": "1 in OD mild steel grip tube, cut to length, end plugs; through the two handle brackets (0024) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1734.1,
@@ -7486,15 +7522,15 @@
     681.9,
     977.9
    ],
-   "mass_kg": 2.65,
+   "mass_kg": 2.6,
    "mass_items": [],
    "catalog": "frame_tube",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "hopper": {
@@ -7520,7 +7556,7 @@
    "mass_kg": 2.76,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 21.9,
+   "surface_temp_c": 23.0,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "hopper_chute": {
@@ -7538,12 +7574,12 @@
    "bbox_mm": [
     -10.0,
     265.6,
-    1229.9,
+    1254.9,
     230.0,
     325.6,
     1558.0
    ],
-   "mass_kg": 1.05,
+   "mass_kg": 0.99,
    "mass_items": [],
    "catalog": null,
    "bends_mm": [
@@ -7551,7 +7587,7 @@
    ],
    "bend_mitred": false,
    "tube_od_mm": 60,
-   "surface_temp_c": 26.6,
+   "surface_temp_c": 28.5,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "front_shelf_arms": {
@@ -7563,9 +7599,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "two 1.5 in 304 tube arms on four posts from the base extension (0023); free of the deck, which drops past them for travel",
+   "note": "two 1.5 in mild steel tube arms on four posts from the base extension (0023); free of the deck, which drops past them for travel (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     -568.6,
@@ -7575,10 +7611,10 @@
     711.2,
     609.6
    ],
-   "mass_kg": 2.1,
+   "mass_kg": 2.07,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 25.1,
+   "surface_temp_c": 24.2,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "front_shelf_plate": {
@@ -7590,9 +7626,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "11 ga 304 shelf plate: agitator shaft hole and fan-inlet cut-out",
+   "note": "11 ga mild steel shelf plate: agitator shaft hole and fan-inlet cut-out (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     -568.6,
@@ -7602,10 +7638,10 @@
     711.2,
     612.6
    ],
-   "mass_kg": 9.18,
+   "mass_kg": 9.01,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 39.1,
+   "surface_temp_c": 37.1,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "cooling_plenum": {
@@ -7705,7 +7741,7 @@
    "mass_kg": 0.8,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 23.7,
+   "surface_temp_c": 23.3,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "agitator_shaft": {
@@ -7731,7 +7767,7 @@
    "mass_kg": 0.28,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 26.1,
+   "surface_temp_c": 25.5,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "agitator_gearmotor": {
@@ -7769,7 +7805,7 @@
     }
    ],
    "catalog": "agitator_motor",
-   "surface_temp_c": 29.6,
+   "surface_temp_c": 28.6,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
    "cat_model": "6IK + 6GU-150K",
@@ -7807,7 +7843,7 @@
     }
    ],
    "catalog": "cooling_fan",
-   "surface_temp_c": 20.7,
+   "surface_temp_c": 20.6,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Cincinnati Fan",
    "cat_model": "PB-8 arr. 4, opposite hand (price: the PB-9 quote, PB-8 TBC)",
@@ -7838,7 +7874,7 @@
    "mass_kg": 1.34,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 32.4,
+   "surface_temp_c": 31.2,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "cooling_fan_rails": {
@@ -7850,9 +7886,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "two 1.5 in 304 tubes across the base extension, flush with the rail tops, angle clips at each end; the cooling fan's pedestal bolts on (4 x M10)",
+   "note": "two 1.5 in mild steel tubes across the base extension, flush with the rail tops, angle clips at each end; the cooling fan's pedestal bolts on (4 x M10) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     -423.1,
@@ -7862,7 +7898,7 @@
     673.1,
     200.0
    ],
-   "mass_kg": 2.73,
+   "mass_kg": 2.68,
    "mass_items": [],
    "catalog": null,
    "surface_temp_c": 20.3,
@@ -7879,17 +7915,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "16 ga 304 chute from the drop door into the tray, 40 deg",
+   "note": "16 ga 304 chute from the drop door into the tray, 36 deg",
    "design_temp_c": 220,
    "bbox_mm": [
-    -195.7,
+    -139.7,
     279.8,
     858.2,
-    80.3,
+    169.8,
     431.3,
-    1103.6
+    1106.2
    ],
-   "mass_kg": 1.0,
+   "mass_kg": 1.09,
    "mass_items": [],
    "catalog": null
   },
@@ -7902,9 +7938,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "1.5 in 304 tube post, cut 14.62 in: base extension up to the shelf arm (0023)",
+   "note": "1.5 in mild steel tube post, cut 14.62 in: base extension up to the shelf arm (0023) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     -518.6,
@@ -7914,19 +7950,19 @@
     38.1,
     571.5
    ],
-   "mass_kg": 0.69,
+   "mass_kg": 0.86,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 21.1,
+   "surface_temp_c": 20.8,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 31.64,
-   "frame_stress_mpa": 6.5,
-   "frame_case": "corner",
+   "frame_sf": 59.88,
+   "frame_stress_mpa": 5.3,
+   "frame_case": "brake",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "tray_post_foot_front_0": {
@@ -7937,9 +7973,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 splice plate: tray post to the base extension / shelf arm (0023)",
+   "note": "3/16 in mild steel splice plate: tray post to the base extension / shelf arm (0023) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     -521.6,
@@ -7953,12 +7989,12 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 20.7,
+   "surface_temp_c": 20.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "tray_post_head_front_0": {
@@ -7969,9 +8005,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 splice plate: tray post to the base extension / shelf arm (0023)",
+   "note": "3/16 in mild steel splice plate: tray post to the base extension / shelf arm (0023) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     -521.6,
@@ -7985,12 +8021,12 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 22.9,
+   "surface_temp_c": 22.3,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "tray_post_front_1": {
@@ -8002,9 +8038,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "1.5 in 304 tube post, cut 14.62 in: base extension up to the shelf arm (0023)",
+   "note": "1.5 in mild steel tube post, cut 14.62 in: base extension up to the shelf arm (0023) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     -518.6,
@@ -8014,19 +8050,19 @@
     711.2,
     571.5
    ],
-   "mass_kg": 0.69,
+   "mass_kg": 0.86,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 21.1,
+   "surface_temp_c": 20.8,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 482.96,
+   "frame_sf": 798.86,
    "frame_stress_mpa": 0.4,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "tray_post_foot_front_1": {
@@ -8037,9 +8073,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 splice plate: tray post to the base extension / shelf arm (0023)",
+   "note": "3/16 in mild steel splice plate: tray post to the base extension / shelf arm (0023) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     -521.6,
@@ -8053,12 +8089,12 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 20.7,
+   "surface_temp_c": 20.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "tray_post_head_front_1": {
@@ -8069,9 +8105,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 splice plate: tray post to the base extension / shelf arm (0023)",
+   "note": "3/16 in mild steel splice plate: tray post to the base extension / shelf arm (0023) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     -521.6,
@@ -8085,12 +8121,12 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 22.9,
+   "surface_temp_c": 22.3,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "tray_post_rear_0": {
@@ -8102,9 +8138,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "1.5 in 304 tube post, cut 14.62 in: base extension up to the shelf arm (0023)",
+   "note": "1.5 in mild steel tube post, cut 14.62 in: base extension up to the shelf arm (0023) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     -129.1,
@@ -8114,19 +8150,19 @@
     38.1,
     571.5
    ],
-   "mass_kg": 0.69,
+   "mass_kg": 0.86,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 21.1,
+   "surface_temp_c": 20.8,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 12.32,
-   "frame_stress_mpa": 16.6,
+   "frame_sf": 23.67,
+   "frame_stress_mpa": 13.4,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "tray_post_foot_rear_0": {
@@ -8137,9 +8173,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 splice plate: tray post to the base extension / shelf arm (0023)",
+   "note": "3/16 in mild steel splice plate: tray post to the base extension / shelf arm (0023) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     -132.0,
@@ -8153,12 +8189,12 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 20.7,
+   "surface_temp_c": 20.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "tray_post_head_rear_0": {
@@ -8169,9 +8205,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 splice plate: tray post to the base extension / shelf arm (0023)",
+   "note": "3/16 in mild steel splice plate: tray post to the base extension / shelf arm (0023) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     -132.0,
@@ -8185,12 +8221,12 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 22.9,
+   "surface_temp_c": 22.3,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "tray_post_rear_1": {
@@ -8202,9 +8238,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "1.5 in 304 tube post, cut 14.62 in: base extension up to the shelf arm (0023)",
+   "note": "1.5 in mild steel tube post, cut 14.62 in: base extension up to the shelf arm (0023) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     -129.1,
@@ -8214,19 +8250,19 @@
     711.2,
     571.5
    ],
-   "mass_kg": 0.69,
+   "mass_kg": 0.86,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 21.1,
+   "surface_temp_c": 20.8,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 151.3,
-   "frame_stress_mpa": 1.4,
+   "frame_sf": 275.83,
+   "frame_stress_mpa": 1.1,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "tray_post_foot_rear_1": {
@@ -8237,9 +8273,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 splice plate: tray post to the base extension / shelf arm (0023)",
+   "note": "3/16 in mild steel splice plate: tray post to the base extension / shelf arm (0023) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     -132.0,
@@ -8253,12 +8289,12 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 20.7,
+   "surface_temp_c": 20.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "tray_post_head_rear_1": {
@@ -8269,9 +8305,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 splice plate: tray post to the base extension / shelf arm (0023)",
+   "note": "3/16 in mild steel splice plate: tray post to the base extension / shelf arm (0023) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     -132.0,
@@ -8285,12 +8321,12 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 22.9,
+   "surface_temp_c": 22.3,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "mid_post_0": {
@@ -8301,9 +8337,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "1.5 in 11 ga 304 tube mid post, cut 14.62 in, base to deck long rail (0028, STR-3)",
+   "note": "1.5 in 11 ga mild steel tube mid post, cut 14.62 in, base to deck long rail (0028, STR-3) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1032.4,
@@ -8313,19 +8349,19 @@
     38.1,
     571.5
    ],
-   "mass_kg": 1.23,
+   "mass_kg": 0.85,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 4.81,
-   "frame_stress_mpa": 42.6,
+   "frame_sf": 5.52,
+   "frame_stress_mpa": 57.4,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "mid_post_foot_0": {
@@ -8336,9 +8372,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 splice plate: mid post to the base / deck long rail (0028)",
+   "note": "3/16 in mild steel splice plate: mid post to the base / deck long rail (0028) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1016.4,
@@ -8356,8 +8392,8 @@
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "mid_post_head_0": {
@@ -8368,9 +8404,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 splice plate: mid post to the base / deck long rail (0028)",
+   "note": "3/16 in mild steel splice plate: mid post to the base / deck long rail (0028) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1016.4,
@@ -8384,12 +8420,12 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 20.5,
+   "surface_temp_c": 20.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "mid_post_1": {
@@ -8400,9 +8436,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "1.5 in 11 ga 304 tube mid post, cut 14.62 in, base to deck long rail (0028, STR-3)",
+   "note": "1.5 in 11 ga mild steel tube mid post, cut 14.62 in, base to deck long rail (0028, STR-3) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1032.4,
@@ -8412,19 +8448,19 @@
     711.2,
     571.5
    ],
-   "mass_kg": 1.23,
+   "mass_kg": 0.85,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 20.3,
+   "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.87,
-   "frame_stress_mpa": 26.0,
+   "frame_sf": 8.8,
+   "frame_stress_mpa": 36.0,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "mid_post_foot_1": {
@@ -8435,9 +8471,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 splice plate: mid post to the base / deck long rail (0028)",
+   "note": "3/16 in mild steel splice plate: mid post to the base / deck long rail (0028) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1016.4,
@@ -8451,12 +8487,12 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 20.2,
+   "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "mid_post_head_1": {
@@ -8467,9 +8503,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 splice plate: mid post to the base / deck long rail (0028)",
+   "note": "3/16 in mild steel splice plate: mid post to the base / deck long rail (0028) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1016.4,
@@ -8483,12 +8519,12 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 20.5,
+   "surface_temp_c": 20.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "mid_post_2": {
@@ -8499,9 +8535,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "1.5 in 11 ga 304 tube mid post, cut 14.62 in, base to deck long rail (0028, STR-3)",
+   "note": "1.5 in 11 ga mild steel tube mid post, cut 14.62 in, base to deck long rail (0028, STR-3) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     366.8,
@@ -8511,19 +8547,19 @@
     38.1,
     571.5
    ],
-   "mass_kg": 1.24,
+   "mass_kg": 0.86,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 3.59,
-   "frame_stress_mpa": 57.0,
+   "frame_sf": 4.47,
+   "frame_stress_mpa": 71.0,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "mid_post_foot_2": {
@@ -8534,9 +8570,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 splice plate: mid post to the base / deck long rail (0028)",
+   "note": "3/16 in mild steel splice plate: mid post to the base / deck long rail (0028) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     350.8,
@@ -8554,8 +8590,8 @@
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "mid_post_head_2": {
@@ -8566,9 +8602,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 splice plate: mid post to the base / deck long rail (0028)",
+   "note": "3/16 in mild steel splice plate: mid post to the base / deck long rail (0028) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     350.8,
@@ -8582,12 +8618,12 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 20.5,
+   "surface_temp_c": 20.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "mid_post_3": {
@@ -8598,9 +8634,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "1.5 in 11 ga 304 tube mid post, cut 14.62 in, base to deck long rail (0028, STR-3)",
+   "note": "1.5 in 11 ga mild steel tube mid post, cut 14.62 in, base to deck long rail (0028, STR-3) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     366.8,
@@ -8610,19 +8646,19 @@
     711.2,
     571.5
    ],
-   "mass_kg": 1.24,
+   "mass_kg": 0.86,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 20.3,
+   "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 6.95,
-   "frame_stress_mpa": 29.5,
+   "frame_sf": 7.91,
+   "frame_stress_mpa": 40.1,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
-   "cat_model": "304-SQ-1.5x0.065",
-   "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
-   "cat_usd": 240,
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "mid_post_foot_3": {
@@ -8633,9 +8669,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 splice plate: mid post to the base / deck long rail (0028)",
+   "note": "3/16 in mild steel splice plate: mid post to the base / deck long rail (0028) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     350.8,
@@ -8649,12 +8685,12 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 20.2,
+   "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "mid_post_head_3": {
@@ -8665,9 +8701,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 splice plate: mid post to the base / deck long rail (0028)",
+   "note": "3/16 in mild steel splice plate: mid post to the base / deck long rail (0028) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     350.8,
@@ -8681,12 +8717,12 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 20.5,
+   "surface_temp_c": 20.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
-   "cat_desc": "Laser-cut gussets / joint plates / adapter plates",
-   "cat_usd": 6.25,
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
    "cat_verified": false
   },
   "controls_pan": {
@@ -8698,9 +8734,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "11 ga 304 pan, 4 bends, hung under the base long rails in the middle bay (LAY-7, 0019)",
+   "note": "11 ga mild steel pan, 4 bends, hung under the base long rails in the middle bay (LAY-7, 0019) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     588.3,
@@ -8710,7 +8746,7 @@
     711.2,
     161.9
    ],
-   "mass_kg": 9.7,
+   "mass_kg": 9.51,
    "mass_items": [],
    "catalog": null,
    "surface_temp_c": 20.0,
@@ -8812,9 +8848,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "16 ga 304 perforated drive guard (5 mm holes) over the shaft, pillow blocks and coupling; bolted to the drive stand, lifts off for service (0041)",
+   "note": "16 ga mild steel perforated drive guard (5 mm holes) over the shaft, pillow blocks and coupling; bolted to the drive stand, lifts off for service (0041) (painted)",
    "design_temp_c": 90,
    "bbox_mm": [
     520.9,
@@ -8824,10 +8860,10 @@
     461.6,
     1291.4
    ],
-   "mass_kg": 3.47,
+   "mass_kg": 3.4,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 29.5,
+   "surface_temp_c": 26.8,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "cooling_fan_outlet_guard": {
@@ -8853,7 +8889,7 @@
    "mass_kg": 0.36,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 20.5,
+   "surface_temp_c": 20.4,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "cable_tray_power": {
@@ -8865,23 +8901,28 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "18 ga 304 cable ledge (floor + outer wall) under the deck's -Y long rail on strap hangers (0013)",
+   "material": "painted",
+   "source": "make",
+   "note": "2 x 2 x 1/8 in stock steel angle cable ledge (floor + outer wall, 0047) under the deck's -Y long rail on flat-bar strap hangers (0013) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     160.0,
     38.1,
     491.5,
     870.0,
-    85.5,
+    91.9,
     571.5
    ],
-   "mass_kg": 0.61,
+   "mass_kg": 0.14,
    "mass_items": [],
-   "catalog": null,
-   "surface_temp_c": 20.5,
-   "surface_temp_source": "heat network (PHY-63)"
+   "catalog": "tray_angle",
+   "surface_temp_c": 20.3,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "local metal supplier",
+   "cat_model": "A36 angle + flat bar",
+   "cat_desc": "Stock steel angle 2 x 2 x 1/8 in (~10 ft) + 1 x 1/8 in flat bar for the cable ledges, wireways and their hangers (0047: were bent 18 ga 304)",
+   "cat_usd": 30,
+   "cat_verified": false
   },
   "cable_tray_signal": {
    "name": "cable_tray_signal",
@@ -8892,23 +8933,28 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "18 ga 304 cable ledge (floor + outer wall) under the deck's +Y long rail on strap hangers (0013)",
+   "material": "painted",
+   "source": "make",
+   "note": "2 x 2 x 1/8 in stock steel angle cable ledge (floor + outer wall, 0047) under the deck's +Y long rail on flat-bar strap hangers (0013) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     160.0,
-    625.6,
+    619.3,
     491.5,
     640.0,
     673.1,
     571.5
    ],
-   "mass_kg": 0.41,
+   "mass_kg": 0.1,
    "mass_items": [],
-   "catalog": null,
-   "surface_temp_c": 20.6,
-   "surface_temp_source": "heat network (PHY-63)"
+   "catalog": "tray_angle",
+   "surface_temp_c": 20.4,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "local metal supplier",
+   "cat_model": "A36 angle + flat bar",
+   "cat_desc": "Stock steel angle 2 x 2 x 1/8 in (~10 ft) + 1 x 1/8 in flat bar for the cable ledges, wireways and their hangers (0047: were bent 18 ga 304)",
+   "cat_usd": 30,
+   "cat_verified": false
   },
   "wireway_burner_side": {
    "name": "wireway_burner_side",
@@ -8918,9 +8964,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "18 ga 304 cable ledge (floor + outer wall) along the oven's -Y side for the gas valve, igniter and rollout leads; hung from the drum deck plate",
+   "material": "painted",
+   "source": "make",
+   "note": "2 x 2 x 1/8 in stock steel angle cable ledge (floor + outer wall, 0047) along the oven's -Y side for the gas valve, igniter and rollout leads; hung from the drum deck plate (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     133.0,
@@ -8930,11 +8976,16 @@
     170.0,
     995.4
    ],
-   "mass_kg": 0.35,
+   "mass_kg": 0.14,
    "mass_items": [],
-   "catalog": null,
-   "surface_temp_c": 58.7,
-   "surface_temp_source": "heat network (PHY-63)"
+   "catalog": "tray_angle",
+   "surface_temp_c": 48.1,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "local metal supplier",
+   "cat_model": "A36 angle + flat bar",
+   "cat_desc": "Stock steel angle 2 x 2 x 1/8 in (~10 ft) + 1 x 1/8 in flat bar for the cable ledges, wireways and their hangers (0047: were bent 18 ga 304)",
+   "cat_usd": 30,
+   "cat_verified": false
   },
   "wireway_sensor_side": {
    "name": "wireway_sensor_side",
@@ -8944,9 +8995,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "18 ga 304 cable ledge (floor + outer wall) along the oven's +Y side for the oven / brick / inlet TCs, door and air switches and the damper; hung from the drum deck plate",
+   "material": "painted",
+   "source": "make",
+   "note": "2 x 2 x 1/8 in stock steel angle cable ledge (floor + outer wall, 0047) along the oven's +Y side for the oven / brick / inlet TCs, door and air switches and the damper; hung from the drum deck plate (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     73.0,
@@ -8956,11 +9007,16 @@
     670.1,
     995.4
    ],
-   "mass_kg": 0.43,
+   "mass_kg": 0.14,
    "mass_items": [],
-   "catalog": null,
-   "surface_temp_c": 56.0,
-   "surface_temp_source": "heat network (PHY-63)"
+   "catalog": "tray_angle",
+   "surface_temp_c": 45.3,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "local metal supplier",
+   "cat_model": "A36 angle + flat bar",
+   "cat_desc": "Stock steel angle 2 x 2 x 1/8 in (~10 ft) + 1 x 1/8 in flat bar for the cable ledges, wireways and their hangers (0047: were bent 18 ga 304)",
+   "cat_usd": 30,
+   "cat_verified": false
   },
   "ignition_box": {
    "name": "ignition_box",
@@ -8971,9 +9027,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "ignition box (16 ga 304, gasketed lid) holding the DSI flame safeguard by the burner; hung from deck cross member 1 (0036)",
+   "note": "ignition box (16 ga mild steel, gasketed lid) holding the DSI flame safeguard by the burner; hung from deck cross member 1 (0036) (painted)",
    "design_temp_c": 60,
    "bbox_mm": [
     152.0,
@@ -8983,11 +9039,11 @@
     219.0,
     571.5
    ],
-   "mass_kg": 1.39,
+   "mass_kg": 1.37,
    "mass_items": [
     {
      "label": "16 ga 304 box (solid)",
-     "kg": 1.164,
+     "kg": 1.142,
      "source": "solid"
     },
     {
@@ -8997,7 +9053,7 @@
     }
    ],
    "catalog": "ignition_box",
-   "surface_temp_c": 20.2,
+   "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "make",
    "cat_model": "laser + brake",
@@ -9014,22 +9070,22 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "make",
-   "note": "25 x 3 mm 304 flat-bar cable posts with cushioned P-clips: -Y front (burner leads, e-stop on top), +Y front (braced to the housing skin; stops under the hood top so the working height holds, the hopper and exhaust-TC leads run free above it to their connectors), -Y rear (drum motor)",
+   "note": "25 x 3 mm mild steel flat-bar cable posts with cushioned P-clips: -Y front (burner leads, e-stop on top), +Y front (braced to the housing skin; stops under the hood top so the working height holds, the hopper and exhaust-TC leads run free above it to their connectors), -Y rear (drum motor) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     47.5,
-    42.4,
-    492.8,
+    41.2,
+    491.6,
     897.5,
-    668.8,
+    670.0,
     1500.0
    ],
-   "mass_kg": 1.39,
+   "mass_kg": 1.37,
    "mass_items": [],
    "catalog": "cable_clips",
-   "surface_temp_c": 20.4,
+   "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any",
    "cat_model": "304 P-clip",
@@ -11021,37 +11077,37 @@
     "pts": [
      [
       646.2,
-      138.3,
+      141.5,
       324.2
      ],
      [
       576.2,
-      138.3,
+      141.5,
       324.2
      ],
      [
       576.2,
-      63.3,
+      66.5,
       324.2
      ],
      [
       120.0,
-      63.3,
+      66.5,
       324.2
      ],
      [
       120.0,
-      63.3,
-      498.9
+      66.5,
+      497.7
      ],
      [
       120.0,
-      63.3,
+      66.5,
       850.0
      ],
      [
       245.1,
-      63.3,
+      66.5,
       850.0
      ],
      [
@@ -11070,37 +11126,37 @@
     "pts": [
      [
       646.2,
-      170.1,
+      173.2,
       324.2
      ],
      [
       576.2,
-      170.1,
+      173.2,
       324.2
      ],
      [
       576.2,
-      63.3,
+      66.5,
       324.2
      ],
      [
       155.0,
-      63.3,
+      66.5,
       324.2
      ],
      [
       155.0,
-      63.3,
-      498.9
+      66.5,
+      497.7
      ],
      [
       1100.0,
-      63.3,
-      498.9
+      66.5,
+      497.7
      ],
      [
       1150.0,
-      63.3,
+      66.5,
       440.0
      ]
     ]
@@ -11114,72 +11170,72 @@
     "pts": [
      [
       646.2,
-      201.8,
+      205.0,
       324.2
      ],
      [
       576.2,
-      201.8,
+      205.0,
       324.2
      ],
      [
       576.2,
-      63.3,
+      66.5,
       324.2
      ],
      [
       120.0,
-      63.3,
+      66.5,
       324.2
      ],
      [
       120.0,
-      63.3,
-      498.9
+      66.5,
+      497.7
      ],
      [
       120.0,
-      63.3,
+      66.5,
       960.0
      ]
     ]
    },
    {
     "tag": "JB-505",
-    "cable": "cable_sihf7",
+    "cable": "cable_ctrl7",
     "cls": "signal",
-    "od": 9.0,
+    "od": 8.5,
     "stage": 1,
     "pts": [
      [
       646.2,
-      233.6,
+      236.8,
       324.2
      ],
      [
       576.2,
-      233.6,
+      236.8,
       324.2
      ],
      [
       576.2,
-      63.3,
+      66.5,
       324.2
      ],
      [
       155.0,
-      63.3,
+      66.5,
       324.2
      ],
      [
       155.0,
-      63.3,
-      498.9
+      66.5,
+      497.7
      ],
      [
       230.0,
-      63.3,
-      498.9
+      66.5,
+      497.7
      ],
      [
       290.0,
@@ -11197,81 +11253,81 @@
     "pts": [
      [
       646.2,
-      265.3,
+      268.5,
       324.2
      ],
      [
       576.2,
-      265.3,
+      268.5,
       324.2
      ],
      [
       576.2,
-      63.3,
+      66.5,
       324.2
      ],
      [
       155.0,
-      63.3,
+      66.5,
       324.2
      ],
      [
       155.0,
-      63.3,
-      498.9
+      66.5,
+      497.7
      ],
      [
       846.9,
-      63.3,
-      498.9
+      66.5,
+      497.7
      ],
      [
       846.9,
-      63.3,
+      66.5,
       1119.4
      ]
     ]
    },
    {
     "tag": "M-802",
-    "cable": "cable_vfd",
+    "cable": "cable_vfd90",
     "cls": "noisy",
-    "od": 9.6,
+    "od": 10.5,
     "stage": 1,
     "pts": [
      [
       646.2,
-      297.1,
+      300.2,
       324.2
      ],
      [
       576.2,
-      297.1,
+      300.2,
       324.2
      ],
      [
       576.2,
-      63.3,
+      66.5,
       324.2
      ],
      [
       155.0,
-      63.3,
+      66.5,
       324.2
      ],
      [
       155.0,
-      63.3,
-      498.9
+      66.5,
+      497.7
      ],
      [
       1533.2,
-      63.3,
-      498.9
+      66.5,
+      497.7
      ],
      [
       1533.2,
-      63.3,
+      66.5,
       741.6
      ]
     ]
@@ -11285,33 +11341,33 @@
     "pts": [
      [
       646.2,
-      328.8,
+      332.0,
       324.2
      ],
      [
       576.2,
-      328.8,
+      332.0,
       324.2
      ],
      [
       576.2,
-      63.3,
+      66.5,
       324.2
      ],
      [
       -120.0,
-      63.3,
+      66.5,
       324.2
      ],
      [
       -120.0,
-      63.3,
-      498.9
+      66.5,
+      497.7
      ],
      [
       -470.2,
-      63.3,
-      498.9
+      66.5,
+      497.7
      ],
      [
       -470.2,
@@ -11339,28 +11395,28 @@
     "pts": [
      [
       646.2,
-      360.6,
+      363.8,
       324.2
      ],
      [
       576.2,
-      360.6,
+      363.8,
       324.2
      ],
      [
       576.2,
-      63.3,
+      66.5,
       324.2
      ],
      [
       -328.6,
-      63.3,
+      66.5,
       324.2
      ],
      [
       -328.6,
-      63.3,
-      498.9
+      66.5,
+      497.7
      ],
      [
       -328.6,
@@ -11378,41 +11434,41 @@
     "pts": [
      [
       1055.7,
-      138.3,
+      141.5,
       324.2
      ],
      [
       1105.7,
-      138.3,
+      141.5,
       324.2
      ],
      [
       1105.7,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
+      644.7,
       1103.0
      ],
      [
-      45.2,
+      132.2,
       438.1,
       1103.0
      ]
@@ -11427,42 +11483,42 @@
     "pts": [
      [
       1055.7,
-      170.1,
+      173.2,
       324.2
      ],
      [
       1105.7,
-      170.1,
+      173.2,
       324.2
      ],
      [
       1105.7,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
+      644.7,
       850.0
      ],
      [
       446.1,
-      647.9,
+      644.7,
       850.0
      ],
      [
@@ -11486,37 +11542,37 @@
     "pts": [
      [
       1055.7,
-      201.8,
+      205.0,
       324.2
      ],
      [
       1105.7,
-      201.8,
+      205.0,
       324.2
      ],
      [
       1105.7,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
+      644.7,
       1580.0
      ],
      [
@@ -11535,42 +11591,42 @@
     "pts": [
      [
       1055.7,
-      233.6,
+      236.8,
       324.2
      ],
      [
       1105.7,
-      233.6,
+      236.8,
       324.2
      ],
      [
       1105.7,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
+      644.7,
       850.0
      ],
      [
       452.4,
-      647.9,
+      644.7,
       850.0
      ],
      [
@@ -11589,42 +11645,42 @@
     "pts": [
      [
       1055.7,
-      265.3,
+      268.5,
       324.2
      ],
      [
       1105.7,
-      265.3,
+      268.5,
       324.2
      ],
      [
       1105.7,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
+      644.7,
       850.0
      ],
      [
       255.0,
-      647.9,
+      644.7,
       850.0
      ],
      [
@@ -11648,37 +11704,37 @@
     "pts": [
      [
       1055.7,
-      297.1,
+      300.2,
       324.2
      ],
      [
       1105.7,
-      297.1,
+      300.2,
       324.2
      ],
      [
       1105.7,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
+      644.7,
       1219.9
      ],
      [
@@ -11697,37 +11753,37 @@
     "pts": [
      [
       1055.7,
-      328.8,
+      332.0,
       324.2
      ],
      [
       1105.7,
-      328.8,
+      332.0,
       324.2
      ],
      [
       1105.7,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
+      644.7,
       1300.0
      ]
     ]
@@ -11741,37 +11797,37 @@
     "pts": [
      [
       1055.7,
-      360.6,
+      363.8,
       324.2
      ],
      [
       1105.7,
-      360.6,
+      363.8,
       324.2
      ],
      [
       1105.7,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
+      644.7,
       1640.0
      ],
      [
@@ -11790,38 +11846,38 @@
     "pts": [
      [
       1055.7,
-      392.3,
+      395.5,
       324.2
      ],
      [
       1105.7,
-      392.3,
+      395.5,
       324.2
      ],
      [
       1105.7,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       1060.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       1060.0,
       539.4,
-      498.9
+      497.7
      ],
      [
       1060.0,
@@ -11839,42 +11895,42 @@
     "pts": [
      [
       1055.7,
-      424.1,
+      427.2,
       324.2
      ],
      [
       1105.7,
-      424.1,
+      427.2,
       324.2
      ],
      [
       1105.7,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
+      644.7,
       850.0
      ],
      [
       475.4,
-      647.9,
+      644.7,
       850.0
      ],
      [
@@ -11893,47 +11949,47 @@
     "pts": [
      [
       1055.7,
-      455.8,
+      459.0,
       324.2
      ],
      [
       1105.7,
-      455.8,
+      459.0,
       324.2
      ],
      [
       1105.7,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
+      644.7,
       850.0
      ],
      [
       500.0,
-      647.9,
+      644.7,
       850.0
      ],
      [
       530.0,
-      647.9,
+      644.7,
       800.0
      ]
     ]
@@ -11947,42 +12003,42 @@
     "pts": [
      [
       1055.7,
-      487.6,
+      490.8,
       324.2
      ],
      [
       1105.7,
-      487.6,
+      490.8,
       324.2
      ],
      [
       1105.7,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
+      644.7,
       850.0
      ],
      [
       430.0,
-      647.9,
+      644.7,
       850.0
      ],
      [
@@ -12006,42 +12062,42 @@
     "pts": [
      [
       1055.7,
-      519.3,
+      522.5,
       324.2
      ],
      [
       1105.7,
-      519.3,
+      522.5,
       324.2
      ],
      [
       1105.7,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
+      644.7,
       324.2
      ],
      [
       650.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
-      498.9
+      644.7,
+      497.7
      ],
      [
       60.0,
-      647.9,
+      644.7,
       850.0
      ],
      [
       560.0,
-      647.9,
+      644.7,
       850.0
      ],
      [
@@ -12070,12 +12126,12 @@
      ],
      [
       120.0,
-      63.3,
+      66.5,
       530.0
      ],
      [
       120.0,
-      63.3,
+      66.5,
       780.0
      ],
      [
@@ -12099,12 +12155,12 @@
      ],
      [
       120.0,
-      63.3,
+      66.5,
       535.0
      ],
      [
       120.0,
-      63.3,
+      66.5,
       785.0
      ],
      [
@@ -12128,22 +12184,22 @@
      ],
      [
       120.0,
-      63.3,
+      66.5,
       530.0
      ],
      [
       120.0,
-      63.3,
+      66.5,
       850.0
      ],
      [
       425.0,
-      63.3,
+      66.5,
       850.0
      ],
      [
       485.0,
-      63.3,
+      66.5,
       834.0
      ]
     ]
@@ -12699,19 +12755,19 @@
   "by_level": {
    "L0": 0,
    "L1": 193,
-   "L2": 139,
+   "L2": 140,
    "L3": 4
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 335.7,
-   "L2": 65.4,
+   "L1": 324.0,
+   "L2": 65.5,
    "L3": 4.5
   },
   "typed_masses": 21,
   "catalog_verified": 10,
-  "catalog_total": 97,
-  "params_assumed": 80,
+  "catalog_total": 104,
+  "params_assumed": 77,
   "physics": [
    {
     "key": "checks",
@@ -12934,6 +12990,14 @@
    "note": "port 0 on the rising side, bed tilted 35 deg (PHY-44)"
   },
   {
+   "name": "Tumbling bed stays below the stepped front face's top edge (max batch)",
+   "value": 6.692712761795949,
+   "unit": "mm from the axis",
+   "limit": "<= 15 mm (split - 15 mm)",
+   "passed": true,
+   "note": "rising-side edge of the tilted bed; the lower face stands 3 mm from the drum's front edge so beans can't escape below it (0049)"
+  },
+  {
    "name": "Flights keep a curtain at the max batch",
    "value": 9.472864042815848,
    "unit": "% of the batch",
@@ -12959,15 +13023,15 @@
   },
   {
    "name": "Shaft bending safety factor (keyway Kt=2, vs yield)",
-   "value": 8.362620315913167,
+   "value": 4.391403875315888,
    "unit": "x",
    "limit": ">= 4",
    "passed": true,
-   "note": "drum ~14.2 kg + beans, overhang 9.8 in, front bearing 423 N"
+   "note": "drum ~13.2 kg + beans, overhang 9.8 in, front bearing 398 N"
   },
   {
    "name": "Shaft sag at drum centre of mass",
-   "value": 0.012701050446818211,
+   "value": 0.012381038964022782,
    "unit": "in",
    "limit": "< 0.015 in (half runout budget)",
    "passed": true,
@@ -13007,23 +13071,23 @@
   },
   {
    "name": "Burner use, 5 lb at 50.0 SCFM (thermal model)",
-   "value": 80.70414893344558,
+   "value": 80.57706007607875,
    "unit": "% of max",
    "limit": "<= 85 % (15 % margin)",
    "passed": true,
-   "note": "inlet 268 C for a 10.5 min roast; 31,475 BTU/h of 39,000"
+   "note": "inlet 268 C for a 10.5 min roast; 31,425 BTU/h of 39,000"
   },
   {
    "name": "Burner use, 5 lb at 53.0 SCFM (thermal model)",
-   "value": 83.28754459146232,
+   "value": 83.02014381171226,
    "unit": "% of max",
    "limit": "<= 85 % (15 % margin)",
    "passed": true,
-   "note": "inlet 264 C for a 10.5 min roast; 32,482 BTU/h of 39,000"
+   "note": "inlet 263 C for a 10.5 min roast; 32,378 BTU/h of 39,000"
   },
   {
    "name": "1 lb batch reaches the target roast time at constant inlet",
-   "value": 8.648625495599118,
+   "value": 8.674804729102316,
    "unit": "min",
    "limit": ">= 10.5 min",
    "passed": false,
@@ -13095,15 +13159,15 @@
   },
   {
    "name": "Cyclone inlet speed at min SCFM (hot)",
-   "value": 10.099207567421237,
+   "value": 10.101510962932311,
    "unit": "m/s",
    "limit": "10-25 m/s",
    "passed": true,
-   "note": "40 SCFM at 227 C"
+   "note": "40 SCFM at 228 C"
   },
   {
    "name": "Cyclone inlet speed at max SCFM (hot)",
-   "value": 13.524309604576167,
+   "value": 13.52626685740177,
    "unit": "m/s",
    "limit": "10-25 m/s",
    "passed": true,
@@ -13111,7 +13175,7 @@
   },
   {
    "name": "Cyclone catches the smallest chaff at min SCFM",
-   "value": 99.2173432828927,
+   "value": 99.21740024634707,
    "unit": "%",
    "limit": ">= 99 %",
    "passed": true,
@@ -13119,7 +13183,7 @@
   },
   {
    "name": "Fan speed needed, hot max SCFM",
-   "value": 94.11972595894358,
+   "value": 94.12618559653872,
    "unit": "% of 60 Hz",
    "limit": "<= 100 %",
    "passed": true,
@@ -13127,7 +13191,7 @@
   },
   {
    "name": "Fan shaft power, hot max SCFM",
-   "value": 60.426496957188455,
+   "value": 60.453947786727284,
    "unit": "W",
    "limit": "<= 298 W (80 % of motor)",
    "passed": true,
@@ -13159,7 +13223,7 @@
   },
   {
    "name": "Fan inlet temperature within the fan's rating (with bleed)",
-   "value": 165.0,
+   "value": 165.00000000000006,
    "unit": "C",
    "limit": "<= 204 C",
    "passed": true,
@@ -13279,7 +13343,7 @@
   },
   {
    "name": "Thermocouple / analog runs separated from VFD and spark leads",
-   "value": 9.787522980679887,
+   "value": 9.718839948269265,
    "unit": "in",
    "limit": ">= 6 in",
    "passed": true,
@@ -13319,7 +13383,7 @@
   },
   {
    "name": "Spark lead from the flame safeguard to the igniter",
-   "value": 2.7583925590405727,
+   "value": 2.742884270161465,
    "unit": "ft",
    "limit": "<= 3 ft",
    "passed": true,
@@ -13327,27 +13391,27 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 15.788947945840219,
+   "value": 15.58417362542535,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 29.9 in high, 408 kg; push-to-tip 889 N at the handle"
+   "note": "worst left (-Y); CoM 30.3 in high, 396 kg; push-to-tip 863 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 15.788947945840219,
+   "value": 15.58417362542535,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 29.9 in high, 408 kg; push-to-tip 889 N at the handle"
+   "note": "worst left (-Y); CoM 30.3 in high, 396 kg; push-to-tip 863 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 16.93814394139267,
+   "value": 16.73034764816518,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 28.4 in high, 383 kg; push-to-tip 855 N at the handle"
+   "note": "worst left (-Y); CoM 28.8 in high, 371 kg; push-to-tip 829 N at the handle"
   },
   {
    "name": "Overall width rolling (incl. caster swivel)",
@@ -13359,31 +13423,31 @@
   },
   {
    "name": "Frame model in equilibrium (reactions = weight)",
-   "value": 99.9999999953258,
+   "value": 99.99999999435032,
    "unit": "%",
    "limit": "100 +/- 1 %",
    "passed": 1.0,
-   "note": "398 kg on the casters"
+   "note": "388 kg on the casters"
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.593784905354049,
+   "value": 3.6231189519233307,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
-   "note": "worst mid_post_2: 57 MPa (transport; cases: 2 g vertical, 1 g + 0.5 g braking / cornering)"
+   "note": "worst base_long_rail_left: 87 MPa (transport; cases: 2 g vertical, 1 g + 0.5 g braking / cornering)"
   },
   {
    "name": "Deck long rails at the transport factor (3D frame model)",
-   "value": 3.6070633337387057,
+   "value": 7.0598285920255845,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
-   "note": "deck_long_rail_left: 57 MPa (transport)"
+   "note": "deck_long_rail_left: 45 MPa (transport)"
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.4761306823853776,
+   "value": 0.5321267101572017,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
@@ -13391,23 +13455,23 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 15.24658433218647,
+   "value": 15.889268323949056,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
-   "note": "modes: 15.2, 20.0, 25.2"
+   "note": "modes: 15.9, 19.8, 23.7"
   },
   {
    "name": "Housing skin: heat network agrees with the thermal model",
-   "value": 27.38621160185316,
+   "value": 34.32877867570217,
    "unit": "C",
    "limit": "51 +/- 20 C",
-   "passed": false,
+   "passed": true,
    "note": "two independent estimates of the same surface (network: blanket conduction + room losses)"
   },
   {
    "name": "Touchable frame and guard surfaces below the brief-contact limit",
-   "value": 26.57006528429156,
+   "value": 28.480093293441314,
    "unit": "C",
    "limit": "<= 60 C",
    "passed": true,
@@ -13415,7 +13479,7 @@
   },
   {
    "name": "Push handle below the grip limit",
-   "value": 20.036450463091693,
+   "value": 20.02050865241557,
    "unit": "C",
    "limit": "<= 43 C",
    "passed": true,
@@ -13423,15 +13487,15 @@
   },
   {
    "name": "Casters below their temperature limit",
-   "value": 20.087343306732762,
+   "value": 20.05780515822202,
    "unit": "C",
    "limit": "<= 70 C",
    "passed": true,
-   "note": "hottest: caster_5"
+   "note": "hottest: caster_4"
   },
   {
    "name": "Drum bearings below the grease limit (heat network)",
-   "value": 105.12163583638876,
+   "value": 104.55355507675462,
    "unit": "C",
    "limit": "<= 120 C",
    "passed": true,
@@ -13439,7 +13503,7 @@
   },
   {
    "name": "Virtual turning point vs real gas drums, 5lb",
-   "value": 74.88072004290831,
+   "value": 75.65524757542983,
    "unit": "C",
    "limit": "63-83 C (logs 73-73)",
    "passed": 1.0,
@@ -13447,7 +13511,7 @@
   },
   {
    "name": "Virtual turning point vs real gas drums, 1lb",
-   "value": 103.33979660257677,
+   "value": 105.46602207719297,
    "unit": "C",
    "limit": "85-126 C (logs 95-116)",
    "passed": 1.0,
@@ -13455,7 +13519,7 @@
   },
   {
    "name": "Drum drive torque at start, max batch, vs gearmotor output",
-   "value": 20.80116465781048,
+   "value": 20.59317532954262,
    "unit": "% of motor",
    "limit": "<= 80 %",
    "passed": true,
@@ -13463,7 +13527,7 @@
   },
   {
    "name": "Drum drive torque vs gearbox rating",
-   "value": 16.139214864624986,
+   "value": 15.977840032317046,
    "unit": "% of rating",
    "limit": "<= 100 %",
    "passed": true,
@@ -13471,15 +13535,15 @@
   },
   {
    "name": "Shaft fatigue at the front bearing (modified Goodman)",
-   "value": 3.3975945542361514,
+   "value": 3.0081963928480766,
    "unit": "x",
    "limit": ">= 2.0",
    "passed": true,
-   "note": "sigma_a 53 MPa (keyway Kf 2.14), sigma_m' 8.9 MPa, Se 189 MPa (PHY-40)"
+   "note": "sigma_a 50 MPa (keyway Kf 2.14), sigma_m' 8.9 MPa, Se 159 MPa (PHY-40)"
   },
   {
    "name": "Front bearing L10 life at max drum speed",
-   "value": 12074235.095987475,
+   "value": 14505254.049020572,
    "unit": "h",
    "limit": ">= 20,000 h",
    "passed": true,
