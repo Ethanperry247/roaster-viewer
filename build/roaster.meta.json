@@ -26,7 +26,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 5.08,
+   "frame_sf": 5.07,
    "frame_stress_mpa": 40.4,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -96,8 +96,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 3.15,
-   "frame_stress_mpa": 65.1,
+   "frame_sf": 3.14,
+   "frame_stress_mpa": 65.2,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -166,7 +166,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 10.58,
+   "frame_sf": 10.56,
    "frame_stress_mpa": 19.4,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -201,7 +201,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 12.5,
+   "frame_sf": 12.51,
    "frame_stress_mpa": 16.4,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -236,8 +236,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 4.53,
-   "frame_stress_mpa": 45.2,
+   "frame_sf": 4.52,
+   "frame_stress_mpa": 45.4,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -306,7 +306,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 6.51,
+   "frame_sf": 6.5,
    "frame_stress_mpa": 31.5,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -923,7 +923,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 18.99,
+   "frame_sf": 19.0,
    "frame_stress_mpa": 10.8,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -958,7 +958,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 12.35,
+   "frame_sf": 12.34,
    "frame_stress_mpa": 16.6,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -1565,8 +1565,8 @@
    "group": "cart_deck",
    "surface_temp_c": 20.8,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 3.79,
-   "frame_stress_mpa": 54.0,
+   "frame_sf": 3.78,
+   "frame_stress_mpa": 54.2,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -1635,8 +1635,8 @@
    "group": "cart_deck",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.2,
-   "frame_stress_mpa": 28.5,
+   "frame_sf": 7.18,
+   "frame_stress_mpa": 28.6,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -1705,8 +1705,8 @@
    "group": "cart_deck",
    "surface_temp_c": 20.4,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 5.99,
-   "frame_stress_mpa": 34.2,
+   "frame_sf": 5.96,
+   "frame_stress_mpa": 34.4,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -1740,8 +1740,8 @@
    "group": "cart_deck",
    "surface_temp_c": 20.4,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 6.03,
-   "frame_stress_mpa": 34.0,
+   "frame_sf": 6.07,
+   "frame_stress_mpa": 33.8,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -1775,7 +1775,7 @@
    "group": "cart_deck",
    "surface_temp_c": 36.8,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 5.52,
+   "frame_sf": 5.53,
    "frame_stress_mpa": 37.1,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -1810,7 +1810,7 @@
    "group": "cart_deck",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 15.98,
+   "frame_sf": 15.99,
    "frame_stress_mpa": 12.8,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -4373,7 +4373,7 @@
    "mass_kg": 16.76,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 42.9,
+   "surface_temp_c": 43.0,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "ceramic_spacer_0": {
@@ -4923,19 +4923,19 @@
     148.9,
     37.8,
     724.4,
-    361.3,
+    347.9,
     93.2,
     745.7
    ],
-   "mass_kg": 0.68,
+   "mass_kg": 0.64,
    "mass_items": [],
    "catalog": "gas_fittings",
-   "surface_temp_c": 87.4,
+   "surface_temp_c": 88.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any",
    "cat_model": "1/2 in NPT",
-   "cat_desc": "Black-iron / stainless NPT fittings, sediment trap, manual shutoff, test taps",
-   "cat_usd": 120,
+   "cat_desc": "1/2 in black-iron stock nipples, B16.3 tee + caps, B16.39 union, 3/4 x 1/2 bushings, pipe U-bolt (cut list: `roaster-twin gas`)",
+   "cat_usd": 60,
    "cat_verified": false
   },
   "igniter_flame_rod": {
@@ -5099,25 +5099,25 @@
    "evidence": "",
    "material": "steel",
    "source": "make",
-   "note": "1/2 in black-iron pipe + fittings; sediment-trap leg; 1/8 in manometer test tap",
+   "note": "1/2 in black-iron stock nipples + B16.3 malleable tee, B16.39 union (the oven side lifts off here, GAS-6), 3/4 x 1/2 bushings at the VR8305, tapped manifold end cap (1/8 in plug: manifold-pressure test point); cut list in `roaster-twin gas`",
    "design_temp_c": 40,
    "bbox_mm": [
-    539.9,
-    37.8,
-    645.0,
-    794.9,
-    59.2,
-    770.7
+    140.3,
+    25.0,
+    706.6,
+    767.1,
+    72.0,
+    756.9
    ],
-   "mass_kg": 0.53,
+   "mass_kg": 1.02,
    "mass_items": [],
    "catalog": "gas_fittings",
-   "surface_temp_c": 31.8,
+   "surface_temp_c": 35.1,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any",
    "cat_model": "1/2 in NPT",
-   "cat_desc": "Black-iron / stainless NPT fittings, sediment trap, manual shutoff, test taps",
-   "cat_usd": 120,
+   "cat_desc": "1/2 in black-iron stock nipples, B16.3 tee + caps, B16.39 union, 3/4 x 1/2 bushings, pipe U-bolt (cut list: `roaster-twin gas`)",
+   "cat_usd": 60,
    "cat_verified": false
   },
   "gas_needle_valve": {
@@ -5131,24 +5131,24 @@
    "evidence": "",
    "material": "brass",
    "source": "buy",
-   "note": "needle valve with fixed min-fire bypass (stage 1); 1/2 in spool reserved for the Maxitrol M511 (stage 2)",
+   "note": "1/2 in FNPT brass gas needle valve, Cv >= 0.6 open, fixed min-fire bypass screw (stage 1); 1/2 in spool reserved for the Maxitrol M511 (stage 2)",
    "design_temp_c": null,
    "bbox_mm": [
-    361.3,
-    34.5,
+    347.9,
+    28.5,
     721.0,
-    411.3,
-    62.5,
-    779.0
+    411.4,
+    64.7,
+    785.0
    ],
    "mass_kg": 0.4,
    "mass_items": [],
    "catalog": "needle_valve",
-   "surface_temp_c": 58.1,
+   "surface_temp_c": 58.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "TBD",
    "cat_model": "brass gas needle",
-   "cat_desc": "Gas needle valve with fixed min-fire bypass orifice",
+   "cat_desc": "1/2 in FNPT gas needle valve, Cv >= 0.6 open, fixed min-fire bypass (0032 spec)",
    "cat_usd": 60,
    "cat_verified": false
   },
@@ -5160,18 +5160,18 @@
     "controls"
    ],
    "fidelity": "L2",
-   "evidence": "Resideo 68-0109 Fig. 1, VR8305: 103.2 face to face (+25.4 3/4 in inlet flange), 68.3 wide, 100 / 36.5 about the port CL (data 'gas_valve')",
+   "evidence": "Resideo 68-0109 Fig. 1, VR8305: 104 face to face (+25.4 3/4 in inlet flange), 69 wide, 99 / 36 about the port CL; taps, knob, regulator cap and terminals on top (data 'gas_valve')",
    "material": "black",
    "source": "buy",
-   "note": "Resideo VR8305 two-stage 24 V combination valve + LP kit (datasheet dimensions)",
+   "note": "Resideo VR8305Q4500 two-stage 24 V combination valve, LP set 9.5 in WC / NG 3.5 in WC (0032); inlet tap = supply test point, outlet tap = valve outlet",
    "design_temp_c": null,
    "bbox_mm": [
-    411.3,
+    420.7,
     14.3,
-    698.5,
-    539.9,
+    699.0,
+    549.3,
     82.6,
-    835.0
+    834.0
    ],
    "mass_kg": 1.08,
    "mass_items": [
@@ -5182,49 +5182,12 @@
     }
    ],
    "catalog": "gas_valve",
-   "surface_temp_c": 33.4,
+   "surface_temp_c": 25.7,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Resideo / Honeywell",
    "cat_model": "VR8305 + 396021",
    "cat_desc": "Two-stage 24 V combination gas valve + LP kit",
    "cat_usd": 210,
-   "cat_verified": true
-  },
-  "gas_regulator": {
-   "name": "gas_regulator",
-   "subsystem": "gas",
-   "layers": [
-    "heat"
-   ],
-   "fidelity": "L2",
-   "evidence": "Maxitrol RV12-48 catalog p.8, RV48 max dims 70 / 19 / 86 / 76 mm (data 'gas_regulator')",
-   "material": "black",
-   "source": "buy",
-   "note": "Maxitrol RV48CL convertible LP/NG regulator (datasheet dimensions)",
-   "design_temp_c": null,
-   "bbox_mm": [
-    589.4,
-    10.5,
-    716.0,
-    675.4,
-    86.5,
-    786.0
-   ],
-   "mass_kg": 0.23,
-   "mass_items": [
-    {
-     "label": "Maxitrol RV48CL-3/4",
-     "kg": 0.227,
-     "source": "shipping"
-    }
-   ],
-   "catalog": "gas_regulator",
-   "surface_temp_c": 26.7,
-   "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "Maxitrol",
-   "cat_model": "RV48CL-32",
-   "cat_desc": "Convertible LP/NG appliance regulator",
-   "cat_usd": 60,
    "cat_verified": true
   },
   "gas_sediment_trap": {
@@ -5237,25 +5200,25 @@
    "evidence": "",
    "material": "steel",
    "source": "buy",
-   "note": "sediment trap cap (tee + 3 in nipple)",
+   "note": "sediment trap: 3 in nipple + cap off the tee's branch (IFGC 408.4)",
    "design_temp_c": null,
    "bbox_mm": [
-    696.3,
-    34.8,
-    625.0,
-    723.6,
-    62.2,
-    645.0
+    622.3,
+    32.6,
+    635.2,
+    654.0,
+    64.4,
+    706.6
    ],
    "mass_kg": 0.2,
    "mass_items": [],
    "catalog": "gas_fittings",
-   "surface_temp_c": 31.1,
+   "surface_temp_c": 32.9,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any",
    "cat_model": "1/2 in NPT",
-   "cat_desc": "Black-iron / stainless NPT fittings, sediment trap, manual shutoff, test taps",
-   "cat_usd": 120,
+   "cat_desc": "1/2 in black-iron stock nipples, B16.3 tee + caps, B16.39 union, 3/4 x 1/2 bushings, pipe U-bolt (cut list: `roaster-twin gas`)",
+   "cat_usd": 60,
    "cat_verified": false
   },
   "gas_shutoff_valve": {
@@ -5264,30 +5227,30 @@
    "layers": [
     "heat"
    ],
-   "fidelity": "L1",
-   "evidence": "",
+   "fidelity": "L2",
+   "evidence": "Jomar T-203 FIP x FIP spec sheet, 102-303 1/2 in: A 2.45, B 1.63, C 2.32 in; UL YRPV/YSDT, CSA Z21.15",
    "material": "brass",
    "source": "buy",
-   "note": "1/2 in manual ball valve, listed for gas",
+   "note": "Jomar T-203 102-303 1/2 in FIP gas ball valve (UL YRPV / YSDT, CSA Z21.15), 1/8 in side tap = inlet test point; lever turns across the line to close",
    "design_temp_c": null,
    "bbox_mm": [
-    734.9,
-    30.5,
-    717.0,
-    789.9,
-    138.5,
-    760.0
+    668.3,
+    26.5,
+    720.0,
+    730.5,
+    99.4,
+    776.0
    ],
-   "mass_kg": 0.4,
+   "mass_kg": 0.38,
    "mass_items": [],
-   "catalog": "gas_fittings",
-   "surface_temp_c": 29.7,
+   "catalog": "gas_shutoff",
+   "surface_temp_c": 32.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "any",
-   "cat_model": "1/2 in NPT",
-   "cat_desc": "Black-iron / stainless NPT fittings, sediment trap, manual shutoff, test taps",
-   "cat_usd": 120,
-   "cat_verified": false
+   "cat_maker": "Jomar",
+   "cat_model": "T-203 102-303",
+   "cat_desc": "1/2 in FIP gas ball valve with 1/8 in side test tap (UL YRPV / YSDT, CSA Z21.15)",
+   "cat_usd": 25,
+   "cat_verified": true
   },
   "gas_qd_inlet": {
    "name": "gas_qd_inlet",
@@ -5300,26 +5263,53 @@
    "evidence": "",
    "material": "brass",
    "source": "buy",
-   "note": "quick-disconnect socket for the off-cart cylinder hose (Dormont 1650 kit)",
+   "note": "Safety-Quik plug half of the Dormont 1650 hose kit (the socket rides on the hose)",
    "design_temp_c": null,
    "bbox_mm": [
-    794.9,
-    32.5,
-    719.0,
-    800.0,
-    64.5,
-    751.0
+    767.1,
+    32.3,
+    721.0,
+    807.7,
+    64.7,
+    749.0
    ],
    "mass_kg": 0.3,
    "mass_items": [],
    "catalog": "gas_qd_hose",
-   "surface_temp_c": 31.4,
+   "surface_temp_c": 33.9,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Dormont",
    "cat_model": "1650KITCF48",
    "cat_desc": "Quick-disconnect gas hose, 48 in",
    "cat_usd": 120,
    "cat_verified": false
+  },
+  "gas_pipe_bracket": {
+   "name": "gas_pipe_bracket",
+   "subsystem": "gas",
+   "layers": [
+    "heat",
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "3/16 in 304 Z bracket (laser + 2 bends), 2 x M6 to the sub-plate, 1/2 in pipe U-bolt; 1/2 in pipe U-bolt, 1/4-20, two nuts under the shelf",
+   "design_temp_c": 80,
+   "bbox_mm": [
+    733.8,
+    28.5,
+    665.2,
+    763.8,
+    131.5,
+    748.7
+   ],
+   "mass_kg": 0.19,
+   "mass_items": [],
+   "catalog": null,
+   "surface_temp_c": 40.0,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "drum_deck_standoffs": {
    "name": "drum_deck_standoffs",
@@ -8344,7 +8334,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.46,
+   "frame_sf": 7.47,
    "frame_stress_mpa": 27.5,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -11100,14 +11090,14 @@
       850.0
      ],
      [
-      415.6,
+      425.0,
       63.3,
       850.0
      ],
      [
-      475.6,
+      485.0,
       63.3,
-      835.0
+      834.0
      ]
     ]
    },
@@ -12525,14 +12515,14 @@
   },
   "mass_by_level": {
    "L0": 8.3,
-   "L1": 325.7,
-   "L2": 40.4,
+   "L1": 325.9,
+   "L2": 40.5,
    "L3": 0.0
   },
-  "typed_masses": 22,
+  "typed_masses": 21,
   "catalog_verified": 7,
   "catalog_total": 93,
-  "params_assumed": 70,
+  "params_assumed": 75,
   "physics": [
    {
     "key": "checks",
@@ -12672,6 +12662,17 @@
      "drum"
     ],
     "note": "gas space from the CAD solids, porous plate / screen / bean bed; steady RANS (FID-10)"
+   },
+   {
+    "key": "gas_train",
+    "title": "Gas train hydraulics, orifices and cylinder vaporisation",
+    "module": "physics.gas_train",
+    "level": "P1",
+    "coupling": "params",
+    "subsystems": [
+     "oven"
+    ],
+    "note": "IFGC pipe formula, datasheet valve capacities, orifice drills; train layout shared with the CAD (parts/pipe.py, 0032)"
    }
   ],
   "physics_cad_coupled": 6,
@@ -12681,7 +12682,7 @@
    "mass_L0_frac": 0.025,
    "typed_masses": 22,
    "catalog_verified": 7,
-   "params_assumed": 70,
+   "params_assumed": 75,
    "physics_cad_coupled": 6,
    "joints_unmodelled": 16,
    "fasteners_unsized": 25,
@@ -13109,27 +13110,27 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 14.707736686095874,
+   "value": 14.685695709738637,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 30.9 in high, 377 kg; push-to-tip 788 N at the handle"
+   "note": "worst left (-Y); CoM 30.9 in high, 377 kg; push-to-tip 787 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 14.707736686095874,
+   "value": 14.685695709738637,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 30.9 in high, 377 kg; push-to-tip 788 N at the handle"
+   "note": "worst left (-Y); CoM 30.9 in high, 377 kg; push-to-tip 787 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 15.79102272077391,
+   "value": 15.76524246558594,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 29.4 in high, 351 kg; push-to-tip 754 N at the handle"
+   "note": "worst left (-Y); CoM 29.4 in high, 352 kg; push-to-tip 753 N at the handle"
   },
   {
    "name": "Overall width rolling (incl. caster swivel)",
@@ -13141,15 +13142,15 @@
   },
   {
    "name": "Frame model in equilibrium (reactions = weight)",
-   "value": 99.99999999802908,
+   "value": 99.9999999984055,
    "unit": "%",
    "limit": "100 +/- 1 %",
    "passed": 1.0,
-   "note": "367 kg on the casters"
+   "note": "368 kg on the casters"
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.1504506476687855,
+   "value": 3.143642913691178,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -13157,7 +13158,7 @@
   },
   {
    "name": "Deck long rails at the transport factor (3D frame model)",
-   "value": 3.793802947059427,
+   "value": 3.7795837879679963,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -13165,7 +13166,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.5005250777132516,
+   "value": 0.49957246595708,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
@@ -13173,7 +13174,7 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 15.16988338128151,
+   "value": 15.165020948221779,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -13181,7 +13182,7 @@
   },
   {
    "name": "Housing skin: heat network agrees with the thermal model",
-   "value": 27.42653332586708,
+   "value": 27.426539008164326,
    "unit": "C",
    "limit": "51 +/- 20 C",
    "passed": false,
@@ -13189,7 +13190,7 @@
   },
   {
    "name": "Touchable frame and guard surfaces below the brief-contact limit",
-   "value": 26.64573653568135,
+   "value": 26.64573987540003,
    "unit": "C",
    "limit": "<= 60 C",
    "passed": true,
@@ -13197,7 +13198,7 @@
   },
   {
    "name": "Push handle below the grip limit",
-   "value": 20.03665342734679,
+   "value": 20.036654759278118,
    "unit": "C",
    "limit": "<= 43 C",
    "passed": true,
@@ -13205,7 +13206,7 @@
   },
   {
    "name": "Casters below their temperature limit",
-   "value": 20.088338529786792,
+   "value": 20.088338576659236,
    "unit": "C",
    "limit": "<= 70 C",
    "passed": true,
@@ -13213,7 +13214,7 @@
   },
   {
    "name": "Drum bearings below the grease limit (heat network)",
-   "value": 105.7521892793518,
+   "value": 105.75219919250193,
    "unit": "C",
    "limit": "<= 120 C",
    "passed": true,
