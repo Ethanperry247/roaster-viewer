@@ -2,61 +2,163 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Roaster Digital Twin</title>
 <style>
   :root {
-    --bg: #f4f2ee; --panel: #ffffff; --ink: #1f2328; --muted: #646b73; --line: #dcd8d0;
-    --accent: #b5452f; --pass: #2f7d4f; --fail: #b5452f; --chip: #efece6;
+    --bg: #f4f2ee; --panel: #ffffff; --ink: #1f2328; --muted: #5d646c; --line: #dcd8d0;
+    --accent: #b5452f; --accent-ink: #ffffff; --pass: #2f7d4f; --fail: #b5452f; --chip: #efece6;
+    --warn: #a86b00; --shadow: 0 6px 24px rgba(0, 0, 0, .12);
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-      --bg: #15171a; --panel: #1d2024; --ink: #e6e3dd; --muted: #9aa0a6; --line: #30343a;
-      --accent: #e0765e; --pass: #5fbf86; --fail: #e0765e; --chip: #262a2f;
+      --bg: #15171a; --panel: #1d2024; --ink: #e6e3dd; --muted: #a2a8ae; --line: #33373d;
+      --accent: #e0765e; --accent-ink: #15171a; --pass: #5fbf86; --fail: #ee8a74; --chip: #272b30;
+      --warn: #e3b04b; --shadow: 0 6px 24px rgba(0, 0, 0, .5);
     }
   }
   :root[data-theme="dark"] {
-    --bg: #15171a; --panel: #1d2024; --ink: #e6e3dd; --muted: #9aa0a6; --line: #30343a;
-    --accent: #e0765e; --pass: #5fbf86; --fail: #e0765e; --chip: #262a2f;
+    --bg: #15171a; --panel: #1d2024; --ink: #e6e3dd; --muted: #a2a8ae; --line: #33373d;
+    --accent: #e0765e; --accent-ink: #15171a; --pass: #5fbf86; --fail: #ee8a74; --chip: #272b30;
+    --warn: #e3b04b; --shadow: 0 6px 24px rgba(0, 0, 0, .5);
   }
   * { box-sizing: border-box; }
   html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink);
     font: 13px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
-  #app { display: grid; grid-template-columns: 300px 1fr 320px; height: 100vh; }
-  aside { background: var(--panel); border-right: 1px solid var(--line); overflow-y: auto; padding: 14px 16px; }
-  aside.right { border-right: 0; border-left: 1px solid var(--line); }
-  h1 { font-size: 15px; margin: 0 0 2px; letter-spacing: .01em; }
+  button, input, select { font: inherit; color: inherit; }
+  code { font-size: 12px; background: var(--chip); padding: 0 4px; border-radius: 4px; }
+
+  /* ---------- top bar ---------- */
+  #top { display: flex; align-items: center; gap: 12px; height: 48px; padding: 0 12px;
+    background: var(--panel); border-bottom: 1px solid var(--line); }
+  #top .brand { display: flex; flex-direction: column; line-height: 1.15; white-space: nowrap; }
+  #top .brand b { font-size: 14px; }
+  #top .brand span { color: var(--muted); font-size: 11px; }
+  #views { display: flex; gap: 4px; align-items: center; overflow-x: auto; flex: 1; min-width: 0; padding: 4px 0;
+    scrollbar-width: none; }
+  #views::-webkit-scrollbar { display: none; }
+  #views .sep { width: 1px; height: 20px; background: var(--line); margin: 0 6px; flex: none; }
+  .btn { border: 1px solid var(--line); background: var(--chip); border-radius: 7px; padding: 4px 10px; cursor: pointer;
+    white-space: nowrap; flex: none; }
+  .btn:hover { border-color: var(--muted); }
+  .btn.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  .btn.ghost { background: transparent; }
+  .btn.small { padding: 2px 7px; font-size: 12px; }
+  .btn:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 2px solid var(--accent);
+    outline-offset: 1px; }
+  select.btn { padding: 4px 6px; }
+  #top .right { display: flex; gap: 6px; flex: none; }
+
+  /* ---------- layout ---------- */
+  #app { display: grid; grid-template-columns: 290px 1fr 350px; height: calc(100vh - 48px); }
+  aside { background: var(--panel); overflow-y: auto; padding: 4px 14px 16px; }
+  #left { border-right: 1px solid var(--line); }
+  #right { border-left: 1px solid var(--line); padding-top: 0; }
   h2 { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted);
-    margin: 18px 0 8px; font-weight: 600; }
-  .sub { color: var(--muted); margin: 0 0 6px; }
+    margin: 16px 0 6px; font-weight: 650; }
+  .hint { color: var(--muted); font-size: 12px; margin: 2px 0 6px; }
+  .sub { color: var(--muted); }
   label.row { display: flex; align-items: center; gap: 8px; padding: 3px 0; cursor: pointer; }
-  label.row small { color: var(--muted); margin-left: auto; }
+  label.row small, .sysrow small { color: var(--muted); }
   .seg { display: flex; flex-wrap: wrap; gap: 4px; }
-  .seg button { border: 1px solid var(--line); background: var(--chip); color: var(--ink); border-radius: 6px;
-    padding: 4px 8px; font: inherit; cursor: pointer; }
-  .seg button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
-  input[type=range] { width: 100%; }
-  #viewport { position: relative; min-width: 0; }
+  input[type=range] { width: 100%; accent-color: var(--accent); }
+  input[type=checkbox] { accent-color: var(--accent); width: 15px; height: 15px; }
+  .sysrow { display: flex; align-items: center; gap: 8px; padding: 2px 0; }
+  .sysrow label { display: flex; align-items: center; gap: 8px; flex: 1; cursor: pointer; }
+  .sysrow .dot { width: 9px; height: 9px; border-radius: 50%; flex: none; }
+  .link { background: none; border: 0; color: var(--accent); cursor: pointer; padding: 2px 0; text-decoration: underline; }
+  #search { width: 100%; padding: 6px 9px; border: 1px solid var(--line); border-radius: 7px; background: var(--bg); }
+  #partlist details { border-bottom: 1px solid var(--line); }
+  #partlist summary { cursor: pointer; padding: 5px 0; font-weight: 600; }
+  #partlist summary small { color: var(--muted); font-weight: 400; }
+  #partlist ul { list-style: none; margin: 0 0 6px; padding: 0; }
+  #partlist li button { display: block; width: 100%; text-align: left; background: none; border: 0; padding: 3px 6px;
+    border-radius: 5px; cursor: pointer; }
+  #partlist li button:hover, #partlist li button.sel { background: var(--chip); }
+  #partlist li button small { color: var(--muted); }
+
+  /* ---------- viewport ---------- */
+  #viewport { position: relative; min-width: 0; min-height: 0; overflow: hidden; touch-action: none; }
   #viewport canvas { display: block; }
-  #legend { position: absolute; left: 12px; bottom: 12px; background: var(--panel); border: 1px solid var(--line);
-    border-radius: 8px; padding: 8px 10px; font-size: 12px; max-width: 320px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 9px; box-shadow: var(--shadow); }
+  #legend { position: absolute; left: 12px; bottom: 12px; padding: 8px 10px; font-size: 12px; max-width: 340px; }
   #legend .bar { height: 10px; border-radius: 3px; margin: 4px 0 2px; }
-  #legend .ends { display: flex; justify-content: space-between; color: var(--muted); }
-  #legend .sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
-  #status { position: absolute; top: 12px; left: 12px; color: var(--muted); }
+  #legend .ticks { position: relative; height: 15px; color: var(--muted); }
+  #legend .ticks span { position: absolute; top: 0; white-space: nowrap; }
+  .sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+  #status { position: absolute; top: 12px; left: 12px; padding: 6px 10px; }
+  #tip { position: absolute; pointer-events: none; padding: 3px 8px; font-size: 12px; display: none; white-space: nowrap;
+    transform: translate(12px, 12px); }
+  #cfdcard { position: absolute; right: 12px; top: 12px; width: 300px; padding: 10px 12px; display: none; font-size: 12px; }
+  #cfdcard .big { font-size: 15px; font-weight: 650; }
+  #cfdcard .bad { color: var(--fail); } #cfdcard .ok { color: var(--pass); }
+  #perf { position: absolute; right: 12px; bottom: 12px; padding: 4px 8px; font: 11px/1.3 ui-monospace, monospace; display: none; }
   .label3d { font: 11px/1.2 system-ui, sans-serif; background: var(--panel); color: var(--ink);
     border: 1px solid var(--line); border-radius: 4px; padding: 2px 5px; white-space: nowrap; pointer-events: none; }
   .label3d b { color: var(--accent); }
-  dl { display: grid; grid-template-columns: 92px 1fr; gap: 4px 8px; margin: 0; }
+  .name3d { font: 600 12px/1.2 system-ui, sans-serif; background: var(--panel); color: var(--ink); border: 1px solid var(--line);
+    border-left: 3px solid var(--accent); border-radius: 5px; padding: 3px 7px; white-space: nowrap; pointer-events: auto;
+    cursor: pointer; box-shadow: var(--shadow); }
+  .name3d small { display: block; font-weight: 400; color: var(--muted); font-size: 11px; }
+  .name3d:hover { border-color: var(--accent); }
+
+  /* ---------- right panel tabs ---------- */
+  #tabs { position: sticky; top: 0; z-index: 2; display: flex; gap: 2px; background: var(--panel);
+    border-bottom: 1px solid var(--line); margin: 0 -14px 6px; padding: 8px 10px 0; }
+  #tabs button { flex: 1; border: 0; background: none; padding: 7px 4px 8px; border-bottom: 2px solid transparent;
+    cursor: pointer; color: var(--muted); font-weight: 600; }
+  #tabs button.on { color: var(--ink); border-bottom-color: var(--accent); }
+  #tabs button .n { font-weight: 700; font-size: 10px; background: var(--fail); color: var(--accent-ink); border-radius: 8px;
+    padding: 0 5px; margin-left: 4px; vertical-align: 1px; }
+  #tabs button .n:empty { display: none; }
+  .tab { display: none; } .tab.on { display: block; }
+  dl { display: grid; grid-template-columns: 104px 1fr; gap: 5px 10px; margin: 8px 0 0; }
   dt { color: var(--muted); } dd { margin: 0; word-break: break-word; }
-  .check { padding: 6px 0; border-bottom: 1px solid var(--line); }
-  .check .tag { font-weight: 600; font-size: 11px; }
+  .pill { display: inline-block; background: var(--chip); border-radius: 10px; padding: 0 8px; margin: 0 4px 4px 0; font-size: 11px; }
+  .part-title { font-size: 16px; font-weight: 650; margin: 8px 0 2px; }
+  .part-desc { margin: 6px 0; }
+  .actions { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
+  .check { padding: 7px 0; border-bottom: 1px solid var(--line); }
+  .check .tag { font-weight: 700; font-size: 11px; margin-right: 4px; }
   .check .tag.pass { color: var(--pass); } .check .tag.fail { color: var(--fail); }
   .check .note { color: var(--muted); font-size: 12px; }
-  .pill { display: inline-block; background: var(--chip); border-radius: 10px; padding: 0 7px; margin: 0 4px 4px 0; font-size: 11px; }
+  .stat { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 8px 0; }
+  .stat div { background: var(--chip); border-radius: 7px; padding: 6px 8px; }
+  .stat b { display: block; font-size: 16px; font-variant-numeric: tabular-nums; }
+  .stat span { color: var(--muted); font-size: 11px; }
+  .statebox { border-radius: 8px; padding: 8px 10px; margin: 6px 0; background: var(--chip); }
+  .statebox b { display: block; font-size: 14px; }
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin: 6px 0; }
+  .steps .btn { padding: 6px 2px; text-align: center; }
+  .steps .btn small { display: block; font-size: 10px; color: inherit; opacity: .8; }
+  details.more { margin: 8px 0; } details.more summary { cursor: pointer; color: var(--muted); }
+  .chartkey { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 11px; color: var(--muted); }
+  .chartkey i { display: inline-block; width: 12px; height: 3px; vertical-align: 3px; margin-right: 4px; }
+
+  /* ---------- help ---------- */
+  #help { position: fixed; inset: 0; background: rgba(0, 0, 0, .45); display: none; align-items: center;
+    justify-content: center; z-index: 20; padding: 16px; }
+  #help.on { display: flex; }
+  #help .card { max-width: 520px; padding: 18px 20px; }
+  #help h3 { margin: 0 0 8px; font-size: 17px; }
+  #help ul { padding-left: 18px; margin: 8px 0; } #help li { margin: 5px 0; }
+  kbd { font: 11px ui-monospace, monospace; background: var(--chip); border: 1px solid var(--line); border-radius: 4px;
+    padding: 0 4px; }
+
+  /* ---------- narrow screens: 3D view first, then the panels ---------- */
+  .mobile-only { display: none; }
   @media (max-width: 900px) {
-    #app { grid-template-columns: 1fr; grid-template-rows: auto 60vh auto; height: auto; }
-    aside { border: 0; border-bottom: 1px solid var(--line); }
+    #top { height: auto; flex-wrap: wrap; padding: 6px 10px; gap: 6px; }
+    #top .brand span { display: none; }
+    #views { order: 3; flex-basis: 100%; }
+    #app { display: flex; flex-direction: column; height: auto; }
+    #viewport { height: 58vh; order: 1; }
+    #right { order: 2; border: 0; border-top: 1px solid var(--line); }
+    #left { order: 3; border: 0; border-top: 1px solid var(--line); }
+    #cfdcard { width: auto; left: 12px; top: auto; bottom: 12px; }
+    #legend { display: none; }
+    #legend.show-mobile { display: block; bottom: auto; top: 12px; }
+    .mobile-only { display: inline-block; }
   }
 </style>
 <script type="importmap">
@@ -67,446 +169,177 @@
 </script>
 </head>
 <body>
+<header id="top">
+  <div class="brand"><b>Roaster digital twin</b><span>1–5 lb gas hot-air drum roaster</span></div>
+  <nav id="views" aria-label="Camera views">
+    <button class="btn" data-view="iso" title="3/4 view from the front left">3D view</button>
+    <button class="btn" data-view="front" title="Looking at the faceplate, where the operator stands">Front</button>
+    <button class="btn" data-view="left" title="From the gas-train side">Left side</button>
+    <button class="btn" data-view="right" title="From the controls side">Right side</button>
+    <button class="btn" data-view="back" title="From the push handle">Back</button>
+    <button class="btn" data-view="top" title="Straight down">Top</button>
+    <span class="sep"></span>
+    <select class="btn" id="focus" aria-label="Zoom to a part of the machine">
+      <option value="">Zoom to…</option>
+      <option value="drum">Drum &amp; housing</option>
+      <option value="burner">Burner &amp; oven</option>
+      <option value="exhaust">Exhaust, cyclone &amp; blower</option>
+      <option value="cooling">Cooling tray</option>
+      <option value="controls">Control box</option>
+      <option value="gas">Gas train</option>
+      <option value="cart">Cart &amp; wheels</option>
+    </select>
+  </nav>
+  <div class="right">
+    <button class="btn ghost" id="btn-help" title="How to use this viewer (H)">? Help</button>
+    <button class="btn ghost" id="btn-theme" title="Light / dark">Theme</button>
+  </div>
+</header>
+
 <div id="app">
-  <aside>
-    <h1>Roaster digital twin</h1>
-    <p class="sub">1–5 lb gas hot-air drum roaster · generated from <code>params.py</code></p>
+  <aside id="left">
+    <h2>What to show</h2>
+    <p class="hint">Untick a system to hide it; <b>only</b> shows that system by itself.</p>
+    <div id="systems"></div>
+    <button class="link" id="show-all">Show everything</button>
 
-    <h2>Layers</h2>
-    <div id="layers"></div>
-
-    <h2>Color by</h2>
+    <h2>Colour the parts by</h2>
     <div class="seg" id="colormode">
-      <button data-mode="material" class="on">Material</button>
-      <button data-mode="thermal">Thermal</button>
-      <button data-mode="fidelity">Fidelity</button>
-      <button data-mode="source">Source</button>
-      <button data-mode="stress">Stress</button>
+      <button class="btn small on" data-mode="material" title="Their own colours">Material</button>
+      <button class="btn small" data-mode="thermal" title="How hot each part gets while roasting">Temperature</button>
+      <button class="btn small" data-mode="stress" title="How strong each frame tube is compared with the loads on it">Strength</button>
+      <button class="btn small" data-mode="fidelity" title="How sure we are of each part's shape">Confidence</button>
+      <button class="btn small" data-mode="source" title="Bought, laser-cut, made by us or by a fab shop">Who makes it</button>
     </div>
+    <p class="hint" id="mode-hint"></p>
 
     <h2>Overlays</h2>
-    <label class="row"><input type="checkbox" id="ov-air" checked> Airflow (animated)</label>
-    <label class="row"><input type="checkbox" id="ov-sensors" checked> Sensors &amp; tags</label>
-    <label class="row"><input type="checkbox" id="ov-cables" checked> Cables (by class)</label>
-    <label class="row"><input type="checkbox" id="ov-bed"> Bean bed in the drum (use with X-ray)</label>
-    <div class="seg" id="bedbatch" style="margin:2px 0 6px 22px">
-      <button data-lb="1lb">1 lb</button><button data-lb="3lb">3 lb</button><button data-lb="5lb" class="on">5 lb</button>
+    <label class="row" title="Names on the main parts of the machine"><input type="checkbox" id="ov-names" checked> Names of the main parts</label>
+    <label class="row" title="The path the hot air takes, from the oven through the drum to the stack"><input type="checkbox" id="ov-air" checked> Air path (animated)</label>
+    <label class="row" id="ov-cfd-row" style="display:none" title="Computed 3D airflow (OpenFOAM) through the plenum, drum and hood"><input type="checkbox" id="ov-cfd"> 3D airflow simulation (CFD)</label>
+    <label class="row" title="Thermocouples, switches and their tags"><input type="checkbox" id="ov-sensors"> Sensors (with live readings)</label>
+    <label class="row" title="Every field cable, coloured by type"><input type="checkbox" id="ov-cables"> Wiring</label>
+    <label class="row" title="The beans tumbling in the drum (turn on X-ray to see inside)"><input type="checkbox" id="ov-bed"> Beans in the drum</label>
+    <div class="seg" id="bedbatch" style="margin:0 0 4px 23px">
+      <button class="btn small" data-lb="1lb">1 lb</button><button class="btn small" data-lb="3lb">3 lb</button><button class="btn small on" data-lb="5lb">5 lb</button>
     </div>
-    <label class="row"><input type="checkbox" id="ov-xray"> X-ray (semi-transparent)</label>
+    <label class="row" title="Make everything see-through (X)"><input type="checkbox" id="ov-xray"> X-ray (see through)</label>
 
-    <h2>Section cut</h2>
-    <label class="row"><input type="checkbox" id="cut-on"> Cut through the cart (front half removed)</label>
-    <input type="range" id="cut" min="0" max="610" value="305">
+    <h2>Tools</h2>
+    <label class="row" title="Remove the front half to look inside"><input type="checkbox" id="cut-on"> Cut the machine open</label>
+    <input type="range" id="cut" min="0" max="711" value="356" aria-label="Where to cut">
+    <div class="hint" style="margin-top:8px">Pull apart by system</div>
+    <input type="range" id="explode" min="0" max="100" value="0" aria-label="Explode">
 
-    <h2>Explode</h2>
-    <input type="range" id="explode" min="0" max="100" value="0">
+    <h2>Find a part</h2>
+    <input type="search" id="search" placeholder="Search, e.g. burner, caster, probe" aria-label="Search parts">
+    <div id="partlist"></div>
   </aside>
 
-  <div id="viewport">
-    <div id="status">Loading model…</div>
-    <div id="legend"></div>
-  </div>
+  <main id="viewport">
+    <div id="status" class="card">Loading the 3D model…</div>
+    <div id="legend" class="card"></div>
+    <div id="tip" class="card"></div>
+    <div id="cfdcard" class="card"></div>
+    <div id="perf" class="card"></div>
+  </main>
 
-  <aside class="right">
-    <h2 style="margin-top:0">Selected part</h2>
-    <div id="info" class="sub">Click a part.</div>
-    <h2>Fidelity</h2>
-    <div id="fidelity"></div>
-    <h2>Heights</h2>
-    <div id="heights"></div>
-    <h2>Design checks</h2>
-    <div id="checks"></div>
+  <aside id="right">
+    <nav id="tabs" role="tablist">
+      <button data-tab="part" class="on" role="tab">Part</button>
+      <button data-tab="live" role="tab">Live roast</button>
+      <button data-tab="checks" role="tab">Checks<span class="n" id="checks-n"></span></button>
+      <button data-tab="about" role="tab">About</button>
+    </nav>
+
+    <section class="tab on" id="tab-part">
+      <div id="info"><p class="hint">Click any part in the 3D view, or search on the left, to see what it is, who makes it and how hot it gets.</p></div>
+    </section>
+
+    <section class="tab" id="tab-live">
+      <div id="live-off">
+        <p>This panel runs a <b>virtual roast</b>: the real controller software driving a simulated machine, shown live on the 3D model.</p>
+        <p class="hint">It needs the local version of the viewer. On the computer with the project, run <code>uv run roaster-twin serve</code>, then open <code>http://127.0.0.1:8765/</code>.</p>
+      </div>
+      <div id="live" style="display:none">
+        <div class="statebox" id="live-state"><b>—</b><span class="sub"></span></div>
+        <div class="stat" id="live-stats"></div>
+        <canvas id="live-chart" width="320" height="170" style="width:100%;border:1px solid var(--line);border-radius:7px;margin:4px 0 2px"></canvas>
+        <div class="chartkey">
+          <span><i style="background:#e4572e"></i>Beans</span><span><i style="background:#3b82f6"></i>Exhaust</span>
+          <span><i style="background:#999"></i>Hot air in</span><span><i style="background:#2ca02c"></i>Rate of rise (right scale)</span>
+          <span><i style="background:#ff9f1c;height:8px;opacity:.5"></i>Burner</span>
+          <span class="bean-key" style="display:none"><i style="background:#f4a261"></i>Bean surface</span>
+          <span class="bean-key" style="display:none"><i style="background:#7b4a2d"></i>Bean core</span>
+        </div>
+        <div class="hint" style="margin-top:6px">Bean model</div>
+        <div class="seg" id="live-beanmodel"><button class="btn small" data-bm="lumped" title="Every bean at one temperature: fast and calibrated against real roast logs">Simple</button><button class="btn small" data-bm="sphere" title="Each bean heats from the outside in; beans in the air, on the wall and inside the pile roast at different rates">Detailed beans</button></div>
+        <p class="hint" id="live-beanmodel-hint">Simple: the whole batch as one bean. Detailed: each bean heats from the outside in, so you see surface vs core and how evenly the batch roasts. Switch between roasts.</p>
+        <div id="live-beans"></div>
+        <h2>Run a roast</h2>
+        <div class="steps">
+          <button class="btn" data-cmd="start" title="Purges the oven, lights the burner and preheats">Start<small>light &amp; heat</small></button>
+          <button class="btn" data-cmd="charge" title="Load the beans (when the machine says Ready)">Charge<small>add beans</small></button>
+          <button class="btn" data-cmd="drop" title="Dump the beans into the cooling tray">Drop<small>beans out</small></button>
+          <button class="btn" data-cmd="stop" title="Burner off; the fan cools the machine down">Stop<small>cool down</small></button>
+        </div>
+        <div class="hint" style="margin-top:8px">Batch size</div>
+        <div class="seg" id="live-batch"><button class="btn small" data-lb="1">1 lb</button><button class="btn small" data-lb="3">3 lb</button><button class="btn small on" data-lb="5">5 lb</button></div>
+        <div class="hint" style="margin-top:8px">Simulation speed</div>
+        <div class="seg" id="live-speed"><button class="btn small" data-x="1">Real time</button><button class="btn small on" data-x="5">5×</button><button class="btn small" data-x="20">20×</button><button class="btn small" data-x="60">60×</button></div>
+        <details class="more"><summary>Take manual control</summary>
+          <label class="row" style="margin-top:6px"><input type="checkbox" id="burner-auto" checked> Burner: automatic <small>(holds the hot-air setpoint)</small></label>
+          <input type="range" id="burner" min="0" max="100" value="60" disabled aria-label="Burner %">
+          <label class="row"><input type="checkbox" id="fan-auto" checked> Fan: automatic <small>(follows the profile)</small></label>
+          <input type="range" id="fan" min="0" max="60" value="54" disabled aria-label="Fan Hz">
+        </details>
+        <details class="more"><summary>Practise a fault</summary>
+          <p class="hint">See how the safety system reacts.</p>
+          <div class="seg">
+            <button class="btn small" data-fault="flame_out" title="The flame goes out">Flame out</button>
+            <button class="btn small" data-fault="fan_fail" title="The exhaust fan stops">Fan failure</button>
+            <button class="btn small" data-fault="tc_burnout:TE-101" title="The bean probe wire breaks">Probe failure</button>
+            <button class="btn small" data-cmd="clear_faults">Clear faults</button>
+            <button class="btn small" data-cmd="reset" title="After a fault: back to Off">Reset</button>
+            <button class="btn small" data-cmd="new" title="A fresh, cold machine">New machine</button>
+          </div>
+        </details>
+        <p class="hint">Tip: colour by <b>Temperature</b> to watch the machine heat up; the beans appear in the drum while roasting.</p>
+      </div>
+    </section>
+
+    <section class="tab" id="tab-checks">
+      <p class="hint">Every design rule is checked by the model. Failing ones are known open items, each tracked in the to-do list.</p>
+      <div class="seg" id="checkfilter"><button class="btn small on" data-f="fail">Failing</button><button class="btn small" data-f="all">All</button></div>
+      <div id="checks"></div>
+    </section>
+
+    <section class="tab" id="tab-about">
+      <p>A digital twin of a home-built 1–5 lb gas drum roaster on a rolling cart. Everything here is generated from code: the 3D model, the physics, the controls and these checks.</p>
+      <h2>Size</h2><div id="heights"></div>
+      <h2>How real is the model?</h2><div id="fidelity"></div>
+      <h2>3D airflow</h2><div id="cfd-about" class="hint">No CFD results in this build.</div>
+      <h2>Keys</h2>
+      <p class="hint"><kbd>H</kbd> help · <kbd>F</kbd> zoom to selected · <kbd>Esc</kbd> clear selection · <kbd>X</kbd> X-ray · <kbd>1</kbd>–<kbd>6</kbd> views</p>
+    </section>
   </aside>
 </div>
 
-<script type="module">
-import * as THREE from "three";
-import { OrbitControls } from "three/addons/controls/OrbitControls.js";
-import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
-import { CSS2DRenderer, CSS2DObject } from "three/addons/renderers/CSS2DRenderer.js";
+<div id="help" role="dialog" aria-modal="true" aria-labelledby="help-title">
+  <div class="card">
+    <h3 id="help-title">How to use the viewer</h3>
+    <ul>
+      <li><b>Turn</b> the machine: drag. <b>Zoom</b>: scroll or pinch. <b>Slide</b>: right-drag or two-finger drag.</li>
+      <li><b>Click any part</b> to see what it is, who makes it, how heavy and how hot it gets.</li>
+      <li>The <b>buttons along the top</b> jump to standard views or zoom to one area.</li>
+      <li><b>Left panel:</b> hide systems, colour by temperature or strength, cut the machine open, find a part.</li>
+      <li><b>Right panel:</b> the selected part, a <b>virtual roast</b> (local version), and the design checks.</li>
+    </ul>
+    <p class="hint">Press <kbd>H</kbd> any time to see this again.</p>
+    <div class="actions"><button class="btn on" id="help-close">Got it</button></div>
+  </div>
+</div>
 
-const LAYER_NAMES = {
-  structure: "Cart & frame", drum: "Drum & drive", heat: "Heat & gas", air: "Process air",
-  cooling: "Cooling tray", controls: "Controls", fuel: "Fuel",
-};
-const FIDELITY_COLORS = { L0: 0xc0392b, L1: 0xd4a017, L2: 0x3d8b5a, L3: 0x2f6fb5 };
-const FIDELITY_NAMES = { L0: "L0 envelope / placeholder", L1: "L1 datasheet-parametric, unverified",
-  L2: "L2 verified (drawing / measurement)", L3: "L3 fab-ready or vendor-exact" };
-const SOURCE_COLORS = { "fab-shop": 0xb5452f, laser: 0xd08a2c, buy: 0x3b6fb6, make: 0x6c8f3d };
-
-const vp = document.getElementById("viewport");
-const status = document.getElementById("status");
-const dark = () => getComputedStyle(document.documentElement).getPropertyValue("--bg").trim();
-
-// ---------- renderer / scene ----------
-const renderer = new THREE.WebGLRenderer({ antialias: true });
-renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
-renderer.localClippingEnabled = true;
-vp.appendChild(renderer.domElement);
-const labels = new CSS2DRenderer();
-labels.domElement.style.position = "absolute";
-labels.domElement.style.top = "0";
-labels.domElement.style.pointerEvents = "none";
-vp.appendChild(labels.domElement);
-
-const scene = new THREE.Scene();
-const camera = new THREE.PerspectiveCamera(35, 1, 0.01, 100);
-camera.position.set(-1.6, 2.2, 3.4);
-const controls = new OrbitControls(camera, renderer.domElement);
-controls.target.set(0.6, 1.0, -0.3);
-controls.enableDamping = true;
-
-scene.add(new THREE.HemisphereLight(0xffffff, 0x8a8170, 1.6));
-const sun = new THREE.DirectionalLight(0xffffff, 1.8);
-sun.position.set(-2, 4, 3);
-scene.add(sun);
-const grid = new THREE.GridHelper(4, 16, 0x999999, 0xcccccc);
-grid.material.opacity = 0.35; grid.material.transparent = true;
-grid.position.set(0.6, 0, -0.3);
-scene.add(grid);
-
-// Overlay data is in the CAD frame (mm, Z up). The glTF root applies the same Z-up -> Y-up turn,
-// so overlays go in a group with that rotation and a mm -> m scale.
-const world = new THREE.Group();
-world.rotation.x = -Math.PI / 2;
-world.scale.setScalar(0.001);
-scene.add(world);
-
-function resize() {
-  const w = vp.clientWidth, h = vp.clientHeight;
-  renderer.setSize(w, h); labels.setSize(w, h);
-  camera.aspect = w / h; camera.updateProjectionMatrix();
-}
-new ResizeObserver(resize).observe(vp);
-
-// ---------- state ----------
-let meta, parts = new Map();           // name -> { obj, meta, meshes, baseMaterial, home }
-const state = { layers: new Set(Object.keys(LAYER_NAMES)), mode: "material", xray: false, cut: false };
-const cutPlane = new THREE.Plane(new THREE.Vector3(0, 0, -1), 0);
-let selected = null;
-
-// ---------- load ----------
-const [gltf, metaJson] = await Promise.all([
-  new GLTFLoader().loadAsync("build/roaster.glb"),
-  fetch("build/roaster.meta.json").then(r => r.json()),
-]).catch(e => { status.textContent = "Could not load build/roaster.glb — run `roaster-twin build` first. " + e; throw e; });
-meta = metaJson;
-scene.add(gltf.scene);
-gltf.scene.updateMatrixWorld(true);
-
-gltf.scene.traverse(o => {
-  if (!meta.parts[o.name] || parts.has(o.name)) return;
-  const meshes = [];
-  o.traverse(m => { if (m.isMesh) meshes.push(m); });
-  meshes.forEach(m => {
-    m.material = m.material.clone();
-    m.material.metalness = 0.25; m.material.roughness = 0.55;
-    m.userData.baseColor = m.material.color.clone();
-    m.material.clippingPlanes = [];
-  });
-  parts.set(o.name, { obj: o, meta: meta.parts[o.name], meshes, home: o.position.clone() });
-});
-status.textContent = `${parts.size} parts`;
-setTimeout(() => (status.textContent = ""), 2500);
-
-// ---------- layers ----------
-const layersEl = document.getElementById("layers");
-for (const [key, label] of Object.entries(LAYER_NAMES)) {
-  const n = [...parts.values()].filter(p => p.meta.layers.includes(key)).length;
-  const row = document.createElement("label");
-  row.className = "row";
-  row.innerHTML = `<input type="checkbox" checked data-layer="${key}"> ${label} <small>${n}</small>`;
-  layersEl.appendChild(row);
-}
-layersEl.addEventListener("change", e => {
-  const k = e.target.dataset.layer;
-  e.target.checked ? state.layers.add(k) : state.layers.delete(k);
-  applyVisibility();
-});
-function applyVisibility() {
-  for (const p of parts.values()) p.obj.visible = p.meta.layers.some(l => state.layers.has(l));
-}
-
-// ---------- color modes ----------
-function thermalColor(tc) {
-  // inferno-like ramp, 20 C -> 900 C on a log-ish scale
-  const stops = [[0, 0x000004], [0.25, 0x420a68], [0.5, 0x932667], [0.7, 0xdd513a], [0.85, 0xfca50a], [1, 0xfcffa4]];
-  const t = Math.min(1, Math.max(0, Math.log(tc / 20) / Math.log(900 / 20)));
-  for (let i = 1; i < stops.length; i++) {
-    if (t <= stops[i][0]) {
-      const [t0, c0] = stops[i - 1], [t1, c1] = stops[i];
-      return new THREE.Color(c0).lerp(new THREE.Color(c1), (t - t0) / (t1 - t0));
-    }
-  }
-  return new THREE.Color(stops.at(-1)[1]);
-}
-function sfColor(sf) {
-  // safety factor vs yield: red <= 1.5, orange 3 (the rule), green >= 6
-  const t = Math.min(1, Math.max(0, (sf - 1.5) / 4.5));
-  return t < 1 / 3 ? new THREE.Color(0xd62728).lerp(new THREE.Color(0xff9f1c), t * 3)
-                   : new THREE.Color(0xff9f1c).lerp(new THREE.Color(0x2ca02c), (t - 1 / 3) * 1.5);
-}
-const partTemp = m => m.surface_temp_c ?? m.design_temp_c;
-function applyColors() {
-  for (const p of parts.values()) {
-    for (const m of p.meshes) {
-      let c = m.userData.baseColor;
-      if (state.mode === "thermal") c = partTemp(p.meta) == null ? new THREE.Color(0x8a8f96) : thermalColor(partTemp(p.meta));
-      if (state.mode === "stress") c = p.meta.frame_sf == null ? new THREE.Color(0xd9d9d9) : sfColor(p.meta.frame_sf);
-      if (state.mode === "fidelity") c = new THREE.Color(FIDELITY_COLORS[p.meta.fidelity]);
-      if (state.mode === "source") c = new THREE.Color(SOURCE_COLORS[p.meta.source] ?? 0x888888);
-      m.material.color.copy(c);
-      m.material.emissive.setHex(p === selected ? 0x553311 : 0x000000);
-      m.material.transparent = state.xray;
-      m.material.opacity = state.xray ? 0.28 : 1;
-      m.material.depthWrite = !state.xray;
-      m.material.clippingPlanes = state.cut ? [cutPlane] : [];
-      m.material.side = state.cut ? THREE.DoubleSide : THREE.FrontSide;
-      m.material.needsUpdate = true;
-    }
-  }
-  renderLegend();
-}
-document.getElementById("colormode").addEventListener("click", e => {
-  if (!e.target.dataset.mode) return;
-  state.mode = e.target.dataset.mode;
-  document.querySelectorAll("#colormode button").forEach(b => b.classList.toggle("on", b === e.target));
-  applyColors();
-});
-const legend = document.getElementById("legend");
-function renderLegend() {
-  const sw = (c, t) => `<div><span class="sw" style="background:#${new THREE.Color(c).getHexString()}"></span>${t}</div>`;
-  if (state.mode === "thermal") {
-    const g = [0, .25, .5, .7, .85, 1].map(t => "#" + thermalColor(20 * Math.pow(900 / 20, t)).getHexString());
-    legend.innerHTML = `<b>Surface temperature, roasting at the design point</b><div class="bar" style="background:linear-gradient(90deg,${g})"></div>
-      <div class="ends"><span>20 °C</span><span>900 °C</span></div>
-      <div class="sub" style="margin-top:4px">Computed by the heat network from the CAD (PHY-63) for most parts; gas path from the airflow model; drum, housing and oven from the thermal model. Click a part for its value and source.</div>`;
-  } else if (state.mode === "stress") {
-    const g = [1.5, 2.25, 3, 4.5, 6].map(v => "#" + sfColor(v).getHexString());
-    const n = [...parts.values()].filter(p => p.meta.frame_sf != null).length;
-    legend.innerHTML = `<b>Frame safety factor vs yield</b> (3D frame model, STR-4)<div class="bar" style="background:linear-gradient(90deg,${g})"></div>
-      <div class="ends"><span>1.5</span><span>3 (rule)</span><span>6+</span></div>
-      <div class="sub" style="margin-top:4px">${n} tube members. Worst of: 2 g bump on the casters, 1 g + 0.5 g braking, 1 g + 0.5 g cornering. Grey: not a frame member. Click a member for its stress.</div>`;
-  } else if (state.mode === "fidelity") {
-    const counts = {};
-    for (const p of parts.values()) counts[p.meta.fidelity] = (counts[p.meta.fidelity] || 0) + 1;
-    legend.innerHTML = "<b>Geometry fidelity (decision 0014)</b>" + Object.entries(FIDELITY_COLORS)
-      .map(([k, c]) => sw(c, `${FIDELITY_NAMES[k]} · ${counts[k] || 0}`)).join("");
-  } else if (state.mode === "source") {
-    legend.innerHTML = "<b>Where it comes from</b>" + Object.entries(SOURCE_COLORS).map(([k, c]) => sw(c, k)).join("");
-  } else {
-    legend.innerHTML = "<b>Material</b> colors from CAD";
-  }
-}
-
-// ---------- overlays: airflow ----------
-const airGroup = new THREE.Group(); world.add(airGroup);
-const flows = [];
-function addFlow(points, colorA, colorB, count, speed) {
-  const pts = points.map(p => new THREE.Vector3(...p));
-  const cum = [0];
-  for (let i = 1; i < pts.length; i++) cum.push(cum[i - 1] + pts[i].distanceTo(pts[i - 1]));
-  const total = cum.at(-1);
-  const line = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts),
-    new THREE.LineBasicMaterial({ color: colorA, transparent: true, opacity: 0.35 }));
-  airGroup.add(line);
-  const geo = new THREE.SphereGeometry(9, 8, 6);
-  const mesh = new THREE.InstancedMesh(geo, new THREE.MeshBasicMaterial(), count);
-  const ca = new THREE.Color(colorA), cb = new THREE.Color(colorB);
-  airGroup.add(mesh);
-  flows.push({ pts, cum, total, mesh, count, speed, ca, cb });
-}
-function at(f, s) {
-  let i = 1;
-  while (i < f.cum.length - 1 && f.cum[i] < s) i++;
-  const t = (s - f.cum[i - 1]) / Math.max(1e-6, f.cum[i] - f.cum[i - 1]);
-  return f.pts[i - 1].clone().lerp(f.pts[i], Math.min(1, t));
-}
-addFlow(meta.overlays.air_path.process, 0xff5a1f, 0xffc15a, 70, 260);
-addFlow(meta.overlays.air_path.dilution, 0x4aa3ff, 0x9fd0ff, 14, 220);
-const m4 = new THREE.Matrix4();
-function animateFlows(t) {
-  for (const f of flows) {
-    for (let k = 0; k < f.count; k++) {
-      const s = ((k / f.count) * f.total + t * f.speed) % f.total;
-      m4.makeTranslation(at(f, s));
-      f.mesh.setMatrixAt(k, m4);
-      f.mesh.setColorAt(k, f.ca.clone().lerp(f.cb, s / f.total));
-    }
-    f.mesh.instanceMatrix.needsUpdate = true;
-    f.mesh.instanceColor.needsUpdate = true;
-  }
-}
-
-// ---------- overlays: sensors ----------
-const sensorGroup = new THREE.Group(); world.add(sensorGroup);
-for (const s of meta.overlays.sensors) {
-  const dot = new THREE.Mesh(new THREE.SphereGeometry(14, 12, 8), new THREE.MeshBasicMaterial({ color: 0x2f7dd1 }));
-  dot.position.set(...s.pos);
-  const div = document.createElement("div");
-  div.className = "label3d";
-  div.innerHTML = `<b>${s.tag}</b> ${s.name}`;
-  const lab = new CSS2DObject(div);
-  lab.position.set(0, 0, 30);
-  dot.add(lab);
-  sensorGroup.add(dot);
-}
-
-// ---------- overlays: field cables (0013), coloured by class ----------
-const cableGroup = new THREE.Group(); world.add(cableGroup);
-const CABLE_COLORS = { signal: 0x2f9e44, control: 0xe8a33d, power: 0x3b5bdb, noisy: 0xd6336c };
-for (const c of meta.overlays.cables ?? []) {
-  const pts = c.pts.map(p => new THREE.Vector3(...p));
-  const path = new THREE.CurvePath();
-  for (let k = 0; k < pts.length - 1; k++) path.add(new THREE.LineCurve3(pts[k], pts[k + 1]));
-  const geo = new THREE.TubeGeometry(path, Math.max(8, pts.length * 6), c.od / 2, 6, false);
-  const mesh = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: CABLE_COLORS[c.cls] ?? 0x888888,
-    transparent: c.stage > 1, opacity: c.stage > 1 ? 0.45 : 1 }));
-  mesh.userData.tag = c.tag;
-  cableGroup.add(mesh);
-}
-document.getElementById("ov-cables").onchange = e => (cableGroup.visible = e.target.checked);
-
-document.getElementById("ov-air").onchange = e => (airGroup.visible = e.target.checked);
-document.getElementById("ov-sensors").onchange = e => {
-  sensorGroup.visible = e.target.checked;
-  sensorGroup.traverse(o => { if (o.isCSS2DObject) o.element.style.display = e.target.checked ? "" : "none"; });
-};
-document.getElementById("ov-xray").onchange = e => { state.xray = e.target.checked; applyColors(); };
-
-// ---------- overlay: tumbling bean bed + probe tip (bed model, PHY-44) ----------
-const bedGroup = new THREE.Group(); world.add(bedGroup); bedGroup.visible = false;
-let bedBatch = "5lb";
-function drawBed() {
-  bedGroup.clear();
-  const B = meta.overlays.bed; if (!B) return;
-  const b = B.batches[bedBatch], [ay, az] = B.axis_yz_mm, [x0, x1] = B.x_mm;
-  const shape = new THREE.Shape(b.poly_yz_mm.map(([y, z]) => new THREE.Vector2(y, z)));
-  const geo = new THREE.ExtrudeGeometry(shape, { depth: x1 - x0 - 30, bevelEnabled: false });
-  const mesh = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: 0x8b5a2b, transparent: true, opacity: 0.8 }));
-  mesh.matrixAutoUpdate = false;                // shape (y, z) in the drum section, extruded along the drum axis (x)
-  mesh.matrix.makeBasis(new THREE.Vector3(0, 1, 0), new THREE.Vector3(0, 0, 1), new THREE.Vector3(1, 0, 0));
-  mesh.matrix.setPosition(x0 + 15, ay, az);
-  bedGroup.add(mesh);
-  const [py, pz] = b.probe_yz_mm;
-  const tip = new THREE.Mesh(new THREE.SphereGeometry(9, 12, 8),
-    new THREE.MeshBasicMaterial({ color: b.covered ? 0x2ca02c : 0xd62728 }));
-  tip.position.set(x0 + 40, ay + py, az + pz);
-  const div = document.createElement("div");
-  div.className = "label3d";
-  div.innerHTML = `<b>Bean probe</b> ${b.covered ? "covered" : "not covered"} (${b.probe_cover_in > 0 ? "+" : ""}${b.probe_cover_in} in)<br>${b.curtain_pct}% of the batch in the flight curtain`;
-  const lab = new CSS2DObject(div); lab.position.set(0, 0, 40); tip.add(lab);
-  bedGroup.add(tip);
-}
-drawBed();
-document.getElementById("ov-bed").onchange = e => {
-  bedGroup.visible = e.target.checked;
-  bedGroup.traverse(o => { if (o.isCSS2DObject) o.element.style.display = e.target.checked ? "" : "none"; });
-};
-bedGroup.traverse(o => { if (o.isCSS2DObject) o.element.style.display = "none"; });
-document.getElementById("bedbatch").addEventListener("click", e => {
-  if (!e.target.dataset.lb) return;
-  bedBatch = e.target.dataset.lb;
-  document.querySelectorAll("#bedbatch button").forEach(x => x.classList.toggle("on", x === e.target));
-  drawBed();
-  const on = document.getElementById("ov-bed").checked;
-  bedGroup.traverse(o => { if (o.isCSS2DObject) o.element.style.display = on ? "" : "none"; });
-});
-
-// ---------- section cut (cart Y maps to three -Z) ----------
-const cutSlider = document.getElementById("cut");
-function applyCut() { cutPlane.constant = -cutSlider.value / 1000; }
-document.getElementById("cut-on").onchange = e => { state.cut = e.target.checked; applyCut(); applyColors(); };
-cutSlider.oninput = applyCut;
-
-// ---------- explode by subsystem ----------
-const center = new THREE.Box3().setFromObject(gltf.scene).getCenter(new THREE.Vector3());
-const subsystems = {};
-for (const p of parts.values()) (subsystems[p.meta.subsystem] ??= []).push(p);
-const subDir = {};
-for (const [k, list] of Object.entries(subsystems)) {
-  const box = new THREE.Box3();
-  list.forEach(p => box.expandByObject(p.obj));
-  const d = box.getCenter(new THREE.Vector3()).sub(center);
-  d.y = Math.max(d.y, 0) + (k === "cart" ? -0.4 : 0.15);
-  subDir[k] = k === "cart" ? new THREE.Vector3(0, -0.6, 0) : d;
-}
-document.getElementById("explode").oninput = e => {
-  const f = e.target.value / 100;
-  const q = new THREE.Quaternion();
-  for (const p of parts.values()) {
-    p.obj.parent.getWorldQuaternion(q);
-    const delta = subDir[p.meta.subsystem].clone().multiplyScalar(f * 1.2).applyQuaternion(q.invert());
-    p.obj.position.copy(p.home).add(delta);
-  }
-};
-
-// ---------- picking ----------
-const ray = new THREE.Raycaster();
-renderer.domElement.addEventListener("click", ev => {
-  const r = renderer.domElement.getBoundingClientRect();
-  ray.setFromCamera(new THREE.Vector2(((ev.clientX - r.left) / r.width) * 2 - 1, -((ev.clientY - r.top) / r.height) * 2 + 1), camera);
-  const hits = ray.intersectObjects(gltf.scene.children, true).filter(h => {
-    if (!h.object.visible) return false;
-    if (state.cut && cutPlane.distanceToPoint(h.point) < 0) return false;
-    let o = h.object; while (o && !o.visible) o = null;
-    return true;
-  });
-  let o = hits[0]?.object;
-  while (o && !parts.has(o.name)) o = o.parent;
-  selected = o ? parts.get(o.name) : null;
-  showInfo();
-  applyColors();
-});
-function showInfo() {
-  const el = document.getElementById("info");
-  if (!selected) { el.textContent = "Click a part."; return; }
-  const m = selected.meta, bb = m.bbox_mm;
-  const size = [bb[3] - bb[0], bb[4] - bb[1], bb[5] - bb[2]].map(v => (v / 25.4).toFixed(1)).join(" × ");
-  el.innerHTML = `<div style="font-weight:600;font-size:14px;margin-bottom:6px">${m.name}</div>
-    <div>${m.layers.map(l => `<span class="pill">${LAYER_NAMES[l]}</span>`).join("")}</div>
-    <dl>
-      <dt>Subsystem</dt><dd>${m.subsystem}</dd>
-      <dt>Fidelity</dt><dd>${FIDELITY_NAMES[m.fidelity] || m.fidelity}${m.evidence ? `<br><span class="sub">${m.evidence}</span>` : ""}</dd>
-      <dt>Source</dt><dd>${m.source}</dd>
-      <dt>Material</dt><dd>${m.material}</dd>
-      <dt>Envelope</dt><dd>${size} in</dd>
-      <dt>Temperature</dt><dd>${partTemp(m) == null ? "—" : Math.round(partTemp(m)) + " °C"}<br><span class="sub">${m.surface_temp_source || m.temp_source || (m.design_temp_c == null ? "" : "assumed")}${m.surface_temp_c != null && m.design_temp_c != null ? ` · design rating ${m.design_temp_c} °C` : ""}</span></dd>
-      ${m.frame_sf != null ? `<dt>Frame</dt><dd>safety factor ${m.frame_sf.toFixed(2)} · ${m.frame_stress_mpa} MPa<br><span class="sub">worst case: ${m.frame_case}</span></dd>` : ""}
-      <dt>Mass</dt><dd>${m.mass_kg == null ? "—" : m.mass_kg.toFixed(2) + " kg"}</dd>
-      <dt>Catalog</dt><dd>${m.catalog || "—"}</dd>
-      <dt>Note</dt><dd>${m.note || "—"}</dd>
-    </dl>`;
-}
-
-// ---------- checks + heights ----------
-if (meta.fidelity) {
-  const f = meta.fidelity, b = f.baseline;
-  const lv = Object.keys(FIDELITY_COLORS).map(k => `<span class="pill" style="background:#${new THREE.Color(FIDELITY_COLORS[k]).getHexString()};color:#fff">${k} ${f.by_level[k]}</span>`).join("");
-  document.getElementById("fidelity").innerHTML = `<div>${lv}</div><dl>
-    <dt>Verified parts</dt><dd>${f.catalog_verified} of ${f.catalog_total}</dd>
-    <dt>Typed masses</dt><dd>${f.typed_masses} <span class="sub">(baseline ${b.typed_masses})</span></dd>
-    <dt>Assumed params</dt><dd>${f.params_assumed} <span class="sub">(baseline ${b.params_assumed})</span></dd>
-    <dt>Physics</dt><dd>${f.physics.map(m => `${m.level} ${m.key} <span class="sub">${m.coupling}</span>`).join("<br>")}</dd></dl>`;
-}
-document.getElementById("heights").innerHTML = `<dl>
-  <dt>Assembled</dt><dd>${meta.heights_in.overall.toFixed(1)} in</dd>
-  <dt>Top parts off</dt><dd>${meta.heights_in.without_top_parts.toFixed(1)} in</dd></dl>`;
-document.getElementById("checks").innerHTML = meta.checks.map(c => `<div class="check">
-  <span class="tag ${c.passed ? "pass" : "fail"}">${c.passed ? "PASS" : "FAIL"}</span> ${c.name}
-  <div>${Number(c.value).toPrecision(3)} ${c.unit} <span class="note">(limit ${c.limit})</span></div>
-  ${c.note ? `<div class="note">${c.note}</div>` : ""}</div>`).join("");
-
-// ---------- go ----------
-applyVisibility(); applyColors(); resize();
-const clock = new THREE.Clock();
-renderer.setAnimationLoop(() => {
-  controls.update();
-  if (airGroup.visible) animateFlows(clock.getElapsedTime());
-  scene.background = new THREE.Color(dark() || "#f4f2ee");
-  renderer.render(scene, camera);
-  labels.render(scene, camera);
-});
-</script>
+<script type="module" src="app.js"></script>
 </body>
 </html>
