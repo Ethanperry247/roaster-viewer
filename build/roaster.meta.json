@@ -26,9 +26,9 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 5.07,
-   "frame_stress_mpa": 40.4,
-   "frame_case": "transport",
+   "frame_sf": 4.9,
+   "frame_stress_mpa": 41.8,
+   "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
    "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
@@ -61,8 +61,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.37,
-   "frame_stress_mpa": 24.5,
+   "frame_sf": 8.49,
+   "frame_stress_mpa": 24.1,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -96,8 +96,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 3.14,
-   "frame_stress_mpa": 65.2,
+   "frame_sf": 3.04,
+   "frame_stress_mpa": 67.5,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -131,9 +131,9 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.38,
-   "frame_stress_mpa": 27.8,
-   "frame_case": "transport",
+   "frame_sf": 7.42,
+   "frame_stress_mpa": 27.6,
+   "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
    "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
@@ -166,8 +166,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 10.56,
-   "frame_stress_mpa": 19.4,
+   "frame_sf": 10.26,
+   "frame_stress_mpa": 20.0,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -201,8 +201,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 12.51,
-   "frame_stress_mpa": 16.4,
+   "frame_sf": 12.79,
+   "frame_stress_mpa": 16.0,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -236,8 +236,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 4.52,
-   "frame_stress_mpa": 45.4,
+   "frame_sf": 4.38,
+   "frame_stress_mpa": 46.8,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -271,8 +271,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 5.24,
-   "frame_stress_mpa": 39.1,
+   "frame_sf": 5.32,
+   "frame_stress_mpa": 38.5,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -306,8 +306,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 6.5,
-   "frame_stress_mpa": 31.5,
+   "frame_sf": 6.72,
+   "frame_stress_mpa": 30.5,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -341,8 +341,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.12,
-   "frame_stress_mpa": 28.8,
+   "frame_sf": 7.28,
+   "frame_stress_mpa": 28.2,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -888,8 +888,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.99,
-   "frame_stress_mpa": 22.8,
+   "frame_sf": 7.13,
+   "frame_stress_mpa": 28.7,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -923,8 +923,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 19.0,
-   "frame_stress_mpa": 10.8,
+   "frame_sf": 13.42,
+   "frame_stress_mpa": 15.3,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -958,9 +958,9 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 12.34,
-   "frame_stress_mpa": 16.6,
-   "frame_case": "corner",
+   "frame_sf": 14.14,
+   "frame_stress_mpa": 14.5,
+   "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
    "cat_desc": "Square tube 1.5 x 1.5 x 0.065 in, A554 304, 20 ft lengths / remnants",
@@ -1565,8 +1565,8 @@
    "group": "cart_deck",
    "surface_temp_c": 20.8,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 3.78,
-   "frame_stress_mpa": 54.2,
+   "frame_sf": 3.79,
+   "frame_stress_mpa": 54.0,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -1600,8 +1600,8 @@
    "group": "cart_deck",
    "surface_temp_c": 20.8,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.31,
-   "frame_stress_mpa": 28.0,
+   "frame_sf": 7.51,
+   "frame_stress_mpa": 27.3,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -1635,8 +1635,8 @@
    "group": "cart_deck",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.18,
-   "frame_stress_mpa": 28.6,
+   "frame_sf": 7.12,
+   "frame_stress_mpa": 28.8,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -1670,8 +1670,8 @@
    "group": "cart_deck",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 10.17,
-   "frame_stress_mpa": 20.2,
+   "frame_sf": 10.21,
+   "frame_stress_mpa": 20.1,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -1705,8 +1705,8 @@
    "group": "cart_deck",
    "surface_temp_c": 20.4,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 5.96,
-   "frame_stress_mpa": 34.4,
+   "frame_sf": 5.92,
+   "frame_stress_mpa": 34.7,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -1740,7 +1740,7 @@
    "group": "cart_deck",
    "surface_temp_c": 20.4,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 6.07,
+   "frame_sf": 6.06,
    "frame_stress_mpa": 33.8,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -1775,8 +1775,8 @@
    "group": "cart_deck",
    "surface_temp_c": 36.8,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 5.53,
-   "frame_stress_mpa": 37.1,
+   "frame_sf": 5.5,
+   "frame_stress_mpa": 37.3,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -1810,8 +1810,8 @@
    "group": "cart_deck",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 15.99,
-   "frame_stress_mpa": 12.8,
+   "frame_sf": 16.11,
+   "frame_stress_mpa": 12.7,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -4400,7 +4400,7 @@
    "mass_kg": 0.1,
    "mass_items": [],
    "catalog": "ceramic_standoff",
-   "surface_temp_c": 25.9,
+   "surface_temp_c": 25.8,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
    "cat_model": "steatite standoff M8",
@@ -4464,7 +4464,7 @@
    "mass_kg": 0.1,
    "mass_items": [],
    "catalog": "ceramic_standoff",
-   "surface_temp_c": 25.9,
+   "surface_temp_c": 25.8,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
    "cat_model": "steatite standoff M8",
@@ -5231,14 +5231,14 @@
    "evidence": "Jomar T-203 FIP x FIP spec sheet, 102-303 1/2 in: A 2.45, B 1.63, C 2.32 in; UL YRPV/YSDT, CSA Z21.15",
    "material": "brass",
    "source": "buy",
-   "note": "Jomar T-203 102-303 1/2 in FIP gas ball valve (UL YRPV / YSDT, CSA Z21.15), 1/8 in side tap = inlet test point; lever turns across the line to close",
+   "note": "Jomar T-203 102-303 1/2 in FIP gas ball valve (UL YRPV / YSDT, CSA Z21.15), 1/8 in side tap = inlet test point; lever along the line = open, across = closed",
    "design_temp_c": null,
    "bbox_mm": [
     668.3,
     26.5,
     720.0,
     730.5,
-    99.4,
+    65.8,
     776.0
    ],
    "mass_kg": 0.38,
@@ -6936,17 +6936,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "fab-shop",
-   "note": "6.7 in Lapple cyclone, 16 ga 304: tangential 3.35 x 1.47 in inlet, 3.35 in vortex finder, 13.4 + 13.4 in body + cone (0011, 0019)",
+   "note": "6.7 in Lapple cyclone, 16 ga 304: tangential 4.02 x 1.23 in inlet, 4.00 in vortex finder, 13.4 + 13.4 in body + cone (0011, 0019)",
    "design_temp_c": 223,
    "bbox_mm": [
     837.4,
     417.6,
-    864.8,
+    873.4,
     1085.1,
-    621.4,
-    1553.8
+    624.5,
+    1554.1
    ],
-   "mass_kg": 4.47,
+   "mass_kg": 4.62,
    "mass_items": [],
    "catalog": null,
    "temp_source": "airflow model, hottest case (decision 0011)"
@@ -6965,13 +6965,13 @@
    "design_temp_c": 203,
    "bbox_mm": [
     892.0,
-    428.4,
+    431.4,
     612.6,
     1108.0,
-    644.4,
-    864.8
+    647.4,
+    873.4
    ],
-   "mass_kg": 1.84,
+   "mass_kg": 1.88,
    "mass_items": [],
    "catalog": "chaff_can",
    "temp_source": "airflow model, hottest case (decision 0011)",
@@ -7024,10 +7024,10 @@
     67.5,
     772.8,
     1221.2,
-    593.7,
-    1866.1
+    596.7,
+    1874.6
    ],
-   "mass_kg": 8.88,
+   "mass_kg": 8.9,
    "mass_items": [],
    "catalog": "duct_4in",
    "bends_mm": [
@@ -7063,9 +7063,9 @@
     744.4,
     1173.2,
     210.5,
-    1465.6
+    1474.1
    ],
-   "mass_kg": 1.11,
+   "mass_kg": 1.12,
    "mass_items": [],
    "catalog": "fiber_blanket",
    "surface_temp_c": 32.3,
@@ -7092,10 +7092,10 @@
    "bbox_mm": [
     827.7,
     69.5,
-    1523.1,
+    1531.6,
     1055.3,
     204.8,
-    1574.6
+    1583.1
    ],
    "mass_kg": 1.72,
    "mass_items": [],
@@ -7124,10 +7124,10 @@
    "bbox_mm": [
     907.7,
     69.5,
-    1483.6,
+    1492.1,
     1055.3,
     180.1,
-    1507.6
+    1516.1
    ],
    "mass_kg": 0.25,
    "mass_items": [],
@@ -7263,7 +7263,7 @@
    "group": "cart_deck",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 16.2,
+   "frame_sf": 16.17,
    "frame_stress_mpa": 12.7,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -7547,7 +7547,7 @@
    "mass_kg": 2.1,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 25.7,
+   "surface_temp_c": 25.1,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "front_shelf_plate": {
@@ -7571,10 +7571,10 @@
     711.2,
     612.6
    ],
-   "mass_kg": 8.01,
+   "mass_kg": 9.18,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 41.3,
+   "surface_temp_c": 39.1,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "cooling_plenum": {
@@ -7597,7 +7597,7 @@
     609.2,
     772.6
    ],
-   "mass_kg": 7.41,
+   "mass_kg": 7.82,
    "mass_items": [],
    "catalog": null
   },
@@ -7674,7 +7674,7 @@
    "mass_kg": 0.8,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 24.1,
+   "surface_temp_c": 23.7,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "agitator_shaft": {
@@ -7700,7 +7700,7 @@
    "mass_kg": 0.28,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 26.8,
+   "surface_temp_c": 26.1,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "agitator_gearmotor": {
@@ -7738,7 +7738,7 @@
     }
    ],
    "catalog": "agitator_motor",
-   "surface_temp_c": 30.7,
+   "surface_temp_c": 29.6,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
    "cat_model": "6IK + 6GU-150K",
@@ -7753,36 +7753,89 @@
     "cooling",
     "controls"
    ],
-   "fidelity": "L0",
-   "evidence": "",
+   "fidelity": "L2",
+   "evidence": "Cincinnati Fan CF-PB-TECH-24 p16-17: PB-8 arr. 4 housing extents, inlet/outlet collars, pedestal and bolt pattern (data 'exhaust_blower_pb8'); housing turned per the catalog discharge positions (0035)",
    "material": "steel",
    "source": "buy",
-   "note": "cooling fan + inlet transition under the shelf, discharging forward through a grille and filter (envelope; see PHY-51 for the fan choice)",
-   "design_temp_c": null,
+   "note": "Cincinnati Fan PB-8 arr. 4, 151-400 F build (heat slinger, motor out of the airstream), opposite hand to the exhaust blower, housing turned to side discharge (+Y, low); 1/2 hp 115 V 1-ph on a relay (0035; CF-PB-TECH-24 p16-17)",
+   "design_temp_c": 180,
    "bbox_mm": [
-    -468.6,
-    410.6,
-    266.5,
-    -198.6,
-    710.2,
-    609.6
+    -558.2,
+    404.6,
+    200.0,
+    -120.0,
+    696.3,
+    541.9
    ],
-   "mass_kg": 8.35,
+   "mass_kg": 22.68,
    "mass_items": [
     {
-     "label": "AC Infinity CLOUDLINE T10, AI-CLT10",
-     "kg": 8.346,
+     "label": "PB-8 arr. 4 incl. 1/2 hp motor",
+     "kg": 22.68,
      "source": "shipping"
     }
    ],
    "catalog": "cooling_fan",
-   "surface_temp_c": 24.5,
+   "surface_temp_c": 20.7,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "AC Infinity",
-   "cat_model": "Cloudline T10",
-   "cat_desc": "Inline EC fan, 10 in, speed control",
-   "cat_usd": 200,
+   "cat_maker": "Cincinnati Fan",
+   "cat_model": "PB-8 arr. 4",
+   "cat_desc": "Radial blower, 8 x 2.75 in wheel, arr. 4, 151-400 F build (heat slinger, motor out of the airstream), 1/2 hp 56-frame 115 V 1-ph TEFC on a relay: same model as the exhaust blower (0035)",
+   "cat_usd": 1050,
    "cat_verified": false
+  },
+  "cooling_fan_inlet_box": {
+   "name": "cooling_fan_inlet_box",
+   "subsystem": "cooling",
+   "layers": [
+    "cooling"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "16 ga 304 inlet box: shelf-plate slot down to the cooling fan's 4 in inlet collar, V-band / gasket at the collar (0035)",
+   "design_temp_c": 180,
+   "bbox_mm": [
+    -135.0,
+    470.2,
+    352.5,
+    -25.0,
+    625.2,
+    609.6
+   ],
+   "mass_kg": 1.34,
+   "mass_items": [],
+   "catalog": null,
+   "surface_temp_c": 32.4,
+   "surface_temp_source": "heat network (PHY-63)"
+  },
+  "cooling_fan_rails": {
+   "name": "cooling_fan_rails",
+   "subsystem": "cooling",
+   "layers": [
+    "cooling",
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "make",
+   "note": "two 1.5 in 304 tubes across the base extension, flush with the rail tops, angle clips at each end; the cooling fan's pedestal bolts on (4 x M10)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    -423.1,
+    38.1,
+    161.9,
+    -251.9,
+    673.1,
+    200.0
+   ],
+   "mass_kg": 2.73,
+   "mass_items": [],
+   "catalog": null,
+   "surface_temp_c": 20.3,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "drop_chute": {
    "name": "drop_chute",
@@ -7834,7 +7887,7 @@
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 21.2,
+   "surface_temp_c": 21.1,
    "surface_temp_source": "heat network (PHY-63)",
    "frame_sf": 31.64,
    "frame_stress_mpa": 6.5,
@@ -7901,7 +7954,7 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 23.3,
+   "surface_temp_c": 22.9,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
@@ -7934,10 +7987,10 @@
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 21.2,
+   "surface_temp_c": 21.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 33.06,
-   "frame_stress_mpa": 6.2,
+   "frame_sf": 482.96,
+   "frame_stress_mpa": 0.4,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -8001,7 +8054,7 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 23.3,
+   "surface_temp_c": 22.9,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
@@ -8034,10 +8087,10 @@
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 21.2,
+   "surface_temp_c": 21.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 13.19,
-   "frame_stress_mpa": 15.5,
+   "frame_sf": 12.32,
+   "frame_stress_mpa": 16.6,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -8101,7 +8154,7 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 23.3,
+   "surface_temp_c": 22.9,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
@@ -8134,10 +8187,10 @@
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 21.2,
+   "surface_temp_c": 21.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 482.96,
-   "frame_stress_mpa": 0.4,
+   "frame_sf": 151.3,
+   "frame_stress_mpa": 1.4,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -8201,7 +8254,7 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 23.3,
+   "surface_temp_c": 22.9,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
@@ -8235,8 +8288,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 4.7,
-   "frame_stress_mpa": 43.6,
+   "frame_sf": 4.78,
+   "frame_stress_mpa": 42.9,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -8334,8 +8387,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.47,
-   "frame_stress_mpa": 27.5,
+   "frame_sf": 7.69,
+   "frame_stress_mpa": 26.6,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -8433,8 +8486,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 3.7,
-   "frame_stress_mpa": 55.4,
+   "frame_sf": 3.64,
+   "frame_stress_mpa": 56.3,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -8532,8 +8585,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.09,
-   "frame_stress_mpa": 28.9,
+   "frame_sf": 6.95,
+   "frame_stress_mpa": 29.5,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "304-SQ-1.5x0.065",
@@ -8652,7 +8705,7 @@
     619.1,
     356.0
    ],
-   "mass_kg": 5.0,
+   "mass_kg": 4.77,
    "mass_items": [
     {
      "label": "drum_vfd",
@@ -8672,11 +8725,6 @@
     {
      "label": "tc_module x2",
      "kg": 0.28,
-     "source": "net"
-    },
-    {
-     "label": "flame_safeguard",
-     "kg": 0.227,
      "source": "net"
     },
     {
@@ -8824,6 +8872,49 @@
    "catalog": null,
    "surface_temp_c": 57.0,
    "surface_temp_source": "heat network (PHY-63)"
+  },
+  "ignition_box": {
+   "name": "ignition_box",
+   "subsystem": "controls",
+   "layers": [
+    "controls",
+    "heat"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "ignition box (16 ga 304, gasketed lid) holding the DSI flame safeguard by the burner; hung from deck cross member 1 (0036)",
+   "design_temp_c": 60,
+   "bbox_mm": [
+    152.0,
+    92.0,
+    489.0,
+    304.0,
+    194.0,
+    571.5
+   ],
+   "mass_kg": 1.08,
+   "mass_items": [
+    {
+     "label": "16 ga 304 box (solid)",
+     "kg": 0.85,
+     "source": "solid"
+    },
+    {
+     "label": "Fenwal 35-60 series DSI (35-605601-101 not confirmed on sheet)",
+     "kg": 0.227,
+     "source": "net"
+    }
+   ],
+   "catalog": "ignition_box",
+   "surface_temp_c": 20.2,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "make",
+   "cat_model": "laser + brake",
+   "cat_desc": "Ignition box by the burner for the DSI flame safeguard: 16 ga 304, folded, gasketed lid, 6 x 4 x 3 in, under the deck (keeps the spark lead under 3 ft)",
+   "cat_usd": 40,
+   "cat_verified": false
   },
   "cable_posts": {
    "name": "cable_posts",
@@ -10224,28 +10315,28 @@
     ],
     [
      1000.0,
-     485.30129,
-     1245.2053999999998
+     488.36452999999995,
+     1253.7143999999998
     ],
     [
      1000.0,
-     536.35529,
-     1265.2053999999998
+     539.4185299999999,
+     1273.7143999999998
     ],
     [
      1000.0,
-     536.35529,
-     1545.5654
+     539.4185299999999,
+     1554.0744
     ],
     [
      1000.0,
-     536.35529,
-     1808.7654
+     539.4185299999999,
+     1817.2744
     ],
     [
      1000.0,
      124.8,
-     1808.7654
+     1817.2744
     ],
     [
      1000.0,
@@ -10427,18 +10518,18 @@
    "fan_inlet_duct": [
     [
      1000.0,
-     536.35529,
-     1545.5654
+     539.4185299999999,
+     1554.0744
     ],
     [
      1000.0,
-     536.35529,
-     1808.7654
+     539.4185299999999,
+     1817.2744
     ],
     [
      1000.0,
      124.8,
-     1808.7654
+     1817.2744
     ],
     [
      1000.0,
@@ -10655,8 +10746,8 @@
      "part": "cyclone",
      "center": [
       1000.0,
-      536.35529,
-      1545.5654
+      539.4185299999999,
+      1554.0744
      ],
      "normal": [
       0,
@@ -10665,7 +10756,7 @@
      ],
      "shape": [
       "round",
-      88.09
+      104.59746
      ],
      "rim_tol": 2.5
     },
@@ -10673,8 +10764,8 @@
      "part": "fan_inlet_duct",
      "center": [
       1000.0,
-      536.35529,
-      1545.5654
+      539.4185299999999,
+      1554.0744
      ],
      "normal": [
       0,
@@ -10683,7 +10774,7 @@
      ],
      "shape": [
       "round",
-      88.09
+      104.59746
      ],
      "rim_tol": 2.5
     },
@@ -10795,18 +10886,18 @@
    "fan_inlet_duct": [
     [
      1000.0,
-     536.35529,
-     1545.5654
+     539.4185299999999,
+     1554.0744
     ],
     [
      1000.0,
-     536.35529,
-     1808.7654
+     539.4185299999999,
+     1817.2744
     ],
     [
      1000.0,
      124.8,
-     1808.7654
+     1817.2744
     ],
     [
      1000.0,
@@ -10826,7 +10917,7 @@
     0
    ],
    "fan_inlet_duct": [
-    1.8566206900000002,
+    1.8681929300000002,
     3
    ],
    "stack": 0.9614000000000001
@@ -10965,10 +11056,10 @@
     ]
    },
    {
-    "tag": "BZ-501",
-    "cable": "cable_ignition",
-    "cls": "noisy",
-    "od": 7.0,
+    "tag": "JB-505",
+    "cable": "cable_sihf7",
+    "cls": "signal",
+    "od": 9.0,
     "stage": 1,
     "pts": [
      [
@@ -10987,117 +11078,24 @@
       324.2
      ],
      [
-      120.0,
+      155.0,
       63.3,
       324.2
      ],
      [
-      120.0,
+      155.0,
       63.3,
       498.9
      ],
      [
-      120.0,
-      63.3,
-      780.0
-     ],
-     [
-      245.1,
-      163.2,
-      764.1
-     ]
-    ]
-   },
-   {
-    "tag": "BE-502",
-    "cable": "cable_mgt",
-    "cls": "control",
-    "od": 6.0,
-    "stage": 1,
-    "pts": [
-     [
-      646.2,
-      265.3,
-      324.2
-     ],
-     [
-      576.2,
-      265.3,
-      324.2
-     ],
-     [
-      576.2,
-      63.3,
-      324.2
-     ],
-     [
-      120.0,
-      63.3,
-      324.2
-     ],
-     [
-      120.0,
+      230.0,
       63.3,
       498.9
      ],
      [
-      120.0,
-      63.3,
-      785.0
-     ],
-     [
-      265.1,
-      163.2,
-      764.1
-     ]
-    ]
-   },
-   {
-    "tag": "XV-503",
-    "cable": "cable_mgt",
-    "cls": "control",
-    "od": 6.0,
-    "stage": 1,
-    "pts": [
-     [
-      646.2,
-      297.1,
-      324.2
-     ],
-     [
-      576.2,
-      297.1,
-      324.2
-     ],
-     [
-      576.2,
-      63.3,
-      324.2
-     ],
-     [
-      120.0,
-      63.3,
-      324.2
-     ],
-     [
-      120.0,
-      63.3,
-      498.9
-     ],
-     [
-      120.0,
-      63.3,
-      850.0
-     ],
-     [
-      425.0,
-      63.3,
-      850.0
-     ],
-     [
-      485.0,
-      63.3,
-      834.0
+      290.0,
+      92.0,
+      530.0
      ]
     ]
    },
@@ -11110,12 +11108,12 @@
     "pts": [
      [
       646.2,
-      328.8,
+      265.3,
       324.2
      ],
      [
       576.2,
-      328.8,
+      265.3,
       324.2
      ],
      [
@@ -11154,12 +11152,12 @@
     "pts": [
      [
       646.2,
-      360.6,
+      297.1,
       324.2
      ],
      [
       576.2,
-      360.6,
+      297.1,
       324.2
      ],
      [
@@ -11198,12 +11196,12 @@
     "pts": [
      [
       646.2,
-      392.3,
+      328.8,
       324.2
      ],
      [
       576.2,
-      392.3,
+      328.8,
       324.2
      ],
      [
@@ -11222,14 +11220,24 @@
       498.9
      ],
      [
-      -120.0,
-      560.0,
+      -470.2,
+      63.3,
       498.9
      ],
      [
-      -198.6,
-      560.0,
-      500.0
+      -470.2,
+      63.3,
+      600.0
+     ],
+     [
+      -470.2,
+      553.5,
+      600.0
+     ],
+     [
+      -470.2,
+      553.5,
+      501.9
      ]
     ]
    },
@@ -11242,12 +11250,12 @@
     "pts": [
      [
       646.2,
-      424.1,
+      360.6,
       324.2
      ],
      [
       576.2,
-      424.1,
+      360.6,
       324.2
      ],
      [
@@ -11723,12 +11731,12 @@
      ],
      [
       1060.0,
-      536.4,
+      539.4,
       498.9
      ],
      [
       1060.0,
-      536.4,
+      539.4,
       601.6
      ]
     ]
@@ -11956,6 +11964,98 @@
       662.8,
       388.6,
       839.4
+     ]
+    ]
+   },
+   {
+    "tag": "BZ-501",
+    "cable": "cable_ignition",
+    "cls": "noisy",
+    "od": 7.0,
+    "stage": 1,
+    "pts": [
+     [
+      152.0,
+      100.0,
+      530.0
+     ],
+     [
+      120.0,
+      63.3,
+      530.0
+     ],
+     [
+      120.0,
+      63.3,
+      780.0
+     ],
+     [
+      245.1,
+      163.2,
+      764.1
+     ]
+    ]
+   },
+   {
+    "tag": "BE-502",
+    "cable": "cable_mgt",
+    "cls": "control",
+    "od": 6.0,
+    "stage": 1,
+    "pts": [
+     [
+      152.0,
+      110.0,
+      535.0
+     ],
+     [
+      120.0,
+      63.3,
+      535.0
+     ],
+     [
+      120.0,
+      63.3,
+      785.0
+     ],
+     [
+      265.1,
+      163.2,
+      764.1
+     ]
+    ]
+   },
+   {
+    "tag": "XV-503",
+    "cable": "cable_mgt",
+    "cls": "control",
+    "od": 6.0,
+    "stage": 1,
+    "pts": [
+     [
+      152.0,
+      120.0,
+      530.0
+     ],
+     [
+      120.0,
+      63.3,
+      530.0
+     ],
+     [
+      120.0,
+      63.3,
+      850.0
+     ],
+     [
+      425.0,
+      63.3,
+      850.0
+     ],
+     [
+      485.0,
+      63.3,
+      834.0
      ]
     ]
    }
@@ -12508,21 +12608,21 @@
  },
  "fidelity": {
   "by_level": {
-   "L0": 1,
-   "L1": 193,
-   "L2": 136,
+   "L0": 0,
+   "L1": 196,
+   "L2": 137,
    "L3": 0
   },
   "mass_by_level": {
-   "L0": 8.3,
-   "L1": 325.9,
-   "L2": 40.5,
+   "L0": 0.0,
+   "L1": 332.6,
+   "L2": 63.2,
    "L3": 0.0
   },
   "typed_masses": 21,
   "catalog_verified": 7,
-  "catalog_total": 93,
-  "params_assumed": 75,
+  "catalog_total": 94,
+  "params_assumed": 76,
   "physics": [
    {
     "key": "checks",
@@ -12678,11 +12778,11 @@
   "physics_cad_coupled": 6,
   "baseline": {
    "parts": 123,
-   "parts_L0": 1,
+   "parts_L0": 0,
    "mass_L0_frac": 0.025,
    "typed_masses": 22,
    "catalog_verified": 7,
-   "params_assumed": 75,
+   "params_assumed": 76,
    "physics_cad_coupled": 6,
    "joints_unmodelled": 16,
    "fasteners_unsized": 25,
@@ -12691,6 +12791,7 @@
    "mass_real_frac": 0.93
   }
  },
+ "vendor_cad": [],
  "checks": [
   {
    "name": "Drum max speed vs critical speed",
@@ -12870,7 +12971,7 @@
   },
   {
    "name": "Cyclone inlet speed at min SCFM (hot)",
-   "value": 10.126876629249786,
+   "value": 10.099207567421237,
    "unit": "m/s",
    "limit": "10-25 m/s",
    "passed": true,
@@ -12878,7 +12979,7 @@
   },
   {
    "name": "Cyclone inlet speed at max SCFM (hot)",
-   "value": 13.5613625076024,
+   "value": 13.524309604576167,
    "unit": "m/s",
    "limit": "10-25 m/s",
    "passed": true,
@@ -12886,7 +12987,7 @@
   },
   {
    "name": "Cyclone catches the smallest chaff at min SCFM",
-   "value": 99.22158100687243,
+   "value": 99.2173432828927,
    "unit": "%",
    "limit": ">= 99 %",
    "passed": true,
@@ -12894,15 +12995,15 @@
   },
   {
    "name": "Fan speed needed, hot max SCFM",
-   "value": 103.16568456846957,
+   "value": 94.04422082029686,
    "unit": "% of 60 Hz",
    "limit": "<= 100 %",
-   "passed": false,
-   "note": "82 ACFM at 3.02 in WC, damper 30 deg, bleed 2 SCFM"
+   "passed": true,
+   "note": "82 ACFM at 2.49 in WC, damper 30 deg, bleed 2 SCFM"
   },
   {
    "name": "Fan shaft power, hot max SCFM",
-   "value": 73.27834893621844,
+   "value": 60.32481226872489,
    "unit": "W",
    "limit": "<= 298 W (80 % of motor)",
    "passed": true,
@@ -12910,15 +13011,15 @@
   },
   {
    "name": "Fan speed needed, cold max SCFM",
-   "value": 69.74065416372315,
+   "value": 64.44017716192282,
    "unit": "% of 60 Hz",
    "limit": "<= 100 %",
    "passed": true,
-   "note": "53 ACFM at 2.07 in WC, damper 30 deg, bleed 0 SCFM"
+   "note": "53 ACFM at 1.76 in WC, damper 30 deg, bleed 0 SCFM"
   },
   {
    "name": "Fan shaft power, cold max SCFM",
-   "value": 32.17252891740235,
+   "value": 27.29680562102301,
    "unit": "W",
    "limit": "<= 298 W (80 % of motor)",
    "passed": true,
@@ -12926,19 +13027,19 @@
   },
   {
    "name": "Fan speed needed, cold min SCFM (VFD low end)",
-   "value": 46.269976152871905,
+   "value": 41.66302023932838,
    "unit": "% of 60 Hz",
    "limit": ">= 33 %",
    "passed": true,
-   "note": "40 ACFM at 0.90 in WC, damper wide open"
+   "note": "40 ACFM at 0.72 in WC, damper wide open"
   },
   {
    "name": "Fan inlet temperature within the fan's rating (with bleed)",
-   "value": 165.00000000000006,
+   "value": 165.0,
    "unit": "C",
    "limit": "<= 204 C",
    "passed": true,
-   "note": "before bleed 172 C; bleed 2 SCFM through 0.1 in^2"
+   "note": "before bleed 168 C; bleed 1 SCFM through 0.0 in^2"
   },
   {
    "name": "Design damper angle matches the thermal model's dilution",
@@ -12949,36 +13050,28 @@
    "note": "damper 74 deg at 50 SCFM"
   },
   {
-   "name": "Cool a max batch to 40 C at 500 CFM",
-   "value": 0.8844374532689326,
+   "name": "Cooling fan delivers its minimum flow into a max batch",
+   "value": 340.56926004276966,
+   "unit": "CFM",
+   "limit": ">= 300 CFM",
+   "passed": true,
+   "note": "PB-8 arr. 4 at 3450 rpm (CF-PB-TECH-24 p8), two-point fit"
+  },
+  {
+   "name": "Cool a max batch to 40 C at the fan's flow",
+   "value": 1.1016649172061614,
    "unit": "min",
    "limit": "<= 4.0 min",
    "passed": true,
-   "note": "from 213 C, bean mean; bed 1.19 in deep, h 183 W/m2K, NTU 1.39"
+   "note": "341 CFM from 213 C, bean mean; bed 1.19 in deep, h 146 W/m2K, NTU 1.64"
   },
   {
-   "name": "Tray pressure drop at 600 CFM, max batch (value fan's range)",
-   "value": 0.939746614270824,
-   "unit": "in WC",
-   "limit": "<= 1.0 in WC",
-   "passed": true,
-   "note": "Cloudline T10 falls off above ~1 in WC (07 \u00a75)"
-  },
-  {
-   "name": "Upgrade fan delivers the design flow into a max batch",
-   "value": 519.4580079718746,
-   "unit": "CFM",
-   "limit": ">= 500 CFM",
-   "passed": true,
-   "note": "Fantech FG 12 EC, two-point fit"
-  },
-  {
-   "name": "Cooling-fan inlet air within an EC inline fan's rating",
-   "value": 165.03088639253394,
+   "name": "Cooling-fan inlet air within the fan's rating",
+   "value": 175.53286807524682,
    "unit": "C",
-   "limit": "<= 60 C",
-   "passed": 0.0,
-   "note": "peak at the start of the cool; above the rating for 24 s"
+   "limit": "<= 204 C",
+   "passed": 1.0,
+   "note": "peak at the start of the cool; PB-8 151-400 F build, motor out of the airstream"
   },
   {
    "name": "I/O tags are unique",
@@ -13102,35 +13195,35 @@
   },
   {
    "name": "Spark lead from the flame safeguard to the igniter",
-   "value": 5.838695809148868,
+   "value": 2.758562082328988,
    "unit": "ft",
    "limit": "<= 3 ft",
-   "passed": false,
+   "passed": true,
    "note": "DSI modules limit the high-voltage lead [datasheet, verify]"
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 14.685695709738637,
+   "value": 15.673612555408324,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 30.9 in high, 377 kg; push-to-tip 787 N at the handle"
+   "note": "worst left (-Y); CoM 30.0 in high, 398 kg; push-to-tip 866 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 14.685695709738637,
+   "value": 15.673612555408324,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 30.9 in high, 377 kg; push-to-tip 787 N at the handle"
+   "note": "worst left (-Y); CoM 30.0 in high, 398 kg; push-to-tip 866 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 15.76524246558594,
+   "value": 16.833826169629003,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 29.4 in high, 352 kg; push-to-tip 753 N at the handle"
+   "note": "worst left (-Y); CoM 28.6 in high, 373 kg; push-to-tip 832 N at the handle"
   },
   {
    "name": "Overall width rolling (incl. caster swivel)",
@@ -13142,23 +13235,23 @@
   },
   {
    "name": "Frame model in equilibrium (reactions = weight)",
-   "value": 99.9999999984055,
+   "value": 99.99999999769607,
    "unit": "%",
    "limit": "100 +/- 1 %",
    "passed": 1.0,
-   "note": "368 kg on the casters"
+   "note": "389 kg on the casters"
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.143642913691178,
+   "value": 3.037412123921139,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
-   "note": "worst base_long_rail_left: 65 MPa (transport; cases: 2 g vertical, 1 g + 0.5 g braking / cornering)"
+   "note": "worst base_long_rail_left: 67 MPa (transport; cases: 2 g vertical, 1 g + 0.5 g braking / cornering)"
   },
   {
    "name": "Deck long rails at the transport factor (3D frame model)",
-   "value": 3.7795837879679963,
+   "value": 3.7939502679497727,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -13166,7 +13259,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.49957246595708,
+   "value": 0.4970468433674809,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
@@ -13174,15 +13267,15 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 15.165020948221779,
+   "value": 15.060752050013232,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
-   "note": "modes: 15.2, 19.7, 24.4"
+   "note": "modes: 15.1, 19.6, 24.6"
   },
   {
    "name": "Housing skin: heat network agrees with the thermal model",
-   "value": 27.426539008164326,
+   "value": 27.42653898772411,
    "unit": "C",
    "limit": "51 +/- 20 C",
    "passed": false,
@@ -13190,7 +13283,7 @@
   },
   {
    "name": "Touchable frame and guard surfaces below the brief-contact limit",
-   "value": 26.64573987540003,
+   "value": 26.64573986338648,
    "unit": "C",
    "limit": "<= 60 C",
    "passed": true,
@@ -13198,7 +13291,7 @@
   },
   {
    "name": "Push handle below the grip limit",
-   "value": 20.036654759278118,
+   "value": 20.03646452472449,
    "unit": "C",
    "limit": "<= 43 C",
    "passed": true,
@@ -13206,7 +13299,7 @@
   },
   {
    "name": "Casters below their temperature limit",
-   "value": 20.088338576659236,
+   "value": 20.08805436379092,
    "unit": "C",
    "limit": "<= 70 C",
    "passed": true,
@@ -13214,7 +13307,7 @@
   },
   {
    "name": "Drum bearings below the grease limit (heat network)",
-   "value": 105.75219919250193,
+   "value": 105.75219915684256,
    "unit": "C",
    "limit": "<= 120 C",
    "passed": true,
@@ -13222,7 +13315,7 @@
   },
   {
    "name": "Virtual turning point vs real gas drums, 5lb",
-   "value": 72.20180254437457,
+   "value": 74.83021880045936,
    "unit": "C",
    "limit": "63-83 C (logs 73-73)",
    "passed": 1.0,
@@ -13230,7 +13323,7 @@
   },
   {
    "name": "Virtual turning point vs real gas drums, 1lb",
-   "value": 100.79967702166056,
+   "value": 103.3444843695541,
    "unit": "C",
    "limit": "85-126 C (logs 95-116)",
    "passed": 1.0,
