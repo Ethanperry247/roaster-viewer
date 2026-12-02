@@ -160,6 +160,8 @@
     #legend.show-mobile { display: block; bottom: auto; top: 12px; }
     .mobile-only { display: inline-block; }
   }
+  .dim3d { font: 600 11px/1.2 system-ui, sans-serif; color: #fff; background: #c0392b; padding: 2px 6px;
+           border-radius: 4px; white-space: nowrap; pointer-events: none; }
 </style>
 <script type="importmap">
 { "imports": {
@@ -215,6 +217,7 @@
 
     <h2>Overlays</h2>
     <label class="row" title="Names on the main parts of the machine"><input type="checkbox" id="ov-names" checked> Names of the main parts</label>
+    <label class="row" title="Overall length, width and height, and the working heights (inches and mm)"><input type="checkbox" id="ov-dims"> Dimensions</label>
     <label class="row" title="The path the hot air takes, from the oven through the drum to the stack"><input type="checkbox" id="ov-air" checked> Air path (animated)</label>
     <label class="row" id="ov-cfd-row" style="display:none" title="Computed 3D airflow (OpenFOAM) through the plenum, drum and hood"><input type="checkbox" id="ov-cfd"> 3D airflow simulation (CFD)</label>
     <label class="row" title="Thermocouples, switches and their tags"><input type="checkbox" id="ov-sensors"> Sensors (with live readings)</label>

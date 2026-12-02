@@ -26,8 +26,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.91,
-   "frame_stress_mpa": 40.1,
+   "frame_sf": 8.55,
+   "frame_stress_mpa": 37.1,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -61,7 +61,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 15.09,
+   "frame_sf": 15.07,
    "frame_stress_mpa": 21.0,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -90,14 +90,14 @@
     38.1,
     200.0
    ],
-   "mass_kg": 3.75,
+   "mass_kg": 3.74,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 3.62,
-   "frame_stress_mpa": 87.5,
+   "frame_sf": 3.82,
+   "frame_stress_mpa": 83.1,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -125,14 +125,14 @@
     711.2,
     200.0
    ],
-   "mass_kg": 3.75,
+   "mass_kg": 3.74,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.68,
-   "frame_stress_mpa": 36.5,
+   "frame_sf": 8.81,
+   "frame_stress_mpa": 36.0,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -166,8 +166,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 20.68,
-   "frame_stress_mpa": 15.3,
+   "frame_sf": 21.84,
+   "frame_stress_mpa": 14.5,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -201,8 +201,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 24.16,
-   "frame_stress_mpa": 13.1,
+   "frame_sf": 25.58,
+   "frame_stress_mpa": 12.4,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -236,8 +236,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 5.37,
-   "frame_stress_mpa": 59.0,
+   "frame_sf": 5.64,
+   "frame_stress_mpa": 56.2,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -271,8 +271,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 6.99,
-   "frame_stress_mpa": 45.4,
+   "frame_sf": 7.42,
+   "frame_stress_mpa": 42.7,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -306,8 +306,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.25,
-   "frame_stress_mpa": 38.4,
+   "frame_sf": 8.47,
+   "frame_stress_mpa": 37.4,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -341,8 +341,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 9.05,
-   "frame_stress_mpa": 35.0,
+   "frame_sf": 9.24,
+   "frame_stress_mpa": 34.3,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -888,8 +888,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 13.25,
-   "frame_stress_mpa": 23.9,
+   "frame_sf": 13.32,
+   "frame_stress_mpa": 23.8,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -923,8 +923,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 24.2,
-   "frame_stress_mpa": 13.1,
+   "frame_sf": 24.85,
+   "frame_stress_mpa": 12.8,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -958,8 +958,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 23.87,
-   "frame_stress_mpa": 13.3,
+   "frame_sf": 24.49,
+   "frame_stress_mpa": 12.9,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1565,8 +1565,8 @@
    "group": "cart_deck",
    "surface_temp_c": 20.6,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.06,
-   "frame_stress_mpa": 44.9,
+   "frame_sf": 7.67,
+   "frame_stress_mpa": 41.3,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1600,8 +1600,8 @@
    "group": "cart_deck",
    "surface_temp_c": 20.6,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 12.38,
-   "frame_stress_mpa": 25.6,
+   "frame_sf": 12.27,
+   "frame_stress_mpa": 25.8,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1635,8 +1635,8 @@
    "group": "cart_deck",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 12.61,
-   "frame_stress_mpa": 25.1,
+   "frame_sf": 12.73,
+   "frame_stress_mpa": 24.9,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1670,8 +1670,8 @@
    "group": "cart_deck",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 17.55,
-   "frame_stress_mpa": 18.1,
+   "frame_sf": 17.37,
+   "frame_stress_mpa": 18.3,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1705,8 +1705,8 @@
    "group": "cart_deck",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 10.93,
-   "frame_stress_mpa": 29.0,
+   "frame_sf": 11.21,
+   "frame_stress_mpa": 28.3,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1740,8 +1740,8 @@
    "group": "cart_deck",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 10.02,
-   "frame_stress_mpa": 31.6,
+   "frame_sf": 10.16,
+   "frame_stress_mpa": 31.2,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1775,7 +1775,7 @@
    "group": "cart_deck",
    "surface_temp_c": 34.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 10.12,
+   "frame_sf": 10.13,
    "frame_stress_mpa": 31.3,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -1810,7 +1810,7 @@
    "group": "cart_deck",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 27.47,
+   "frame_sf": 27.68,
    "frame_stress_mpa": 11.5,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -4733,18 +4733,18 @@
    "fidelity": "L1",
    "evidence": "",
    "material": "stainless",
-   "source": "laser",
-   "note": "304 rail + lip; bricks slide in from the side door",
+   "source": "make",
+   "note": "stock 304 angle (lip at the inner edge) + flat bar; bricks slide in from the side door (0051)",
    "design_temp_c": 500,
    "bbox_mm": [
     146.7,
-    407.3,
-    696.9,
+    408.8,
+    699.7,
     385.3,
-    481.3,
-    732.9
+    475.3,
+    737.8
    ],
-   "mass_kg": 1.01,
+   "mass_kg": 0.61,
    "mass_items": [],
    "catalog": null
   },
@@ -5363,7 +5363,7 @@
    "mass_kg": 1.53,
    "mass_items": [],
    "catalog": "frame_tube",
-   "surface_temp_c": 113.9,
+   "surface_temp_c": 114.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -5670,7 +5670,7 @@
    "mass_kg": 0.13,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 59.1,
+   "surface_temp_c": 59.2,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "plenum_spreader_screws": {
@@ -5751,7 +5751,7 @@
    "mass_kg": 3.33,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 58.1,
+   "surface_temp_c": 58.2,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drop_door": {
@@ -5777,7 +5777,7 @@
    "mass_kg": 0.69,
    "mass_items": [],
    "catalog": "hinge",
-   "surface_temp_c": 42.7,
+   "surface_temp_c": 42.8,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
    "cat_model": "304 lift-off hinge",
@@ -5977,11 +5977,11 @@
    "design_temp_c": 150,
    "bbox_mm": [
     132.2,
-    430.1,
-    1095.0,
+    441.6,
+    1077.9,
     218.0,
-    446.1,
-    1111.0
+    457.6,
+    1093.9
    ],
    "mass_kg": 0.04,
    "mass_items": [],
@@ -6137,7 +6137,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "fab-shop",
-   "note": "14 in Sch 5S 304 pipe, faced square; drilled: flight stud slots, countersunk ring screws",
+   "note": "14 in Sch 5S 304 pipe, faced square; drilled: flight stud slots, rear-tab stud holes (0053)",
    "design_temp_c": 222,
    "bbox_mm": [
     200.0,
@@ -6147,7 +6147,7 @@
     533.4,
     1397.7
    ],
-   "mass_kg": 7.07,
+   "mass_kg": 7.09,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air"
@@ -6163,70 +6163,20 @@
    "evidence": "fabrication-ready: DXF with every perforation (1/8 in, 25 % open, web 0.097 in >= 0.5 t per SendCutSend) and the hub / ring bolt holes, from roaster-twin fab (0042)",
    "material": "stainless",
    "source": "laser",
-   "note": "3/16 in 304, 2142 x 1/8 in holes (~25% open annulus); holes omitted in viewer mesh",
+   "note": "3/16 in 304, 2142 x 1/8 in holes (~25% open annulus), 8 bent stud tabs (0053); holes omitted in viewer mesh",
    "design_temp_c": 222,
    "bbox_mm": [
-    403.2,
+    383.2,
     177.8,
     1042.1,
     408.0,
     533.4,
     1397.7
    ],
-   "mass_kg": 3.75,
+   "mass_kg": 3.87,
    "mass_items": [],
    "catalog": null,
    "perforation_holes": 2142,
-   "temp_source": "thermal model, empty machine, 250 C inlet, design air"
-  },
-  "drum_front_lip": {
-   "name": "drum_front_lip",
-   "subsystem": "drum",
-   "layers": [
-    "drum"
-   ],
-   "fidelity": "L1",
-   "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "1/2 in 304 ring (waterjet), 8 radial blind tapped M6 holes",
-   "design_temp_c": 222,
-   "bbox_mm": [
-    200.0,
-    181.8,
-    1046.0,
-    212.7,
-    529.4,
-    1393.7
-   ],
-   "mass_kg": 2.21,
-   "mass_items": [],
-   "catalog": null,
-   "temp_source": "thermal model, empty machine, 250 C inlet, design air"
-  },
-  "drum_rear_ring": {
-   "name": "drum_rear_ring",
-   "subsystem": "drum",
-   "layers": [
-    "drum"
-   ],
-   "fidelity": "L1",
-   "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "1/2 in 304 clamp ring (waterjet), 8 radial + 8 axial blind tapped M6",
-   "design_temp_c": 222,
-   "bbox_mm": [
-    390.5,
-    181.8,
-    1046.0,
-    403.2,
-    529.4,
-    1393.7
-   ],
-   "mass_kg": 1.55,
-   "mass_items": [],
-   "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air"
   },
   "drum_flight_0": {
@@ -6242,21 +6192,21 @@
    "note": "10 ga 304 flight, 30 deg +/- 4; 3 bent tabs with press-in M5 studs (centre = pivot, ends in slots), nuts outside",
    "design_temp_c": 222,
    "bbox_mm": [
-    218.0,
-    481.3,
-    1170.6,
-    385.2,
+    227.0,
+    481.9,
+    1175.2,
+    378.2,
     529.4,
-    1282.4
+    1279.4
    ],
-   "mass_kg": 0.25,
+   "mass_kg": 0.23,
    "mass_items": [],
    "catalog": null,
    "fit": [
     {
      "flight": 0,
-     "s_mm": -71.67938001511403,
-     "slot_l_mm": 15.500201580038965,
+     "s_mm": -64.75343293565598,
+     "slot_l_mm": 14.53394228883613,
      "tab_w_mm": 30.0,
      "covered": true
     },
@@ -6269,8 +6219,8 @@
     },
     {
      "flight": 0,
-     "s_mm": 71.67938001511403,
-     "slot_l_mm": 15.500201580038965,
+     "s_mm": 64.75343293565598,
+     "slot_l_mm": 14.53394228883613,
      "tab_w_mm": 30.0,
      "covered": true
     }
@@ -6290,21 +6240,21 @@
    "note": "10 ga 304 flight, 30 deg +/- 4; 3 bent tabs with press-in M5 studs (centre = pivot, ends in slots), nuts outside",
    "design_temp_c": 222,
    "bbox_mm": [
-    218.0,
-    220.5,
-    1304.1,
-    385.2,
-    335.4,
-    1387.4
+    227.0,
+    222.6,
+    1306.9,
+    378.2,
+    331.1,
+    1386.5
    ],
-   "mass_kg": 0.25,
+   "mass_kg": 0.23,
    "mass_items": [],
    "catalog": null,
    "fit": [
     {
      "flight": 1,
-     "s_mm": -71.67938001511403,
-     "slot_l_mm": 15.500201580038965,
+     "s_mm": -64.75343293565598,
+     "slot_l_mm": 14.53394228883613,
      "tab_w_mm": 30.0,
      "covered": true
     },
@@ -6317,8 +6267,8 @@
     },
     {
      "flight": 1,
-     "s_mm": 71.67938001511403,
-     "slot_l_mm": 15.500201580038965,
+     "s_mm": 64.75343293565598,
+     "slot_l_mm": 14.53394228883613,
      "tab_w_mm": 30.0,
      "covered": true
     }
@@ -6338,21 +6288,21 @@
    "note": "10 ga 304 flight, 30 deg +/- 4; 3 bent tabs with press-in M5 studs (centre = pivot, ends in slots), nuts outside",
    "design_temp_c": 222,
    "bbox_mm": [
-    218.0,
-    230.5,
-    1048.4,
-    385.2,
-    335.4,
-    1135.6
+    227.0,
+    233.6,
+    1048.9,
+    378.2,
+    331.1,
+    1132.8
    ],
-   "mass_kg": 0.25,
+   "mass_kg": 0.23,
    "mass_items": [],
    "catalog": null,
    "fit": [
     {
      "flight": 2,
-     "s_mm": -71.67938001511403,
-     "slot_l_mm": 15.500201580038965,
+     "s_mm": -64.75343293565598,
+     "slot_l_mm": 14.53394228883613,
      "tab_w_mm": 30.0,
      "covered": true
     },
@@ -6365,8 +6315,8 @@
     },
     {
      "flight": 2,
-     "s_mm": 71.67938001511403,
-     "slot_l_mm": 15.500201580038965,
+     "s_mm": 64.75343293565598,
+     "slot_l_mm": 14.53394228883613,
      "tab_w_mm": 30.0,
      "covered": true
     }
@@ -6413,17 +6363,17 @@
    "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
    "material": "stainless",
    "source": "buy",
-   "note": "A2/A4: M5 press-in studs + wedge-lock + thin nuts (flights), M6 ISO 10642 countersunk (rings), M6 cap screws (rear plate), M6 flange bolts (hub)",
+   "note": "A2/A4: M5 press-in studs + wedge-lock + thin nuts (flights), M6 ISO 10642 countersunk (none since 0053), M6 press-in studs + nuts (rear-plate tabs), 1/4-28 cap screws (hub)",
    "design_temp_c": 222,
    "bbox_mm": [
-    200.3,
-    184.3,
-    1040.6,
+    233.6,
+    184.5,
+    1041.4,
     414.4,
     539.2,
-    1391.2
+    1391.0
    ],
-   "mass_kg": 0.18,
+   "mass_kg": 0.11,
    "mass_items": [],
    "catalog": "fasteners",
    "temp_source": "thermal model, empty machine, 250 C inlet, design air",
@@ -6691,18 +6641,18 @@
    "layers": [
     "drum"
    ],
-   "fidelity": "L1",
-   "evidence": "",
+   "fidelity": "L2",
+   "evidence": "Motovario NMRV040 datasheet (RS-hosted, research 16): output axis to input flange face G 70, to the opposite worm end G3 53; B14 flange; output shaft 18 x 40 (0051); height (H 50 / R 71.5) not yet applied: confirm which side the worm sits",
    "material": "aluminum",
    "source": "buy",
    "note": "NMRV040 30:1 worm gearbox, plug-in 18 mm output shaft",
    "design_temp_c": 60,
    "bbox_mm": [
     765.4,
-    293.6,
+    285.6,
     1127.4,
     896.9,
-    405.6,
+    408.6,
     1254.9
    ],
    "mass_kg": 2.3,
@@ -6714,7 +6664,7 @@
     }
    ],
    "catalog": "drum_gearmotor",
-   "surface_temp_c": 39.8,
+   "surface_temp_c": 39.7,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
    "cat_model": "NMRV040-30 + IEC71",
@@ -6737,10 +6687,10 @@
    "design_temp_c": 60,
    "bbox_mm": [
     784.9,
-    48.6,
+    75.6,
     1120.4,
     903.9,
-    293.6,
+    285.6,
     1280.4
    ],
    "mass_kg": 5.2,
@@ -6752,7 +6702,7 @@
     }
    ],
    "catalog": "drum_gearmotor",
-   "surface_temp_c": 24.9,
+   "surface_temp_c": 25.3,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
    "cat_model": "NMRV040-30 + IEC71",
@@ -6838,7 +6788,7 @@
    "mass_kg": 3.04,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 35.1,
+   "surface_temp_c": 35.0,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drive_stand_bolts": {
@@ -7641,7 +7591,7 @@
    "mass_kg": 9.01,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 37.1,
+   "surface_temp_c": 37.3,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "cooling_plenum": {
@@ -7741,7 +7691,7 @@
    "mass_kg": 0.8,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 23.3,
+   "surface_temp_c": 23.9,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "agitator_shaft": {
@@ -7767,7 +7717,7 @@
    "mass_kg": 0.28,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 25.5,
+   "surface_temp_c": 26.4,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "agitator_gearmotor": {
@@ -7781,14 +7731,14 @@
    "evidence": "",
    "material": "steel",
    "source": "buy",
-   "note": "6IK180A 120 V motor + 6GU150K gearhead (12 rpm) hanging under the shelf; output shaft offset 20 mm (datasheet, unverified)",
+   "note": "5IK40 120 V 40 W motor + 5GU150K gearhead (12 rpm) hanging under the shelf (0053; generic table, unverified)",
    "design_temp_c": null,
    "bbox_mm": [
-    -400.6,
-    303.6,
-    340.6,
-    -256.6,
-    407.6,
+    -391.6,
+    310.6,
+    414.6,
+    -261.6,
+    400.6,
     609.5
    ],
    "mass_kg": 7.55,
@@ -7805,12 +7755,12 @@
     }
    ],
    "catalog": "agitator_motor",
-   "surface_temp_c": 28.6,
+   "surface_temp_c": 30.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
-   "cat_model": "6IK + 6GU-150K",
-   "cat_desc": "120 V gearmotor ~12 rpm + shear pin",
-   "cat_usd": 90,
+   "cat_model": "5IK40 + 5GU-150K",
+   "cat_desc": "120 V 40 W gearmotor ~12 rpm + shear pin (0053: was 180 W; torque check)",
+   "cat_usd": 70,
    "cat_verified": false
   },
   "cooling_fan": {
@@ -8021,7 +7971,7 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 22.3,
+   "surface_temp_c": 22.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
@@ -8121,7 +8071,7 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 22.3,
+   "surface_temp_c": 22.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
@@ -8221,7 +8171,7 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 22.3,
+   "surface_temp_c": 22.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
@@ -8321,7 +8271,7 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 22.3,
+   "surface_temp_c": 22.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
@@ -8355,8 +8305,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 5.52,
-   "frame_stress_mpa": 57.4,
+   "frame_sf": 5.68,
+   "frame_stress_mpa": 55.8,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -8454,8 +8404,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.8,
-   "frame_stress_mpa": 36.0,
+   "frame_sf": 8.89,
+   "frame_stress_mpa": 35.7,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -8553,8 +8503,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 4.47,
-   "frame_stress_mpa": 71.0,
+   "frame_sf": 4.72,
+   "frame_stress_mpa": 67.1,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -8652,8 +8602,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.91,
-   "frame_stress_mpa": 40.1,
+   "frame_sf": 7.86,
+   "frame_stress_mpa": 40.3,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -8725,8 +8675,8 @@
    "cat_usd": 3.0,
    "cat_verified": false
   },
-  "controls_pan": {
-   "name": "controls_pan",
+  "controls_strut_0": {
+   "name": "controls_strut_0",
    "subsystem": "cart",
    "layers": [
     "structure",
@@ -8734,23 +8684,92 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "painted",
-   "source": "laser",
-   "note": "11 ga mild steel pan, 4 bends, hung under the base long rails in the middle bay (LAY-7, 0019) (painted)",
+   "material": "steel",
+   "source": "make",
+   "note": "stock strut channel 1-5/8 x 13/16 in 12 ga (pre-galvanised), open side up, enclosure feet on channel nuts (0053)",
    "design_temp_c": null,
    "bbox_mm": [
-    588.3,
-    0.0,
-    117.0,
-    1113.5,
-    711.2,
+    665.5,
+    2.0,
+    99.4,
+    706.8,
+    709.2,
+    120.0
+   ],
+   "mass_kg": 1.25,
+   "mass_items": [],
+   "catalog": "strut_channel",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "Unistrut / B-Line / generic",
+   "cat_model": "P3300 PG class",
+   "cat_desc": "Strut channel 1-5/8 x 13/16 in 12 ga pre-galvanised (10 ft) + 4 channel nuts: the controls enclosure's two hanger channels (0053: was a bent 11 ga 304 pan)",
+   "cat_usd": 30,
+   "cat_verified": false
+  },
+  "controls_strut_1": {
+   "name": "controls_strut_1",
+   "subsystem": "cart",
+   "layers": [
+    "structure",
+    "controls"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "steel",
+   "source": "make",
+   "note": "stock strut channel 1-5/8 x 13/16 in 12 ga (pre-galvanised), open side up, enclosure feet on channel nuts (0053)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    995.0,
+    2.0,
+    99.4,
+    1036.3,
+    709.2,
+    120.0
+   ],
+   "mass_kg": 1.25,
+   "mass_items": [],
+   "catalog": "strut_channel",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "Unistrut / B-Line / generic",
+   "cat_model": "P3300 PG class",
+   "cat_desc": "Strut channel 1-5/8 x 13/16 in 12 ga pre-galvanised (10 ft) + 4 channel nuts: the controls enclosure's two hanger channels (0053: was a bent 11 ga 304 pan)",
+   "cat_usd": 30,
+   "cat_verified": false
+  },
+  "controls_strut_spacers": {
+   "name": "controls_strut_spacers",
+   "subsystem": "cart",
+   "layers": [
+    "structure",
+    "controls"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "steel",
+   "source": "make",
+   "note": "4 spacer tubes, 1 in OD steel tube (bridges the channel slot onto its lips), saw-cut: the strut channels clamp up solid against the long rails (0053)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    673.5,
+    6.3,
+    120.0,
+    1028.4,
+    704.9,
     161.9
    ],
-   "mass_kg": 9.51,
+   "mass_kg": 0.29,
    "mass_items": [],
-   "catalog": null,
+   "catalog": "strut_channel",
    "surface_temp_c": 20.0,
-   "surface_temp_source": "heat network (PHY-63)"
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "Unistrut / B-Line / generic",
+   "cat_model": "P3300 PG class",
+   "cat_desc": "Strut channel 1-5/8 x 13/16 in 12 ga pre-galvanised (10 ft) + 4 channel nuts: the controls enclosure's two hanger channels (0053: was a bent 11 ga 304 pan)",
+   "cat_usd": 30,
+   "cat_verified": false
   },
   "controls_enclosure": {
    "name": "controls_enclosure",
@@ -8762,7 +8781,7 @@
    "evidence": "",
    "material": "controls",
    "source": "buy",
-   "note": "AttaBox Heartland AH20168SS polycarbonate NEMA 4X (20 x 16 x 8 in nominal) lying flat on the lowered pan (LAY-7), cover up: controller, I/O, VFDs, PSU, flame safeguard, e-stop",
+   "note": "AttaBox Heartland AH20168SS polycarbonate NEMA 4X (20 x 16 x 8 in nominal) lying flat on the lowered strut channels (LAY-7, 0053), cover up: controller, I/O, VFDs, PSU, e-stop",
    "design_temp_c": 40,
    "bbox_mm": [
     646.2,
@@ -8786,6 +8805,16 @@
     },
     {
      "label": "cooling_vfd (no listed weight)",
+     "kg": 0.0,
+     "source": "estimate"
+    },
+    {
+     "label": "panel_fan (no listed weight)",
+     "kg": 0.0,
+     "source": "estimate"
+    },
+    {
+     "label": "vfd_fuses (no listed weight)",
      "kg": 0.0,
      "source": "estimate"
     },
@@ -8834,8 +8863,8 @@
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "TBD",
-   "cat_model": "NEMA 4X PC",
-   "cat_desc": "Polycarbonate NEMA 4X enclosure (non-food zone)",
+   "cat_model": "NEMA 12 PC",
+   "cat_desc": "Polycarbonate enclosure, NEMA 12 with a filtered 120 mm inlet fan and exhaust grille (0052: sealed 4X would put the drives at ~60 C)",
    "cat_usd": 90,
    "cat_verified": false
   },
@@ -8860,7 +8889,7 @@
     461.6,
     1291.4
    ],
-   "mass_kg": 3.4,
+   "mass_kg": 3.38,
    "mass_items": [],
    "catalog": null,
    "surface_temp_c": 26.8,
@@ -10374,8 +10403,8 @@
    "cat_usd": 120,
    "cat_verified": false
   },
-  "asm_bolts_controls_pan": {
-   "name": "asm_bolts_controls_pan",
+  "asm_bolts_controls_strut_0": {
+   "name": "asm_bolts_controls_strut_0",
    "subsystem": "cart",
    "layers": [
     "structure",
@@ -10385,17 +10414,47 @@
    "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
    "material": "stainless",
    "source": "buy",
-   "note": "4 x M6 x 50 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "note": "2 x M10 x 120 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    648.3,
-    13.0,
-    150.0,
-    1053.5,
-    698.1,
-    204.0
+    676.2,
+    9.0,
+    80.0,
+    696.2,
+    702.1,
+    206.4
    ],
-   "mass_kg": 0.07,
+   "mass_kg": 0.19,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_controls_strut_1": {
+   "name": "asm_bolts_controls_strut_1",
+   "subsystem": "cart",
+   "layers": [
+    "structure",
+    "controls"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M10 x 120 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    1005.7,
+    9.0,
+    80.0,
+    1025.7,
+    702.1,
+    206.4
+   ],
+   "mass_kg": 0.19,
    "mass_items": [],
    "catalog": "fasteners",
    "cat_maker": "any",
@@ -10543,8 +10602,8 @@
     "name": "Bean probe (Type K, 1/8 in)",
     "pos": [
      218.0,
-     438.15,
-     1103.0452
+     449.59999999999997,
+     1085.8852
     ]
    },
    {
@@ -11284,6 +11343,11 @@
      [
       846.9,
       66.5,
+      970.4
+     ],
+     [
+      846.9,
+      100.6,
       1119.4
      ]
     ]
@@ -11409,18 +11473,18 @@
       324.2
      ],
      [
-      -328.6,
+      -326.6,
       66.5,
       324.2
      ],
      [
-      -328.6,
+      -326.6,
       66.5,
       497.7
      ],
      [
-      -328.6,
-      303.6,
+      -326.6,
+      310.6,
       470.0
      ]
     ]
@@ -11465,12 +11529,12 @@
      [
       60.0,
       644.7,
-      1103.0
+      1085.9
      ],
      [
       132.2,
-      438.1,
-      1103.0
+      449.6,
+      1085.9
      ]
     ]
    },
@@ -12384,12 +12448,12 @@
      ],
      "curtain_pct": 47.4,
      "probe_yz_mm": [
-      82.5,
-      -116.8
+      94.0,
+      -134.0
      ],
      "probe_port": 0,
-     "probe_cover_in": -0.54,
-     "covered": false
+     "probe_cover_in": 0.27,
+     "covered": true
     },
     "3lb": {
      "poly_yz_mm": [
@@ -12560,11 +12624,11 @@
      ],
      "curtain_pct": 15.8,
      "probe_yz_mm": [
-      82.5,
-      -116.8
+      94.0,
+      -134.0
      ],
      "probe_port": 0,
-     "probe_cover_in": 0.74,
+     "probe_cover_in": 1.55,
      "covered": true
     },
     "5lb": {
@@ -12736,11 +12800,11 @@
      ],
      "curtain_pct": 9.5,
      "probe_yz_mm": [
-      82.5,
-      -116.8
+      94.0,
+      -134.0
      ],
      "probe_port": 0,
-     "probe_cover_in": 1.71,
+     "probe_cover_in": 2.53,
      "covered": true
     }
    }
@@ -12751,23 +12815,158 @@
   "fixed": 61.61497637795276,
   "without_top_parts": 59.05511811023624
  },
+ "dimensions": [
+  {
+   "label": "Overall length",
+   "a": [
+    -590.35,
+    843.34,
+    0
+   ],
+   "b": [
+    1771.8,
+    843.34,
+    0
+   ],
+   "off": [
+    0,
+    1,
+    0
+   ],
+   "value_mm": 2362.2
+  },
+  {
+   "label": "Overall width",
+   "a": [
+    1891.8,
+    -12.140000000000008,
+    0
+   ],
+   "b": [
+    1891.8,
+    723.34,
+    0
+   ],
+   "off": [
+    1,
+    0,
+    0
+   ],
+   "value_mm": 735.5
+  },
+  {
+   "label": "Overall height",
+   "a": [
+    1891.8,
+    843.34,
+    0
+   ],
+   "b": [
+    1891.8,
+    843.34,
+    2057.6
+   ],
+   "off": [
+    1,
+    1,
+    0
+   ],
+   "value_mm": 2057.6
+  },
+  {
+   "label": "Deck top",
+   "a": [
+    -710.35,
+    -72.14000000000001,
+    0
+   ],
+   "b": [
+    -710.35,
+    -72.14000000000001,
+    1025.2000001
+   ],
+   "off": [
+    -1,
+    0,
+    0
+   ],
+   "value_mm": 1025.2
+  },
+  {
+   "label": "Drum axis",
+   "a": [
+    -780.35,
+    -72.14000000000001,
+    0
+   ],
+   "b": [
+    -780.35,
+    -72.14000000000001,
+    1219.8852
+   ],
+   "off": [
+    -1,
+    0,
+    0
+   ],
+   "value_mm": 1219.9
+  },
+  {
+   "label": "Cooling tray rim",
+   "a": [
+    -850.35,
+    -72.14000000000001,
+    0
+   ],
+   "b": [
+    -850.35,
+    -72.14000000000001,
+    848.8
+   ],
+   "off": [
+    -1,
+    0,
+    0
+   ],
+   "value_mm": 848.8
+  },
+  {
+   "label": "Hopper top",
+   "a": [
+    -920.35,
+    -72.14000000000001,
+    0
+   ],
+   "b": [
+    -920.35,
+    -72.14000000000001,
+    1778.0203999999999
+   ],
+   "off": [
+    -1,
+    0,
+    0
+   ],
+   "value_mm": 1778.0
+  }
+ ],
  "fidelity": {
   "by_level": {
    "L0": 0,
-   "L1": 193,
-   "L2": 140,
+   "L1": 192,
+   "L2": 142,
    "L3": 4
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 324.0,
-   "L2": 65.5,
-   "L3": 4.5
+   "L1": 310.8,
+   "L2": 68.0,
+   "L3": 4.6
   },
   "typed_masses": 21,
   "catalog_verified": 10,
-  "catalog_total": 104,
-  "params_assumed": 77,
+  "catalog_total": 107,
+  "params_assumed": 80,
   "physics": [
    {
     "key": "checks",
@@ -12920,6 +13119,17 @@
     "note": "IFGC pipe formula, datasheet valve capacities, orifice drills; train layout shared with the CAD (parts/pipe.py, 0032)"
    },
    {
+    "key": "panel",
+    "title": "Control panel heat, rail space, protection and code checklist",
+    "module": "controls.panel",
+    "level": "P0",
+    "coupling": "params",
+    "subsystems": [
+     "electrical"
+    ],
+    "note": "GS10 losses and derating; sealed vs filter-fan enclosure (0052)"
+   },
+   {
     "key": "electrical",
     "title": "Power budget: nameplate circuits and running power",
     "module": "physics.electrical",
@@ -12983,10 +13193,10 @@
   },
   {
    "name": "Bean probe covered by the tumbling min batch (bed model)",
-   "value": -0.5395840684868899,
+   "value": 0.27238834396266176,
    "unit": "in",
    "limit": ">= 0.25 in",
-   "passed": false,
+   "passed": true,
    "note": "port 0 on the rising side, bed tilted 35 deg (PHY-44)"
   },
   {
@@ -13023,15 +13233,15 @@
   },
   {
    "name": "Shaft bending safety factor (keyway Kt=2, vs yield)",
-   "value": 4.391403875315888,
+   "value": 5.15538603705342,
    "unit": "x",
    "limit": ">= 4",
    "passed": true,
-   "note": "drum ~13.2 kg + beans, overhang 9.8 in, front bearing 398 N"
+   "note": "drum ~10.9 kg + beans, overhang 9.8 in, front bearing 339 N"
   },
   {
    "name": "Shaft sag at drum centre of mass",
-   "value": 0.012381038964022782,
+   "value": 0.010546279579505958,
    "unit": "in",
    "limit": "< 0.015 in (half runout budget)",
    "passed": true,
@@ -13063,7 +13273,7 @@
   },
   {
    "name": "Electrical load on circuit B (nameplate)",
-   "value": 13.0,
+   "value": 11.3,
    "unit": "A",
    "limit": "<= 16 A (80 % continuous)",
    "passed": true,
@@ -13071,23 +13281,23 @@
   },
   {
    "name": "Burner use, 5 lb at 50.0 SCFM (thermal model)",
-   "value": 80.57706007607875,
+   "value": 80.70414893195597,
    "unit": "% of max",
    "limit": "<= 85 % (15 % margin)",
    "passed": true,
-   "note": "inlet 268 C for a 10.5 min roast; 31,425 BTU/h of 39,000"
+   "note": "inlet 268 C for a 10.5 min roast; 31,475 BTU/h of 39,000"
   },
   {
    "name": "Burner use, 5 lb at 53.0 SCFM (thermal model)",
-   "value": 83.02014381171226,
+   "value": 83.28754458942753,
    "unit": "% of max",
    "limit": "<= 85 % (15 % margin)",
    "passed": true,
-   "note": "inlet 263 C for a 10.5 min roast; 32,378 BTU/h of 39,000"
+   "note": "inlet 264 C for a 10.5 min roast; 32,482 BTU/h of 39,000"
   },
   {
    "name": "1 lb batch reaches the target roast time at constant inlet",
-   "value": 8.674804729102316,
+   "value": 9.30529597359821,
    "unit": "min",
    "limit": ">= 10.5 min",
    "passed": false,
@@ -13159,7 +13369,7 @@
   },
   {
    "name": "Cyclone inlet speed at min SCFM (hot)",
-   "value": 10.101510962932311,
+   "value": 10.102938234562451,
    "unit": "m/s",
    "limit": "10-25 m/s",
    "passed": true,
@@ -13167,7 +13377,7 @@
   },
   {
    "name": "Cyclone inlet speed at max SCFM (hot)",
-   "value": 13.52626685740177,
+   "value": 13.527401164587868,
    "unit": "m/s",
    "limit": "10-25 m/s",
    "passed": true,
@@ -13175,7 +13385,7 @@
   },
   {
    "name": "Cyclone catches the smallest chaff at min SCFM",
-   "value": 99.21740024634707,
+   "value": 99.2174355374438,
    "unit": "%",
    "limit": ">= 99 %",
    "passed": true,
@@ -13183,7 +13393,7 @@
   },
   {
    "name": "Fan speed needed, hot max SCFM",
-   "value": 94.12618559653872,
+   "value": 94.12992937566646,
    "unit": "% of 60 Hz",
    "limit": "<= 100 %",
    "passed": true,
@@ -13191,7 +13401,7 @@
   },
   {
    "name": "Fan shaft power, hot max SCFM",
-   "value": 60.453947786727284,
+   "value": 60.469858912783515,
    "unit": "W",
    "limit": "<= 298 W (80 % of motor)",
    "passed": true,
@@ -13223,7 +13433,7 @@
   },
   {
    "name": "Fan inlet temperature within the fan's rating (with bleed)",
-   "value": 165.00000000000006,
+   "value": 165.0,
    "unit": "C",
    "limit": "<= 204 C",
    "passed": true,
@@ -13260,6 +13470,14 @@
    "limit": "<= 204 C",
    "passed": 1.0,
    "note": "peak at the start of the cool; PB-8 151-400 F build, motor out of the airstream"
+  },
+  {
+   "name": "Agitator gearhead torque vs a max batch",
+   "value": 3.7587881856380685,
+   "unit": "x",
+   "limit": ">= 3x",
+   "passed": true,
+   "note": "bed 30 mm, 2.66 N m (3.3 W at 12 rpm) vs 10 N m gearhead limit (0053)"
   },
   {
    "name": "I/O tags are unique",
@@ -13391,27 +13609,27 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 15.58417362542535,
+   "value": 15.438460256743316,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 30.3 in high, 396 kg; push-to-tip 863 N at the handle"
+   "note": "worst left (-Y); CoM 30.5 in high, 386 kg; push-to-tip 840 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 15.58417362542535,
+   "value": 15.438460256743316,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 30.3 in high, 396 kg; push-to-tip 863 N at the handle"
+   "note": "worst left (-Y); CoM 30.5 in high, 386 kg; push-to-tip 840 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 16.73034764816518,
+   "value": 16.591764501377604,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 28.8 in high, 371 kg; push-to-tip 829 N at the handle"
+   "note": "worst left (-Y); CoM 29.1 in high, 360 kg; push-to-tip 806 N at the handle"
   },
   {
    "name": "Overall width rolling (incl. caster swivel)",
@@ -13423,31 +13641,31 @@
   },
   {
    "name": "Frame model in equilibrium (reactions = weight)",
-   "value": 99.99999999435032,
+   "value": 99.99999999895626,
    "unit": "%",
    "limit": "100 +/- 1 %",
    "passed": 1.0,
-   "note": "388 kg on the casters"
+   "note": "377 kg on the casters"
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.6231189519233307,
+   "value": 3.8154015423768484,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
-   "note": "worst base_long_rail_left: 87 MPa (transport; cases: 2 g vertical, 1 g + 0.5 g braking / cornering)"
+   "note": "worst base_long_rail_left: 83 MPa (transport; cases: 2 g vertical, 1 g + 0.5 g braking / cornering)"
   },
   {
    "name": "Deck long rails at the transport factor (3D frame model)",
-   "value": 7.0598285920255845,
+   "value": 7.671125121890238,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
-   "note": "deck_long_rail_left: 45 MPa (transport)"
+   "note": "deck_long_rail_left: 41 MPa (transport)"
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.5321267101572017,
+   "value": 0.5077544495046871,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
@@ -13455,15 +13673,15 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 15.889268323949056,
+   "value": 15.996063055032636,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
-   "note": "modes: 15.9, 19.8, 23.7"
+   "note": "modes: 16.0, 19.8, 24.4"
   },
   {
    "name": "Housing skin: heat network agrees with the thermal model",
-   "value": 34.32877867570217,
+   "value": 34.33588194482646,
    "unit": "C",
    "limit": "51 +/- 20 C",
    "passed": true,
@@ -13471,7 +13689,7 @@
   },
   {
    "name": "Touchable frame and guard surfaces below the brief-contact limit",
-   "value": 28.480093293441314,
+   "value": 28.48336920092298,
    "unit": "C",
    "limit": "<= 60 C",
    "passed": true,
@@ -13479,7 +13697,7 @@
   },
   {
    "name": "Push handle below the grip limit",
-   "value": 20.02050865241557,
+   "value": 20.020524461228113,
    "unit": "C",
    "limit": "<= 43 C",
    "passed": true,
@@ -13487,15 +13705,15 @@
   },
   {
    "name": "Casters below their temperature limit",
-   "value": 20.05780515822202,
+   "value": 20.0583036962573,
    "unit": "C",
    "limit": "<= 70 C",
    "passed": true,
-   "note": "hottest: caster_4"
+   "note": "hottest: caster_5"
   },
   {
    "name": "Drum bearings below the grease limit (heat network)",
-   "value": 104.55355507675462,
+   "value": 104.60372411480708,
    "unit": "C",
    "limit": "<= 120 C",
    "passed": true,
@@ -13503,7 +13721,7 @@
   },
   {
    "name": "Virtual turning point vs real gas drums, 5lb",
-   "value": 75.65524757542983,
+   "value": 75.99885478319038,
    "unit": "C",
    "limit": "63-83 C (logs 73-73)",
    "passed": 1.0,
@@ -13511,23 +13729,23 @@
   },
   {
    "name": "Virtual turning point vs real gas drums, 1lb",
-   "value": 105.46602207719297,
+   "value": 89.92479317681358,
    "unit": "C",
    "limit": "85-126 C (logs 95-116)",
    "passed": 1.0,
-   "note": "at 43 s; probe fit (CTL-16)"
+   "note": "at 42 s; probe fit (CTL-16)"
   },
   {
    "name": "Drum drive torque at start, max batch, vs gearmotor output",
-   "value": 20.59317532954262,
+   "value": 20.104351991698326,
    "unit": "% of motor",
    "limit": "<= 80 %",
    "passed": true,
-   "note": "bed 1.5 + lift 0.2 + seal 3.8 + start 0.9 N m vs 31 N m (250 W, 65% worm efficiency) (PHY-43)"
+   "note": "bed 1.5 + lift 0.2 + seal 3.8 + start 0.7 N m vs 31 N m (250 W, 65% worm efficiency) (PHY-43)"
   },
   {
    "name": "Drum drive torque vs gearbox rating",
-   "value": 15.977840032317046,
+   "value": 15.598571611048625,
    "unit": "% of rating",
    "limit": "<= 100 %",
    "passed": true,
@@ -13535,15 +13753,15 @@
   },
   {
    "name": "Shaft fatigue at the front bearing (modified Goodman)",
-   "value": 3.0081963928480766,
+   "value": 3.4998485920783664,
    "unit": "x",
    "limit": ">= 2.0",
    "passed": true,
-   "note": "sigma_a 50 MPa (keyway Kf 2.14), sigma_m' 8.9 MPa, Se 159 MPa (PHY-40)"
+   "note": "sigma_a 43 MPa (keyway Kf 2.14), sigma_m' 8.9 MPa, Se 159 MPa (PHY-40)"
   },
   {
    "name": "Front bearing L10 life at max drum speed",
-   "value": 14505254.049020572,
+   "value": 23469226.159460735,
    "unit": "h",
    "limit": ">= 20,000 h",
    "passed": true,
@@ -13612,6 +13830,46 @@
    "limit": "<= 0.3",
    "passed": false,
    "note": "through-plate speed over 12 sectors of the perforated annulus (PHY-34)"
+  },
+  {
+   "name": "Circuit A nameplate load",
+   "value": 15.4,
+   "unit": "A",
+   "limit": "<= 16 A (80 % of 20 A)",
+   "passed": true,
+   "note": "drum_vfd 6, exhaust_vfd 9.4"
+  },
+  {
+   "name": "Circuit B nameplate load",
+   "value": 11.3,
+   "unit": "A",
+   "limit": "<= 16 A (80 % of 20 A)",
+   "passed": true,
+   "note": "cooling_vfd 9.4, agitator 0.9, controls 1"
+  },
+  {
+   "name": "Running power on an inverter generator",
+   "value": 414.88413681518705,
+   "unit": "W",
+   "limit": "<= 1440 W (80 % of 1800 W)",
+   "passed": true,
+   "note": "all loads at once (roasting + cooling the last batch); VFDs soft-start the motors"
+  },
+  {
+   "name": "Panel air at the design room temperature vs the drives' full-current limit",
+   "value": 42.15411993699855,
+   "unit": "C",
+   "limit": "<= 50 C (GS10 IP20)",
+   "passed": true,
+   "note": "99 W inside; sealed it would be 79 C; room 35 C"
+  },
+  {
+   "name": "DIN rail space",
+   "value": 656.0,
+   "unit": "mm",
+   "limit": "<= 902 mm (2 rails)",
+   "passed": true,
+   "note": "drives back-plate mounted beside the rails"
   }
  ]
 }

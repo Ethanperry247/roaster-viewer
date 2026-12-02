@@ -537,6 +537,32 @@ for (const [n, title, sub] of NAMES) {
 }
 $("ov-names").onchange = e => { nameGroup.visible = e.target.checked; requestRender(); };
 
+// ---------------------------------------------------------------- overlay: dimensions (OPT-5)
+// meta.dimensions: dimension lines in the CAD frame (mm) with extension lines back to the machine and a label
+const dimGroup = new THREE.Group(); world.add(dimGroup); dimGroup.visible = false;
+const dimLabels = new THREE.Group(); scene.add(dimLabels); dimLabels.visible = false;
+{
+  const mat = new THREE.LineBasicMaterial({ color: 0xc0392b, depthTest: false, transparent: true });
+  for (const dm of meta.dimensions ?? []) {
+    const a = new THREE.Vector3(...dm.a), b = new THREE.Vector3(...dm.b);
+    const off = new THREE.Vector3(...dm.off).normalize();
+    const tick = off.clone().multiplyScalar(25);
+    const pts = [a, b,
+                 a.clone().sub(tick), a.clone().add(tick), b.clone().sub(tick), b.clone().add(tick)];
+    const g = new THREE.BufferGeometry().setFromPoints(pts);
+    g.setIndex([0, 1, 2, 3, 4, 5]);
+    const ls = new THREE.LineSegments(g, mat); ls.renderOrder = 10; dimGroup.add(ls);
+    const div = document.createElement("div");
+    div.className = "dim3d";
+    div.textContent = `${dm.label}: ${(dm.value_mm / 25.4).toFixed(1)} in (${Math.round(dm.value_mm)} mm)`;
+    const lab = new CSS2DObject(div);
+    const m = a.clone().add(b).multiplyScalar(0.5).add(off.clone().multiplyScalar(40));
+    lab.position.copy(cad(m.x, m.y, m.z));
+    dimLabels.add(lab);
+  }
+}
+$("ov-dims").onchange = e => { dimGroup.visible = dimLabels.visible = e.target.checked; requestRender(); };
+
 // ---------------------------------------------------------------- overlays: sensors, cables, bean bed
 const sensorGroup = new THREE.Group(); world.add(sensorGroup); sensorGroup.visible = false;
 const sensorDivs = {};
