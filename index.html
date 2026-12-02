@@ -172,7 +172,10 @@
 </head>
 <body>
 <header id="top">
-  <div class="brand"><b>Roaster digital twin</b><span>1–5 lb gas hot-air drum roaster</span></div>
+  <div class="brand"><b>Roaster digital twin</b><span id="brand-sub">1–5 lb gas hot-air drum roaster</span></div>
+  <div class="seg" id="variant" role="group" aria-label="Which machine" title="Switch between the two designs">
+    <button class="btn small" data-variant="5lb">5 lb machine</button><button class="btn small" data-variant="1kg">1 kg machine</button>
+  </div>
   <nav id="views" aria-label="Camera views">
     <button class="btn" data-view="iso" title="3/4 view from the front left">3D view</button>
     <button class="btn" data-view="front" title="Looking at the faceplate, where the operator stands">Front</button>

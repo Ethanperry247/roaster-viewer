@@ -110,19 +110,27 @@ function resize() {
 new ResizeObserver(resize).observe(vp);
 
 // ---------------------------------------------------------------- load
+// 0064: two designs. ?variant=1kg loads build/variants/1kg/; the 5 lb is the main build (and has the CFD and live roast).
+const VARIANT = new URLSearchParams(location.search).get("variant") || "5lb";
+const BASE = VARIANT === "5lb" ? "build/" : `build/variants/${VARIANT}/`;
+for (const b of document.querySelectorAll("#variant button")) {
+  b.classList.toggle("on", b.dataset.variant === VARIANT);
+  b.onclick = () => { const u = new URL(location.href); u.searchParams.set("variant", b.dataset.variant); location.href = u; };
+}
+if (VARIANT === "1kg") document.getElementById("brand-sub").textContent = "0.3–1 kg gas hot-air drum roaster (variant)";
 let meta, gltf, cfd = null;
 try {
   [gltf, meta] = await Promise.all([
-    new GLTFLoader().loadAsync("build/roaster.glb", e => {
+    new GLTFLoader().loadAsync(BASE + "roaster.glb", e => {
       if (e.total) status.textContent = `Loading the 3D model… ${Math.round(100 * e.loaded / e.total)}% of ${(e.total / 1e6).toFixed(0)} MB`;
     }),
-    fetch("build/roaster.meta.json").then(r => r.json()),
+    fetch(BASE + "roaster.meta.json").then(r => r.json()),
   ]);
 } catch (e) {
-  status.textContent = "Could not load the model (build/roaster.glb). Run `roaster-twin build` first.";
+  status.textContent = `Could not load the model (${BASE}roaster.glb). Run \`roaster-twin build${VARIANT === "5lb" ? "" : " --variant " + VARIANT}\` first.`;
   throw e;
 }
-try { const r = await fetch("build/cfd.json"); if (r.ok) cfd = await r.json(); } catch { /* no CFD in this build */ }
+if (VARIANT === "5lb") { try { const r = await fetch("build/cfd.json"); if (r.ok) cfd = await r.json(); } catch { /* no CFD in this build */ } }
 scene.add(gltf.scene);
 gltf.scene.updateMatrixWorld(true);
 

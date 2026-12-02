@@ -13308,7 +13308,7 @@
   "typed_masses": 23,
   "catalog_verified": 10,
   "catalog_total": 108,
-  "params_assumed": 80,
+  "params_assumed": 81,
   "physics": [
    {
     "key": "checks",
@@ -13501,7 +13501,7 @@
    "mass_L0_frac": 0.025,
    "typed_masses": 23,
    "catalog_verified": 7,
-   "params_assumed": 80,
+   "params_assumed": 81,
    "physics_cad_coupled": 6,
    "joints_unmodelled": 16,
    "fasteners_unsized": 25,
@@ -14002,7 +14002,7 @@
   },
   {
    "name": "Frame model in equilibrium (reactions = weight)",
-   "value": 99.99999999628207,
+   "value": 99.99999999898314,
    "unit": "%",
    "limit": "100 +/- 1 %",
    "passed": 1.0,
@@ -14010,7 +14010,7 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 4.099272852628292,
+   "value": 4.099272852644492,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -14018,7 +14018,7 @@
   },
   {
    "name": "Deck long rails at the transport factor (3D frame model)",
-   "value": 7.9701669359685114,
+   "value": 7.970166935755789,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -14026,7 +14026,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.5146584695595123,
+   "value": 0.5146584695749824,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
@@ -14034,7 +14034,7 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 16.2032425090214,
+   "value": 16.20324250910679,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -14079,6 +14079,14 @@
    "limit": "<= 120 C",
    "passed": true,
    "note": "through the shaft and the glass-mica heat breaks"
+  },
+  {
+   "name": "Reachable hot surfaces are guarded, insulated or labelled",
+   "value": 8,
+   "unit": "parts",
+   "limit": "0",
+   "passed": false,
+   "note": "cyclone 223 C; chaff_can 203 C; fan_inlet_duct 203 C; cooling_plenum 170 C; exhaust_fan 165 C; fan_inlet_tc_well 145 C; fan_inlet_bleed 109 C; burner_manifold 85 C (>60 C within 120 mm of the outside, 500-1900 mm up)"
   },
   {
    "name": "Heat-sensitive bought parts below their makers' ratings",
@@ -14274,7 +14282,7 @@
   },
   {
    "name": "rear_deck_plate: bending at the transport factor (plate model)",
-   "value": 12.257637272539133,
+   "value": 12.25763727253909,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
@@ -14282,7 +14290,7 @@
   },
   {
    "name": "rear_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.43771404640086947,
+   "value": 0.4377140464008785,
    "unit": "mm",
    "limit": "<= 3.2 mm (span/250)",
    "passed": 1.0,
