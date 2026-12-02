@@ -26,9 +26,9 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.55,
-   "frame_stress_mpa": 37.1,
-   "frame_case": "transport",
+   "frame_sf": 9.1,
+   "frame_stress_mpa": 34.8,
+   "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
    "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
@@ -61,8 +61,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 15.07,
-   "frame_stress_mpa": 21.0,
+   "frame_sf": 14.17,
+   "frame_stress_mpa": 22.4,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -96,8 +96,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 3.82,
-   "frame_stress_mpa": 83.1,
+   "frame_sf": 4.1,
+   "frame_stress_mpa": 77.3,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -131,9 +131,9 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.81,
-   "frame_stress_mpa": 36.0,
-   "frame_case": "corner",
+   "frame_sf": 8.33,
+   "frame_stress_mpa": 38.0,
+   "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
    "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
@@ -166,8 +166,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 21.84,
-   "frame_stress_mpa": 14.5,
+   "frame_sf": 22.77,
+   "frame_stress_mpa": 13.9,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -201,7 +201,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 25.58,
+   "frame_sf": 25.51,
    "frame_stress_mpa": 12.4,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -236,8 +236,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 5.64,
-   "frame_stress_mpa": 56.2,
+   "frame_sf": 6.0,
+   "frame_stress_mpa": 52.9,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -271,8 +271,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.42,
-   "frame_stress_mpa": 42.7,
+   "frame_sf": 7.3,
+   "frame_stress_mpa": 43.4,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -306,8 +306,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.47,
-   "frame_stress_mpa": 37.4,
+   "frame_sf": 8.59,
+   "frame_stress_mpa": 36.9,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -341,8 +341,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 9.24,
-   "frame_stress_mpa": 34.3,
+   "frame_sf": 8.56,
+   "frame_stress_mpa": 37.0,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -888,8 +888,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 13.32,
-   "frame_stress_mpa": 23.8,
+   "frame_sf": 14.41,
+   "frame_stress_mpa": 22.0,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -923,8 +923,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 24.85,
-   "frame_stress_mpa": 12.8,
+   "frame_sf": 26.06,
+   "frame_stress_mpa": 12.2,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -958,8 +958,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 24.49,
-   "frame_stress_mpa": 12.9,
+   "frame_sf": 28.91,
+   "frame_stress_mpa": 11.0,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1559,14 +1559,14 @@
     38.1,
     609.6
    ],
-   "mass_kg": 3.92,
+   "mass_kg": 3.91,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
    "surface_temp_c": 20.6,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.67,
-   "frame_stress_mpa": 41.3,
+   "frame_sf": 7.97,
+   "frame_stress_mpa": 39.8,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1594,14 +1594,14 @@
     711.2,
     609.6
    ],
-   "mass_kg": 3.92,
+   "mass_kg": 3.91,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
    "surface_temp_c": 20.6,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 12.27,
-   "frame_stress_mpa": 25.8,
+   "frame_sf": 11.24,
+   "frame_stress_mpa": 28.2,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1635,8 +1635,8 @@
    "group": "cart_deck",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 12.73,
-   "frame_stress_mpa": 24.9,
+   "frame_sf": 13.23,
+   "frame_stress_mpa": 24.0,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1670,8 +1670,8 @@
    "group": "cart_deck",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 17.37,
-   "frame_stress_mpa": 18.3,
+   "frame_sf": 16.76,
+   "frame_stress_mpa": 18.9,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1705,8 +1705,8 @@
    "group": "cart_deck",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 11.21,
-   "frame_stress_mpa": 28.3,
+   "frame_sf": 11.99,
+   "frame_stress_mpa": 26.4,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1740,8 +1740,8 @@
    "group": "cart_deck",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 10.16,
-   "frame_stress_mpa": 31.2,
+   "frame_sf": 13.16,
+   "frame_stress_mpa": 24.1,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1775,8 +1775,8 @@
    "group": "cart_deck",
    "surface_temp_c": 34.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 10.13,
-   "frame_stress_mpa": 31.3,
+   "frame_sf": 10.41,
+   "frame_stress_mpa": 30.4,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1810,9 +1810,44 @@
    "group": "cart_deck",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 27.68,
-   "frame_stress_mpa": 11.5,
+   "frame_sf": 26.8,
+   "frame_stress_mpa": 11.8,
    "frame_case": "corner",
+   "cat_maker": "local metal supplier",
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
+   "cat_verified": false
+  },
+  "deck_cross_5": {
+   "name": "deck_cross_5",
+   "subsystem": "cart",
+   "layers": [
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "painted",
+   "source": "make",
+   "note": "cut 25.00 in (painted)",
+   "design_temp_c": 60,
+   "bbox_mm": [
+    846.0,
+    38.1,
+    571.5,
+    884.1,
+    673.1,
+    609.6
+   ],
+   "mass_kg": 1.47,
+   "mass_items": [],
+   "catalog": "frame_tube",
+   "group": "cart_deck",
+   "surface_temp_c": 20.3,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 22.57,
+   "frame_stress_mpa": 14.0,
+   "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
    "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
@@ -2196,6 +2231,70 @@
    "catalog": "frame_gusset",
    "group": "cart_deck",
    "surface_temp_c": 20.4,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "SendCutSend / OSH Cut",
+   "cat_model": "custom DXF",
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
+   "cat_verified": false
+  },
+  "deck_tee_5_0": {
+   "name": "deck_tee_5_0",
+   "subsystem": "cart",
+   "layers": [
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "painted",
+   "source": "laser",
+   "note": "3/16 in mild steel T-gusset under a deck cross-member end (painted)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    815.0,
+    0.0,
+    566.7,
+    885.0,
+    100.0,
+    571.5
+   ],
+   "mass_kg": 0.25,
+   "mass_items": [],
+   "catalog": "frame_gusset",
+   "group": "cart_deck",
+   "surface_temp_c": 20.5,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "SendCutSend / OSH Cut",
+   "cat_model": "custom DXF",
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
+   "cat_verified": false
+  },
+  "deck_tee_5_1": {
+   "name": "deck_tee_5_1",
+   "subsystem": "cart",
+   "layers": [
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "painted",
+   "source": "laser",
+   "note": "3/16 in mild steel T-gusset under a deck cross-member end (painted)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    815.0,
+    611.2,
+    566.7,
+    885.0,
+    711.2,
+    571.5
+   ],
+   "mass_kg": 0.25,
+   "mass_items": [],
+   "catalog": "frame_gusset",
+   "group": "cart_deck",
+   "surface_temp_c": 20.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
@@ -4349,6 +4448,122 @@
    "cat_usd": 120,
    "cat_verified": false
   },
+  "cart_bolts_dtee50_l": {
+   "name": "cart_bolts_dtee50_l",
+   "subsystem": "cart",
+   "layers": [
+    "structure"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    822.0,
+    11.1,
+    561.4,
+    878.0,
+    27.1,
+    621.7
+   ],
+   "mass_kg": 0.07,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "cart_bolts_dtee50_c": {
+   "name": "cart_bolts_dtee50_c",
+   "subsystem": "cart",
+   "layers": [
+    "structure"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "1 x M8 x 20 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    857.0,
+    72.0,
+    561.4,
+    873.0,
+    88.0,
+    586.7
+   ],
+   "mass_kg": 0.02,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "cart_bolts_dtee51_l": {
+   "name": "cart_bolts_dtee51_l",
+   "subsystem": "cart",
+   "layers": [
+    "structure"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    822.0,
+    684.1,
+    561.4,
+    878.0,
+    700.1,
+    621.7
+   ],
+   "mass_kg": 0.07,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "cart_bolts_dtee51_c": {
+   "name": "cart_bolts_dtee51_c",
+   "subsystem": "cart",
+   "layers": [
+    "structure"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "1 x M8 x 20 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    857.0,
+    623.2,
+    561.4,
+    873.0,
+    639.2,
+    586.7
+   ],
+   "mass_kg": 0.02,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
   "hot_subplate": {
    "name": "hot_subplate",
    "subsystem": "cart",
@@ -4360,7 +4575,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "3/16 in steel sub-plate, 780 x 560 mm, 4 x 9 mm holes on the ceramic standoffs, 2 in air gap to the deck (painted)",
+   "note": "3/16 in steel sub-plate, 780 x 560 mm, 6 x 9 mm holes on the ceramic standoffs (0059: two under the drum-deck legs), 2 in air gap to the deck (painted)",
    "design_temp_c": 120,
    "bbox_mm": [
     100.0,
@@ -4370,10 +4585,10 @@
     635.6,
     665.2
    ],
-   "mass_kg": 16.45,
+   "mass_kg": 16.44,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 39.6,
+   "surface_temp_c": 38.6,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "ceramic_spacer_0": {
@@ -4400,7 +4615,7 @@
    "mass_kg": 0.1,
    "mass_items": [],
    "catalog": "ceramic_standoff",
-   "surface_temp_c": 25.0,
+   "surface_temp_c": 24.7,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
    "cat_model": "steatite standoff M8",
@@ -4432,7 +4647,7 @@
    "mass_kg": 0.1,
    "mass_items": [],
    "catalog": "ceramic_standoff",
-   "surface_temp_c": 25.0,
+   "surface_temp_c": 24.7,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
    "cat_model": "steatite standoff M8",
@@ -4464,7 +4679,7 @@
    "mass_kg": 0.1,
    "mass_items": [],
    "catalog": "ceramic_standoff",
-   "surface_temp_c": 25.0,
+   "surface_temp_c": 24.7,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
    "cat_model": "steatite standoff M8",
@@ -4496,7 +4711,7 @@
    "mass_kg": 0.1,
    "mass_items": [],
    "catalog": "ceramic_standoff",
-   "surface_temp_c": 25.0,
+   "surface_temp_c": 24.7,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
    "cat_model": "steatite standoff M8",
@@ -4512,9 +4727,9 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "stainless",
+   "material": "painted",
    "source": "laser",
-   "note": "3/16 in 304 tab-and-slot box; burner, door, damper, outlet, sight and thermowell openings",
+   "note": "11 ga A1011 steel tab-and-slot box, 600 C silicone paint (0058; ~66 C behind the board, hot only at the burner ports); burner, door, damper, outlet, sight and thermowell openings",
    "design_temp_c": 150,
    "bbox_mm": [
     115.0,
@@ -4524,10 +4739,10 @@
     508.0,
     919.2
    ],
-   "mass_kg": 20.36,
+   "mass_kg": 12.9,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 66.1,
+   "surface_temp_c": 61.6,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "oven_board": {
@@ -4543,17 +4758,17 @@
    "note": "1 in ceramic fiber board lining (permanent), cut to fit",
    "design_temp_c": 500,
    "bbox_mm": [
-    119.8,
-    208.0,
-    670.0,
-    516.6,
-    503.2,
-    914.4
+    118.0,
+    206.2,
+    668.2,
+    518.4,
+    505.0,
+    916.2
    ],
-   "mass_kg": 8.66,
+   "mass_kg": 8.9,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 22.7,
+   "surface_temp_c": 22.4,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "oven_liner": {
@@ -4570,14 +4785,14 @@
    "note": "16 ga liner on floating clips: 310S in the flame zone, 304 in the plenum; keeps board fibre out of the air path",
    "design_temp_c": 650,
    "bbox_mm": [
-    145.2,
-    233.4,
-    695.4,
-    491.2,
-    477.8,
-    889.0
+    143.4,
+    231.6,
+    693.6,
+    493.0,
+    479.6,
+    890.8
    ],
-   "mass_kg": 4.11,
+   "mass_kg": 4.24,
    "mass_items": [],
    "catalog": null
   },
@@ -4595,17 +4810,17 @@
    "note": "6.5 x 0.55 in secondary-air slot, 16 ga 304 liner frame so no board edge faces the air (0010)",
    "design_temp_c": 300,
    "bbox_mm": [
-    161.1,
+    160.2,
     203.2,
     778.5,
-    329.2,
-    234.9,
+    328.3,
+    233.2,
     795.5
    ],
-   "mass_kg": 0.14,
+   "mass_kg": 0.13,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 57.0,
+   "surface_temp_c": 53.6,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "secondary_air_shutter": {
@@ -4622,17 +4837,17 @@
    "note": "slide shutter on slotted screws: open 0.40 in (3-tube mark), fully open for the 4-tube upgrade (0010)",
    "design_temp_c": null,
    "bbox_mm": [
-    147.6,
+    146.7,
     200.2,
     790.1,
-    342.7,
+    341.8,
     203.2,
     834.1
    ],
    "mass_kg": 0.2,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 53.2,
+   "surface_temp_c": 50.2,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "rollout_switch": {
@@ -4649,17 +4864,17 @@
    "note": "manual-reset flame rollout switch over the secondary-air slot, in the safety string",
    "design_temp_c": null,
    "bbox_mm": [
-    215.1,
+    214.3,
     183.2,
     836.1,
-    275.1,
+    274.3,
     203.2,
     872.1
    ],
    "mass_kg": 0.05,
    "mass_items": [],
    "catalog": "rollout_switch",
-   "surface_temp_c": 63.7,
+   "surface_temp_c": 59.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "White-Rodgers / Therm-O-Disc class",
    "cat_model": "manual-reset rollout limit (rating TBC)",
@@ -4682,7 +4897,7 @@
    "design_temp_c": null,
    "bbox_mm": [
     408.2,
-    476.3,
+    478.0,
     856.0,
     414.6,
     538.0,
@@ -4691,7 +4906,7 @@
    "mass_kg": 0.02,
    "mass_items": [],
    "catalog": "airflow_switch",
-   "surface_temp_c": 64.2,
+   "surface_temp_c": 60.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Dwyer",
    "cat_model": "1910-00",
@@ -4714,13 +4929,13 @@
    "design_temp_c": 700,
    "bbox_mm": [
     342.8,
-    234.9,
-    696.9,
+    233.2,
+    695.2,
     344.4,
-    402.8,
-    824.0
+    404.5,
+    825.7
    ],
-   "mass_kg": 0.26,
+   "mass_kg": 0.27,
    "mass_items": [],
    "catalog": null
   },
@@ -4737,12 +4952,12 @@
    "note": "stock 304 angle (lip at the inner edge) + flat bar; bricks slide in from the side door (0051)",
    "design_temp_c": 500,
    "bbox_mm": [
-    146.7,
-    408.8,
-    699.7,
-    385.3,
-    475.3,
-    737.8
+    145.0,
+    410.5,
+    698.0,
+    383.6,
+    477.0,
+    736.1
    ],
    "mass_kg": 0.61,
    "mass_items": [],
@@ -4761,12 +4976,12 @@
    "note": "DENSE firebrick 9 x 4.5 x 2.5 in, on edge (heat storage; 0009); TE-105 drilled half depth",
    "design_temp_c": 600,
    "bbox_mm": [
-    151.7,
-    412.8,
-    702.9,
-    380.3,
-    474.3,
-    817.2
+    150.0,
+    414.5,
+    701.2,
+    378.6,
+    476.0,
+    815.5
    ],
    "mass_kg": 3.63,
    "mass_items": [
@@ -4796,17 +5011,17 @@
    "note": "hinged, gasketed, latched side door with 1 in board backing; door switch interlock",
    "design_temp_c": 120,
    "bbox_mm": [
-    131.7,
+    130.0,
     508.0,
-    681.9,
-    408.0,
+    680.2,
+    406.3,
     548.0,
-    851.6
+    849.9
    ],
    "mass_kg": 2.28,
    "mass_items": [],
    "catalog": "draw_latch",
-   "surface_temp_c": 32.1,
+   "surface_temp_c": 30.9,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
    "cat_model": "304 draw latch",
@@ -4827,17 +5042,17 @@
    "note": "1 in ceramic fiber board backing the door",
    "design_temp_c": 500,
    "bbox_mm": [
-    147.7,
+    146.0,
     483.0,
-    697.9,
-    387.0,
+    696.2,
+    385.3,
     507.0,
-    835.6
+    833.9
    ],
    "mass_kg": 0.63,
    "mass_items": [],
    "catalog": "fiber_board",
-   "surface_temp_c": 24.6,
+   "surface_temp_c": 24.2,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any refractory supplier",
    "cat_model": "1 in x 24 x 36 board",
@@ -4858,11 +5073,11 @@
    "note": "3 Robertshaw Z93 4.5 in inshot burners, aluminized C1008 (<= 15k BTU/h each), carry-over flaps; 1 spare position(s) blanked (0038)",
    "design_temp_c": 500,
    "bbox_mm": [
-    149.4,
-    120.6,
+    148.5,
+    118.9,
     703.5,
-    290.1,
-    234.9,
+    289.2,
+    233.2,
     754.6
    ],
    "mass_kg": 1.02,
@@ -4894,17 +5109,17 @@
    "note": "bolted blank plate on the spare burner position (upgrade path, 0008)",
    "design_temp_c": null,
    "bbox_mm": [
-    295.8,
+    294.9,
     200.2,
     709.5,
-    346.9,
+    346.0,
     203.2,
     760.6
    ],
    "mass_kg": 0.06,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 64.5,
+   "surface_temp_c": 60.2,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "burner_manifold": {
@@ -4920,17 +5135,17 @@
    "note": "1/2 in black-iron manifold with 4 orifice spuds (LP/NG orifice sets)",
    "design_temp_c": 80,
    "bbox_mm": [
-    148.9,
+    148.1,
     37.8,
     724.4,
-    347.9,
-    114.6,
+    347.0,
+    112.9,
     745.7
    ],
    "mass_kg": 0.71,
    "mass_items": [],
    "catalog": "gas_fittings",
-   "surface_temp_c": 84.9,
+   "surface_temp_c": 85.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any",
    "cat_model": "1/2 in NPT",
@@ -4952,17 +5167,17 @@
    "note": "spark igniter between tubes 1-2, flame rod past the last fired tube (proves carry-over)",
    "design_temp_c": null,
    "bbox_mm": [
-    191.3,
+    190.5,
     163.2,
     761.6,
-    298.9,
-    259.9,
+    298.1,
+    258.2,
     767.6
    ],
    "mass_kg": 0.1,
    "mass_items": [],
    "catalog": "igniter_flame_rod",
-   "surface_temp_c": 52.4,
+   "surface_temp_c": 49.3,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "TBD",
    "cat_model": "TBD",
@@ -4984,7 +5199,7 @@
    "note": "2 in tri-clamp weldless bulkhead + clamp, Steel & O'Brien BFVPC-2-304 pull-handle butterfly (multi-position index plate) on the rear wall; handle along the line = open (0010, 0019, 0038)",
    "design_temp_c": 60,
    "bbox_mm": [
-    489.7,
+    491.4,
     316.6,
     738.4,
     709.8,
@@ -4994,7 +5209,7 @@
    "mass_kg": 1.2,
    "mass_items": [],
    "catalog": "damper",
-   "surface_temp_c": 58.3,
+   "surface_temp_c": 54.7,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any sanitary supplier",
    "cat_model": "2.0 in tri-clamp butterfly, 304, silicone seat",
@@ -5054,7 +5269,7 @@
    "mass_kg": 0.15,
    "mass_items": [],
    "catalog": "sight_glass",
-   "surface_temp_c": 56.2,
+   "surface_temp_c": 52.8,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Loring",
    "cat_model": "1009080",
@@ -5086,7 +5301,7 @@
    "mass_kg": 0.2,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 59.7,
+   "surface_temp_c": 55.8,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "gas_pipe": {
@@ -5102,17 +5317,17 @@
    "note": "1/2 in black-iron stock nipples + B16.3 malleable tee, B16.39 union (the oven side lifts off here, GAS-6), 3/4 x 1/2 bushings at the VR8305, tapped manifold end cap (1/8 in plug: manifold-pressure test point); cut list in `roaster-twin gas`",
    "design_temp_c": 40,
    "bbox_mm": [
-    140.3,
+    139.4,
     25.1,
     706.6,
-    767.1,
+    766.2,
     72.0,
     756.9
    ],
    "mass_kg": 1.02,
    "mass_items": [],
    "catalog": "gas_fittings",
-   "surface_temp_c": 33.8,
+   "surface_temp_c": 33.6,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any",
    "cat_model": "1/2 in NPT",
@@ -5134,10 +5349,10 @@
    "note": "1/2 in FNPT brass gas needle valve, Cv >= 0.6 open, fixed min-fire bypass screw (stage 1); 1/2 in spool reserved for the Maxitrol M511 (stage 2)",
    "design_temp_c": null,
    "bbox_mm": [
-    347.9,
+    347.0,
     28.5,
     721.0,
-    411.4,
+    410.5,
     64.7,
     785.0
    ],
@@ -5166,10 +5381,10 @@
    "note": "Resideo VR8305Q4500 two-stage 24 V combination valve, LP set 9.5 in WC / NG 3.5 in WC (0032); inlet tap = supply test point, outlet tap = valve outlet",
    "design_temp_c": null,
    "bbox_mm": [
-    420.7,
+    419.8,
     14.4,
     699.0,
-    549.3,
+    548.4,
     82.7,
     834.0
    ],
@@ -5182,7 +5397,7 @@
     }
    ],
    "catalog": "gas_valve",
-   "surface_temp_c": 25.2,
+   "surface_temp_c": 25.1,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Resideo / Honeywell",
    "cat_model": "VR8305 + 396021",
@@ -5203,17 +5418,17 @@
    "note": "sediment trap: 3 in nipple + cap off the tee's branch (IFGC 408.4)",
    "design_temp_c": null,
    "bbox_mm": [
-    622.3,
+    621.4,
     32.6,
     635.2,
-    654.0,
+    653.2,
     64.4,
     706.6
    ],
    "mass_kg": 0.2,
    "mass_items": [],
    "catalog": "gas_fittings",
-   "surface_temp_c": 31.9,
+   "surface_temp_c": 31.7,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any",
    "cat_model": "1/2 in NPT",
@@ -5234,17 +5449,17 @@
    "note": "Jomar T-203 102-303 1/2 in FIP gas ball valve (UL YRPV / YSDT, CSA Z21.15), 1/8 in side tap = inlet test point; lever along the line = open, across = closed",
    "design_temp_c": null,
    "bbox_mm": [
-    668.3,
+    667.4,
     26.5,
     720.0,
-    730.5,
+    729.6,
     65.8,
     776.0
    ],
    "mass_kg": 0.38,
    "mass_items": [],
    "catalog": "gas_shutoff",
-   "surface_temp_c": 31.3,
+   "surface_temp_c": 31.1,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Jomar",
    "cat_model": "T-203 102-303",
@@ -5266,17 +5481,17 @@
    "note": "Safety-Quik plug half of the Dormont 1650 hose kit (the socket rides on the hose)",
    "design_temp_c": null,
    "bbox_mm": [
-    767.1,
+    766.2,
     32.3,
     721.0,
-    807.7,
+    806.8,
     64.7,
     749.0
    ],
    "mass_kg": 0.3,
    "mass_items": [],
    "catalog": "gas_qd_hose",
-   "surface_temp_c": 32.8,
+   "surface_temp_c": 32.6,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Dormont",
    "cat_model": "1650KITCF48",
@@ -5298,18 +5513,82 @@
    "note": "3/16 in mild steel Z bracket (laser + 2 bends), 2 x M6 to the sub-plate, 1/2 in pipe U-bolt; 1/2 in pipe U-bolt, 1/4-20, two nuts under the shelf (painted)",
    "design_temp_c": 80,
    "bbox_mm": [
-    733.8,
+    732.9,
     28.5,
     665.2,
-    763.8,
+    762.9,
     131.5,
     748.7
    ],
    "mass_kg": 0.19,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 37.1,
+   "surface_temp_c": 36.3,
    "surface_temp_source": "heat network (PHY-63)"
+  },
+  "ceramic_spacer_4": {
+   "name": "ceramic_spacer_4",
+   "subsystem": "cart",
+   "layers": [
+    "structure",
+    "heat"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "ceramic",
+   "source": "buy",
+   "note": "steatite standoff 30 mm OD x 2 in, M8 tapped 12 mm both ends; under a drum-deck leg (0059)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    850.0,
+    163.2,
+    609.6,
+    880.0,
+    193.2,
+    660.4
+   ],
+   "mass_kg": 0.1,
+   "mass_items": [],
+   "catalog": "ceramic_standoff",
+   "surface_temp_c": 24.7,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "generic",
+   "cat_model": "steatite standoff M8",
+   "cat_desc": "Steatite ceramic standoff 30 mm OD x 2 in, M8 female both ends",
+   "cat_usd": 8,
+   "cat_verified": false
+  },
+  "ceramic_spacer_5": {
+   "name": "ceramic_spacer_5",
+   "subsystem": "cart",
+   "layers": [
+    "structure",
+    "heat"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "ceramic",
+   "source": "buy",
+   "note": "steatite standoff 30 mm OD x 2 in, M8 tapped 12 mm both ends; under a drum-deck leg (0059)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    850.0,
+    481.0,
+    609.6,
+    880.0,
+    511.0,
+    660.4
+   ],
+   "mass_kg": 0.1,
+   "mass_items": [],
+   "catalog": "ceramic_standoff",
+   "surface_temp_c": 24.7,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "generic",
+   "cat_model": "steatite standoff M8",
+   "cat_desc": "Steatite ceramic standoff 30 mm OD x 2 in, M8 female both ends",
+   "cat_usd": 8,
+   "cat_verified": false
   },
   "drum_deck_standoffs": {
    "name": "drum_deck_standoffs",
@@ -5336,7 +5615,7 @@
    "mass_kg": 0.23,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 61.2,
+   "surface_temp_c": 59.2,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drum_deck_legs": {
@@ -5363,7 +5642,7 @@
    "mass_kg": 1.53,
    "mass_items": [],
    "catalog": "frame_tube",
-   "surface_temp_c": 114.0,
+   "surface_temp_c": 113.8,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -5534,7 +5813,7 @@
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air",
-   "surface_temp_c": 90.5,
+   "surface_temp_c": 90.6,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "housing_front_ring": {
@@ -5561,7 +5840,7 @@
    "mass_kg": 0.54,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 127.5,
+   "surface_temp_c": 127.6,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "rear_bulkhead": {
@@ -5575,22 +5854,85 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "3/16 in 304 rear plate + graphite packing gland for the shaft",
+   "note": "3/16 in 304 rear plate, plain shaft clearance hole; floating face seal outside (0054)",
    "design_temp_c": 173,
    "bbox_mm": [
     484.2,
     137.5,
     1001.8,
-    510.9,
+    488.9,
     573.7,
     1438.0
    ],
-   "mass_kg": 7.38,
+   "mass_kg": 6.91,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air",
-   "surface_temp_c": 64.5,
+   "surface_temp_c": 67.6,
    "surface_temp_source": "heat network (PHY-63)"
+  },
+  "shaft_face_seal": {
+   "name": "shaft_face_seal",
+   "subsystem": "drum",
+   "layers": [
+    "drum",
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "graphite sheet washer + 304 machinery bushing 1 in ID x 1-1/2 in OD 10 ga + 1 in wave spring: floating face seal on the bulkhead's outside face (CAD-7, 0054)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    488.9,
+    331.6,
+    1195.9,
+    497.9,
+    379.6,
+    1243.9
+   ],
+   "mass_kg": 0.04,
+   "mass_items": [],
+   "catalog": "shaft_seal_kit",
+   "surface_temp_c": 108.5,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "McMaster / Ruland",
+   "cat_model": "stock items",
+   "cat_desc": "Rear shaft face seal: graphite sheet washer, 304 machinery bushing 1 x 1-1/2 in 10 ga, 1 in stainless wave spring, Ruland SP-16-SS collar (0054)",
+   "cat_usd": 45,
+   "cat_verified": false
+  },
+  "shaft_seal_collar": {
+   "name": "shaft_seal_collar",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L2",
+   "evidence": "Ruland SP-16-SS: 1 in bore, 1.75 in OD, 0.5 in wide (as the drum hub collar)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "Ruland SP-16-SS 1 in two-piece clamp collar: sets the seal's spring load (0054)",
+   "design_temp_c": 200,
+   "bbox_mm": [
+    497.9,
+    333.4,
+    1197.7,
+    510.6,
+    377.8,
+    1242.1
+   ],
+   "mass_kg": 0.1,
+   "mass_items": [],
+   "catalog": "shaft_seal_kit",
+   "surface_temp_c": 157.2,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "McMaster / Ruland",
+   "cat_model": "stock items",
+   "cat_desc": "Rear shaft face seal: graphite sheet washer, 304 machinery bushing 1 x 1-1/2 in 10 ga, 1 in stainless wave spring, Ruland SP-16-SS collar (0054)",
+   "cat_usd": 45,
+   "cat_verified": false
   },
   "drum_rear_seal_ring": {
    "name": "drum_rear_seal_ring",
@@ -5670,7 +6012,7 @@
    "mass_kg": 0.13,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 59.2,
+   "surface_temp_c": 61.9,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "plenum_spreader_screws": {
@@ -5725,7 +6067,7 @@
    "mass_kg": 2.91,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 61.1,
+   "surface_temp_c": 61.2,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "faceplate_lower": {
@@ -6630,8 +6972,8 @@
    "surface_temp_c": 107.9,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Lovejoy (Timken)",
-   "cat_model": "L-095 + Buna spider",
-   "cat_desc": "Jaw coupling L-095, 1 in x motor bore",
+   "cat_model": "L-095 + Hytrel spider",
+   "cat_desc": "Jaw coupling L-095, 1 in x motor bore, Hytrel spider (0056: the coupling runs ~108 C beside the rear bearing; Buna/NBR is rated to 100 C; Hytrel spider price unverified)",
    "cat_usd": 55,
    "cat_verified": true
   },
@@ -6761,7 +7103,7 @@
    "mass_kg": 9.54,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 32.3,
+   "surface_temp_c": 32.4,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drive_pedestal_gearbox": {
@@ -6874,7 +7216,7 @@
    "mass_kg": 1.79,
    "mass_items": [],
    "catalog": "fiber_board",
-   "surface_temp_c": 30.4,
+   "surface_temp_c": 29.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any refractory supplier",
    "cat_model": "1 in x 24 x 36 board",
@@ -6907,7 +7249,7 @@
    "mass_kg": 14.93,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 63.3,
+   "surface_temp_c": 63.4,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "exhaust_duct": {
@@ -6925,7 +7267,7 @@
    "bbox_mm": [
     349.5,
     412.6,
-    1444.2,
+    1439.3,
     837.4,
     527.2,
     1558.8
@@ -6953,17 +7295,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "fab-shop",
-   "note": "6.7 in Lapple cyclone, 16 ga 304: tangential 4.02 x 1.23 in inlet, 4.00 in vortex finder, 13.4 + 13.4 in body + cone (0011, 0019)",
+   "note": "6.7 in Lapple cyclone, 16 ga 304: tangential 4.02 x 1.23 in inlet, 4.50 in vortex finder, 13.4 + 13.4 in body + cone (0011, 0019)",
    "design_temp_c": 223,
    "bbox_mm": [
     837.4,
     417.6,
-    873.4,
+    868.5,
     1085.1,
     624.5,
-    1554.1
+    1549.2
    ],
-   "mass_kg": 4.62,
+   "mass_kg": 4.66,
    "mass_items": [],
    "catalog": null,
    "temp_source": "airflow model, hottest case (decision 0011)"
@@ -6986,9 +7328,9 @@
     612.6,
     1108.0,
     647.4,
-    873.4
+    868.5
    ],
-   "mass_kg": 1.88,
+   "mass_kg": 1.86,
    "mass_items": [],
    "catalog": "chaff_can",
    "temp_source": "airflow model, hottest case (decision 0011)",
@@ -7018,7 +7360,7 @@
     671.1,
     612.6
    ],
-   "mass_kg": 11.59,
+   "mass_kg": 11.58,
    "mass_items": [],
    "catalog": null,
    "surface_temp_c": 43.6,
@@ -7037,14 +7379,14 @@
    "note": "reducer + three stock 4 in elbows: up from the vortex finder, across, down into the blower inlet; lifts off for travel (0024)",
    "design_temp_c": 203,
    "bbox_mm": [
-    942.7,
+    941.3,
     67.5,
     772.8,
     1221.2,
-    596.7,
-    1874.6
+    598.1,
+    1869.7
    ],
-   "mass_kg": 8.9,
+   "mass_kg": 8.86,
    "mass_items": [],
    "catalog": "duct_4in",
    "bends_mm": [
@@ -7080,9 +7422,9 @@
     744.4,
     1173.2,
     210.5,
-    1474.1
+    1469.2
    ],
-   "mass_kg": 1.12,
+   "mass_kg": 1.11,
    "mass_items": [],
    "catalog": "fiber_blanket",
    "surface_temp_c": 32.3,
@@ -7109,10 +7451,10 @@
    "bbox_mm": [
     827.7,
     69.5,
-    1531.6,
+    1526.7,
     1055.3,
     204.8,
-    1583.1
+    1578.2
    ],
    "mass_kg": 1.72,
    "mass_items": [],
@@ -7141,10 +7483,10 @@
    "bbox_mm": [
     907.7,
     69.5,
-    1492.1,
+    1487.2,
     1055.3,
     180.1,
-    1516.1
+    1511.2
    ],
    "mass_kg": 0.25,
    "mass_items": [],
@@ -7280,7 +7622,7 @@
    "group": "cart_deck",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 30.82,
+   "frame_sf": 30.9,
    "frame_stress_mpa": 10.3,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
@@ -7741,17 +8083,17 @@
     400.6,
     609.5
    ],
-   "mass_kg": 7.55,
+   "mass_kg": 3.1,
    "mass_items": [
     {
-     "label": "6IK180 motor",
-     "kg": 4.8,
-     "source": "net"
+     "label": "5IK40 motor (generic table)",
+     "kg": 2.1,
+     "source": "estimate"
     },
     {
-     "label": "6GU gearhead",
-     "kg": 2.75,
-     "source": "net"
+     "label": "5GU150K gearhead (generic table)",
+     "kg": 1.0,
+     "source": "estimate"
     }
    ],
    "catalog": "agitator_motor",
@@ -7906,8 +8248,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.8,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 59.88,
-   "frame_stress_mpa": 5.3,
+   "frame_sf": 113.08,
+   "frame_stress_mpa": 2.8,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -8305,8 +8647,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 5.68,
-   "frame_stress_mpa": 55.8,
+   "frame_sf": 6.06,
+   "frame_stress_mpa": 52.3,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -8370,7 +8712,7 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 20.4,
+   "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
@@ -8404,8 +8746,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.89,
-   "frame_stress_mpa": 35.7,
+   "frame_sf": 8.52,
+   "frame_stress_mpa": 37.2,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -8503,8 +8845,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 4.72,
-   "frame_stress_mpa": 67.1,
+   "frame_sf": 5.04,
+   "frame_stress_mpa": 62.9,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -8568,7 +8910,7 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
-   "surface_temp_c": 20.4,
+   "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
@@ -8602,8 +8944,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.86,
-   "frame_stress_mpa": 40.3,
+   "frame_sf": 7.59,
+   "frame_stress_mpa": 41.8,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -8882,14 +9224,14 @@
    "note": "16 ga mild steel perforated drive guard (5 mm holes) over the shaft, pillow blocks and coupling; bolted to the drive stand, lifts off for service (0041) (painted)",
    "design_temp_c": 90,
    "bbox_mm": [
-    520.9,
+    520.6,
     249.6,
     1011.3,
     762.4,
     461.6,
     1291.4
    ],
-   "mass_kg": 3.38,
+   "mass_kg": 3.39,
    "mass_items": [],
    "catalog": null,
    "surface_temp_c": 26.8,
@@ -8938,7 +9280,7 @@
     160.0,
     38.1,
     491.5,
-    870.0,
+    882.0,
     91.9,
     571.5
    ],
@@ -9008,7 +9350,7 @@
    "mass_kg": 0.14,
    "mass_items": [],
    "catalog": "tray_angle",
-   "surface_temp_c": 48.1,
+   "surface_temp_c": 48.2,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "local metal supplier",
    "cat_model": "A36 angle + flat bar",
@@ -9107,7 +9449,7 @@
     47.5,
     41.2,
     491.6,
-    897.5,
+    909.5,
     670.0,
     1500.0
    ],
@@ -10468,14 +10810,14 @@
   "air_path": {
    "process": [
     [
-     168.94325,
-     234.88649999999998,
+     168.08092000000002,
+     233.16183999999998,
      735.0499999999998
     ],
     [
-     168.94325,
+     168.08092000000002,
      355.59999999999997,
-     877.5134999999998
+     879.2381599999999
     ],
     [
      446.06250000000006,
@@ -10510,37 +10852,37 @@
     [
      837.41,
      469.9,
-     1501.5203999999999
+     1496.6409250000002
     ],
     [
      922.41,
      469.9,
-     1501.5203999999999
+     1496.6409250000002
     ],
     [
      1000.0,
      488.36452999999995,
-     1253.7143999999998
+     1248.834925
     ],
     [
      1000.0,
      539.4185299999999,
-     1273.7143999999998
+     1268.834925
     ],
     [
      1000.0,
      539.4185299999999,
-     1554.0744
+     1549.1949250000002
     ],
     [
      1000.0,
      539.4185299999999,
-     1817.2744
+     1812.3949250000003
     ],
     [
      1000.0,
      124.8,
-     1817.2744
+     1812.3949250000003
     ],
     [
      1000.0,
@@ -10638,7 +10980,7 @@
     "name": "Firebrick core (Type K)",
     "pos": [
      255.0,
-     442.8135,
+     444.53815999999995,
      765.1999999999998
     ]
    },
@@ -10716,24 +11058,24 @@
     [
      837.41,
      469.9,
-     1501.5203999999999
+     1496.6409250000002
     ]
    ],
    "fan_inlet_duct": [
     [
      1000.0,
      539.4185299999999,
-     1554.0744
+     1549.1949250000002
     ],
     [
      1000.0,
      539.4185299999999,
-     1817.2744
+     1812.3949250000003
     ],
     [
      1000.0,
      124.8,
-     1817.2744
+     1812.3949250000003
     ],
     [
      1000.0,
@@ -10908,7 +11250,7 @@
      "center": [
       837.41,
       469.9,
-      1501.5203999999999
+      1496.6409250000002
      ],
      "normal": [
       1,
@@ -10926,7 +11268,7 @@
      "center": [
       837.41,
       469.9,
-      1501.5203999999999
+      1496.6409250000002
      ],
      "normal": [
       -1,
@@ -10951,7 +11293,7 @@
      "center": [
       1000.0,
       539.4185299999999,
-      1554.0744
+      1549.1949250000002
      ],
      "normal": [
       0,
@@ -10960,7 +11302,7 @@
      ],
      "shape": [
       "round",
-      104.59746
+      117.36096
      ],
      "rim_tol": 2.5
     },
@@ -10969,7 +11311,7 @@
      "center": [
       1000.0,
       539.4185299999999,
-      1554.0744
+      1549.1949250000002
      ],
      "normal": [
       0,
@@ -10978,7 +11320,7 @@
      ],
      "shape": [
       "round",
-      104.59746
+      117.36096
      ],
      "rim_tol": 2.5
     },
@@ -11084,24 +11426,24 @@
     [
      837.41,
      469.9,
-     1501.5203999999999
+     1496.6409250000002
     ]
    ],
    "fan_inlet_duct": [
     [
      1000.0,
      539.4185299999999,
-     1554.0744
+     1549.1949250000002
     ],
     [
      1000.0,
      539.4185299999999,
-     1817.2744
+     1812.3949250000003
     ],
     [
      1000.0,
      124.8,
-     1817.2744
+     1812.3949250000003
     ],
     [
      1000.0,
@@ -11117,11 +11459,11 @@
   },
   "duct_runs": {
    "exhaust_duct": [
-    0.4879475,
+    0.4879718967650961,
     0
    ],
    "fan_inlet_duct": [
-    1.8681929300000002,
+    1.8633134550000003,
     3
    ],
    "stack": 0.9614000000000001
@@ -11165,12 +11507,12 @@
       850.0
      ],
      [
-      245.1,
+      244.3,
       66.5,
       850.0
      ],
      [
-      245.1,
+      244.3,
       183.2,
       854.1
      ]
@@ -11336,12 +11678,12 @@
       497.7
      ],
      [
-      846.9,
+      897.0,
       66.5,
       497.7
      ],
      [
-      846.9,
+      897.0,
       66.5,
       970.4
      ],
@@ -12101,17 +12443,17 @@
       850.0
      ],
      [
-      430.0,
+      428.3,
       644.7,
       850.0
      ],
      [
-      430.0,
+      428.3,
       560.0,
       850.0
      ],
      [
-      430.0,
+      428.3,
       540.0,
       767.0
      ]
@@ -12199,7 +12541,7 @@
       780.0
      ],
      [
-      245.1,
+      244.3,
       163.2,
       764.6
      ]
@@ -12228,7 +12570,7 @@
       785.0
      ],
      [
-      265.1,
+      264.3,
       163.2,
       764.6
      ]
@@ -12257,12 +12599,12 @@
       850.0
      ],
      [
-      425.0,
+      424.1,
       66.5,
       850.0
      ],
      [
-      485.0,
+      484.1,
       66.5,
       834.0
      ]
@@ -12953,19 +13295,19 @@
  "fidelity": {
   "by_level": {
    "L0": 0,
-   "L1": 192,
-   "L2": 142,
+   "L1": 198,
+   "L2": 147,
    "L3": 4
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 310.8,
-   "L2": 68.0,
+   "L1": 301.0,
+   "L2": 68.3,
    "L3": 4.6
   },
-  "typed_masses": 21,
+  "typed_masses": 23,
   "catalog_verified": 10,
-  "catalog_total": 107,
+  "catalog_total": 108,
   "params_assumed": 80,
   "physics": [
    {
@@ -13119,6 +13461,17 @@
     "note": "IFGC pipe formula, datasheet valve capacities, orifice drills; train layout shared with the CAD (parts/pipe.py, 0032)"
    },
    {
+    "key": "plates",
+    "title": "Deck-plate bending: quad-mesh plate model per deck plate",
+    "module": "physics.plates",
+    "level": "P0",
+    "coupling": "params",
+    "subsystems": [
+     "frame_fea"
+    ],
+    "note": "PyNite Mindlin quads; Roark check; support pads checked locally (0059)"
+   },
+   {
     "key": "panel",
     "title": "Control panel heat, rail space, protection and code checklist",
     "module": "controls.panel",
@@ -13146,15 +13499,15 @@
    "parts": 123,
    "parts_L0": 0,
    "mass_L0_frac": 0.025,
-   "typed_masses": 22,
+   "typed_masses": 23,
    "catalog_verified": 7,
    "params_assumed": 80,
    "physics_cad_coupled": 6,
    "joints_unmodelled": 16,
    "fasteners_unsized": 25,
    "welds": 0,
-   "mass_estimate_parts": 34,
-   "mass_real_frac": 0.93
+   "mass_estimate_parts": 37,
+   "mass_real_frac": 0.92
   }
  },
  "vendor_cad": [],
@@ -13281,23 +13634,23 @@
   },
   {
    "name": "Burner use, 5 lb at 50.0 SCFM (thermal model)",
-   "value": 80.70414893195597,
+   "value": 80.56207135161256,
    "unit": "% of max",
    "limit": "<= 85 % (15 % margin)",
    "passed": true,
-   "note": "inlet 268 C for a 10.5 min roast; 31,475 BTU/h of 39,000"
+   "note": "inlet 268 C for a 10.5 min roast; 31,419 BTU/h of 39,000"
   },
   {
    "name": "Burner use, 5 lb at 53.0 SCFM (thermal model)",
-   "value": 83.28754458942753,
+   "value": 83.13785562373359,
    "unit": "% of max",
    "limit": "<= 85 % (15 % margin)",
    "passed": true,
-   "note": "inlet 264 C for a 10.5 min roast; 32,482 BTU/h of 39,000"
+   "note": "inlet 263 C for a 10.5 min roast; 32,424 BTU/h of 39,000"
   },
   {
    "name": "1 lb batch reaches the target roast time at constant inlet",
-   "value": 9.30529597359821,
+   "value": 8.90737158580911,
    "unit": "min",
    "limit": ">= 10.5 min",
    "passed": false,
@@ -13369,7 +13722,7 @@
   },
   {
    "name": "Cyclone inlet speed at min SCFM (hot)",
-   "value": 10.102938234562451,
+   "value": 10.103140771811262,
    "unit": "m/s",
    "limit": "10-25 m/s",
    "passed": true,
@@ -13377,7 +13730,7 @@
   },
   {
    "name": "Cyclone inlet speed at max SCFM (hot)",
-   "value": 13.527401164587868,
+   "value": 13.527586907311923,
    "unit": "m/s",
    "limit": "10-25 m/s",
    "passed": true,
@@ -13385,7 +13738,7 @@
   },
   {
    "name": "Cyclone catches the smallest chaff at min SCFM",
-   "value": 99.2174355374438,
+   "value": 99.21744054508454,
    "unit": "%",
    "limit": ">= 99 %",
    "passed": true,
@@ -13393,15 +13746,15 @@
   },
   {
    "name": "Fan speed needed, hot max SCFM",
-   "value": 94.12992937566646,
+   "value": 97.11833963989909,
    "unit": "% of 60 Hz",
    "limit": "<= 100 %",
    "passed": true,
-   "note": "82 ACFM at 2.50 in WC, damper 30 deg, bleed 2 SCFM"
+   "note": "82 ACFM at 2.66 in WC, damper 30 deg, bleed 2 SCFM"
   },
   {
    "name": "Fan shaft power, hot max SCFM",
-   "value": 60.469858912783515,
+   "value": 64.59336156903989,
    "unit": "W",
    "limit": "<= 298 W (80 % of motor)",
    "passed": true,
@@ -13409,15 +13762,15 @@
   },
   {
    "name": "Fan speed needed, cold max SCFM",
-   "value": 64.48149311268303,
+   "value": 66.19206930372917,
    "unit": "% of 60 Hz",
    "limit": "<= 100 %",
    "passed": true,
-   "note": "53 ACFM at 1.76 in WC, damper 30 deg, bleed 0 SCFM"
+   "note": "53 ACFM at 1.86 in WC, damper 30 deg, bleed 0 SCFM"
   },
   {
    "name": "Fan shaft power, cold max SCFM",
-   "value": 27.33332112447405,
+   "value": 28.865691586883855,
    "unit": "W",
    "limit": "<= 298 W (80 % of motor)",
    "passed": true,
@@ -13425,11 +13778,11 @@
   },
   {
    "name": "Fan speed needed, cold min SCFM (VFD low end)",
-   "value": 41.699415222583156,
+   "value": 43.19905920333075,
    "unit": "% of 60 Hz",
    "limit": ">= 33 %",
    "passed": true,
-   "note": "40 ACFM at 0.73 in WC, damper wide open"
+   "note": "40 ACFM at 0.78 in WC, damper wide open"
   },
   {
    "name": "Fan inlet temperature within the fan's rating (with bleed)",
@@ -13446,6 +13799,14 @@
    "limit": "40 +/- 3 %",
    "passed": true,
    "note": "damper 74 deg at 50 SCFM"
+  },
+  {
+   "name": "Room air leaking in at the shaft seal",
+   "value": 0.36730902605199006,
+   "unit": "% of process air",
+   "limit": "<= 2 %",
+   "passed": true,
+   "note": "0.18 SCFM through 8 mm^2 at 194 Pa plenum suction; a bare 3 mm clearance hole would leak 12 % (0054)"
   },
   {
    "name": "Cooling fan delivers its minimum flow into a max batch",
@@ -13601,7 +13962,7 @@
   },
   {
    "name": "Spark lead from the flame safeguard to the igniter",
-   "value": 2.742884270161465,
+   "value": 2.7404365491908678,
    "unit": "ft",
    "limit": "<= 3 ft",
    "passed": true,
@@ -13609,27 +13970,27 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 15.438460256743316,
+   "value": 15.415714515387322,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 30.5 in high, 386 kg; push-to-tip 840 N at the handle"
+   "note": "worst left (-Y); CoM 30.6 in high, 376 kg; push-to-tip 818 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 15.438460256743316,
+   "value": 15.415714515387322,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 30.5 in high, 386 kg; push-to-tip 840 N at the handle"
+   "note": "worst left (-Y); CoM 30.6 in high, 376 kg; push-to-tip 818 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 16.591764501377604,
+   "value": 16.592665203148883,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 29.1 in high, 360 kg; push-to-tip 806 N at the handle"
+   "note": "worst left (-Y); CoM 29.1 in high, 351 kg; push-to-tip 785 N at the handle"
   },
   {
    "name": "Overall width rolling (incl. caster swivel)",
@@ -13641,47 +14002,47 @@
   },
   {
    "name": "Frame model in equilibrium (reactions = weight)",
-   "value": 99.99999999895626,
+   "value": 99.99999999628207,
    "unit": "%",
    "limit": "100 +/- 1 %",
    "passed": 1.0,
-   "note": "377 kg on the casters"
+   "note": "368 kg on the casters"
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.8154015423768484,
+   "value": 4.099272852628292,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
-   "note": "worst base_long_rail_left: 83 MPa (transport; cases: 2 g vertical, 1 g + 0.5 g braking / cornering)"
+   "note": "worst base_long_rail_left: 77 MPa (transport; cases: 2 g vertical, 1 g + 0.5 g braking / cornering)"
   },
   {
    "name": "Deck long rails at the transport factor (3D frame model)",
-   "value": 7.671125121890238,
+   "value": 7.9701669359685114,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
-   "note": "deck_long_rail_left: 41 MPa (transport)"
+   "note": "deck_long_rail_left: 40 MPa (transport)"
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.5077544495046871,
+   "value": 0.5146584695595123,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
-   "note": "at deck_cross_2, 1 g"
+   "note": "at deck_cross_3, 1 g"
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 15.996063055032636,
+   "value": 16.2032425090214,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
-   "note": "modes: 16.0, 19.8, 24.4"
+   "note": "modes: 16.2, 19.8, 24.7"
   },
   {
    "name": "Housing skin: heat network agrees with the thermal model",
-   "value": 34.33588194482646,
+   "value": 34.349306516218576,
    "unit": "C",
    "limit": "51 +/- 20 C",
    "passed": true,
@@ -13689,7 +14050,7 @@
   },
   {
    "name": "Touchable frame and guard surfaces below the brief-contact limit",
-   "value": 28.48336920092298,
+   "value": 28.484768822892967,
    "unit": "C",
    "limit": "<= 60 C",
    "passed": true,
@@ -13697,7 +14058,7 @@
   },
   {
    "name": "Push handle below the grip limit",
-   "value": 20.020524461228113,
+   "value": 20.019924834773796,
    "unit": "C",
    "limit": "<= 43 C",
    "passed": true,
@@ -13705,23 +14066,31 @@
   },
   {
    "name": "Casters below their temperature limit",
-   "value": 20.0583036962573,
+   "value": 20.058290148896358,
    "unit": "C",
    "limit": "<= 70 C",
    "passed": true,
-   "note": "hottest: caster_5"
+   "note": "hottest: caster_4"
   },
   {
    "name": "Drum bearings below the grease limit (heat network)",
-   "value": 104.60372411480708,
+   "value": 104.61214577324334,
    "unit": "C",
    "limit": "<= 120 C",
    "passed": true,
    "note": "through the shaft and the glass-mica heat breaks"
   },
   {
+   "name": "Heat-sensitive bought parts below their makers' ratings",
+   "value": -10.007574007211609,
+   "unit": "C over",
+   "limit": "<= 0 C over",
+   "passed": true,
+   "note": "closest: agitator_gearmotor 30 C vs 40 C (5IK induction motor rated ambient 40 C [datasheet, verify])"
+  },
+  {
    "name": "Virtual turning point vs real gas drums, 5lb",
-   "value": 75.99885478319038,
+   "value": 75.32559069881734,
    "unit": "C",
    "limit": "63-83 C (logs 73-73)",
    "passed": 1.0,
@@ -13729,7 +14098,7 @@
   },
   {
    "name": "Virtual turning point vs real gas drums, 1lb",
-   "value": 89.92479317681358,
+   "value": 87.78809868275391,
    "unit": "C",
    "limit": "85-126 C (logs 95-116)",
    "passed": 1.0,
@@ -13785,18 +14154,18 @@
   },
   {
    "name": "CFD bed_1lb: air passing outside the drum",
-   "value": 0.0,
+   "value": 0.2723048360057434,
    "unit": "% of the flow",
    "limit": "<= 15 %",
    "passed": true,
-   "note": "3/8 in drum-to-housing annulus, mid-drum; 1756976 cells"
+   "note": "3/8 in drum-to-housing annulus, mid-drum; 1819167 cells"
   },
   {
    "name": "CFD bed_1lb: even flow through the rear plate",
-   "value": 0.6333496003668343,
+   "value": 0.05528293178761583,
    "unit": "CoV",
    "limit": "<= 0.3",
-   "passed": false,
+   "passed": true,
    "note": "through-plate speed over 12 sectors of the perforated annulus (PHY-34)"
   },
   {
@@ -13805,30 +14174,30 @@
    "unit": "% of the flow",
    "limit": "<= 15 %",
    "passed": true,
-   "note": "3/8 in drum-to-housing annulus, mid-drum; 1756976 cells"
+   "note": "3/8 in drum-to-housing annulus, mid-drum; 1819167 cells"
   },
   {
    "name": "CFD bed_5lb: even flow through the rear plate",
-   "value": 0.47780507114377274,
+   "value": 0.055035600501089466,
    "unit": "CoV",
    "limit": "<= 0.3",
-   "passed": false,
+   "passed": true,
    "note": "through-plate speed over 12 sectors of the perforated annulus (PHY-34)"
   },
   {
    "name": "CFD empty: air passing outside the drum",
-   "value": 0.0,
+   "value": 0.041784067146344306,
    "unit": "% of the flow",
    "limit": "<= 15 %",
    "passed": true,
-   "note": "3/8 in drum-to-housing annulus, mid-drum; 1756976 cells"
+   "note": "3/8 in drum-to-housing annulus, mid-drum; 1819167 cells"
   },
   {
    "name": "CFD empty: even flow through the rear plate",
-   "value": 0.5997528642350026,
+   "value": 0.05277674715207768,
    "unit": "CoV",
    "limit": "<= 0.3",
-   "passed": false,
+   "passed": true,
    "note": "through-plate speed over 12 sectors of the perforated annulus (PHY-34)"
   },
   {
@@ -13849,7 +14218,7 @@
   },
   {
    "name": "Running power on an inverter generator",
-   "value": 414.88413681518705,
+   "value": 421.2279870555815,
    "unit": "W",
    "limit": "<= 1440 W (80 % of 1800 W)",
    "passed": true,
@@ -13870,6 +14239,70 @@
    "limit": "<= 902 mm (2 rails)",
    "passed": true,
    "note": "drives back-plate mounted beside the rails"
+  },
+  {
+   "name": "drum_deck_plate: bending at the transport factor (plate model)",
+   "value": 5.980267999504339,
+   "unit": "x vs yield",
+   "limit": ">= 3",
+   "passed": true,
+   "note": "6.4 mm painted, 95 kg carried, 42 MPa at 2 g (PHY-70)"
+  },
+  {
+   "name": "drum_deck_plate: deflection at 1 g (plate model)",
+   "value": 1.4961829666521405,
+   "unit": "mm",
+   "limit": "<= 3.1 mm (span/250)",
+   "passed": 1.0,
+   "note": "PHY-70"
+  },
+  {
+   "name": "hot_subplate: bending at the transport factor (plate model)",
+   "value": 5.374370542599106,
+   "unit": "x vs yield",
+   "limit": ">= 3",
+   "passed": 1.0,
+   "note": "4.8 mm painted, 133 kg carried, 47 MPa at 2 g (PHY-70)"
+  },
+  {
+   "name": "hot_subplate: deflection at 1 g (plate model)",
+   "value": 1.529520535875362,
+   "unit": "mm",
+   "limit": "<= 3.1 mm (span/250)",
+   "passed": 1.0,
+   "note": "PHY-70"
+  },
+  {
+   "name": "rear_deck_plate: bending at the transport factor (plate model)",
+   "value": 12.257637272539133,
+   "unit": "x vs yield",
+   "limit": ">= 3",
+   "passed": true,
+   "note": "3.0 mm painted, 45 kg carried, 20 MPa at 2 g (PHY-70)"
+  },
+  {
+   "name": "rear_deck_plate: deflection at 1 g (plate model)",
+   "value": 0.43771404640086947,
+   "unit": "mm",
+   "limit": "<= 3.2 mm (span/250)",
+   "passed": 1.0,
+   "note": "PHY-70"
+  },
+  {
+   "name": "front_shelf_plate: bending at the transport factor (plate model)",
+   "value": 12.10175194985336,
+   "unit": "x vs yield",
+   "limit": ">= 3",
+   "passed": true,
+   "note": "3.0 mm painted, 20 kg carried, 21 MPa at 2 g (PHY-70)"
+  },
+  {
+   "name": "front_shelf_plate: deflection at 1 g (plate model)",
+   "value": 0.8773072980173999,
+   "unit": "mm",
+   "limit": "<= 2.8 mm (span/250)",
+   "passed": 1.0,
+   "note": "PHY-70"
   }
  ]
 }
