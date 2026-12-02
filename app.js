@@ -117,7 +117,8 @@ for (const b of document.querySelectorAll("#variant button")) {
   b.classList.toggle("on", b.dataset.variant === VARIANT);
   b.onclick = () => { const u = new URL(location.href); u.searchParams.set("variant", b.dataset.variant); location.href = u; };
 }
-if (VARIANT === "1kg") document.getElementById("brand-sub").textContent = "0.3–1 kg gas hot-air drum roaster (variant)";
+if (VARIANT.startsWith("1kg")) document.getElementById("brand-sub").textContent = VARIANT === "1kg-e"
+  ? "0.3–1 kg gas hot-air drum roaster (variant, Elektror compact blowers)" : "0.3–1 kg gas hot-air drum roaster (variant)";
 let meta, gltf, cfd = null;
 try {
   [gltf, meta] = await Promise.all([

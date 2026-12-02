@@ -5612,17 +5612,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "buy",
-   "note": "4 x M8 studs + 304 star knobs",
+   "note": "4 x M8 studs in the flange, 304 washers and 40 mm stainless star knobs (GN 5335-40-M8-D envelope): hand-tight, no tools, to lift the upper faceplate off for cleaning (0049)",
    "design_temp_c": null,
    "bbox_mm": [
-    95.2,
-    133.9,
-    1161.6,
+    93.1,
+    131.1,
+    1158.8,
     134.8,
-    475.7,
-    1295.5
+    478.5,
+    1298.3
    ],
-   "mass_kg": 0.5,
+   "mass_kg": 0.63,
    "mass_items": [],
    "catalog": "hand_knob",
    "cat_maker": "generic",
@@ -6494,7 +6494,7 @@
    "bbox_mm": [
     750.5,
     361.4,
-    612.6,
+    611.5,
     911.6,
     524.7,
     880.1
@@ -6519,7 +6519,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "11 ga mild steel rear deck plate between the deck long rails, on the rear cross member and the end rail, 4 x M6 through-bolts; carries the exhaust tower (0019) (painted)",
+   "note": "1.9 mm rear deck plate between the deck long rails, on the rear cross member and the end rail, 4 x M6 through-bolts; carries the exhaust tower (0019) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     738.6,
@@ -6527,9 +6527,9 @@
     609.6,
     1460.5,
     569.5,
-    612.6
+    611.5
    ],
-   "mass_kg": 8.56,
+   "mass_kg": 5.43,
    "mass_items": [],
    "catalog": null
   },
@@ -6548,12 +6548,12 @@
    "bbox_mm": [
     786.4,
     72.5,
-    771.9,
+    770.8,
     1001.4,
     487.6,
     1645.1
    ],
-   "mass_kg": 5.55,
+   "mass_kg": 5.56,
    "mass_items": [],
    "catalog": "duct_4in",
    "bends_mm": [
@@ -6586,7 +6586,7 @@
    "bbox_mm": [
     758.0,
     44.1,
-    743.5,
+    742.4,
     953.4,
     190.1,
     1308.1
@@ -6676,10 +6676,10 @@
    "bbox_mm": [
     983.4,
     0.5,
-    612.6,
+    611.5,
     1394.3,
     292.7,
-    953.5
+    952.4
    ],
    "mass_kg": 19.3,
    "mass_items": [
@@ -6712,10 +6712,10 @@
    "bbox_mm": [
     995.1,
     158.5,
-    953.5,
+    952.4,
     1144.9,
     272.1,
-    1073.5
+    1072.4
    ],
    "mass_kg": 0.85,
    "mass_items": [],
@@ -6742,12 +6742,12 @@
    "bbox_mm": [
     995.1,
     158.5,
-    1073.5,
+    1072.4,
     1108.7,
     272.1,
     2057.6
    ],
-   "mass_kg": 1.69,
+   "mass_kg": 1.7,
    "mass_items": [],
    "catalog": "exhaust_stack",
    "temp_source": "airflow model, hottest case (decision 0011)",
@@ -6767,12 +6767,12 @@
    "evidence": "",
    "material": "painted",
    "source": "make",
-   "note": "1.5 in mild steel tube upright for the push handle, cut 16.24 in (0024) (painted)",
+   "note": "1.5 in mild steel tube upright for the push handle, cut 16.29 in (0024) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1422.4,
     42.1,
-    612.6,
+    611.5,
     1460.5,
     80.2,
     1025.2
@@ -6857,12 +6857,12 @@
    "evidence": "",
    "material": "painted",
    "source": "make",
-   "note": "1.5 in mild steel tube upright for the push handle, cut 16.24 in (0024) (painted)",
+   "note": "1.5 in mild steel tube upright for the push handle, cut 16.29 in (0024) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1422.4,
     529.4,
-    612.6,
+    611.5,
     1460.5,
     567.5,
     1025.2
@@ -7030,7 +7030,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "11 ga mild steel shelf plate: agitator shaft hole and fan-inlet cut-out (painted)",
+   "note": "3.0 mm mild steel shelf plate: agitator shaft hole and fan-inlet cut-out (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     -416.2,
@@ -8053,10 +8053,10 @@
    "bbox_mm": [
     839.5,
     238.8,
-    562.6,
+    561.5,
     1447.5,
     370.8,
-    616.6
+    615.5
    ],
    "mass_kg": 0.1,
    "mass_items": [],
@@ -8645,32 +8645,32 @@
     [
      831.05,
      117.0625,
-     816.5062499999999
+     815.4112499999999
     ],
     [
      983.4499999999999,
      117.0625,
-     816.5062499999999
+     815.4112499999999
     ],
     [
      1051.9343749999998,
      117.0625,
-     816.5062499999999
+     815.4112499999999
     ],
     [
      1051.9343749999998,
      215.3125,
-     953.4749999999999
+     952.3799999999999
     ],
     [
      1051.9343749999998,
      215.3125,
-     953.4749999999999
+     952.3799999999999
     ],
     [
      1051.9343749999998,
      215.3125,
-     1073.475
+     1072.3799999999999
     ],
     [
      1051.9343749999998,
@@ -8838,19 +8838,19 @@
     [
      831.05,
      117.0625,
-     816.5062499999999
+     815.4112499999999
     ],
     [
      983.4499999999999,
      117.0625,
-     816.5062499999999
+     815.4112499999999
     ]
    ],
    "stack": [
     [
      1051.9343749999998,
      215.3125,
-     1073.475
+     1072.3799999999999
     ],
     [
      1051.9343749999998,
@@ -9094,7 +9094,7 @@
      "center": [
       983.4499999999999,
       117.0625,
-      816.5062499999999
+      815.4112499999999
      ],
      "normal": [
       1,
@@ -9112,7 +9112,7 @@
      "center": [
       983.4499999999999,
       117.0625,
-      816.5062499999999
+      815.4112499999999
      ],
      "normal": [
       -1,
@@ -9137,7 +9137,7 @@
      "center": [
       1051.9343749999998,
       215.3125,
-      1073.475
+      1072.3799999999999
      ],
      "normal": [
       0,
@@ -9155,7 +9155,7 @@
      "center": [
       1051.9343749999998,
       215.3125,
-      1073.475
+      1072.3799999999999
      ],
      "normal": [
       0,
@@ -9206,12 +9206,12 @@
     [
      831.05,
      117.0625,
-     816.5062499999999
+     815.4112499999999
     ],
     [
      983.4499999999999,
      117.0625,
-     816.5062499999999
+     815.4112499999999
     ]
    ]
   },
@@ -9221,10 +9221,10 @@
     0
    ],
    "fan_inlet_duct": [
-    1.4748147750000002,
+    1.4759097750000003,
     3
    ],
-   "stack": 0.984125
+   "stack": 0.98522
   },
   "cables": [
    {
@@ -9492,7 +9492,7 @@
      [
       1313.4,
       66.5,
-      741.6
+      740.5
      ]
     ]
    },
@@ -10519,7 +10519,7 @@
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 201.4,
+   "L1": 198.4,
    "L2": 51.1,
    "L3": 2.7
   },
@@ -10796,7 +10796,7 @@
   },
   {
    "name": "Fan speed needed, hot max SCFM",
-   "value": 94.87191874302768,
+   "value": 94.86966013842371,
    "unit": "% of 60 Hz",
    "limit": "<= 100 %",
    "passed": true,
@@ -10804,7 +10804,7 @@
   },
   {
    "name": "Fan shaft power, hot max SCFM",
-   "value": 27.18368959148604,
+   "value": 27.182421696311412,
    "unit": "W",
    "limit": "<= 149 W (80 % of motor)",
    "passed": true,
@@ -10812,7 +10812,7 @@
   },
   {
    "name": "Fan speed needed, cold max SCFM",
-   "value": 65.88734521105476,
+   "value": 65.88757651041455,
    "unit": "% of 60 Hz",
    "limit": "<= 100 %",
    "passed": true,
@@ -10820,7 +10820,7 @@
   },
   {
    "name": "Fan shaft power, cold max SCFM",
-   "value": 13.124686795976663,
+   "value": 13.124780351894344,
    "unit": "W",
    "limit": "<= 149 W (80 % of motor)",
    "passed": true,
@@ -10828,7 +10828,7 @@
   },
   {
    "name": "Fan speed needed, cold min SCFM (VFD low end)",
-   "value": 38.418703425763084,
+   "value": 38.41890896763031,
    "unit": "% of 60 Hz",
    "limit": ">= 33 %",
    "passed": true,
@@ -10836,11 +10836,19 @@
   },
   {
    "name": "Fan inlet temperature within the fan's rating (with bleed)",
-   "value": 163.1025807299311,
+   "value": 163.07921164703401,
    "unit": "C",
    "limit": "<= 204 C",
    "passed": true,
    "note": "before bleed 163 C; bleed 0 SCFM through 0.0 in^2"
+  },
+  {
+   "name": "Fan-inlet safety trip between the bleed setpoint and the fan's rating",
+   "value": 177.0,
+   "unit": "C",
+   "limit": "170-199 C",
+   "passed": true,
+   "note": "STB set 177 C: 5 C clear of the 165 C bleed setpoint and of the 204 C rating (0067)"
   },
   {
    "name": "Design damper angle matches the thermal model's dilution",
@@ -10972,7 +10980,7 @@
   },
   {
    "name": "Running power on an inverter generator",
-   "value": 257.8135692865367,
+   "value": 257.8116186785757,
    "unit": "W",
    "limit": "<= 1440 W (80 % of 1800 W)",
    "passed": true,
@@ -11028,15 +11036,15 @@
   },
   {
    "name": "rear_deck_plate: bending at the transport factor (plate model)",
-   "value": 19.564081971894076,
+   "value": 7.898363928399297,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "3.0 mm painted, 34 kg carried, 13 MPa at 2 g (PHY-70)"
+   "note": "1.9 mm painted, 34 kg carried, 32 MPa at 2 g (PHY-70)"
   },
   {
    "name": "rear_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.12591159069079091,
+   "value": 0.4906014030688808,
    "unit": "mm",
    "limit": "<= 2.9 mm (span/250)",
    "passed": 1.0,
@@ -11060,19 +11068,19 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 95.93844395738735,
+   "value": 95.6783115616679,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
-   "note": "static 72 kg x 1.33; CoM 20.3 in from the front"
+   "note": "static 72 kg x 1.33; CoM 20.0 in from the front"
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 88.53388998936416,
+   "value": 88.27083366203851,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
-   "note": "static 67 kg x 1.33; CoM 20.3 in from the front"
+   "note": "static 66 kg x 1.33; CoM 20.0 in from the front"
   },
   {
    "name": "Every lift-off group is a one-person lift",
@@ -11084,27 +11092,27 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 11.247312770713764,
+   "value": 11.19934387897994,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 29.2 in high, 256 kg; push-to-tip 384 N at the handle"
+   "note": "worst left (-Y); CoM 29.2 in high, 253 kg; push-to-tip 378 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 11.247312770713764,
+   "value": 11.19934387897994,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 29.2 in high, 256 kg; push-to-tip 384 N at the handle"
+   "note": "worst left (-Y); CoM 29.2 in high, 253 kg; push-to-tip 378 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 12.054357157472529,
+   "value": 12.009566706455159,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 27.9 in high, 239 kg; push-to-tip 367 N at the handle"
+   "note": "worst left (-Y); CoM 27.9 in high, 236 kg; push-to-tip 362 N at the handle"
   },
   {
    "name": "Overall width rolling (incl. caster swivel)",
@@ -11188,15 +11196,15 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.551507568535051,
+   "value": 3.5842788638859577,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
-   "note": "worst base_long_rail_left: 89 MPa (transport)"
+   "note": "worst base_long_rail_left: 88 MPa (transport)"
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 14.197724915272572,
+   "value": 14.28317743966184,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -11204,7 +11212,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 1.4807246611692544,
+   "value": 1.4637402615343118,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,

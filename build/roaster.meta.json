@@ -26,8 +26,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 9.1,
-   "frame_stress_mpa": 34.8,
+   "frame_sf": 9.09,
+   "frame_stress_mpa": 34.9,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -131,7 +131,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.33,
+   "frame_sf": 8.34,
    "frame_stress_mpa": 38.0,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -236,7 +236,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 6.0,
+   "frame_sf": 5.99,
    "frame_stress_mpa": 52.9,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -923,7 +923,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 26.06,
+   "frame_sf": 26.08,
    "frame_stress_mpa": 12.2,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -958,7 +958,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 28.91,
+   "frame_sf": 28.9,
    "frame_stress_mpa": 11.0,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -1635,8 +1635,8 @@
    "group": "cart_deck",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 13.23,
-   "frame_stress_mpa": 24.0,
+   "frame_sf": 13.24,
+   "frame_stress_mpa": 23.9,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -6373,17 +6373,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "buy",
-   "note": "4 x M8 studs + 304 star knobs",
+   "note": "4 x M8 studs in the flange, 304 washers and 40 mm stainless star knobs (GN 5335-40-M8-D envelope): hand-tight, no tools, to lift the upper faceplate off for cleaning (0049)",
    "design_temp_c": null,
    "bbox_mm": [
-    75.2,
-    143.5,
-    1263.9,
+    73.1,
+    140.6,
+    1261.1,
     114.8,
-    567.7,
-    1432.0
+    570.6,
+    1434.8
    ],
-   "mass_kg": 0.5,
+   "mass_kg": 0.63,
    "mass_items": [],
    "catalog": "hand_knob",
    "surface_temp_c": 20.0,
@@ -7350,7 +7350,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "11 ga mild steel rear deck plate between the deck long rails, on the rear cross member and the end rail, 4 x M6 through-bolts; carries the exhaust tower (0019) (painted)",
+   "note": "3.0 mm rear deck plate between the deck long rails, on the rear cross member and the end rail, 4 x M6 through-bolts; carries the exhaust tower (0019) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     893.0,
@@ -7920,7 +7920,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "11 ga mild steel shelf plate: agitator shaft hole and fan-inlet cut-out (painted)",
+   "note": "3.0 mm mild steel shelf plate: agitator shaft hole and fan-inlet cut-out (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     -568.6,
@@ -13301,7 +13301,7 @@
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 301.0,
+   "L1": 301.1,
    "L2": 68.3,
    "L3": 4.6
   },
@@ -13745,6 +13745,14 @@
    "note": "Lapple d50 8.9 um vs 100 um fragments at 300 kg/m^3 (both assumed)"
   },
   {
+   "name": "Cyclone cut size at min SCFM (Barth-Muschelknautz)",
+   "value": 9.149522717316842,
+   "unit": "um",
+   "limit": "<= 10 um",
+   "passed": true,
+   "note": "control-surface equilibrium; the 5 lb runs ~9 um; chaff fragments 100 um (0066)"
+  },
+  {
    "name": "Fan speed needed, hot max SCFM",
    "value": 97.11833963989909,
    "unit": "% of 60 Hz",
@@ -13791,6 +13799,14 @@
    "limit": "<= 204 C",
    "passed": true,
    "note": "before bleed 168 C; bleed 1 SCFM through 0.0 in^2"
+  },
+  {
+   "name": "Fan-inlet safety trip between the bleed setpoint and the fan's rating",
+   "value": 177.0,
+   "unit": "C",
+   "limit": "170-199 C",
+   "passed": true,
+   "note": "STB set 177 C: 5 C clear of the 165 C bleed setpoint and of the 204 C rating (0067)"
   },
   {
    "name": "Design damper angle matches the thermal model's dilution",
@@ -13970,23 +13986,23 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 15.415714515387322,
+   "value": 15.412002063993128,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 30.6 in high, 376 kg; push-to-tip 818 N at the handle"
+   "note": "worst left (-Y); CoM 30.6 in high, 376 kg; push-to-tip 819 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 15.415714515387322,
+   "value": 15.412002063993128,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 30.6 in high, 376 kg; push-to-tip 818 N at the handle"
+   "note": "worst left (-Y); CoM 30.6 in high, 376 kg; push-to-tip 819 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 16.592665203148883,
+   "value": 16.587700140434094,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -14002,7 +14018,7 @@
   },
   {
    "name": "Frame model in equilibrium (reactions = weight)",
-   "value": 99.99999999898314,
+   "value": 99.99999999501807,
    "unit": "%",
    "limit": "100 +/- 1 %",
    "passed": 1.0,
@@ -14010,7 +14026,7 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 4.099272852644492,
+   "value": 4.0988594349415175,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -14018,7 +14034,7 @@
   },
   {
    "name": "Deck long rails at the transport factor (3D frame model)",
-   "value": 7.970166935755789,
+   "value": 7.96962784247595,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -14026,7 +14042,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.5146584695749824,
+   "value": 0.514669222210925,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
@@ -14034,7 +14050,7 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 16.20324250910679,
+   "value": 16.201502739850618,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
