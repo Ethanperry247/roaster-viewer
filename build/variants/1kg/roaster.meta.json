@@ -21,7 +21,7 @@
     609.6,
     200.0
    ],
-   "mass_kg": 1.41,
+   "mass_kg": 1.11,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
@@ -44,14 +44,14 @@
    "note": "cut 24.00 in; open ends = outrigger sockets (painted)",
    "design_temp_c": 40,
    "bbox_mm": [
-    1447.8,
+    1422.4,
     -0.0,
     161.9,
-    1485.9,
+    1460.5,
     609.6,
     200.0
    ],
-   "mass_kg": 1.41,
+   "mass_kg": 1.11,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
@@ -71,17 +71,17 @@
    "evidence": "",
    "material": "painted",
    "source": "make",
-   "note": "cut 72.04 in (painted)",
+   "note": "cut 71.04 in (painted)",
    "design_temp_c": 40,
    "bbox_mm": [
     -381.9,
     -0.0,
     161.9,
-    1447.8,
+    1422.4,
     38.1,
     200.0
    ],
-   "mass_kg": 4.22,
+   "mass_kg": 3.29,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
@@ -101,17 +101,17 @@
    "evidence": "",
    "material": "painted",
    "source": "make",
-   "note": "cut 72.04 in (painted)",
+   "note": "cut 71.04 in (painted)",
    "design_temp_c": 40,
    "bbox_mm": [
     -381.9,
     571.5,
     161.9,
-    1447.8,
+    1422.4,
     609.6,
     200.0
    ],
-   "mass_kg": 4.22,
+   "mass_kg": 3.29,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
@@ -141,7 +141,7 @@
     571.5,
     200.0
    ],
-   "mass_kg": 1.23,
+   "mass_kg": 0.98,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
@@ -171,7 +171,7 @@
     571.5,
     200.0
    ],
-   "mass_kg": 1.23,
+   "mass_kg": 0.98,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
@@ -201,7 +201,7 @@
     38.1,
     566.7
    ],
-   "mass_kg": 0.84,
+   "mass_kg": 0.67,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
@@ -224,14 +224,14 @@
    "note": "cut 14.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)",
    "design_temp_c": 40,
    "bbox_mm": [
-    1447.8,
+    1422.4,
     -0.0,
     200.0,
-    1485.9,
+    1460.5,
     38.1,
     566.7
    ],
-   "mass_kg": 0.84,
+   "mass_kg": 0.67,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
@@ -261,7 +261,7 @@
     609.6,
     566.7
    ],
-   "mass_kg": 0.84,
+   "mass_kg": 0.67,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
@@ -284,14 +284,14 @@
    "note": "cut 14.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)",
    "design_temp_c": 40,
    "bbox_mm": [
-    1447.8,
+    1422.4,
     571.5,
     200.0,
-    1485.9,
+    1460.5,
     609.6,
     566.7
    ],
-   "mass_kg": 0.84,
+   "mass_kg": 0.67,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
@@ -404,10 +404,10 @@
    "note": "1/4 in mild steel corner plate: bolted under both rails, carries the caster (4 x M8) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    1315.9,
+    1290.5,
     0.0,
     155.6,
-    1485.9,
+    1460.5,
     170.0,
     161.9
    ],
@@ -434,10 +434,10 @@
    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to long rail (0046) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    1384.3,
+    1358.9,
     0.0,
     200.0,
-    1447.8,
+    1422.4,
     38.1,
     263.5
    ],
@@ -464,10 +464,10 @@
    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to end rail (0046) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    1447.8,
+    1422.4,
     38.1,
     200.0,
-    1485.9,
+    1460.5,
     101.6,
     263.5
    ],
@@ -584,10 +584,10 @@
    "note": "1/4 in mild steel corner plate: bolted under both rails, carries the caster (4 x M8) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    1315.9,
+    1290.5,
     439.6,
     155.6,
-    1485.9,
+    1460.5,
     609.6,
     161.9
    ],
@@ -614,10 +614,10 @@
    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to long rail (0046) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    1384.3,
+    1358.9,
     571.5,
     200.0,
-    1447.8,
+    1422.4,
     609.6,
     263.5
    ],
@@ -644,10 +644,10 @@
    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to end rail (0046) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    1447.8,
+    1422.4,
     508.0,
     200.0,
-    1485.9,
+    1460.5,
     571.5,
     263.5
    ],
@@ -864,10 +864,10 @@
    "note": "5 in total-lock plate caster, zinc-plated (0045; was Service Caster SS316, same plate and height; upgrade: Colson 2-series)",
    "design_temp_c": null,
    "bbox_mm": [
-    1274.1,
+    1248.7,
     57.2,
     47.5,
-    1436.7,
+    1411.3,
     133.3,
     155.6
    ],
@@ -899,10 +899,10 @@
    "note": "5 x 1.25 in wheel",
    "design_temp_c": null,
    "bbox_mm": [
-    1289.1,
+    1263.7,
     79.4,
     0.0,
-    1416.1,
+    1390.7,
     111.1,
     127.0
    ],
@@ -1004,10 +1004,10 @@
    "note": "5 in total-lock plate caster, zinc-plated (0045; was Service Caster SS316, same plate and height; upgrade: Colson 2-series)",
    "design_temp_c": null,
    "bbox_mm": [
-    1274.1,
+    1248.7,
     476.3,
     47.5,
-    1436.7,
+    1411.3,
     552.4,
     155.6
    ],
@@ -1039,10 +1039,10 @@
    "note": "5 x 1.25 in wheel",
    "design_temp_c": null,
    "bbox_mm": [
-    1289.1,
+    1263.7,
     498.5,
     0.0,
-    1416.1,
+    1390.7,
     530.2,
     127.0
    ],
@@ -1071,17 +1071,17 @@
    "evidence": "",
    "material": "painted",
    "source": "make",
-   "note": "cut 75.04 in (painted)",
+   "note": "cut 74.04 in (painted)",
    "design_temp_c": 60,
    "bbox_mm": [
     -420.0,
     -0.0,
     571.5,
-    1485.9,
+    1460.5,
     38.1,
     609.6
    ],
-   "mass_kg": 4.39,
+   "mass_kg": 3.43,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
@@ -1101,17 +1101,17 @@
    "evidence": "",
    "material": "painted",
    "source": "make",
-   "note": "cut 75.04 in (painted)",
+   "note": "cut 74.04 in (painted)",
    "design_temp_c": 60,
    "bbox_mm": [
     -420.0,
     571.5,
     571.5,
-    1485.9,
+    1460.5,
     609.6,
     609.6
    ],
-   "mass_kg": 4.39,
+   "mass_kg": 3.43,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
@@ -1141,7 +1141,7 @@
     570.0,
     609.6
    ],
-   "mass_kg": 1.22,
+   "mass_kg": 0.97,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
@@ -1164,14 +1164,14 @@
    "note": "cut 20.88 in (painted)",
    "design_temp_c": 60,
    "bbox_mm": [
-    1447.8,
+    1422.4,
     39.6,
     571.5,
-    1485.9,
+    1460.5,
     570.0,
     609.6
    ],
-   "mass_kg": 1.21,
+   "mass_kg": 0.96,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
@@ -1201,7 +1201,7 @@
     571.5,
     609.6
    ],
-   "mass_kg": 1.23,
+   "mass_kg": 0.98,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
@@ -1231,7 +1231,7 @@
     571.5,
     609.6
    ],
-   "mass_kg": 1.23,
+   "mass_kg": 0.98,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
@@ -1261,7 +1261,7 @@
     571.5,
     609.6
    ],
-   "mass_kg": 1.23,
+   "mass_kg": 0.98,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
@@ -1284,14 +1284,14 @@
    "note": "cut 21.00 in (painted)",
    "design_temp_c": 60,
    "bbox_mm": [
-    1218.4,
+    1200.8,
     38.1,
     571.5,
-    1256.5,
+    1238.9,
     571.5,
     609.6
    ],
-   "mass_kg": 1.23,
+   "mass_kg": 0.98,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
@@ -1321,7 +1321,7 @@
     571.5,
     609.6
    ],
-   "mass_kg": 1.24,
+   "mass_kg": 0.98,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
@@ -1351,7 +1351,7 @@
     571.5,
     609.6
    ],
-   "mass_kg": 1.24,
+   "mass_kg": 0.98,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
@@ -1404,10 +1404,10 @@
    "note": "3/16 in mild steel bent deck corner: L-plate under both rail ends, sitting on the post top, leg bolted to the post with 2 x M8 (0028, 0031) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    1335.9,
+    1310.5,
     0.0,
     456.7,
-    1485.9,
+    1460.5,
     150.0,
     571.5
    ],
@@ -1464,10 +1464,10 @@
    "note": "3/16 in mild steel bent deck corner: L-plate under both rail ends, sitting on the post top, leg bolted to the post with 2 x M8 (0028, 0031) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    1335.9,
+    1310.5,
     459.6,
     456.7,
-    1485.9,
+    1460.5,
     609.6,
     571.5
    ],
@@ -1674,10 +1674,10 @@
    "note": "3/16 in mild steel T-gusset under a deck cross-member end (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    1177.4,
+    1159.9,
     0.0,
     566.7,
-    1297.4,
+    1279.9,
     100.0,
     571.5
    ],
@@ -1704,10 +1704,10 @@
    "note": "3/16 in mild steel T-gusset under a deck cross-member end (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    1177.4,
+    1159.9,
     509.6,
     566.7,
-    1297.4,
+    1279.9,
     609.6,
     571.5
    ],
@@ -2028,10 +2028,10 @@
    "note": "1 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1437.7,
+    1412.3,
     11.0,
     227.0,
-    1498.0,
+    1472.6,
     27.0,
     243.0
    ],
@@ -2057,10 +2057,10 @@
    "note": "1 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1458.9,
+    1433.5,
     -12.1,
     212.0,
-    1474.9,
+    1449.5,
     48.2,
     228.0
    ],
@@ -2086,10 +2086,10 @@
    "note": "1 x M8 x 65 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1394.8,
+    1369.4,
     11.0,
     139.8,
-    1410.8,
+    1385.4,
     27.0,
     210.1
    ],
@@ -2115,10 +2115,10 @@
    "note": "1 x M8 x 65 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1458.9,
+    1433.5,
     71.4,
     139.8,
-    1474.9,
+    1449.5,
     87.4,
     210.1
    ],
@@ -2144,10 +2144,10 @@
    "note": "1 x M8 x 60 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1458.9,
+    1433.5,
     142.0,
     150.3,
-    1474.9,
+    1449.5,
     158.0,
     215.6
    ],
@@ -2173,10 +2173,10 @@
    "note": "1 x M8 x 60 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1327.9,
+    1302.5,
     11.1,
     150.3,
-    1343.9,
+    1318.5,
     27.1,
     215.6
    ],
@@ -2376,10 +2376,10 @@
    "note": "1 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1437.7,
+    1412.3,
     582.5,
     227.0,
-    1498.0,
+    1472.6,
     598.5,
     243.0
    ],
@@ -2405,10 +2405,10 @@
    "note": "1 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1458.9,
+    1433.5,
     561.4,
     212.0,
-    1474.9,
+    1449.5,
     621.7,
     228.0
    ],
@@ -2434,10 +2434,10 @@
    "note": "1 x M8 x 65 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1394.8,
+    1369.4,
     582.5,
     139.8,
-    1410.8,
+    1385.4,
     598.5,
     210.1
    ],
@@ -2463,10 +2463,10 @@
    "note": "1 x M8 x 65 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1458.9,
+    1433.5,
     522.2,
     139.8,
-    1474.9,
+    1449.5,
     538.2,
     210.1
    ],
@@ -2492,10 +2492,10 @@
    "note": "1 x M8 x 60 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1458.9,
+    1433.5,
     451.6,
     150.3,
-    1474.9,
+    1449.5,
     467.6,
     215.6
    ],
@@ -2521,10 +2521,10 @@
    "note": "1 x M8 x 60 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1327.9,
+    1302.5,
     582.5,
     150.3,
-    1343.9,
+    1318.5,
     598.5,
     215.6
    ],
@@ -2811,10 +2811,10 @@
    "note": "4 x M8 x 25 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1344.6,
+    1319.2,
     65.0,
     136.9,
-    1436.8,
+    1411.3,
     125.5,
     167.2
    ],
@@ -2869,10 +2869,10 @@
    "note": "4 x M8 x 25 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1344.6,
+    1319.2,
     484.1,
     136.9,
-    1436.8,
+    1411.3,
     544.6,
     167.2
    ],
@@ -2985,10 +2985,10 @@
    "note": "2 x M8 x 60 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1436.2,
+    1410.8,
     11.0,
     468.7,
-    1501.5,
+    1476.1,
     27.0,
     544.7
    ],
@@ -3014,10 +3014,10 @@
    "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1319.8,
+    1294.4,
     11.1,
     561.4,
-    1395.8,
+    1370.4,
     27.1,
     621.7
    ],
@@ -3043,10 +3043,10 @@
    "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1458.9,
+    1433.5,
     90.1,
     561.4,
-    1474.9,
+    1449.5,
     166.1,
     621.7
    ],
@@ -3159,10 +3159,10 @@
    "note": "2 x M8 x 60 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1436.2,
+    1410.8,
     582.5,
     468.7,
-    1501.5,
+    1476.1,
     598.5,
     544.7
    ],
@@ -3188,10 +3188,10 @@
    "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1319.8,
+    1294.4,
     582.5,
     561.4,
-    1395.8,
+    1370.4,
     598.5,
     621.7
    ],
@@ -3217,10 +3217,10 @@
    "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1458.9,
+    1433.5,
     443.5,
     561.4,
-    1474.9,
+    1449.5,
     519.5,
     621.7
    ],
@@ -3594,10 +3594,10 @@
    "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1189.4,
+    1171.9,
     11.1,
     561.4,
-    1285.4,
+    1267.9,
     27.1,
     621.7
    ],
@@ -3623,10 +3623,10 @@
    "note": "1 x M8 x 20 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1229.4,
+    1211.9,
     72.0,
     561.4,
-    1245.4,
+    1227.9,
     88.0,
     586.7
    ],
@@ -3652,10 +3652,10 @@
    "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1189.4,
+    1171.9,
     582.5,
     561.4,
-    1285.4,
+    1267.9,
     598.5,
     621.7
    ],
@@ -3681,10 +3681,10 @@
    "note": "1 x M8 x 20 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1229.4,
+    1211.9,
     521.6,
     561.4,
-    1245.4,
+    1227.9,
     537.6,
     586.7
    ],
@@ -4897,7 +4897,7 @@
     407.5,
     943.0
    ],
-   "mass_kg": 0.23,
+   "mass_kg": 0.18,
    "mass_items": [],
    "catalog": null
   },
@@ -4922,7 +4922,7 @@
     498.9,
     943.0
    ],
-   "mass_kg": 1.29,
+   "mass_kg": 1.02,
    "mass_items": [],
    "catalog": "frame_tube",
    "cat_maker": "local metal supplier",
@@ -6436,12 +6436,12 @@
    "bbox_mm": [
     318.8,
     346.6,
-    1303.9,
-    696.2,
+    1304.0,
+    689.9,
     435.8,
     1396.8
    ],
-   "mass_kg": 1.58,
+   "mass_kg": 1.56,
    "mass_items": [],
    "catalog": "duct_4in",
    "bends_mm": [],
@@ -6464,17 +6464,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "fab-shop",
-   "note": "4.5 in Lapple cyclone, 16 ga 304: tangential 2.70 x 0.82 in inlet, 3.02 in vortex finder, 9.0 + 9.0 in body + cone (0011, 0019)",
+   "note": "5.0 in Lapple cyclone, 16 ga 304: tangential 3.00 x 0.92 in inlet, 3.36 in vortex finder, 10.0 + 10.0 in body + cone (0011, 0019)",
    "design_temp_c": 219,
    "bbox_mm": [
-    696.4,
+    690.0,
     351.6,
-    927.1,
-    888.2,
-    495.0,
+    880.1,
+    894.5,
+    506.5,
     1388.1
    ],
-   "mass_kg": 2.17,
+   "mass_kg": 2.64,
    "mass_items": [],
    "catalog": null,
    "temp_source": "airflow model, hottest case (decision 0011)"
@@ -6490,16 +6490,16 @@
    "material": "stainless",
    "source": "buy",
    "note": "8 in 304 chaff can, 22 ga wall, rolled rim on a quick-release cam latch ring, two handles",
-   "design_temp_c": 202,
+   "design_temp_c": 198,
    "bbox_mm": [
-    758.5,
-    364.0,
+    750.5,
+    361.4,
     612.6,
-    903.6,
-    511.7,
-    927.1
+    911.6,
+    524.7,
+    880.1
    ],
-   "mass_kg": 0.96,
+   "mass_kg": 1.08,
    "mass_items": [],
    "catalog": "chaff_can",
    "temp_source": "airflow model, hottest case (decision 0011)",
@@ -6522,14 +6522,14 @@
    "note": "11 ga mild steel rear deck plate between the deck long rails, on the rear cross member and the end rail, 4 x M6 through-bolts; carries the exhaust tower (0019) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    738.5,
+    738.6,
     40.1,
     609.6,
-    1485.9,
+    1460.5,
     569.5,
     612.6
    ],
-   "mass_kg": 8.87,
+   "mass_kg": 8.56,
    "mass_items": [],
    "catalog": null
   },
@@ -6544,16 +6544,16 @@
    "material": "stainless",
    "source": "make",
    "note": "reducer + three stock 4 in elbows: up from the vortex finder, across, down into the blower inlet; lifts off for travel (0024)",
-   "design_temp_c": 202,
+   "design_temp_c": 198,
    "bbox_mm": [
     786.4,
-    80.2,
-    785.5,
+    72.5,
+    771.9,
     1001.4,
-    482.5,
-    1641.3
+    487.6,
+    1645.1
    ],
-   "mass_kg": 5.53,
+   "mass_kg": 5.55,
    "mass_items": [],
    "catalog": "duct_4in",
    "bends_mm": [
@@ -6585,13 +6585,13 @@
    "design_temp_c": 60,
    "bbox_mm": [
     758.0,
-    51.8,
-    757.1,
+    44.1,
+    743.5,
     953.4,
-    197.8,
-    1304.3
+    190.1,
+    1308.1
    ],
-   "mass_kg": 0.67,
+   "mass_kg": 0.69,
    "mass_items": [],
    "catalog": "fiber_blanket",
    "cat_maker": "any refractory supplier",
@@ -6615,11 +6615,11 @@
    "design_temp_c": 185,
    "bbox_mm": [
     671.4,
-    82.2,
-    1361.8,
+    74.5,
+    1365.6,
     873.7,
-    204.8,
-    1413.3
+    197.1,
+    1417.1
    ],
    "mass_kg": 1.65,
    "mass_items": [],
@@ -6645,11 +6645,11 @@
    "design_temp_c": 185,
    "bbox_mm": [
     751.4,
-    82.2,
-    1322.3,
+    74.5,
+    1326.1,
     873.7,
-    167.4,
-    1346.3
+    159.7,
+    1350.1
    ],
    "mass_kg": 0.21,
    "mass_items": [],
@@ -6672,21 +6672,21 @@
    "material": "steel",
    "source": "buy",
    "note": "Cincinnati Fan PB-8, 8 x 2.75 in steel radial wheel, 4 in inlet, arr. 4 (shaft horizontal), up-blast discharge, 151-400 F construction, 1/2 hp 56-frame 3-ph on the VFD; low on the rear deck (0024; envelope from CF-PB-TECH-24 p16-17, replace with the certified drawing)",
-   "design_temp_c": 165,
+   "design_temp_c": 163,
    "bbox_mm": [
     983.4,
-    0.4,
+    0.5,
     612.6,
-    1421.6,
-    312.1,
-    976.2
+    1394.3,
+    292.7,
+    953.5
    ],
-   "mass_kg": 22.68,
+   "mass_kg": 19.3,
    "mass_items": [
     {
-     "label": "PB-8 arr. 4 incl. 1/2 hp motor",
-     "kg": 22.68,
-     "source": "shipping"
+     "label": "7.5 in hot pressure blower + motor (PB-8 listed weight scaled with the wheel^2.5)",
+     "kg": 19.3,
+     "source": "estimate"
     }
    ],
    "catalog": "exhaust_blower",
@@ -6708,14 +6708,14 @@
    "material": "stainless",
    "source": "buy",
    "note": "capped 4 in tee on the blower's up-blast outlet (side branch blanked, future recirculation)",
-   "design_temp_c": 165,
+   "design_temp_c": 163,
    "bbox_mm": [
-    999.7,
-    172.8,
-    976.2,
-    1149.5,
-    286.4,
-    1096.2
+    995.1,
+    158.5,
+    953.5,
+    1144.9,
+    272.1,
+    1073.5
    ],
    "mass_kg": 0.85,
    "mass_items": [],
@@ -6738,16 +6738,16 @@
    "material": "stainless",
    "source": "buy",
    "note": "5 in 304 single-wall stack, 24 ga, telescoping upper section with a locking collar, 4-to-5 in V-band base flange; lifts off for travel",
-   "design_temp_c": 165,
+   "design_temp_c": 163,
    "bbox_mm": [
-    999.7,
-    172.8,
-    1096.2,
-    1113.3,
-    286.4,
+    995.1,
+    158.5,
+    1073.5,
+    1108.7,
+    272.1,
     2057.6
    ],
-   "mass_kg": 1.66,
+   "mass_kg": 1.69,
    "mass_items": [],
    "catalog": "exhaust_stack",
    "temp_source": "airflow model, hottest case (decision 0011)",
@@ -6770,14 +6770,14 @@
    "note": "1.5 in mild steel tube upright for the push handle, cut 16.24 in (0024) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    1447.8,
+    1422.4,
     42.1,
     612.6,
-    1485.9,
+    1460.5,
     80.2,
     1025.2
    ],
-   "mass_kg": 0.95,
+   "mass_kg": 0.75,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
@@ -6800,10 +6800,10 @@
    "note": "3/16 in mild steel splice plate: handle upright to the deck end rail, 4 x M8 (0024) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    1485.9,
+    1460.5,
     39.1,
     571.5,
-    1490.7,
+    1465.3,
     83.1,
     741.5
    ],
@@ -6830,10 +6830,10 @@
    "note": "3/16 in mild steel handle bracket on the upright, 2 x M8, 1 in grip hole (0024) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    1447.8,
+    1422.4,
     37.3,
     920.2,
-    1555.9,
+    1530.5,
     42.1,
     1010.2
    ],
@@ -6860,14 +6860,14 @@
    "note": "1.5 in mild steel tube upright for the push handle, cut 16.24 in (0024) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    1447.8,
+    1422.4,
     529.4,
     612.6,
-    1485.9,
+    1460.5,
     567.5,
     1025.2
    ],
-   "mass_kg": 0.95,
+   "mass_kg": 0.75,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
@@ -6890,10 +6890,10 @@
    "note": "3/16 in mild steel splice plate: handle upright to the deck end rail, 4 x M8 (0024) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    1485.9,
+    1460.5,
     526.4,
     571.5,
-    1490.7,
+    1465.3,
     570.4,
     741.5
    ],
@@ -6920,10 +6920,10 @@
    "note": "3/16 in mild steel handle bracket on the upright, 2 x M8, 1 in grip hole (0024) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    1447.8,
+    1422.4,
     567.5,
     920.2,
-    1555.9,
+    1530.5,
     572.3,
     1010.2
    ],
@@ -6950,10 +6950,10 @@
    "note": "1 in OD mild steel grip tube, cut to length, end plugs; through the two handle brackets (0024) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    1518.2,
+    1492.8,
     29.3,
     952.5,
-    1543.6,
+    1518.2,
     580.3,
     977.9
    ],
@@ -7335,7 +7335,7 @@
     38.1,
     571.5
    ],
-   "mass_kg": 0.86,
+   "mass_kg": 0.68,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
@@ -7425,7 +7425,7 @@
     609.6,
     571.5
    ],
-   "mass_kg": 0.86,
+   "mass_kg": 0.68,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
@@ -8054,7 +8054,7 @@
     839.5,
     238.8,
     562.6,
-    1472.9,
+    1447.5,
     370.8,
     616.6
    ],
@@ -8081,11 +8081,11 @@
    "note": "4 x M10 x 30 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1127.4,
-    44.8,
+    1117.8,
+    41.4,
     603.2,
-    1274.4,
-    204.8,
+    1256.9,
+    192.7,
     639.6
    ],
    "mass_kg": 0.16,
@@ -8110,10 +8110,10 @@
    "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1435.7,
+    1410.3,
     41.1,
     582.5,
-    1496.0,
+    1470.6,
     81.1,
     598.5
    ],
@@ -8139,10 +8139,10 @@
    "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1435.7,
+    1410.3,
     41.1,
     661.6,
-    1496.0,
+    1470.6,
     81.1,
     677.6
    ],
@@ -8168,10 +8168,10 @@
    "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1458.9,
+    1433.5,
     32.0,
     929.2,
-    1474.9,
+    1449.5,
     92.3,
     1001.2
    ],
@@ -8197,10 +8197,10 @@
    "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1435.7,
+    1410.3,
     528.4,
     582.5,
-    1496.0,
+    1470.6,
     568.4,
     598.5
    ],
@@ -8226,10 +8226,10 @@
    "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1435.7,
+    1410.3,
     528.4,
     661.6,
-    1496.0,
+    1470.6,
     568.4,
     677.6
    ],
@@ -8255,10 +8255,10 @@
    "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1458.9,
+    1433.5,
     517.3,
     929.2,
-    1474.9,
+    1449.5,
     577.6,
     1001.2
    ],
@@ -8608,73 +8608,73 @@
      1352.2579
     ],
     [
-     696.4,
+     690.05,
      391.15999999999997,
-     1348.4805250000002
+     1348.5440250000001
     ],
     [
-     781.4,
+     775.05,
      391.15999999999997,
-     1348.4805250000002
+     1348.5440250000001
     ],
     [
      831.05,
-     403.56154999999995,
-     1195.6705250000002
+     404.93949999999995,
+     1174.144025
     ],
     [
      831.05,
-     437.85155,
-     1215.6705250000002
+     443.0395,
+     1194.144025
     ],
     [
      831.05,
-     437.85155,
-     1384.2705250000001
+     443.0395,
+     1388.144025
     ],
     [
      831.05,
-     437.85155,
-     1596.670525
+     443.0395,
+     1600.5440250000001
     ],
     [
      831.05,
-     124.8,
-     1596.670525
+     117.0625,
+     1600.5440250000001
     ],
     [
      831.05,
-     124.8,
-     830.0999999999999
+     117.0625,
+     816.5062499999999
     ],
     [
      983.4499999999999,
-     124.8,
-     830.0999999999999
+     117.0625,
+     816.5062499999999
     ],
     [
-     1056.5,
-     124.8,
-     830.0999999999999
+     1051.9343749999998,
+     117.0625,
+     816.5062499999999
     ],
     [
-     1056.5,
-     229.6,
-     976.1999999999999
+     1051.9343749999998,
+     215.3125,
+     953.4749999999999
     ],
     [
-     1056.5,
-     229.6,
-     976.1999999999999
+     1051.9343749999998,
+     215.3125,
+     953.4749999999999
     ],
     [
-     1056.5,
-     229.6,
-     1096.1999999999998
+     1051.9343749999998,
+     215.3125,
+     1073.475
     ],
     [
-     1056.5,
-     229.6,
+     1051.9343749999998,
+     215.3125,
      2057.6
     ]
    ],
@@ -8814,47 +8814,47 @@
      1352.2579
     ],
     [
-     696.4,
+     690.05,
      391.15999999999997,
-     1348.4805250000002
+     1348.5440250000001
     ]
    ],
    "fan_inlet_duct": [
     [
      831.05,
-     437.85155,
-     1384.2705250000001
+     443.0395,
+     1388.144025
     ],
     [
      831.05,
-     437.85155,
-     1596.670525
+     443.0395,
+     1600.5440250000001
     ],
     [
      831.05,
-     124.8,
-     1596.670525
+     117.0625,
+     1600.5440250000001
     ],
     [
      831.05,
-     124.8,
-     830.0999999999999
+     117.0625,
+     816.5062499999999
     ],
     [
      983.4499999999999,
-     124.8,
-     830.0999999999999
+     117.0625,
+     816.5062499999999
     ]
    ],
    "stack": [
     [
-     1056.5,
-     229.6,
-     1096.1999999999998
+     1051.9343749999998,
+     215.3125,
+     1073.475
     ],
     [
-     1056.5,
-     229.6,
+     1051.9343749999998,
+     215.3125,
      2057.6
     ]
    ]
@@ -9006,9 +9006,9 @@
     "a": {
      "part": "exhaust_duct",
      "center": [
-      696.4,
+      690.05,
       391.15999999999997,
-      1348.4805250000002
+      1348.5440250000001
      ],
      "normal": [
       1,
@@ -9024,9 +9024,9 @@
     "b": {
      "part": "cyclone",
      "center": [
-      696.4,
+      690.05,
       391.15999999999997,
-      1348.4805250000002
+      1348.5440250000001
      ],
      "normal": [
       -1,
@@ -9050,8 +9050,8 @@
      "part": "cyclone",
      "center": [
       831.05,
-      437.85155,
-      1384.2705250000001
+      443.0395,
+      1388.144025
      ],
      "normal": [
       0,
@@ -9060,7 +9060,7 @@
      ],
      "shape": [
       "round",
-      79.8096
+      88.34400000000001
      ],
      "rim_tol": 2.5
     },
@@ -9068,8 +9068,8 @@
      "part": "fan_inlet_duct",
      "center": [
       831.05,
-      437.85155,
-      1384.2705250000001
+      443.0395,
+      1388.144025
      ],
      "normal": [
       0,
@@ -9078,7 +9078,7 @@
      ],
      "shape": [
       "round",
-      79.8096
+      88.34400000000001
      ],
      "rim_tol": 2.5
     },
@@ -9093,8 +9093,8 @@
      "part": "fan_inlet_duct",
      "center": [
       983.4499999999999,
-      124.8,
-      830.0999999999999
+      117.0625,
+      816.5062499999999
      ],
      "normal": [
       1,
@@ -9111,8 +9111,8 @@
      "part": "exhaust_fan",
      "center": [
       983.4499999999999,
-      124.8,
-      830.0999999999999
+      117.0625,
+      816.5062499999999
      ],
      "normal": [
       -1,
@@ -9135,9 +9135,9 @@
     "a": {
      "part": "recirc_tee_capped",
      "center": [
-      1056.5,
-      229.6,
-      1096.1999999999998
+      1051.9343749999998,
+      215.3125,
+      1073.475
      ],
      "normal": [
       0,
@@ -9153,9 +9153,9 @@
     "b": {
      "part": "stack",
      "center": [
-      1056.5,
-      229.6,
-      1096.1999999999998
+      1051.9343749999998,
+      215.3125,
+      1073.475
      ],
      "normal": [
       0,
@@ -9182,49 +9182,49 @@
      1352.2579
     ],
     [
-     696.4,
+     690.05,
      391.15999999999997,
-     1348.4805250000002
+     1348.5440250000001
     ]
    ],
    "fan_inlet_duct": [
     [
      831.05,
-     437.85155,
-     1384.2705250000001
+     443.0395,
+     1388.144025
     ],
     [
      831.05,
-     437.85155,
-     1596.670525
+     443.0395,
+     1600.5440250000001
     ],
     [
      831.05,
-     124.8,
-     1596.670525
+     117.0625,
+     1600.5440250000001
     ],
     [
      831.05,
-     124.8,
-     830.0999999999999
+     117.0625,
+     816.5062499999999
     ],
     [
      983.4499999999999,
-     124.8,
-     830.0999999999999
+     117.0625,
+     816.5062499999999
     ]
    ]
   },
   "duct_runs": {
    "exhaust_duct": [
-    0.3777563864028517,
+    0.3714060689107888,
     0
    ],
    "fan_inlet_duct": [
-    1.4444220749999999,
+    1.4748147750000002,
     3
    ],
-   "stack": 0.9614000000000001
+   "stack": 0.984125
   },
   "cables": [
    {
@@ -10040,12 +10040,12 @@
      ],
      [
       891.0,
-      437.9,
+      443.0,
       497.7
      ],
      [
       891.0,
-      437.9,
+      443.0,
       601.6
      ]
     ]
@@ -10384,7 +10384,7 @@
     0
    ],
    "b": [
-    1555.9,
+    1530.5,
     741.7399999999999,
     0
    ],
@@ -10393,17 +10393,17 @@
     1,
     0
    ],
-   "value_mm": 1997.2
+   "value_mm": 1971.8
   },
   {
    "label": "Overall width",
    "a": [
-    1675.9,
+    1650.5,
     -12.140000000000008,
     0
    ],
    "b": [
-    1675.9,
+    1650.5,
     621.7399999999999,
     0
    ],
@@ -10417,12 +10417,12 @@
   {
    "label": "Overall height",
    "a": [
-    1675.9,
+    1650.5,
     741.7399999999999,
     0
    ],
    "b": [
-    1675.9,
+    1650.5,
     741.7399999999999,
     2057.6
    ],
@@ -10519,14 +10519,14 @@
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 209.8,
-   "L2": 54.4,
+   "L1": 201.4,
+   "L2": 51.1,
    "L3": 2.7
   },
   "typed_masses": 23,
   "catalog_verified": 10,
   "catalog_total": 108,
-  "params_assumed": 80,
+  "params_assumed": 81,
   "physics": [
    {
     "key": "checks",
@@ -10764,39 +10764,47 @@
   },
   {
    "name": "Cyclone inlet speed at min SCFM (hot)",
-   "value": 10.248579832517041,
+   "value": 8.301349664338803,
    "unit": "m/s",
-   "limit": "10-25 m/s",
+   "limit": "8-25 m/s",
    "passed": true,
    "note": "18 SCFM at 222 C"
   },
   {
    "name": "Cyclone inlet speed at max SCFM (hot)",
-   "value": 15.208514982605818,
+   "value": 12.318897135910712,
    "unit": "m/s",
-   "limit": "10-25 m/s",
+   "limit": "8-25 m/s",
    "passed": true,
    "note": "27 SCFM at 231 C"
   },
   {
    "name": "Cyclone catches the smallest chaff at min SCFM",
-   "value": 99.48421283663724,
+   "value": 99.29382704162379,
    "unit": "%",
    "limit": ">= 99 %",
    "passed": true,
-   "note": "Lapple d50 7.2 um vs 100 um fragments at 300 kg/m^3 (both assumed)"
+   "note": "Lapple d50 8.4 um vs 100 um fragments at 300 kg/m^3 (both assumed)"
+  },
+  {
+   "name": "Cyclone cut size at min SCFM (Barth-Muschelknautz)",
+   "value": 8.688167691156696,
+   "unit": "um",
+   "limit": "<= 10 um",
+   "passed": true,
+   "note": "control-surface equilibrium; the 5 lb runs ~9 um; chaff fragments 100 um (0066)"
   },
   {
    "name": "Fan speed needed, hot max SCFM",
-   "value": 99.34436187569685,
+   "value": 94.87191874302768,
    "unit": "% of 60 Hz",
    "limit": "<= 100 %",
    "passed": true,
-   "note": "41 ACFM at 2.89 in WC, damper 46 deg, bleed 0 SCFM"
+   "note": "40 ACFM at 2.31 in WC, damper 46 deg, bleed 0 SCFM"
   },
   {
    "name": "Fan shaft power, hot max SCFM",
-   "value": 34.50945946348378,
+   "value": 27.18368959148604,
    "unit": "W",
    "limit": "<= 149 W (80 % of motor)",
    "passed": true,
@@ -10804,15 +10812,15 @@
   },
   {
    "name": "Fan speed needed, cold max SCFM",
-   "value": 67.66013806389266,
+   "value": 65.88734521105476,
    "unit": "% of 60 Hz",
    "limit": "<= 100 %",
    "passed": true,
-   "note": "27 ACFM at 2.00 in WC, damper 46 deg, bleed 0 SCFM"
+   "note": "27 ACFM at 1.66 in WC, damper 46 deg, bleed 0 SCFM"
   },
   {
    "name": "Fan shaft power, cold max SCFM",
-   "value": 15.83298948112693,
+   "value": 13.124686795976663,
    "unit": "W",
    "limit": "<= 149 W (80 % of motor)",
    "passed": true,
@@ -10820,19 +10828,19 @@
   },
   {
    "name": "Fan speed needed, cold min SCFM (VFD low end)",
-   "value": 40.683934627251986,
+   "value": 38.418703425763084,
    "unit": "% of 60 Hz",
    "limit": ">= 33 %",
    "passed": true,
-   "note": "18 ACFM at 0.72 in WC, damper wide open"
+   "note": "18 ACFM at 0.56 in WC, damper wide open"
   },
   {
    "name": "Fan inlet temperature within the fan's rating (with bleed)",
-   "value": 165.0,
+   "value": 163.1025807299311,
    "unit": "C",
    "limit": "<= 204 C",
    "passed": true,
-   "note": "before bleed 167 C; bleed 0 SCFM through 0.0 in^2"
+   "note": "before bleed 163 C; bleed 0 SCFM through 0.0 in^2"
   },
   {
    "name": "Design damper angle matches the thermal model's dilution",
@@ -10964,7 +10972,7 @@
   },
   {
    "name": "Running power on an inverter generator",
-   "value": 269.0839844742255,
+   "value": 257.8135692865367,
    "unit": "W",
    "limit": "<= 1440 W (80 % of 1800 W)",
    "passed": true,
@@ -10988,7 +10996,7 @@
   },
   {
    "name": "drum_deck_plate: bending at the transport factor (plate model)",
-   "value": 7.213697391326198,
+   "value": 7.217426928062987,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
@@ -10996,7 +11004,7 @@
   },
   {
    "name": "drum_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.9867625045186421,
+   "value": 0.986440933561805,
    "unit": "mm",
    "limit": "<= 2.4 mm (span/250)",
    "passed": 1.0,
@@ -11004,15 +11012,15 @@
   },
   {
    "name": "hot_subplate: bending at the transport factor (plate model)",
-   "value": 4.367446963836716,
+   "value": 4.393436241723167,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": 1.0,
-   "note": "3.2 mm painted, 88 kg carried, 57 MPa at 2 g (PHY-70)"
+   "note": "3.2 mm painted, 87 kg carried, 57 MPa at 2 g (PHY-70)"
   },
   {
    "name": "hot_subplate: deflection at 1 g (plate model)",
-   "value": 1.1832054691077742,
+   "value": 1.1828149024787886,
    "unit": "mm",
    "limit": "<= 2.5 mm (span/250)",
    "passed": 1.0,
@@ -11020,17 +11028,17 @@
   },
   {
    "name": "rear_deck_plate: bending at the transport factor (plate model)",
-   "value": 9.361503518807604,
+   "value": 19.564081971894076,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "3.0 mm painted, 37 kg carried, 27 MPa at 2 g (PHY-70)"
+   "note": "3.0 mm painted, 34 kg carried, 13 MPa at 2 g (PHY-70)"
   },
   {
    "name": "rear_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.3446483220902026,
+   "value": 0.12591159069079091,
    "unit": "mm",
-   "limit": "<= 3.0 mm (span/250)",
+   "limit": "<= 2.9 mm (span/250)",
    "passed": 1.0,
    "note": "PHY-70"
   },
@@ -11052,19 +11060,19 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 100.11143692038333,
+   "value": 95.93844395738735,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
-   "note": "static 75 kg x 1.33; CoM 20.9 in from the front"
+   "note": "static 72 kg x 1.33; CoM 20.3 in from the front"
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 92.78107558558617,
+   "value": 88.53388998936416,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
-   "note": "static 70 kg x 1.33; CoM 21.0 in from the front"
+   "note": "static 67 kg x 1.33; CoM 20.3 in from the front"
   },
   {
    "name": "Every lift-off group is a one-person lift",
@@ -11076,27 +11084,27 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 11.346027809427461,
+   "value": 11.247312770713764,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 28.8 in high, 268 kg; push-to-tip 400 N at the handle"
+   "note": "worst left (-Y); CoM 29.2 in high, 256 kg; push-to-tip 384 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 11.346027809427461,
+   "value": 11.247312770713764,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 28.8 in high, 268 kg; push-to-tip 400 N at the handle"
+   "note": "worst left (-Y); CoM 29.2 in high, 256 kg; push-to-tip 384 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 12.108248185847339,
+   "value": 12.054357157472529,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 27.6 in high, 251 kg; push-to-tip 383 N at the handle"
+   "note": "worst left (-Y); CoM 27.9 in high, 239 kg; push-to-tip 367 N at the handle"
   },
   {
    "name": "Overall width rolling (incl. caster swivel)",
@@ -11180,15 +11188,15 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 4.110716192737397,
+   "value": 3.551507568535051,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
-   "note": "worst base_long_rail_left: 77 MPa (transport)"
+   "note": "worst base_long_rail_left: 89 MPa (transport)"
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 15.003043230105112,
+   "value": 14.197724915272572,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -11196,7 +11204,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 1.3207112358677942,
+   "value": 1.4807246611692544,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
