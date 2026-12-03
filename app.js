@@ -119,7 +119,7 @@ for (const b of document.querySelectorAll("#variant button")) {
 }
 if (VARIANT.startsWith("1kg")) document.getElementById("brand-sub").textContent = {
   "1kg-e": "0.3–1 kg gas hot-air drum roaster (variant, Elektror compact blowers)",
-  "1kg-s": "0.3–1 kg gas hot-air drum roaster (variant, stacked exhaust)",
+  "1kg-low": "0.3–1 kg gas hot-air drum roaster (variant, oven in the lower frame)",
 }[VARIANT] ?? "0.3–1 kg gas hot-air drum roaster (variant)";
 let meta, gltf, cfd = null;
 try {
