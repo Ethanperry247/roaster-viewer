@@ -6912,7 +6912,7 @@
     482.6,
     751.6
    ],
-   "mass_kg": 2.45,
+   "mass_kg": 2.54,
    "mass_items": [],
    "catalog": null
   },
@@ -6926,17 +6926,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "16 ga 304 sliding discharge gate (3.5 in opening at the tray floor) in two bent guides riveted to the wall, knob on top (0070)",
+   "note": "16 ga 304 curved sliding discharge gate over a 3.5 in opening at the tray floor, in two guides riveted to the wall; bent handle tab with a phenolic knob (0073)",
    "design_temp_c": 220,
    "bbox_mm": [
-    -204.6,
-    240.3,
-    650.0,
-    -192.6,
-    369.2,
-    781.6
+    -228.1,
+    249.7,
+    651.5,
+    -189.1,
+    359.9,
+    767.1
    ],
-   "mass_kg": 0.3,
+   "mass_kg": 0.17,
    "mass_items": [],
    "catalog": null
   },
@@ -6950,17 +6950,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "16 ga 304 discharge spout (a U-channel) hooked onto the gate guides, 40 deg down into a bucket standing on the floor in front (0070)",
+   "note": "16 ga 304 discharge chute, one bent blank: a level lip at floor height over the plenum's rim, a 35 deg floor with 40 mm side walls, riveted to the gate guides' lips (lifts off with the tray); into a bucket on the floor in front (0073)",
    "design_temp_c": 220,
    "bbox_mm": [
-    -341.9,
-    248.8,
-    547.7,
-    -202.6,
-    360.7,
-    671.3
+    -345.7,
+    253.8,
+    566.2,
+    -195.6,
+    355.7,
+    690.0
    ],
-   "mass_kg": 0.32,
+   "mass_kg": 0.33,
    "mass_items": [],
    "catalog": null
   },
@@ -9995,7 +9995,7 @@
   {
    "label": "Overall length",
    "a": [
-    -341.91944687606633,
+    -345.68269279951517,
     741.7399999999999,
     0
    ],
@@ -10009,7 +10009,7 @@
     1,
     0
    ],
-   "value_mm": 1434.5
+   "value_mm": 1438.3
   },
   {
    "label": "Overall width",
@@ -10052,12 +10052,12 @@
   {
    "label": "Deck top",
    "a": [
-    -461.91944687606633,
+    -465.68269279951517,
     -78.833,
     0
    ],
    "b": [
-    -461.91944687606633,
+    -465.68269279951517,
     -78.833,
     1025.2000001
    ],
@@ -10071,12 +10071,12 @@
   {
    "label": "Drum axis",
    "a": [
-    -531.9194468760663,
+    -535.6826927995152,
     -78.833,
     0
    ],
    "b": [
-    -531.9194468760663,
+    -535.6826927995152,
     -78.833,
     943.6227000000001
    ],
@@ -10090,12 +10090,12 @@
   {
    "label": "Cooling tray rim",
    "a": [
-    -601.9194468760663,
+    -605.6826927995152,
     -78.833,
     0
    ],
    "b": [
-    -601.9194468760663,
+    -605.6826927995152,
     -78.833,
     751.6
    ],
@@ -10109,12 +10109,12 @@
   {
    "label": "Hopper top",
    "a": [
-    -671.9194468760663,
+    -675.6826927995152,
     -78.833,
     0
    ],
    "b": [
-    -671.9194468760663,
+    -675.6826927995152,
     -78.833,
     1423.8162333333335
    ],
@@ -10668,7 +10668,7 @@
   },
   {
    "name": "front_shelf_plate: bending at the transport factor (plate model)",
-   "value": 50.196557891875216,
+   "value": 49.860071998449385,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
@@ -10676,7 +10676,7 @@
   },
   {
    "name": "front_shelf_plate: deflection at 1 g (plate model)",
-   "value": 0.047225707129434996,
+   "value": 0.047580270936047754,
    "unit": "mm",
    "limit": "<= 1.4 mm (span/250)",
    "passed": 1.0,
@@ -10684,7 +10684,7 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 109.16594977890765,
+   "value": 109.1439884654518,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -10708,7 +10708,7 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 13.279372111304149,
+   "value": 13.278937643178327,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -10716,7 +10716,7 @@
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 13.279372111304149,
+   "value": 13.278937643178327,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -10828,7 +10828,7 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.105393971198326,
+   "value": 3.1054193512530732,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -10836,7 +10836,7 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 11.772544384051432,
+   "value": 11.772915507938523,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -10844,7 +10844,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.818794060633192,
+   "value": 0.818782887387865,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
