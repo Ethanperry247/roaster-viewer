@@ -4718,7 +4718,7 @@
     453.5,
     1092.3
    ],
-   "mass_kg": 5.26,
+   "mass_kg": 4.99,
    "mass_items": [],
    "catalog": null
   },
@@ -4742,7 +4742,7 @@
     478.9,
     1117.7
    ],
-   "mass_kg": 0.77,
+   "mass_kg": 0.73,
    "mass_items": [],
    "catalog": null
   },
@@ -4766,7 +4766,7 @@
     481.7,
     1120.5
    ],
-   "mass_kg": 3.44,
+   "mass_kg": 3.29,
    "mass_items": [],
    "catalog": null
   },
@@ -4815,7 +4815,7 @@
     476.9,
     1115.7
    ],
-   "mass_kg": 1.12,
+   "mass_kg": 1.06,
    "mass_items": [],
    "catalog": null
   },
@@ -5361,8 +5361,8 @@
    "cat_usd": 8,
    "cat_verified": false
   },
-  "exhaust_collar": {
-   "name": "exhaust_collar",
+  "exhaust_hood": {
+   "name": "exhaust_hood",
    "subsystem": "air",
    "layers": [
     "air"
@@ -5370,16 +5370,40 @@
    "fidelity": "L1",
    "evidence": "",
    "material": "stainless",
-   "source": "buy",
-   "note": "stock 3.5 in 304 V-band flange stub on a 3/16 in bolt-on plate on the housing's top (4 x M6 into rivnuts) + a stock 3.5 to 3 in reducer: the exhaust take-off over the hidden chamber (0072)",
+   "source": "laser",
+   "note": "16 ga 304 hood, 29 in^2 opening, 4 in V-band outlet collar on the rear wall (0021)",
    "design_temp_c": 230,
    "bbox_mm": [
-    142.5,
-    333.3,
-    1120.5,
-    247.4,
-    430.2,
-    1190.2
+    148.3,
+    328.7,
+    1079.7,
+    328.7,
+    453.6,
+    1222.1
+   ],
+   "mass_kg": 1.38,
+   "mass_items": [],
+   "catalog": null
+  },
+  "exhaust_screen": {
+   "name": "exhaust_screen",
+   "subsystem": "air",
+   "layers": [
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "slide-out 304 perforated screen, 1/8 in holes; pull tab at the front",
+   "design_temp_c": 230,
+   "bbox_mm": [
+    109.8,
+    332.2,
+    1125.7,
+    300.2,
+    450.1,
+    1142.5
    ],
    "mass_kg": 0.36,
    "mass_items": [],
@@ -6140,19 +6164,18 @@
    "note": "one straight 4 in 304 pipe, V-band flange at each end (hood collar, cyclone inlet collar); a band clamp at each joint (0021)",
    "design_temp_c": 231,
    "bbox_mm": [
-    150.3,
-    337.2,
+    329.3,
+    346.6,
     628.1,
     716.0,
     499.0,
-    1387.2
+    1215.9
    ],
-   "mass_kg": 4.97,
+   "mass_kg": 3.31,
    "mass_items": [],
    "catalog": "duct_4in",
    "bends_mm": [
-    118.8,
-    117.0,
+    101.8,
     118.8,
     118.8
    ],
@@ -6176,7 +6199,7 @@
    "material": "stainless",
    "source": "fab-shop",
    "note": "5.0 in Lapple cyclone, 16 ga 304: tangential 3.00 x 0.92 in inlet, 3.36 in vortex finder, 7.5 + 7.5 in body + cone (0011, 0019)",
-   "design_temp_c": 192,
+   "design_temp_c": 204,
    "bbox_mm": [
     716.6,
     414.8,
@@ -6201,7 +6224,7 @@
    "material": "stainless",
    "source": "buy",
    "note": "6.3 in 304 chaff can (2.2 L), 22 ga wall, rolled rim on a quick-release cam latch ring, two handles; hangs from the cyclone's dust outlet on the latch ring (0069)",
-   "design_temp_c": 178,
+   "design_temp_c": 189,
    "bbox_mm": [
     776.0,
     425.7,
@@ -6256,7 +6279,7 @@
    "material": "stainless",
    "source": "make",
    "note": "reducer + three stock 4 in elbows: up from the vortex finder, across, down into the blower inlet; lifts off for travel (0024)",
-   "design_temp_c": 178,
+   "design_temp_c": 189,
    "bbox_mm": [
     813.0,
     374.0,
@@ -8189,29 +8212,24 @@
      883.6227
     ],
     [
-     194.95,
-     381.79999999999995,
+     328.66249999999997,
+     391.15999999999997,
      1069.6727
     ],
     [
-     194.95,
-     381.79999999999995,
-     1190.2429
-    ],
-    [
-     194.95,
-     381.79999999999995,
-     1342.6428999999998
+     328.66249999999997,
+     391.15999999999997,
+     1171.2829
     ],
     [
      564.2125,
-     381.79999999999995,
-     1342.6428999999998
+     391.15999999999997,
+     1171.2829
     ],
     [
      564.2125,
      454.4,
-     1119.2030752010764
+     976.6501931090369
     ],
     [
      564.2125,
@@ -8315,9 +8333,9 @@
     "tag": "TE-103",
     "name": "Exhaust air (Type K)",
     "pos": [
-     234.54999999999998,
-     381.79999999999995,
-     1250.2429
+     448.66249999999997,
+     391.15999999999997,
+     1210.8828999999998
     ]
    },
    {
@@ -8405,24 +8423,19 @@
    ],
    "exhaust_duct": [
     [
-     194.95,
-     381.79999999999995,
-     1190.2429
-    ],
-    [
-     194.95,
-     381.79999999999995,
-     1342.6428999999998
+     328.66249999999997,
+     391.15999999999997,
+     1171.2829
     ],
     [
      564.2125,
-     381.79999999999995,
-     1342.6428999999998
+     391.15999999999997,
+     1171.2829
     ],
     [
      564.2125,
      454.4,
-     1119.2030752010764
+     976.6501931090369
     ],
     [
      564.2125,
@@ -8567,16 +8580,16 @@
    {
     "name": "hood -> exhaust duct",
     "a": {
-     "part": "exhaust_collar",
+     "part": "exhaust_hood",
      "center": [
-      194.95,
-      381.79999999999995,
-      1190.2429
+      328.66249999999997,
+      391.15999999999997,
+      1171.2829
      ],
      "normal": [
+      1,
       0,
-      0,
-      1
+      0
      ],
      "shape": [
       "round",
@@ -8587,14 +8600,14 @@
     "b": {
      "part": "exhaust_duct",
      "center": [
-      194.95,
-      381.79999999999995,
-      1190.2429
+      328.66249999999997,
+      391.15999999999997,
+      1171.2829
      ],
      "normal": [
+      -1,
       0,
-      0,
-      -1
+      0
      ],
      "shape": [
       "round",
@@ -8783,24 +8796,19 @@
   "duct_routes": {
    "exhaust_duct": [
     [
-     194.95,
-     381.79999999999995,
-     1190.2429
-    ],
-    [
-     194.95,
-     381.79999999999995,
-     1342.6428999999998
+     328.66249999999997,
+     391.15999999999997,
+     1171.2829
     ],
     [
      564.2125,
-     381.79999999999995,
-     1342.6428999999998
+     391.15999999999997,
+     1171.2829
     ],
     [
      564.2125,
      454.4,
-     1119.2030752010764
+     976.6501931090369
     ],
     [
      564.2125,
@@ -8833,8 +8841,8 @@
   },
   "duct_runs": {
    "exhaust_duct": [
-    1.355530860367561,
-    4
+    0.8965758820061235,
+    3
    ],
    "fan_inlet_duct": [
     0.37059999999999993,
@@ -9356,9 +9364,9 @@
       1580.0
      ],
      [
-      234.5,
-      433.6,
-      1250.2
+      448.7,
+      443.0,
+      1210.9
      ]
     ]
    },
@@ -10129,13 +10137,13 @@
  "fidelity": {
   "by_level": {
    "L0": 0,
-   "L1": 164,
+   "L1": 165,
    "L2": 108,
    "L3": 4
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 178.8,
+   "L1": 178.0,
    "L2": 50.1,
    "L3": 2.7
   },
@@ -10412,15 +10420,15 @@
   },
   {
    "name": "Fan speed needed, hot max SCFM",
-   "value": 95.37976837503385,
+   "value": 98.4189762117675,
    "unit": "% of 60 Hz",
    "limit": "<= 100 %",
    "passed": true,
-   "note": "41 ACFM at 2.32 in WC, damper 46 deg, bleed 1 SCFM"
+   "note": "44 ACFM at 2.47 in WC, damper 46 deg, bleed 3 SCFM"
   },
   {
    "name": "Fan shaft power, hot max SCFM",
-   "value": 28.289191993335272,
+   "value": 32.21176615738512,
    "unit": "W",
    "limit": "<= 149 W (80 % of motor)",
    "passed": true,
@@ -10428,15 +10436,15 @@
   },
   {
    "name": "Fan speed needed, cold max SCFM",
-   "value": 66.71723781629373,
+   "value": 67.9476190784811,
    "unit": "% of 60 Hz",
    "limit": "<= 100 %",
    "passed": true,
-   "note": "27 ACFM at 1.70 in WC, damper 46 deg, bleed 0 SCFM"
+   "note": "27 ACFM at 1.77 in WC, damper 46 deg, bleed 0 SCFM"
   },
   {
    "name": "Fan shaft power, cold max SCFM",
-   "value": 13.462475011781757,
+   "value": 13.971053571923017,
    "unit": "W",
    "limit": "<= 149 W (80 % of motor)",
    "passed": true,
@@ -10444,19 +10452,19 @@
   },
   {
    "name": "Fan speed needed, cold min SCFM (VFD low end)",
-   "value": 39.08285135609221,
+   "value": 40.059477931325965,
    "unit": "% of 60 Hz",
    "limit": ">= 33 %",
    "passed": true,
-   "note": "18 ACFM at 0.58 in WC, damper wide open"
+   "note": "18 ACFM at 0.61 in WC, damper wide open"
   },
   {
    "name": "Fan inlet temperature within the fan's rating (with bleed)",
-   "value": 165.0,
+   "value": 165.00000000000006,
    "unit": "C",
    "limit": "<= 204 C",
    "passed": true,
-   "note": "before bleed 169 C; bleed 1 SCFM through 0.0 in^2"
+   "note": "before bleed 175 C; bleed 2 SCFM through 0.1 in^2"
   },
   {
    "name": "Fan-inlet safety trip between the bleed setpoint and the fan's rating",
@@ -10596,7 +10604,7 @@
   },
   {
    "name": "Running power on an inverter generator",
-   "value": 252.7619411915464,
+   "value": 258.7966706747,
    "unit": "W",
    "limit": "<= 1440 W (80 % of 1800 W)",
    "passed": true,
@@ -10620,15 +10628,15 @@
   },
   {
    "name": "drum_deck_plate: bending at the transport factor (plate model)",
-   "value": 8.032526667817615,
+   "value": 8.023554069239996,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "4.8 mm painted, 62 kg carried, 31 MPa at 2 g (PHY-70)"
+   "note": "4.8 mm painted, 63 kg carried, 31 MPa at 2 g (PHY-70)"
   },
   {
    "name": "drum_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.6173616312631924,
+   "value": 0.6172949116483009,
    "unit": "mm",
    "limit": "<= 2.4 mm (span/250)",
    "passed": 1.0,
@@ -10636,15 +10644,15 @@
   },
   {
    "name": "hot_subplate: bending at the transport factor (plate model)",
-   "value": 10.951104900378523,
+   "value": 10.786825539606182,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "4.8 mm painted, 57 kg carried, 23 MPa at 2 g (PHY-70)"
+   "note": "4.8 mm painted, 58 kg carried, 23 MPa at 2 g (PHY-70)"
   },
   {
    "name": "hot_subplate: deflection at 1 g (plate model)",
-   "value": 0.2887236330963052,
+   "value": 0.29312078717196677,
    "unit": "mm",
    "limit": "<= 1.8 mm (span/250)",
    "passed": 1.0,
@@ -10652,15 +10660,15 @@
   },
   {
    "name": "rear_deck_plate: bending at the transport factor (plate model)",
-   "value": 3.881222536539838,
+   "value": 3.8985371875086594,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "2.7 mm painted, 32 kg carried, 64 MPa at 2 g (PHY-70)"
+   "note": "2.7 mm painted, 31 kg carried, 64 MPa at 2 g (PHY-70)"
   },
   {
    "name": "rear_deck_plate: deflection at 1 g (plate model)",
-   "value": 1.1337126607052077,
+   "value": 1.1269498088342054,
    "unit": "mm",
    "limit": "<= 2.1 mm (span/250)",
    "passed": 1.0,
@@ -10684,7 +10692,7 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 109.1439884654518,
+   "value": 108.93653501594687,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -10692,11 +10700,11 @@
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 104.47169817630932,
+   "value": 104.26424472680439,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
-   "note": "static 79 kg x 1.33; CoM 18.5 in from the front"
+   "note": "static 78 kg x 1.33; CoM 18.5 in from the front"
   },
   {
    "name": "Every lift-off group is a one-person lift",
@@ -10708,27 +10716,27 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 13.278937643178327,
+   "value": 13.307155231504042,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 26.5 in high, 233 kg; push-to-tip 376 N at the handle"
+   "note": "worst left (-Y); CoM 26.4 in high, 232 kg; push-to-tip 374 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 13.278937643178327,
+   "value": 13.307155231504042,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 26.5 in high, 233 kg; push-to-tip 376 N at the handle"
+   "note": "worst left (-Y); CoM 26.4 in high, 232 kg; push-to-tip 374 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 13.327417737974015,
+   "value": 13.358364104939763,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 25.9 in high, 220 kg; push-to-tip 349 N at the handle"
+   "note": "worst left (-Y); CoM 25.8 in high, 220 kg; push-to-tip 347 N at the handle"
   },
   {
    "name": "Overall width rolling (incl. caster swivel)",
@@ -10820,23 +10828,23 @@
   },
   {
    "name": "Exhaust take-off speed vs bean terminal velocity",
-   "value": 37.19794813958243,
+   "value": 42.24135011285518,
    "unit": "% of v_t",
    "limit": "< 50 %",
    "passed": true,
-   "note": "faceplate collar 4.9 m/s at fan max, v_t 13.2 m/s (0071)"
+   "note": "take-off 5.6 m/s at fan max, v_t 13.2 m/s (0071)"
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.1054193512530732,
+   "value": 3.084717609645604,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
-   "note": "worst deck_cross_1: 102 MPa (transport)"
+   "note": "worst deck_cross_1: 103 MPa (transport)"
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 11.772915507938523,
+   "value": 11.795109801804362,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -10844,7 +10852,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.818782887387865,
+   "value": 0.8214860835200103,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
