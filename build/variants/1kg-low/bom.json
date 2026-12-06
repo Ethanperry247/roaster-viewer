@@ -1,16 +1,16 @@
 {
  "design": "1kg-low",
  "totals": {
-  "stage1": 7718.15,
-  "stage2": 8178.15
+  "stage1": 8048.15,
+  "stage2": 8508.15
  },
- "unverified_frac": 0.849,
+ "unverified_frac": 0.855,
  "by_category": {
   "air": 1677.0,
   "cooling": 1098.0,
+  "controls": 964.0,
   "safety": 938.0,
   "wiring": 821.9,
-  "controls": 634.0,
   "gas": 555.0,
   "drive": 549.0,
   "hardware": 308.9,
@@ -153,6 +153,19 @@
    "verified": false
   },
   {
+   "key": "enclosure",
+   "category": "controls",
+   "description": "Polycarbonate enclosure, NEMA 12 with a filtered 120 mm inlet fan and exhaust grille (0052: sealed 4X would put the drives at ~60 C) [1kg-low: steel 16 x 12 x 8 in NEMA 12-class box, e.g. Hammond 1418B8LP ($380, AutomationDirect) + its back panel (~$40) [verify] (0076)]",
+   "maker": "TBD",
+   "model": "NEMA 12 PC",
+   "qty": 1,
+   "usd": 420.0,
+   "line_usd": 420.0,
+   "stage": 1,
+   "status": "value",
+   "verified": false
+  },
+  {
    "key": "controller",
    "category": "controls",
    "description": "Industrial CM4 controller, eMMC, 2x isolated RS-485, HW watchdog",
@@ -161,19 +174,6 @@
    "qty": 1,
    "usd": 260,
    "line_usd": 260,
-   "stage": 1,
-   "status": "value",
-   "verified": false
-  },
-  {
-   "key": "enclosure",
-   "category": "controls",
-   "description": "Polycarbonate enclosure, NEMA 12 with a filtered 120 mm inlet fan and exhaust grille (0052: sealed 4X would put the drives at ~60 C)",
-   "maker": "TBD",
-   "model": "NEMA 12 PC",
-   "qty": 1,
-   "usd": 90,
-   "line_usd": 90,
    "stage": 1,
    "status": "value",
    "verified": false
@@ -1907,7 +1907,7 @@
    {
     "process": "laser",
     "material": "painted",
-    "note": "3/16 in mild steel Z bracket (laser + 2 bends), 2 x M6 to the sub-plate, 1/2 in pipe U-bolt; 1/2 in pipe U-bolt, 1/4-20, two nuts under the shelf (painted)"
+    "note": "3/16 in mild steel bent strap (laser + 2 bends) from under the sub-plate (2 x M6), arm round the vertical QD nipple with a 1/2 in pipe U-bolt (0076) (painted)"
    }
   ],
   [

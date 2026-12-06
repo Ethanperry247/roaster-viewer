@@ -4478,12 +4478,12 @@
    "bbox_mm": [
     270.8,
     12.4,
-    524.0,
-    795.9,
+    430.0,
+    733.4,
     59.3,
     574.3
    ],
-   "mass_kg": 1.02,
+   "mass_kg": 1.27,
    "mass_items": [],
    "catalog": "gas_fittings",
    "cat_maker": "any",
@@ -4600,12 +4600,12 @@
    "note": "Jomar T-203 102-303 1/2 in FIP gas ball valve (UL YRPV / YSDT, CSA Z21.15), 1/8 in side tap = inlet test point; lever along the line = open, across = closed",
    "design_temp_c": null,
    "bbox_mm": [
-    697.1,
-    13.8,
-    537.4,
-    759.4,
-    53.1,
-    593.4
+    683.6,
+    19.1,
+    466.6,
+    736.6,
+    69.7,
+    528.8
    ],
    "mass_kg": 0.38,
    "mass_items": [],
@@ -4630,12 +4630,12 @@
    "note": "Safety-Quik plug half of the Dormont 1650 hose kit (the socket rides on the hose)",
    "design_temp_c": null,
    "bbox_mm": [
-    795.9,
+    703.5,
     19.6,
-    538.4,
-    836.6,
+    389.4,
+    731.5,
     52.0,
-    566.4
+    430.0
    ],
    "mass_kg": 0.3,
    "mass_items": [],
@@ -4657,17 +4657,17 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "3/16 in mild steel Z bracket (laser + 2 bends), 2 x M6 to the sub-plate, 1/2 in pipe U-bolt; 1/2 in pipe U-bolt, 1/4-20, two nuts under the shelf (painted)",
+   "note": "3/16 in mild steel bent strap (laser + 2 bends) from under the sub-plate (2 x M6), arm round the vertical QD nipple with a 1/2 in pipe U-bolt (0076) (painted)",
    "design_temp_c": 80,
    "bbox_mm": [
-    762.7,
-    15.8,
-    482.6,
-    792.7,
-    118.8,
-    566.1
+    702.5,
+    13.8,
+    433.3,
+    732.5,
+    108.8,
+    477.8
    ],
-   "mass_kg": 0.19,
+   "mass_kg": 0.14,
    "mass_items": [],
    "catalog": null
   },
@@ -7239,7 +7239,7 @@
    "evidence": "",
    "material": "controls",
    "source": "buy",
-   "note": "16 x 12 x 8 in polycarbonate NEMA 4X enclosure (the 1 kg panel: three GS10 drives, controller, I/O, PSU) standing on edge under the deck on the -Y side, door facing out that side (0068)",
+   "note": "16 x 12 x 8 in steel enclosure, e.g. Hammond 1418B8LP + back panel, filtered inlet fan and exhaust grille (0076). 16 x 12 x 8 in polycarbonate NEMA 4X enclosure (the 1 kg panel: three GS10 drives, controller, I/O, PSU) standing on edge under the deck on the -Y side, door facing out that side (0068)",
    "design_temp_c": 40,
    "bbox_mm": [
     736.2,
@@ -10158,7 +10158,7 @@
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 178.0,
+   "L1": 178.2,
    "L2": 50.1,
    "L3": 2.7
   },
@@ -10707,7 +10707,7 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 108.93653501594687,
+   "value": 109.10564054758329,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -10715,11 +10715,11 @@
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 104.26424472680439,
+   "value": 104.43335025844073,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
-   "note": "static 78 kg x 1.33; CoM 18.5 in from the front"
+   "note": "static 79 kg x 1.33; CoM 18.5 in from the front"
   },
   {
    "name": "Every lift-off group is a one-person lift",
@@ -10731,7 +10731,7 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 13.307155231504042,
+   "value": 13.29795562987452,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -10739,7 +10739,7 @@
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 13.307155231504042,
+   "value": 13.29795562987452,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -10747,7 +10747,7 @@
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 13.358364104939763,
+   "value": 13.348399685178691,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -10851,7 +10851,7 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.084717609645604,
+   "value": 3.084690779771671,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -10859,7 +10859,7 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 11.795109801804362,
+   "value": 11.795146750469826,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -10867,7 +10867,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.8214860835200103,
+   "value": 0.8213394852920317,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
