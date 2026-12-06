@@ -5963,23 +5963,81 @@
    "evidence": "",
    "material": "stainless",
    "source": "make",
-   "note": "1.000 in 304 precision-ground stock shafting (h6), saw-cut to 15.39 in, chamfered both ends, one 0.8 mm set-screw flat for the coupling; no keyways (0046)",
+   "note": "304 shaft machined from 1.000 in precision-ground stock (h6), 15.23 in long: the gearbox end turned to 18 mm g6 for 77 mm with a 0.4 mm shoulder fillet, DIN 6885 keyway 6 x 3.5 x 70 mm, M6 x 15 tapped end; chamfered ends (0078)",
    "design_temp_c": 150,
    "bbox_mm": [
     336.7,
     292.1,
     1111.9,
-    727.5,
+    723.5,
     317.5,
     1137.3
    ],
-   "mass_kg": 1.58,
+   "mass_kg": 1.4,
    "mass_items": [],
    "catalog": "drum_shaft_stock",
    "cat_maker": "any",
    "cat_model": "1 in 304 precision shaft",
    "cat_desc": "1 in 304 precision-ground shafting (h6), 18 in length, cut to size (0046)",
    "cat_usd": 45,
+   "cat_verified": false
+  },
+  "drum_gearbox_key": {
+   "name": "drum_gearbox_key",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "steel",
+   "source": "buy",
+   "note": "DIN 6885 A 6 x 6 x 68 mm parallel key, C45 (0078)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    651.5,
+    301.8,
+    1130.1,
+    719.5,
+    307.8,
+    1136.1
+   ],
+   "mass_kg": 0.02,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "drum_gearbox_retainer": {
+   "name": "drum_gearbox_retainer",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "gearbox retaining washer (32 mm, 5 mm) + M6 x 20 cap screw into the shaft end: clamps the hollow-bore hub against the shaft's shoulder (the gearbox maker's retention kit, 0078)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    711.5,
+    288.8,
+    1108.6,
+    733.5,
+    320.8,
+    1140.6
+   ],
+   "mass_kg": 0.04,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
    "cat_verified": false
   },
   "bearing_front": {
@@ -6170,7 +6228,7 @@
    "evidence": "Motovario NMRV040 datasheet (RS-hosted, research 16): output axis to input flange face G 70, to the opposite worm end G3 53; B14 flange; output shaft 18 x 40 (0051); height (H 50 / R 71.5) not yet applied: confirm which side the worm sits",
    "material": "aluminum",
    "source": "buy",
-   "note": "hollow-bore 30:1 worm gearbox (NMRV050 class, 1 in bore [datasheet, verify]) on the drum shaft, torque arm to the stand (0065)",
+   "note": "NMRV040 30:1 worm gearbox, 18 mm H8 hollow output with a 6 mm keyway, on the drum shaft's turned end, keyed and clamped against its shoulder; torque arm to the stand (0065, 0078)",
    "design_temp_c": 60,
    "bbox_mm": [
     633.0,
@@ -10515,12 +10573,12 @@
   "by_level": {
    "L0": 0,
    "L1": 172,
-   "L2": 114,
+   "L2": 116,
    "L3": 4
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 199.0,
+   "L1": 198.8,
    "L2": 35.4,
    "L3": 2.7
   },
@@ -11005,7 +11063,7 @@
   },
   {
    "name": "drum_deck_plate: bending at the transport factor (plate model)",
-   "value": 7.217274812868648,
+   "value": 7.230641995062667,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
@@ -11013,7 +11071,7 @@
   },
   {
    "name": "drum_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.9864710635060822,
+   "value": 0.9838281943865343,
    "unit": "mm",
    "limit": "<= 2.4 mm (span/250)",
    "passed": 1.0,
@@ -11021,7 +11079,7 @@
   },
   {
    "name": "hot_subplate: bending at the transport factor (plate model)",
-   "value": 4.3918859691090075,
+   "value": 4.404954960825491,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": 1.0,
@@ -11029,7 +11087,7 @@
   },
   {
    "name": "hot_subplate: deflection at 1 g (plate model)",
-   "value": 1.1829989424333196,
+   "value": 1.1824111005546956,
    "unit": "mm",
    "limit": "<= 2.5 mm (span/250)",
    "passed": 1.0,
@@ -11069,7 +11127,7 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 90.34309096517184,
+   "value": 90.30758920610117,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -11077,7 +11135,7 @@
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 83.0246900225942,
+   "value": 82.98918826352354,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -11093,23 +11151,23 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 11.427543345210088,
+   "value": 11.429811068280795,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 29.7 in high, 238 kg; push-to-tip 368 N at the handle"
+   "note": "worst left (-Y); CoM 29.6 in high, 238 kg; push-to-tip 368 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 11.427543345210088,
+   "value": 11.429811068280795,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 29.7 in high, 238 kg; push-to-tip 368 N at the handle"
+   "note": "worst left (-Y); CoM 29.6 in high, 238 kg; push-to-tip 368 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 12.275909233135927,
+   "value": 12.27921806036292,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -11138,6 +11196,14 @@
    "limit": "<= 100 %",
    "passed": true,
    "note": "NMRV040 output rating 40 N m (PHY-43)"
+  },
+  {
+   "name": "Drum's first bending frequency vs the drum speed (overhung on the shaft)",
+   "value": 224.90418868244072,
+   "unit": "x running speed",
+   "limit": ">= 10 x",
+   "passed": true,
+   "note": "187 Hz vs 0.83 Hz at 50 rpm (0078)"
   },
   {
    "name": "Shaft fatigue at the front bearing (modified Goodman)",
@@ -11170,6 +11236,22 @@
    "limit": "< 10 % of 70 mm",
    "passed": true,
    "note": "toward the faceplate from the front bearing (PHY-42)"
+  },
+  {
+   "name": "Gearbox key at the gearmotor's jam torque (crush on the hub side)",
+   "value": 30.42668029697999,
+   "unit": "MPa",
+   "limit": "<= 60 MPa",
+   "passed": true,
+   "note": "47 N m (rated x 1.5 VFD limit); shear 13 MPa; DIN 6885 6 x 6 in an 18 mm bore, aluminium-bronze/cast hub allowable [assumed] (0078)"
+  },
+  {
+   "name": "Drum hub collar holds the roast's start torque",
+   "value": 13.150258600124046,
+   "unit": "x",
+   "limit": ">= 3 x",
+   "passed": true,
+   "note": "clamp-collar holding torque 40 N m [datasheet, verify]; on a jam it slips first (a torque limiter) (0078)"
   },
   {
    "name": "Burner use, 2.2 lb at 25.0 SCFM (thermal model)",
@@ -11213,7 +11295,7 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.692387712073089,
+   "value": 3.7037735922464967,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -11221,7 +11303,7 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 14.293136482489675,
+   "value": 14.317000859082475,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -11229,7 +11311,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 1.454897691080728,
+   "value": 1.4501712893816783,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,

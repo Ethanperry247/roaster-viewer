@@ -1779,7 +1779,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "3/16 in 304, 1160 x 1/8 in holes (~25% open annulus), 8 bent stud tabs (0053); holes omitted in viewer mesh"
+    "note": "3/16 in 304, 1160 x 1/8 in holes (~25% open annulus), 8 bent stud tabs (0053)"
    }
   ],
   [
@@ -1795,7 +1795,7 @@
    {
     "process": "make",
     "material": "stainless",
-    "note": "1.000 in 304 precision-ground stock shafting (h6), saw-cut to 15.39 in, chamfered both ends, one 0.8 mm set-screw flat for the coupling; no keyways (0046)"
+    "note": "304 shaft machined from 1.000 in precision-ground stock (h6), 15.23 in long: the gearbox end turned to 18 mm g6 for 77 mm with a 0.4 mm shoulder fillet, DIN 688"
    }
   ],
   [
