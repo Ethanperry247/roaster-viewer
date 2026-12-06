@@ -6316,17 +6316,17 @@
    "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
    "material": "stainless",
    "source": "buy",
-   "note": "4 x M10 stand-to-deck, 4 x M8 gearbox-to-pedestal, 8 x M8 pedestal feet, A2-70",
+   "note": "4 x M10 stand-to-deck, 4 x M8 gearbox-to-pedestal, 8 x M8 x 16 pedestal feet into tapped holes, A2-70",
    "design_temp_c": null,
    "bbox_mm": [
-    467.7,
+    468.2,
     209.8,
     922.3,
     745.5,
     399.8,
     968.9
    ],
-   "mass_kg": 0.25,
+   "mass_kg": 0.21,
    "mass_items": [],
    "catalog": "fasteners",
    "cat_maker": "any",
@@ -6417,7 +6417,7 @@
     536.8,
     947.7
    ],
-   "mass_kg": 10.25,
+   "mass_kg": 10.27,
    "mass_items": [],
    "catalog": null
   },
@@ -6489,7 +6489,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "buy",
-   "note": "8 in 304 chaff can, 22 ga wall, rolled rim on a quick-release cam latch ring, two handles",
+   "note": "6.3 in 304 chaff can (4.6 L), 22 ga wall, rolled rim on a quick-release cam latch ring, two handles",
    "design_temp_c": 198,
    "bbox_mm": [
     750.5,
@@ -6502,6 +6502,7 @@
    "mass_kg": 1.08,
    "mass_items": [],
    "catalog": "chaff_can",
+   "volume_l": 4.608006248923685,
    "temp_source": "airflow model, hottest case (decision 0011)",
    "cat_maker": "generic",
    "cat_model": "304 can 8 in",
@@ -7081,7 +7082,7 @@
    "note": "pull-out chaff drawer, front of the plenum",
    "design_temp_c": null,
    "bbox_mm": [
-    -417.8,
+    -409.8,
     172.4,
     618.1,
     -125.0,
@@ -7175,7 +7176,7 @@
    "evidence": "",
    "material": "steel",
    "source": "buy",
-   "note": "5IK40 120 V 40 W motor + 5GU150K gearhead (12 rpm) hanging under the shelf (0053; generic table, unverified)",
+   "note": "5IK40 120 V 40 W motor + 5GU150K gearhead (12 rpm) hanging under the shelf (0053; generic table, unverified; 0068: right-angle gearhead when the cooling blower is crosswise under it)",
    "design_temp_c": null,
    "bbox_mm": [
     -315.4,
@@ -10519,14 +10520,14 @@
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 198.9,
+   "L1": 199.0,
    "L2": 35.4,
    "L3": 2.7
   },
   "typed_masses": 23,
   "catalog_verified": 10,
-  "catalog_total": 108,
-  "params_assumed": 81,
+  "catalog_total": 111,
+  "params_assumed": 84,
   "physics": [
    {
     "key": "checks",
@@ -10719,7 +10720,7 @@
    "mass_L0_frac": 0.025,
    "typed_masses": 23,
    "catalog_verified": 7,
-   "params_assumed": 81,
+   "params_assumed": 84,
    "physics_cad_coupled": 6,
    "joints_unmodelled": 16,
    "fasteners_unsized": 25,
@@ -11004,7 +11005,7 @@
   },
   {
    "name": "drum_deck_plate: bending at the transport factor (plate model)",
-   "value": 7.217426928062987,
+   "value": 7.217274812868648,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
@@ -11012,7 +11013,7 @@
   },
   {
    "name": "drum_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.986440933561805,
+   "value": 0.9864710635060822,
    "unit": "mm",
    "limit": "<= 2.4 mm (span/250)",
    "passed": 1.0,
@@ -11020,7 +11021,7 @@
   },
   {
    "name": "hot_subplate: bending at the transport factor (plate model)",
-   "value": 4.393436241723167,
+   "value": 4.3918859691090075,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": 1.0,
@@ -11028,7 +11029,7 @@
   },
   {
    "name": "hot_subplate: deflection at 1 g (plate model)",
-   "value": 1.1828149024787886,
+   "value": 1.1829989424333196,
    "unit": "mm",
    "limit": "<= 2.5 mm (span/250)",
    "passed": 1.0,
@@ -11068,7 +11069,7 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 90.35055685973404,
+   "value": 90.34309096517184,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -11076,7 +11077,7 @@
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 83.0321559171564,
+   "value": 83.0246900225942,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -11092,7 +11093,7 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 11.42744498663636,
+   "value": 11.427543345210088,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -11100,7 +11101,7 @@
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 11.42744498663636,
+   "value": 11.427543345210088,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -11108,7 +11109,7 @@
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 12.27571330098293,
+   "value": 12.275909233135927,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -11195,8 +11196,24 @@
    "note": "small batches need lower airflow or a falling inlet profile (CTL-5)"
   },
   {
+   "name": "Chaff can capacity, batches between emptying",
+   "value": 13.824018746771054,
+   "unit": "batches",
+   "limit": ">= 5",
+   "passed": true,
+   "note": "4.6 L can, 0.25 L chaff per 1 kg batch (1 % at 40 kg/m3, 75 % fill) [assumed]"
+  },
+  {
+   "name": "Exhaust take-off speed vs bean terminal velocity",
+   "value": 34.86133698984052,
+   "unit": "% of v_t",
+   "limit": "< 50 %",
+   "passed": true,
+   "note": "take-off 4.6 m/s at fan max, v_t 13.2 m/s (0071)"
+  },
+  {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.6924977896230873,
+   "value": 3.692387712073089,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -11204,7 +11221,7 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 14.29288696392976,
+   "value": 14.293136482489675,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -11212,7 +11229,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 1.4549400759927,
+   "value": 1.454897691080728,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,

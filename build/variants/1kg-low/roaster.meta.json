@@ -7139,7 +7139,12 @@
    ],
    "mass_kg": 0.96,
    "mass_items": [],
-   "catalog": null
+   "catalog": "hvac_boot",
+   "cat_maker": "generic HVAC",
+   "cat_model": "4 x 10 x 4 in end boot",
+   "cat_desc": "90 deg HVAC end boot, rectangular top to a 4 in round collar, galvanized (the cooling air peaks ~160 C for ~10 s): plenum slot to the cooling blower's inlet (0071)",
+   "cat_usd": 15,
+   "cat_verified": false
   },
   "cooling_mesh_basket": {
    "name": "cooling_mesh_basket",
@@ -7163,7 +7168,12 @@
    ],
    "mass_kg": 0.12,
    "mass_items": [],
-   "catalog": null
+   "catalog": "mesh_basket",
+   "cat_maker": "generic",
+   "cat_model": "stainless mesh strainer basket, ~3 x 1.5 x 2 in",
+   "cat_desc": "304 stainless mesh basket (strainer) in the plenum's outlet slot: catches fine chaff before the cooling blower (0071)",
+   "cat_usd": 25,
+   "cat_verified": false
   },
   "cooling_fan_rails": {
    "name": "cooling_fan_rails",
@@ -7212,7 +7222,12 @@
    ],
    "mass_kg": 0.17,
    "mass_items": [],
-   "catalog": null
+   "catalog": "cooling_hose",
+   "cat_maker": "generic",
+   "cat_model": "4 in stub + 4 in x 8 ft flex duct",
+   "cat_desc": "4 in stock duct stub with a beaded hose cuff + 8 ft of 4 in high-temperature flexible duct and two clamps: the cooling air out to a window or wall vent (0071)",
+   "cat_usd": 55,
+   "cat_verified": false
   },
   "controls_enclosure": {
    "name": "controls_enclosure",
@@ -10149,7 +10164,7 @@
   },
   "typed_masses": 21,
   "catalog_verified": 10,
-  "catalog_total": 108,
+  "catalog_total": 111,
   "params_assumed": 84,
   "physics": [
    {

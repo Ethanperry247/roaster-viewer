@@ -166,7 +166,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 22.77,
+   "frame_sf": 22.76,
    "frame_stress_mpa": 13.9,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -201,7 +201,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 25.51,
+   "frame_sf": 25.52,
    "frame_stress_mpa": 12.4,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -923,7 +923,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 26.08,
+   "frame_sf": 26.09,
    "frame_stress_mpa": 12.2,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -1670,7 +1670,7 @@
    "group": "cart_deck",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 16.76,
+   "frame_sf": 16.77,
    "frame_stress_mpa": 18.9,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -1740,7 +1740,7 @@
    "group": "cart_deck",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 13.16,
+   "frame_sf": 13.15,
    "frame_stress_mpa": 24.1,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -1810,7 +1810,7 @@
    "group": "cart_deck",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 26.8,
+   "frame_sf": 26.81,
    "frame_stress_mpa": 11.8,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -5786,7 +5786,7 @@
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air",
-   "surface_temp_c": 34.3,
+   "surface_temp_c": 34.4,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "housing_front_flange": {
@@ -5868,7 +5868,7 @@
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air",
-   "surface_temp_c": 67.6,
+   "surface_temp_c": 67.7,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "shaft_face_seal": {
@@ -7006,7 +7006,7 @@
     }
    ],
    "catalog": "drum_gearmotor",
-   "surface_temp_c": 39.7,
+   "surface_temp_c": 39.8,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "generic",
    "cat_model": "NMRV040-30 + IEC71",
@@ -7130,7 +7130,7 @@
    "mass_kg": 3.04,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 35.0,
+   "surface_temp_c": 35.1,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drive_stand_bolts": {
@@ -7143,17 +7143,17 @@
    "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
    "material": "stainless",
    "source": "buy",
-   "note": "4 x M10 stand-to-deck, 4 x M8 gearbox-to-pedestal, 8 x M8 pedestal feet, A2-70",
+   "note": "4 x M10 stand-to-deck, 4 x M8 gearbox-to-pedestal, 8 x M8 x 16 pedestal feet into tapped holes, A2-70",
    "design_temp_c": null,
    "bbox_mm": [
-    531.2,
+    531.7,
     260.6,
     976.3,
     904.4,
     450.6,
     1157.2
    ],
-   "mass_kg": 0.39,
+   "mass_kg": 0.31,
    "mass_items": [],
    "catalog": "fasteners",
    "cat_maker": "any",
@@ -7246,10 +7246,10 @@
     553.0,
     1001.7
    ],
-   "mass_kg": 14.93,
+   "mass_kg": 14.99,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 63.4,
+   "surface_temp_c": 63.5,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "exhaust_duct": {
@@ -7320,7 +7320,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "buy",
-   "note": "8 in 304 chaff can, 22 ga wall, rolled rim on a quick-release cam latch ring, two handles",
+   "note": "8.5 in 304 chaff can (7.9 L), 22 ga wall, rolled rim on a quick-release cam latch ring, two handles",
    "design_temp_c": 203,
    "bbox_mm": [
     892.0,
@@ -7333,6 +7333,7 @@
    "mass_kg": 1.86,
    "mass_items": [],
    "catalog": "chaff_can",
+   "volume_l": 7.879530265371082,
    "temp_source": "airflow model, hottest case (decision 0011)",
    "cat_maker": "generic",
    "cat_model": "304 can 8 in",
@@ -7973,7 +7974,7 @@
    "note": "pull-out chaff drawer, front of the plenum",
    "design_temp_c": null,
    "bbox_mm": [
-    -570.2,
+    -562.2,
     147.0,
     618.1,
     -125.0,
@@ -8073,7 +8074,7 @@
    "evidence": "",
    "material": "steel",
    "source": "buy",
-   "note": "5IK40 120 V 40 W motor + 5GU150K gearhead (12 rpm) hanging under the shelf (0053; generic table, unverified)",
+   "note": "5IK40 120 V 40 W motor + 5GU150K gearhead (12 rpm) hanging under the shelf (0053; generic table, unverified; 0068: right-angle gearhead when the cooling blower is crosswise under it)",
    "design_temp_c": null,
    "bbox_mm": [
     -391.6,
@@ -8746,7 +8747,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.52,
+   "frame_sf": 8.53,
    "frame_stress_mpa": 37.2,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -9381,7 +9382,7 @@
    "mass_kg": 0.14,
    "mass_items": [],
    "catalog": "tray_angle",
-   "surface_temp_c": 45.3,
+   "surface_temp_c": 45.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "local metal supplier",
    "cat_model": "A36 angle + flat bar",
@@ -13301,14 +13302,14 @@
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 301.1,
-   "L2": 68.3,
+   "L1": 301.2,
+   "L2": 68.2,
    "L3": 4.6
   },
   "typed_masses": 23,
   "catalog_verified": 10,
-  "catalog_total": 108,
-  "params_assumed": 81,
+  "catalog_total": 111,
+  "params_assumed": 84,
   "physics": [
    {
     "key": "checks",
@@ -13501,7 +13502,7 @@
    "mass_L0_frac": 0.025,
    "typed_masses": 23,
    "catalog_verified": 7,
-   "params_assumed": 81,
+   "params_assumed": 84,
    "physics_cad_coupled": 6,
    "joints_unmodelled": 16,
    "fasteners_unsized": 25,
@@ -13986,7 +13987,7 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 15.412002063993128,
+   "value": 15.412178489832879,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -13994,7 +13995,7 @@
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 15.412002063993128,
+   "value": 15.412178489832879,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -14002,7 +14003,7 @@
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 16.587700140434094,
+   "value": 16.58799783798901,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -14018,7 +14019,7 @@
   },
   {
    "name": "Frame model in equilibrium (reactions = weight)",
-   "value": 99.99999999501807,
+   "value": 99.99999999719591,
    "unit": "%",
    "limit": "100 +/- 1 %",
    "passed": 1.0,
@@ -14026,7 +14027,7 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 4.0988594349415175,
+   "value": 4.098747773055408,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -14034,7 +14035,7 @@
   },
   {
    "name": "Deck long rails at the transport factor (3D frame model)",
-   "value": 7.96962784247595,
+   "value": 7.96895676647055,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -14042,7 +14043,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.514669222210925,
+   "value": 0.5146237403457263,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
@@ -14050,7 +14051,7 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 16.201502739850618,
+   "value": 16.202167553089545,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -14058,7 +14059,7 @@
   },
   {
    "name": "Housing skin: heat network agrees with the thermal model",
-   "value": 34.349306516218576,
+   "value": 34.359723243638506,
    "unit": "C",
    "limit": "51 +/- 20 C",
    "passed": true,
@@ -14066,7 +14067,7 @@
   },
   {
    "name": "Touchable frame and guard surfaces below the brief-contact limit",
-   "value": 28.484768822892967,
+   "value": 28.485256057316334,
    "unit": "C",
    "limit": "<= 60 C",
    "passed": true,
@@ -14074,7 +14075,7 @@
   },
   {
    "name": "Push handle below the grip limit",
-   "value": 20.019924834773796,
+   "value": 20.019924848407538,
    "unit": "C",
    "limit": "<= 43 C",
    "passed": true,
@@ -14082,7 +14083,7 @@
   },
   {
    "name": "Casters below their temperature limit",
-   "value": 20.058290148896358,
+   "value": 20.058290149204396,
    "unit": "C",
    "limit": "<= 70 C",
    "passed": true,
@@ -14090,7 +14091,7 @@
   },
   {
    "name": "Drum bearings below the grease limit (heat network)",
-   "value": 104.61214577324334,
+   "value": 104.61410404074199,
    "unit": "C",
    "limit": "<= 120 C",
    "passed": true,
@@ -14106,7 +14107,7 @@
   },
   {
    "name": "Heat-sensitive bought parts below their makers' ratings",
-   "value": -10.007574007211609,
+   "value": -10.007574007205982,
    "unit": "C over",
    "limit": "<= 0 C over",
    "passed": true,
@@ -14266,7 +14267,7 @@
   },
   {
    "name": "drum_deck_plate: bending at the transport factor (plate model)",
-   "value": 5.980267999504339,
+   "value": 5.980145837635756,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
@@ -14274,7 +14275,7 @@
   },
   {
    "name": "drum_deck_plate: deflection at 1 g (plate model)",
-   "value": 1.4961829666521405,
+   "value": 1.4962141460787852,
    "unit": "mm",
    "limit": "<= 3.1 mm (span/250)",
    "passed": 1.0,
@@ -14282,7 +14283,7 @@
   },
   {
    "name": "hot_subplate: bending at the transport factor (plate model)",
-   "value": 5.374370542599106,
+   "value": 5.373054542724567,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": 1.0,
@@ -14290,7 +14291,7 @@
   },
   {
    "name": "hot_subplate: deflection at 1 g (plate model)",
-   "value": 1.529520535875362,
+   "value": 1.5298951549710489,
    "unit": "mm",
    "limit": "<= 3.1 mm (span/250)",
    "passed": 1.0,
@@ -14314,7 +14315,7 @@
   },
   {
    "name": "front_shelf_plate: bending at the transport factor (plate model)",
-   "value": 12.10175194985336,
+   "value": 12.101751949849788,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
@@ -14322,7 +14323,7 @@
   },
   {
    "name": "front_shelf_plate: deflection at 1 g (plate model)",
-   "value": 0.8773072980173999,
+   "value": 0.8773072980174402,
    "unit": "mm",
    "limit": "<= 2.8 mm (span/250)",
    "passed": 1.0,

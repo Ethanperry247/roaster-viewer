@@ -113,6 +113,7 @@ new ResizeObserver(resize).observe(vp);
 // 0064: two designs. ?variant=1kg loads build/variants/1kg/; the 5 lb is the main build (and has the CFD and live roast).
 const VARIANT = new URLSearchParams(location.search).get("variant") || "5lb";
 const BASE = VARIANT === "5lb" ? "build/" : `build/variants/${VARIANT}/`;
+{ const pl = document.getElementById("btn-parts"); if (pl) pl.href = "parts.html?variant=" + VARIANT; }   // 0075
 for (const b of document.querySelectorAll("#variant button")) {
   b.classList.toggle("on", b.dataset.variant === VARIANT);
   b.onclick = () => { const u = new URL(location.href); u.searchParams.set("variant", b.dataset.variant); location.href = u; };

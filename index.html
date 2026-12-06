@@ -43,6 +43,7 @@
   .btn:hover { border-color: var(--muted); }
   .btn.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
   .btn.ghost { background: transparent; }
+  a.btn { color: inherit; text-decoration: none; display: inline-block; font: inherit; }   /* 0075: the parts-list link */
   .btn.small { padding: 2px 7px; font-size: 12px; }
   .btn:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 2px solid var(--accent);
     outline-offset: 1px; }
@@ -196,6 +197,7 @@
     </select>
   </nav>
   <div class="right">
+    <a class="btn ghost" id="btn-parts" href="parts.html" title="Bill of materials: bought parts with prices, made parts to quote">Parts list</a>
     <button class="btn ghost" id="btn-help" title="How to use this viewer (H)">? Help</button>
     <button class="btn ghost" id="btn-theme" title="Light / dark">Theme</button>
   </div>

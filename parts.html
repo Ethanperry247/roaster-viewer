@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roaster Parts List</title>
+<style>
+/* 0075: the parts list (bill of materials) for one design, read from build/(variants/<name>/)bom.json */
+:root{color-scheme:light dark;--bg:#ffffff;--ink:#16191d;--mut:#5c6670;--rule:#dde2e7;--fill:#f3f5f7;--accent:#b5562a;--warn:#9a6a00}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121518;--ink:#e9edf1;--mut:#9aa5b0;--rule:#2b3138;--fill:#1a1f25;--accent:#e08a5c;--warn:#e0b04a}}
+:root[data-theme="dark"]{--bg:#121518;--ink:#e9edf1;--mut:#9aa5b0;--rule:#2b3138;--fill:#1a1f25;--accent:#e08a5c;--warn:#e0b04a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
+a{color:var(--accent)}
+h1{font-size:clamp(24px,4vw,34px);margin:0 0 4px;letter-spacing:-.01em}
+h2{font-size:19px;margin:32px 0 8px}
+.lede{color:var(--mut);margin:0 0 16px;max-width:72ch}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px}
+nav a{padding:5px 12px;border:1px solid var(--rule);border-radius:999px;text-decoration:none;color:var(--ink);font-size:14px}
+nav a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:8px 0 4px}
+.fig{background:var(--fill);border-radius:8px;padding:12px 14px}
+.fig b{display:block;font-size:26px;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.fig span{color:var(--mut);font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.cat td{background:var(--fill);font-weight:700}
+.desc{color:var(--mut);font-size:13px}
+.uv{color:var(--warn);font-size:12px;white-space:nowrap}
+.wrap{overflow-x:auto}
+.note{color:var(--mut);font-size:13px;max-width:80ch}
+</style>
+</head>
+<body>
+<main>
+<p><a id="back" href="index.html">&larr; Back to the 3D viewer</a></p>
+<h1>Parts list</h1>
+<p class="lede" id="lede">Bought parts with approximate prices, totalled by subsystem, and the parts that are made (cut, bent or machined), which need quotes.</p>
+<nav id="designs"></nav>
+<div class="figs" id="figs"></div>
+<p class="note" id="caveat"></p>
+<h2>Bought parts</h2>
+<div class="wrap"><table id="bought"><thead><tr><th>Part</th><th>Maker / model</th><th class="n">Qty</th><th class="n">Each</th><th class="n">Line</th></tr></thead><tbody></tbody></table></div>
+<h2>Made parts (to quote)</h2>
+<p class="note">Laser-cut and bent sheet, cut tube, and shop-made parts, counted from the 3D model. They aren't priced here: the fab package (<code>roaster-twin fab</code>) holds their drawings for quotes.</p>
+<div class="wrap"><table id="made"><thead><tr><th>Part</th><th>Process</th><th>Material</th></tr></thead><tbody></tbody></table></div>
+</main>
+<script>
+const DESIGNS = [["5lb", "5 lb machine"], ["1kg", "1 kg machine"], ["1kg-e", "1 kg · compact blowers"], ["1kg-low", "1 kg · low"]];
+const v = new URLSearchParams(location.search).get("variant") || "5lb";
+const usd = x => x == null ? "—" : "$" + Math.round(x).toLocaleString("en-US");
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const nav = document.getElementById("designs");
+for (const [k, label] of DESIGNS) {
+  const a = document.createElement("a"); a.href = "parts.html?variant=" + k; a.textContent = label;
+  if (k === v) a.className = "on"; nav.appendChild(a);
+}
+document.getElementById("back").href = v === "5lb" ? "index.html" : "index.html?variant=" + v;
+const url = v === "5lb" ? "build/bom.json" : `build/variants/${v}/bom.json`;
+fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(b => {
+  const label = (DESIGNS.find(d => d[0] === v) || [v, v])[1];
+  document.getElementById("lede").textContent = `${label}: bought parts with approximate prices, totalled by subsystem, and the parts that are made, which need quotes.`;
+  const cats = Object.entries(b.by_category);
+  document.getElementById("figs").innerHTML =
+    `<div class="fig"><b>${usd(b.totals.stage1)}</b><span>bought parts, first build (manual)</span></div>` +
+    `<div class="fig"><b>${usd(b.totals.stage2)}</b><span>with the automation add-on</span></div>` +
+    `<div class="fig"><b>${Math.round(b.unverified_frac * 100)} %</b><span>of the first-build total from unverified prices</span></div>` +
+    `<div class="fig"><b>${b.made_parts.length}</b><span>made parts to quote</span></div>`;
+  document.getElementById("caveat").textContent = "Prices are approximate list prices from research notes; parts marked “unverified” haven't been checked against a current quote. Fasteners, wire and tube are bulk lines. Made parts, shipping and tax aren't included." + (b.shortfalls.length ? ` Catalog quantity below the model's count: ${b.shortfalls.join("; ")}.` : "");
+  const tb = document.querySelector("#bought tbody");
+  let html = "";
+  for (const [cat, total] of cats) {
+    html += `<tr class="cat"><td colspan="4">${esc(cat)}</td><td class="n">${usd(total)}</td></tr>`;
+    for (const r of b.lines.filter(r => r.category === cat && r.stage === 1)) {
+      html += `<tr><td>${esc(r.key.replaceAll("_", " "))}<div class="desc">${esc(r.description)}</div></td>` +
+        `<td>${esc(r.maker)}<div class="desc">${esc(r.model)}</div>${r.verified ? "" : '<div class="uv">unverified price</div>'}</td>` +
+        `<td class="n">${r.qty}</td><td class="n">${usd(r.usd)}</td><td class="n">${usd(r.line_usd)}</td></tr>`;
+    }
+  }
+  const s2 = b.lines.filter(r => r.stage === 2);
+  if (s2.length) {
+    html += `<tr class="cat"><td colspan="4">automation add-on (stage 2)</td><td class="n">${usd(b.totals.stage2 - b.totals.stage1)}</td></tr>`;
+    for (const r of s2) html += `<tr><td>${esc(r.key.replaceAll("_", " "))}<div class="desc">${esc(r.description)}</div></td><td>${esc(r.maker)}<div class="desc">${esc(r.model)}</div></td><td class="n">${r.qty}</td><td class="n">${usd(r.usd)}</td><td class="n">${usd(r.line_usd)}</td></tr>`;
+  }
+  tb.innerHTML = html;
+  document.querySelector("#made tbody").innerHTML = b.made_parts.map(([name, m]) =>
+    `<tr><td>${esc(name.replaceAll("_", " "))}<div class="desc">${esc(m.note)}</div></td><td>${esc(m.process)}</td><td>${esc(m.material)}</td></tr>`).join("");
+}).catch(e => {
+  document.getElementById("figs").innerHTML = `<p class="note">No parts list for this design yet (${esc(e.message)}): run <code>roaster-twin build${v === "5lb" ? "" : " --variant " + v}</code>.</p>`;
+});
+</script>
+</body>
+</html>
