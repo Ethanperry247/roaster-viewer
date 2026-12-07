@@ -49,7 +49,7 @@ tr.cat td{background:var(--fill);font-weight:700}
 <div class="wrap"><table id="made"><thead><tr><th>Part</th><th>Process</th><th>Material</th></tr></thead><tbody></tbody></table></div>
 </main>
 <script>
-const DESIGNS = [["5lb", "5 lb machine"], ["1kg", "1 kg machine"], ["1kg-e", "1 kg · compact blowers"], ["1kg-low", "1 kg · low"]];
+const DESIGNS = [["5lb-low", "5 lb · low (new)"], ["5lb", "5 lb machine"], ["1kg", "1 kg machine"], ["1kg-e", "1 kg · compact blowers"], ["1kg-low", "1 kg · low"]];
 const v = new URLSearchParams(location.search).get("variant") || "5lb";
 const usd = x => x == null ? "—" : "$" + Math.round(x).toLocaleString("en-US");
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
