@@ -391,7 +391,16 @@ const FOCUS = {
   gas: p => p.meta.subsystem === "gas",
   cart: p => p.meta.subsystem === "cart",
 };
+// the turning drum with its shell hidden: the paddles, rear plate, hub and shaft (0080)
+function showInsideDrum(dur) {
+  showAll();
+  state.only = new Set([...parts.keys()].filter(n => /^drum_(paddle|flight|rear_plate|perf_disc|hub|shaft$)/.test(n)));
+  applyVisibility();
+  for (const id of ["ov-names", "ov-air"]) if ($(id)?.checked) $(id).click();       // out of the way
+  frameBox(boxOf([...state.only].filter(n => n !== "drum_shaft")), VIEWS.iso, dur);
+}
 $("focus").addEventListener("change", e => {
+  if (e.target.value === "inside") { showInsideDrum(); e.target.value = ""; return; }
   const f = FOCUS[e.target.value]; if (!f) return;
   frameBox(boxOf([...parts.values()].filter(f).map(p => p.name)), VIEWS.iso);
   e.target.value = "";
@@ -806,9 +815,9 @@ if (meta.fidelity) {
 
 // ---------------------------------------------------------------- live virtual roaster (roaster-twin serve)
 const drumPivot = new THREE.Object3D();
-if (meta.overlays.bed) {
-  const [ay, az] = meta.overlays.bed.axis_yz_mm, x0 = meta.overlays.bed.x_mm[0];
-  drumPivot.position.copy(cad(x0, ay, az));
+{ // on the drum pipe's axis, for every design (the variants have no bed overlay: their drum used to vanish here)
+  const b = parts.get("drum_pipe").meta.bbox_mm;
+  drumPivot.position.copy(cad(b[0], (b[1] + b[4]) / 2, (b[2] + b[5]) / 2));
   scene.add(drumPivot);
 }
 let drumAttached = false;
@@ -821,7 +830,7 @@ function liveFrame(dt) {
   const s = live.s;
   if (!drumAttached && batches.drum) { drumPivot.attach(batches.drum); drumAttached = true; }
   const rpm = 45 * (s.drum_hz ?? 0) / 50;
-  drumPivot.rotation.x += dt * rpm / 60 * 2 * Math.PI * Math.min(s.speed ?? 1, 3) * (meta.overlays.bed ? -1 : 1);
+  drumPivot.rotation.x += dt * rpm / 60 * 2 * Math.PI * Math.min(s.speed ?? 1, 3) * -1;
   const glow = s.flame ? (s.high ? 1 : 0.55) : 0;
   if (glow !== live.glow) {
     batches.burner?.material.emissive.setRGB(glow, glow * 0.35, 0);
@@ -972,6 +981,7 @@ window.__twin = { parts, state, select: n => select(parts.get(n)), setView, appl
 // ---------------------------------------------------------------- go
 applyVisibility(); applyColors(); renderLegend(); resize(); setBackground(); setView("iso", 0);
 { const deep = parts.get(new URLSearchParams(location.search).get("part") ?? ""); if (deep) { select(deep, true); } }
+if (new URLSearchParams(location.search).get("show") === "inside-drum") showInsideDrum(0);
 const clock = new THREE.Clock();
 let flowPhase = 0, sinceAnim = 0, cfdT = 0;
 const ANIM_DT = 1 / 30;                                   // overlay animations alone run at 30 fps

@@ -1551,7 +1551,7 @@
    "evidence": "",
    "material": "painted",
    "source": "make",
-   "note": "cut 21.00 in (painted)",
+   "note": "cut 21.00 in, 83 thou wall (painted)",
    "design_temp_c": 60,
    "bbox_mm": [
     717.5,
@@ -1561,7 +1561,7 @@
     571.5,
     762.0
    ],
-   "mass_kg": 0.97,
+   "mass_kg": 1.23,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
@@ -4718,7 +4718,7 @@
     453.5,
     1092.3
    ],
-   "mass_kg": 4.99,
+   "mass_kg": 4.97,
    "mass_items": [],
    "catalog": null
   },
@@ -4766,7 +4766,7 @@
     481.7,
     1120.5
    ],
-   "mass_kg": 3.29,
+   "mass_kg": 3.27,
    "mass_items": [],
    "catalog": null
   },
@@ -5269,11 +5269,11 @@
     25.2,
     224.8,
     902.7,
-    340.0,
+    240.0,
     248.2,
     926.1
    ],
-   "mass_kg": 1.01,
+   "mass_kg": 0.67,
    "mass_items": [],
    "catalog": null
   },
@@ -5371,17 +5371,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "16 ga 304 hood, 29 in^2 opening, 4 in V-band outlet collar on the rear wall (0021)",
+   "note": "16 ga 304 hood, 31 in^2 opening, 4 in V-band outlet collar on the rear wall (0021)",
    "design_temp_c": 230,
    "bbox_mm": [
     148.3,
     328.7,
     1079.7,
-    328.7,
+    354.3,
     453.6,
     1222.1
    ],
-   "mass_kg": 1.38,
+   "mass_kg": 1.51,
    "mass_items": [],
    "catalog": null
   },
@@ -5401,11 +5401,11 @@
     109.8,
     332.2,
     1125.7,
-    300.2,
+    312.9,
     450.1,
     1142.5
    ],
-   "mass_kg": 0.36,
+   "mass_kg": 0.38,
    "mass_items": [],
    "catalog": null
   },
@@ -5444,7 +5444,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "fab-shop",
-   "note": "14 in Sch 5S 304 pipe, faced square; drilled: flight stud slots, rear-tab stud holes (0053)",
+   "note": "10.75 in Sch 10 304 pipe, faced square; drilled: paddle and post stud holes, rear-tab stud holes (0053)",
    "design_temp_c": 260,
    "bbox_mm": [
     200.0,
@@ -5454,7 +5454,7 @@
     441.3,
     1080.1
    ],
-   "mass_kg": 3.5,
+   "mass_kg": 3.49,
    "mass_items": [],
    "catalog": null
   },
@@ -5466,10 +5466,10 @@
     "air"
    ],
    "fidelity": "L3",
-   "evidence": "fabrication-ready: DXF with every perforation (1/8 in, 25 % open, web 0.097 in >= 0.5 t per SendCutSend) and the hub / ring bolt holes, from roaster-twin fab (0042)",
+   "evidence": "flat pattern with the spokes, 8 unfolded tabs and every bolt hole, from roaster-twin fab (0080)",
    "material": "stainless",
    "source": "laser",
-   "note": "3/16 in 304, 1160 x 1/8 in holes (~25% open annulus), 8 bent stud tabs (0053)",
+   "note": "3/16 in 304 plasma-cut, 4 spokes, 8 bent stud tabs (0053); carries the perforated disc (0080)",
    "design_temp_c": 280,
    "bbox_mm": [
     332.4,
@@ -5479,151 +5479,693 @@
     441.3,
     1080.1
    ],
-   "mass_kg": 1.97,
+   "mass_kg": 1.18,
    "mass_items": [],
    "catalog": null,
-   "perforation_holes": 1160
+   "perforation_holes": 0
   },
-  "drum_flight_0": {
-   "name": "drum_flight_0",
+  "drum_paddle_outer_0": {
+   "name": "drum_paddle_outer_0",
    "subsystem": "drum",
    "layers": [
     "drum"
    ],
-   "fidelity": "L3",
-   "evidence": "fabrication-ready: flat pattern with 3 tabs unfolded (90 deg, R = t, K 0.44) and stud holes, DXF from roaster-twin fab (0042)",
+   "fidelity": "L1",
+   "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "10 ga 304 flight, 30 deg +/- 4; 3 bent tabs with press-in M5 studs (centre = pivot, ends in slots), nuts outside",
+   "note": "12 ga 304 curved blade, 40 deg, 27 mm tall: pushes the bottom layer to the front; 3 bent tabs, press-in M5 studs, nuts outside the shell (0080)",
    "design_temp_c": 250,
    "bbox_mm": [
-    221.1,
-    403.0,
-    913.1,
-    328.4,
-    437.9,
-    992.8
+    223.1,
+    389.1,
+    936.1,
+    326.9,
+    437.8,
+    1023.8
    ],
-   "mass_kg": 0.14,
+   "mass_kg": 0.09,
    "mass_items": [],
-   "catalog": null,
-   "fit": [
-    {
-     "flight": 0,
-     "s_mm": -43.558365969603635,
-     "slot_l_mm": 11.576956024191315,
-     "tab_w_mm": 30.0,
-     "covered": true
-    },
-    {
-     "flight": 0,
-     "s_mm": 0.0,
-     "slot_l_mm": 5.5,
-     "tab_w_mm": 30.0,
-     "covered": true
-    },
-    {
-     "flight": 0,
-     "s_mm": 43.558365969603635,
-     "slot_l_mm": 11.576956024191315,
-     "tab_w_mm": 30.0,
-     "covered": true
-    }
-   ]
+   "catalog": null
   },
-  "drum_flight_1": {
-   "name": "drum_flight_1",
+  "drum_paddle_outer_1": {
+   "name": "drum_paddle_outer_1",
    "subsystem": "drum",
    "layers": [
     "drum"
    ],
-   "fidelity": "L3",
-   "evidence": "fabrication-ready: flat pattern with 3 tabs unfolded (90 deg, R = t, K 0.44) and stud holes, DXF from roaster-twin fab (0042)",
+   "fidelity": "L1",
+   "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "10 ga 304 flight, 30 deg +/- 4; 3 bent tabs with press-in M5 studs (centre = pivot, ends in slots), nuts outside",
+   "note": "12 ga 304 curved blade, 40 deg, 27 mm tall: pushes the bottom layer to the front; 3 bent tabs, press-in M5 studs, nuts outside the shell (0080)",
    "design_temp_c": 250,
    "bbox_mm": [
-    221.1,
-    200.6,
-    1013.4,
-    328.4,
-    282.1,
-    1070.4
+    223.1,
+    224.6,
+    1027.9,
+    326.9,
+    312.3,
+    1076.6
    ],
-   "mass_kg": 0.14,
+   "mass_kg": 0.09,
    "mass_items": [],
-   "catalog": null,
-   "fit": [
-    {
-     "flight": 1,
-     "s_mm": -43.558365969603635,
-     "slot_l_mm": 11.576956024191315,
-     "tab_w_mm": 30.0,
-     "covered": true
-    },
-    {
-     "flight": 1,
-     "s_mm": 0.0,
-     "slot_l_mm": 5.5,
-     "tab_w_mm": 30.0,
-     "covered": true
-    },
-    {
-     "flight": 1,
-     "s_mm": 43.558365969603635,
-     "slot_l_mm": 11.576956024191315,
-     "tab_w_mm": 30.0,
-     "covered": true
-    }
-   ]
+   "catalog": null
   },
-  "drum_flight_2": {
-   "name": "drum_flight_2",
+  "drum_paddle_outer_2": {
+   "name": "drum_paddle_outer_2",
    "subsystem": "drum",
    "layers": [
     "drum"
    ],
-   "fidelity": "L3",
-   "evidence": "fabrication-ready: flat pattern with 3 tabs unfolded (90 deg, R = t, K 0.44) and stud holes, DXF from roaster-twin fab (0042)",
+   "fidelity": "L1",
+   "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "10 ga 304 flight, 30 deg +/- 4; 3 bent tabs with press-in M5 studs (centre = pivot, ends in slots), nuts outside",
+   "note": "12 ga 304 curved blade, 40 deg, 27 mm tall: pushes the bottom layer to the front; 3 bent tabs, press-in M5 studs, nuts outside the shell (0080)",
    "design_temp_c": 250,
    "bbox_mm": [
-    221.1,
-    214.0,
-    812.3,
-    328.4,
-    286.6,
-    873.8
+    223.1,
+    171.8,
+    863.5,
+    326.9,
+    220.5,
+    951.1
    ],
-   "mass_kg": 0.14,
+   "mass_kg": 0.09,
    "mass_items": [],
-   "catalog": null,
-   "fit": [
-    {
-     "flight": 2,
-     "s_mm": -43.558365969603635,
-     "slot_l_mm": 11.576956024191315,
-     "tab_w_mm": 30.0,
-     "covered": true
-    },
-    {
-     "flight": 2,
-     "s_mm": 0.0,
-     "slot_l_mm": 5.5,
-     "tab_w_mm": 30.0,
-     "covered": true
-    },
-    {
-     "flight": 2,
-     "s_mm": 43.558365969603635,
-     "slot_l_mm": 11.576956024191315,
-     "tab_w_mm": 30.0,
-     "covered": true
-    }
-   ]
+   "catalog": null
+  },
+  "drum_paddle_outer_3": {
+   "name": "drum_paddle_outer_3",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "12 ga 304 curved blade, 40 deg, 27 mm tall: pushes the bottom layer to the front; 3 bent tabs, press-in M5 studs, nuts outside the shell (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    223.1,
+    297.3,
+    810.6,
+    326.9,
+    385.0,
+    859.4
+   ],
+   "mass_kg": 0.09,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_paddle_post_0": {
+   "name": "drum_paddle_post_0",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "make",
+   "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    254.2,
+    365.2,
+    975.6,
+    272.7,
+    412.3,
+    1039.8
+   ],
+   "mass_kg": 0.03,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_paddle_post_1": {
+   "name": "drum_paddle_post_1",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "make",
+   "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    297.6,
+    375.9,
+    923.9,
+    316.1,
+    437.7,
+    957.4
+   ],
+   "mass_kg": 0.03,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_paddle_ribbon_0": {
+   "name": "drum_paddle_ribbon_0",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "12 ga 304 curved ribbon, 34 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    247.0,
+    356.0,
+    919.8,
+    327.1,
+    398.0,
+    1010.8
+   ],
+   "mass_kg": 0.07,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_paddle_post_2": {
+   "name": "drum_paddle_post_2",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "make",
+   "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    254.2,
+    208.6,
+    1004.0,
+    272.7,
+    272.8,
+    1051.1
+   ],
+   "mass_kg": 0.03,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_paddle_post_3": {
+   "name": "drum_paddle_post_3",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "make",
+   "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    297.6,
+    291.0,
+    1014.7,
+    316.1,
+    324.5,
+    1076.5
+   ],
+   "mass_kg": 0.03,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_paddle_ribbon_1": {
+   "name": "drum_paddle_ribbon_1",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "12 ga 304 curved ribbon, 34 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    247.0,
+    237.6,
+    994.8,
+    327.1,
+    328.6,
+    1036.9
+   ],
+   "mass_kg": 0.07,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_paddle_post_4": {
+   "name": "drum_paddle_post_4",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "make",
+   "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    254.2,
+    197.3,
+    847.4,
+    272.7,
+    244.4,
+    911.6
+   ],
+   "mass_kg": 0.03,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_paddle_post_5": {
+   "name": "drum_paddle_post_5",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "make",
+   "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    297.6,
+    171.9,
+    929.8,
+    316.1,
+    233.7,
+    963.4
+   ],
+   "mass_kg": 0.03,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_paddle_ribbon_2": {
+   "name": "drum_paddle_ribbon_2",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "12 ga 304 curved ribbon, 34 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    247.0,
+    211.6,
+    876.4,
+    327.1,
+    253.6,
+    967.5
+   ],
+   "mass_kg": 0.07,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_paddle_post_6": {
+   "name": "drum_paddle_post_6",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "make",
+   "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    254.2,
+    336.8,
+    836.2,
+    272.7,
+    401.0,
+    883.2
+   ],
+   "mass_kg": 0.03,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_paddle_post_7": {
+   "name": "drum_paddle_post_7",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "make",
+   "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    297.6,
+    285.1,
+    810.7,
+    316.1,
+    318.6,
+    872.6
+   ],
+   "mass_kg": 0.03,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_paddle_ribbon_3": {
+   "name": "drum_paddle_ribbon_3",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "12 ga 304 curved ribbon, 34 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    247.0,
+    281.0,
+    850.4,
+    327.1,
+    372.0,
+    892.4
+   ],
+   "mass_kg": 0.07,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_paddle_spider_0": {
+   "name": "drum_paddle_spider_0",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "11 ga 304 spider: plasma-cut disc with an arm to each centre blade, arm ends bent to the blade; 4 screws into its clamp collar (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    250.4,
+    266.0,
+    897.2,
+    272.2,
+    349.5,
+    975.1
+   ],
+   "mass_kg": 0.05,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_paddle_collar_0": {
+   "name": "drum_paddle_collar_0",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "Ruland OF-SP-16-SS mountable two-piece clamp collar, as the drum hub (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    266.4,
+    282.6,
+    921.4,
+    279.1,
+    327.0,
+    965.8
+   ],
+   "mass_kg": 0.1,
+   "mass_items": [],
+   "catalog": "drum_collar",
+   "cat_maker": "Ruland",
+   "cat_model": "OF-SP-16-SS",
+   "cat_desc": "Mountable two-piece clamp collar, 1 in bore, 303 stainless: the drum hub (0046)",
+   "cat_usd": 45.35,
+   "cat_verified": true
+  },
+  "drum_paddle_spider_1": {
+   "name": "drum_paddle_spider_1",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "11 ga 304 spider: plasma-cut disc with an arm to each centre blade, arm ends bent to the blade; 4 screws into its clamp collar (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    301.5,
+    260.3,
+    908.2,
+    324.3,
+    338.9,
+    988.4
+   ],
+   "mass_kg": 0.05,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_paddle_collar_1": {
+   "name": "drum_paddle_collar_1",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "Ruland OF-SP-16-SS mountable two-piece clamp collar, as the drum hub (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    294.9,
+    282.6,
+    921.4,
+    307.6,
+    327.0,
+    965.8
+   ],
+   "mass_kg": 0.1,
+   "mass_items": [],
+   "catalog": "drum_collar",
+   "cat_maker": "Ruland",
+   "cat_model": "OF-SP-16-SS",
+   "cat_desc": "Mountable two-piece clamp collar, 1 in bore, 303 stainless: the drum hub (0046)",
+   "cat_usd": 45.35,
+   "cat_verified": true
+  },
+  "drum_paddle_centre_0": {
+   "name": "drum_paddle_centre_0",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "make",
+   "note": "stock 1 x 1/8 in 304 flat bar, twisted 85 deg in a vice, 2 x M5: scatters the falling beans lengthwise (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    246.8,
+    315.4,
+    954.9,
+    328.1,
+    354.6,
+    994.9
+   ],
+   "mass_kg": 0.05,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_paddle_centre_1": {
+   "name": "drum_paddle_centre_1",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "make",
+   "note": "stock 1 x 1/8 in 304 flat bar, twisted 85 deg in a vice, 2 x M5: scatters the falling beans lengthwise (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    246.8,
+    253.6,
+    927.5,
+    328.1,
+    282.4,
+    977.9
+   ],
+   "mass_kg": 0.05,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_paddle_centre_2": {
+   "name": "drum_paddle_centre_2",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "make",
+   "note": "stock 1 x 1/8 in 304 flat bar, twisted 85 deg in a vice, 2 x M5: scatters the falling beans lengthwise (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    246.8,
+    295.3,
+    890.5,
+    328.1,
+    343.3,
+    920.6
+   ],
+   "mass_kg": 0.05,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_paddle_shovel_0": {
+   "name": "drum_paddle_shovel_0",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "12 ga 304 end shovel, one bend, 2 x M6 through the perforated disc and a rear-plate spoke: keeps the back corner moving (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    336.0,
+    366.8,
+    932.6,
+    351.2,
+    416.8,
+    954.6
+   ],
+   "mass_kg": 0.04,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_paddle_shovel_1": {
+   "name": "drum_paddle_shovel_1",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "12 ga 304 end shovel, one bend, 2 x M6 through the perforated disc and a rear-plate spoke: keeps the back corner moving (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    336.0,
+    293.8,
+    1005.6,
+    351.2,
+    315.8,
+    1055.6
+   ],
+   "mass_kg": 0.04,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_paddle_shovel_2": {
+   "name": "drum_paddle_shovel_2",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "12 ga 304 end shovel, one bend, 2 x M6 through the perforated disc and a rear-plate spoke: keeps the back corner moving (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    336.0,
+    192.8,
+    932.6,
+    351.2,
+    242.8,
+    954.6
+   ],
+   "mass_kg": 0.04,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_paddle_shovel_3": {
+   "name": "drum_paddle_shovel_3",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "12 ga 304 end shovel, one bend, 2 x M6 through the perforated disc and a rear-plate spoke: keeps the back corner moving (0080)",
+   "design_temp_c": 250,
+   "bbox_mm": [
+    336.0,
+    293.8,
+    831.6,
+    351.2,
+    315.8,
+    881.6
+   ],
+   "mass_kg": 0.04,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_perf_disc": {
+   "name": "drum_perf_disc",
+   "subsystem": "drum",
+   "layers": [
+    "drum",
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "disc plasma-cut from stock perforated 304 sheet (18 ga, 1/8 in holes on 3/16 in centres, 40% open) on the rear plate's drum side: keeps the beans in, lets the hot air through; held by the shovel bolts, the hub screws and 4 rim screws (0080)",
+   "design_temp_c": 280,
+   "bbox_mm": [
+    351.2,
+    179.5,
+    818.4,
+    352.4,
+    430.1,
+    1068.9
+   ],
+   "mass_kg": 0.35,
+   "mass_items": [],
+   "catalog": null
   },
   "drum_hub": {
    "name": "drum_hub",
@@ -5667,14 +6209,14 @@
    "note": "A2/A4: M5 press-in studs + wedge-lock + thin nuts (flights), M6 ISO 10642 countersunk (none since 0053), M6 press-in studs + nuts (rear-plate tabs), 1/4-28 cap screws (hub)",
    "design_temp_c": 250,
    "bbox_mm": [
-    226.5,
-    171.8,
-    805.0,
-    363.6,
-    447.4,
-    1076.6
+    236.5,
+    162.1,
+    800.9,
+    364.2,
+    447.5,
+    1086.4
    ],
-   "mass_kg": 0.11,
+   "mass_kg": 0.33,
    "mass_items": [],
    "catalog": "fasteners",
    "cat_maker": "any",
@@ -5693,17 +6235,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "make",
-   "note": "304 shaft machined from 1.000 in precision-ground stock (h6), 15.23 in long: the gearbox end turned to 18 mm g6 for 77 mm with a 0.4 mm shoulder fillet, DIN 6885 keyway 6 x 3.5 x 70 mm, M6 x 15 tapped end; chamfered ends (0078)",
+   "note": "304 shaft machined from 1.000 in precision-ground stock (h6), 18.88 in long: the gearbox end turned to 18 mm g6 for 77 mm with a 0.4 mm shoulder fillet, DIN 6885 keyway 6 x 3.5 x 70 mm, M6 x 15 tapped end; chamfered ends (0078)",
    "design_temp_c": 150,
    "bbox_mm": [
-    336.7,
+    244.0,
     292.1,
     930.9,
     723.5,
     317.5,
     956.3
    ],
-   "mass_kg": 1.4,
+   "mass_kg": 1.77,
    "mass_items": [],
    "catalog": "drum_shaft_stock",
    "cat_maker": "any",
@@ -6205,7 +6747,7 @@
     536.8,
     766.8
    ],
-   "mass_kg": 9.52,
+   "mass_kg": 9.66,
    "mass_items": [],
    "catalog": null
   },
@@ -6218,32 +6760,373 @@
    "fidelity": "L1",
    "evidence": "",
    "material": "stainless",
-   "source": "make",
-   "note": "one straight 4 in 304 pipe, V-band flange at each end (hood collar, cyclone inlet collar); a band clamp at each joint (0021)",
+   "source": "buy",
+   "note": "stock 3 in x 6 in 304 tri-clamp spool, hood to the upper tee (0080)",
    "design_temp_c": 231,
    "bbox_mm": [
-    329.3,
-    346.6,
-    628.1,
-    716.0,
-    499.0,
-    1215.9
+    328.7,
+    348.1,
+    1125.8,
+    503.2,
+    478.7,
+    1216.7
    ],
-   "mass_kg": 3.31,
+   "mass_kg": 0.66,
    "mass_items": [],
-   "catalog": "duct_4in",
-   "bends_mm": [
-    101.8,
-    118.8,
-    118.8
-   ],
-   "bend_mitred": false,
-   "tube_od_mm": 79.19999999999999,
+   "catalog": "tc_spool",
    "temp_source": "airflow model, hottest case (decision 0011)",
-   "cat_maker": "automotive exhaust suppliers",
-   "cat_model": "T304 4.0 x 0.065",
-   "cat_desc": "4.0 in OD T304 tube + mandrel bends + cleanout ports",
-   "cat_usd": 300,
+   "cat_maker": "G.W. Kent or any",
+   "cat_model": "3 in TC spool",
+   "cat_desc": "3 in 304 tri-clamp spools, 6 in (G.W. Kent $72) and 12 in",
+   "cat_usd": 80,
+   "cat_verified": false
+  },
+  "exhaust_tee_upper": {
+   "name": "exhaust_tee_upper",
+   "subsystem": "air",
+   "layers": [
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "stock 3 in 304 tri-clamp tee; the end straight on is a cleanout: brush straight through to the hood (0080)",
+   "design_temp_c": 220,
+   "bbox_mm": [
+    477.5,
+    392.0,
+    1076.0,
+    686.0,
+    533.5,
+    1216.7
+   ],
+   "mass_kg": 0.95,
+   "mass_items": [],
+   "catalog": "tc_tee",
+   "cat_maker": "any",
+   "cat_model": "7MP 3 in",
+   "cat_desc": "3 in 304 tri-clamp tee (Zoro lists Steel & O'Brien 7MP-3-304 at $112; Wayland 316L $86)",
+   "cat_usd": 112,
+   "cat_verified": false
+  },
+  "exhaust_drop": {
+   "name": "exhaust_drop",
+   "subsystem": "air",
+   "layers": [
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "stock 3 in x 12 in 304 tri-clamp spool, plumb (0080)",
+   "design_temp_c": 220,
+   "bbox_mm": [
+    536.3,
+    417.3,
+    767.9,
+    627.2,
+    508.2,
+    1076.0
+   ],
+   "mass_kg": 1.15,
+   "mass_items": [],
+   "catalog": "tc_spool",
+   "cat_maker": "G.W. Kent or any",
+   "cat_model": "3 in TC spool",
+   "cat_desc": "3 in 304 tri-clamp spools, 6 in (G.W. Kent $72) and 12 in",
+   "cat_usd": 80,
+   "cat_verified": false
+  },
+  "exhaust_tee_lower": {
+   "name": "exhaust_tee_lower",
+   "subsystem": "air",
+   "layers": [
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "stock 3 in 304 tri-clamp tee; the bottom end is a cleanout: brush straight up the drop, the cyclone inlet within reach (0080)",
+   "design_temp_c": 220,
+   "bbox_mm": [
+    536.3,
+    417.3,
+    577.4,
+    678.6,
+    508.2,
+    767.9
+   ],
+   "mass_kg": 0.97,
+   "mass_items": [],
+   "catalog": "tc_tee",
+   "cat_maker": "any",
+   "cat_model": "7MP 3 in",
+   "cat_desc": "3 in 304 tri-clamp tee (Zoro lists Steel & O'Brien 7MP-3-304 at $112; Wayland 316L $86)",
+   "cat_usd": 112,
+   "cat_verified": false
+  },
+  "exhaust_cleanout_upper": {
+   "name": "exhaust_cleanout_upper",
+   "subsystem": "air",
+   "layers": [
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "make",
+   "note": "stock 3 in tri-clamp blank + a plug that fills the dead leg flush with the turn: a plasma-cut 304 disc on a spacer tube, one M8 bolt, a knob outside (0080)",
+   "design_temp_c": 200,
+   "bbox_mm": [
+    611.1,
+    439.2,
+    1125.8,
+    716.5,
+    535.4,
+    1216.7
+   ],
+   "mass_kg": 0.5,
+   "mass_items": [],
+   "catalog": "tc_cap",
+   "cat_maker": "any",
+   "cat_model": "16AMP 3 in + offcuts",
+   "cat_desc": "3 in 304 tri-clamp blank + plug material (discs, spacer tube, M8 bolt, knob)",
+   "cat_usd": 20,
+   "cat_verified": false
+  },
+  "exhaust_cleanout_lower": {
+   "name": "exhaust_cleanout_lower",
+   "subsystem": "air",
+   "layers": [
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "make",
+   "note": "stock 3 in tri-clamp blank + a plug that fills the dead leg flush with the turn: a plasma-cut 304 disc on a spacer tube, one M8 bolt, a knob outside (0080)",
+   "design_temp_c": 200,
+   "bbox_mm": [
+    536.3,
+    417.3,
+    536.8,
+    627.2,
+    508.2,
+    631.1
+   ],
+   "mass_kg": 0.5,
+   "mass_items": [],
+   "catalog": "tc_cap",
+   "cat_maker": "any",
+   "cat_model": "16AMP 3 in + offcuts",
+   "cat_desc": "3 in 304 tri-clamp blank + plug material (discs, spacer tube, M8 bolt, knob)",
+   "cat_usd": 20,
+   "cat_verified": false
+  },
+  "exhaust_clamp_0": {
+   "name": "exhaust_clamp_0",
+   "subsystem": "air",
+   "layers": [
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "stock 3 in 304 single-pin tri-clamp, wing nut; 1/16 in flexible graphite gasket cut from sheet (0080)",
+   "design_temp_c": 200,
+   "bbox_mm": [
+    319.4,
+    340.1,
+    1120.3,
+    364.8,
+    442.6,
+    1222.2
+   ],
+   "mass_kg": 0.27,
+   "mass_items": [],
+   "catalog": "tc_clamp",
+   "cat_maker": "any",
+   "cat_model": "13MHHM 3 in",
+   "cat_desc": "3 in 304 single-pin tri-clamp + graphite sheet gasket",
+   "cat_usd": 14,
+   "cat_verified": false
+  },
+  "exhaust_clamp_1": {
+   "name": "exhaust_clamp_1",
+   "subsystem": "air",
+   "layers": [
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "stock 3 in 304 single-pin tri-clamp, wing nut; 1/16 in flexible graphite gasket cut from sheet (0080)",
+   "design_temp_c": 200,
+   "bbox_mm": [
+    467.0,
+    384.1,
+    1120.3,
+    512.4,
+    486.6,
+    1222.2
+   ],
+   "mass_kg": 0.27,
+   "mass_items": [],
+   "catalog": "tc_clamp",
+   "cat_maker": "any",
+   "cat_model": "13MHHM 3 in",
+   "cat_desc": "3 in 304 single-pin tri-clamp + graphite sheet gasket",
+   "cat_usd": 14,
+   "cat_verified": false
+  },
+  "exhaust_clamp_2": {
+   "name": "exhaust_clamp_2",
+   "subsystem": "air",
+   "layers": [
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "stock 3 in 304 single-pin tri-clamp, wing nut; 1/16 in flexible graphite gasket cut from sheet (0080)",
+   "design_temp_c": 200,
+   "bbox_mm": [
+    651.1,
+    438.9,
+    1120.3,
+    696.5,
+    541.4,
+    1222.2
+   ],
+   "mass_kg": 0.27,
+   "mass_items": [],
+   "catalog": "tc_clamp",
+   "cat_maker": "any",
+   "cat_model": "13MHHM 3 in",
+   "cat_desc": "3 in 304 single-pin tri-clamp + graphite sheet gasket",
+   "cat_usd": 14,
+   "cat_verified": false
+  },
+  "exhaust_clamp_3": {
+   "name": "exhaust_clamp_3",
+   "subsystem": "air",
+   "layers": [
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "stock 3 in 304 single-pin tri-clamp, wing nut; 1/16 in flexible graphite gasket cut from sheet (0080)",
+   "design_temp_c": 200,
+   "bbox_mm": [
+    530.8,
+    411.8,
+    1066.7,
+    632.7,
+    513.7,
+    1083.7
+   ],
+   "mass_kg": 0.27,
+   "mass_items": [],
+   "catalog": "tc_clamp",
+   "cat_maker": "any",
+   "cat_model": "13MHHM 3 in",
+   "cat_desc": "3 in 304 single-pin tri-clamp + graphite sheet gasket",
+   "cat_usd": 14,
+   "cat_verified": false
+  },
+  "exhaust_clamp_4": {
+   "name": "exhaust_clamp_4",
+   "subsystem": "air",
+   "layers": [
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "stock 3 in 304 single-pin tri-clamp, wing nut; 1/16 in flexible graphite gasket cut from sheet (0080)",
+   "design_temp_c": 200,
+   "bbox_mm": [
+    530.8,
+    411.8,
+    760.2,
+    632.7,
+    513.7,
+    777.3
+   ],
+   "mass_kg": 0.27,
+   "mass_items": [],
+   "catalog": "tc_clamp",
+   "cat_maker": "any",
+   "cat_model": "13MHHM 3 in",
+   "cat_desc": "3 in 304 single-pin tri-clamp + graphite sheet gasket",
+   "cat_usd": 14,
+   "cat_verified": false
+  },
+  "exhaust_clamp_5": {
+   "name": "exhaust_clamp_5",
+   "subsystem": "air",
+   "layers": [
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "stock 3 in 304 single-pin tri-clamp, wing nut; 1/16 in flexible graphite gasket cut from sheet (0080)",
+   "design_temp_c": 200,
+   "bbox_mm": [
+    530.8,
+    411.8,
+    568.1,
+    632.7,
+    513.7,
+    585.1
+   ],
+   "mass_kg": 0.27,
+   "mass_items": [],
+   "catalog": "tc_clamp",
+   "cat_maker": "any",
+   "cat_model": "13MHHM 3 in",
+   "cat_desc": "3 in 304 single-pin tri-clamp + graphite sheet gasket",
+   "cat_usd": 14,
+   "cat_verified": false
+  },
+  "exhaust_clamp_6": {
+   "name": "exhaust_clamp_6",
+   "subsystem": "air",
+   "layers": [
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "stock 3 in 304 single-pin tri-clamp, wing nut; 1/16 in flexible graphite gasket cut from sheet (0080)",
+   "design_temp_c": 200,
+   "bbox_mm": [
+    669.3,
+    411.8,
+    621.7,
+    686.3,
+    513.7,
+    723.6
+   ],
+   "mass_kg": 0.27,
+   "mass_items": [],
+   "catalog": "tc_clamp",
+   "cat_maker": "any",
+   "cat_model": "13MHHM 3 in",
+   "cat_desc": "3 in 304 single-pin tri-clamp + graphite sheet gasket",
+   "cat_usd": 14,
    "cat_verified": false
   },
   "cyclone": {
@@ -6256,17 +7139,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "fab-shop",
-   "note": "5.0 in Lapple cyclone, 16 ga 304: tangential 3.00 x 0.92 in inlet, 3.36 in vortex finder, 7.5 + 7.5 in body + cone (0011, 0019)",
-   "design_temp_c": 204,
+   "note": "built from stock 16 ga 304: tube body, exhaust reducer as the cone, tube vortex finder, flat roof, bent inlet box (0079). 5.0 in Lapple cyclone, 16 ga 304: tangential 3.00 x 0.92 in inlet, 3.36 in vortex finder, 12.0 + 3.8 in body + cone (0011, 0019)",
+   "design_temp_c": 206,
    "bbox_mm": [
-    716.6,
-    414.8,
-    331.3,
+    678.6,
+    417.3,
+    312.2,
     921.1,
-    569.8,
-    712.3
+    578.1,
+    718.1
    ],
-   "mass_kg": 2.15,
+   "mass_kg": 2.66,
    "mass_items": [],
    "catalog": null,
    "temp_source": "airflow model, hottest case (decision 0011)"
@@ -6281,20 +7164,20 @@
    "evidence": "",
    "material": "stainless",
    "source": "buy",
-   "note": "6.3 in 304 chaff can (2.2 L), 22 ga wall, rolled rim on a quick-release cam latch ring, two handles; hangs from the cyclone's dust outlet on the latch ring (0069)",
-   "design_temp_c": 189,
+   "note": "6.3 in 304 chaff can (1.9 L), 22 ga wall, rolled rim on a quick-release cam latch ring, two handles; hangs from the cyclone's dust outlet on the latch ring (0069)",
+   "design_temp_c": 187,
    "bbox_mm": [
     776.0,
-    425.7,
+    434.0,
     202.0,
     939.2,
-    586.9,
-    331.3
+    595.2,
+    312.2
    ],
-   "mass_kg": 0.77,
+   "mass_kg": 0.68,
    "mass_items": [],
    "catalog": "chaff_can",
-   "volume_l": 2.2080813417009235,
+   "volume_l": 1.8800928540653996,
    "temp_source": "airflow model, hottest case (decision 0011)",
    "cat_maker": "generic",
    "cat_model": "304 can 8 in",
@@ -6322,7 +7205,7 @@
     569.5,
     764.7
    ],
-   "mass_kg": 3.21,
+   "mass_kg": 3.22,
    "mass_items": [],
    "catalog": null
   },
@@ -6337,13 +7220,13 @@
    "material": "stainless",
    "source": "make",
    "note": "reducer + three stock 4 in elbows: up from the vortex finder, across, down into the blower inlet; lifts off for travel (0024)",
-   "design_temp_c": 189,
+   "design_temp_c": 187,
    "bbox_mm": [
     813.0,
-    374.0,
+    382.3,
     712.3,
     902.2,
-    550.9,
+    559.2,
     1013.2
    ],
    "mass_kg": 1.77,
@@ -6376,10 +7259,10 @@
    "design_temp_c": 60,
    "bbox_mm": [
     784.6,
-    392.0,
+    400.3,
     854.3,
     930.6,
-    579.3,
+    587.6,
     1041.6
    ],
    "mass_kg": 0.22,
@@ -6406,10 +7289,10 @@
    "design_temp_c": 185,
    "bbox_mm": [
     815.0,
-    463.7,
+    472.0,
     787.8,
     1052.2,
-    548.9,
+    557.2,
     839.3
    ],
    "mass_kg": 1.55,
@@ -6436,10 +7319,10 @@
    "design_temp_c": 185,
    "bbox_mm": [
     857.6,
-    464.9,
+    473.3,
     927.2,
     970.6,
-    480.9,
+    489.3,
     943.2
    ],
    "mass_kg": 0.06,
@@ -6466,10 +7349,10 @@
    "design_temp_c": 165,
    "bbox_mm": [
     741.0,
-    -18.8,
+    -10.5,
     764.7,
     1033.2,
-    392.0,
+    400.3,
     1105.5
    ],
    "mass_kg": 19.3,
@@ -6503,10 +7386,10 @@
    "design_temp_c": 200,
    "bbox_mm": [
     755.4,
-    438.0,
+    446.4,
     588.1,
     959.9,
-    574.5,
+    582.9,
     762.0
    ],
    "mass_kg": 1.03,
@@ -6532,10 +7415,10 @@
    "design_temp_c": 165,
    "bbox_mm": [
     899.1,
-    266.7,
+    275.0,
     1105.5,
     1048.9,
-    380.3,
+    388.6,
     1225.5
    ],
    "mass_kg": 0.85,
@@ -6562,10 +7445,10 @@
    "design_temp_c": 165,
    "bbox_mm": [
     899.1,
-    266.7,
+    275.0,
     1225.5,
     1012.7,
-    380.3,
+    388.6,
     1982.0
    ],
    "mass_kg": 1.34,
@@ -7789,10 +8672,10 @@
    "design_temp_c": null,
    "bbox_mm": [
     782.0,
-    118.5,
+    126.9,
     755.6,
     933.2,
-    257.6,
+    266.0,
     792.0
    ],
    "mass_kg": 0.16,
@@ -7819,10 +8702,10 @@
    "design_temp_c": null,
    "bbox_mm": [
     761.7,
-    498.3,
+    506.6,
     744.7,
     953.5,
-    514.3,
+    522.6,
     770.0
    ],
    "mass_kg": 0.04,
@@ -8285,83 +9168,78 @@
      883.6227
     ],
     [
-     328.66249999999997,
+     341.36249999999995,
      391.15999999999997,
      1069.6727
     ],
     [
-     328.66249999999997,
+     341.36249999999995,
      391.15999999999997,
      1171.2829
     ],
     [
-     564.2125,
-     391.15999999999997,
+     581.7790591117009,
+     462.75329999999997,
      1171.2829
     ],
     [
-     564.2125,
-     454.4,
-     976.6501931090369
-    ],
-    [
-     564.2125,
-     454.4,
+     581.7790591117009,
+     462.75329999999997,
      672.67325
     ],
     [
-     716.6125,
-     454.4,
+     678.6290591117009,
+     462.75329999999997,
      672.67325
     ],
     [
      801.6125,
-     454.4,
+     462.75329999999997,
      672.67325
     ],
     [
      857.6125,
-     468.17949999999996,
-     561.7732500000001
+     476.53279999999995,
+     447.47325000000006
     ],
     [
      857.6125,
-     506.2795,
-     581.7732500000001
+     514.6328,
+     467.47325000000006
     ],
     [
      857.6125,
-     506.2795,
+     514.6328,
      712.2732500000001
     ],
     [
      857.6125,
-     506.2795,
+     514.6328,
      968.57325
     ],
     [
      857.6125,
-     391.97950000000003,
+     400.3328,
      968.57325
     ],
     [
      955.8625,
-     323.49512500000003,
+     331.848425,
      1105.542
     ],
     [
      955.8625,
-     323.49512500000003,
+     331.848425,
      1105.542
     ],
     [
      955.8625,
-     323.49512500000003,
+     331.848425,
      1225.542
     ],
     [
      955.8625,
-     323.49512500000003,
+     331.848425,
      1982.0
     ]
    ],
@@ -8406,8 +9284,8 @@
     "tag": "TE-103",
     "name": "Exhaust air (Type K)",
     "pos": [
-     448.66249999999997,
-     391.15999999999997,
+     418.03511203482583,
+     413.9922264301375,
      1210.8828999999998
     ]
    },
@@ -8496,57 +9374,52 @@
    ],
    "exhaust_duct": [
     [
-     328.66249999999997,
+     341.36249999999995,
      391.15999999999997,
      1171.2829
     ],
     [
-     564.2125,
-     391.15999999999997,
+     581.7790591117009,
+     462.75329999999997,
      1171.2829
     ],
     [
-     564.2125,
-     454.4,
-     976.6501931090369
-    ],
-    [
-     564.2125,
-     454.4,
+     581.7790591117009,
+     462.75329999999997,
      672.67325
     ],
     [
-     716.6125,
-     454.4,
+     678.6290591117009,
+     462.75329999999997,
      672.67325
     ]
    ],
    "fan_inlet_duct": [
     [
      857.6125,
-     506.2795,
+     514.6328,
      712.2732500000001
     ],
     [
      857.6125,
-     506.2795,
+     514.6328,
      968.57325
     ],
     [
      857.6125,
-     391.97950000000003,
+     400.3328,
      968.57325
     ]
    ],
    "stack": [
     [
      955.8625,
-     323.49512500000003,
+     331.848425,
      1225.542
     ],
     [
      955.8625,
-     323.49512500000003,
+     331.848425,
      1982.0
     ]
    ]
@@ -8655,13 +9528,13 @@
     "a": {
      "part": "exhaust_hood",
      "center": [
-      328.66249999999997,
+      341.36249999999995,
       391.15999999999997,
       1171.2829
      ],
      "normal": [
-      1,
-      0,
+      0.9584076504353237,
+      0.2854028303767192,
       0
      ],
      "shape": [
@@ -8673,13 +9546,13 @@
     "b": {
      "part": "exhaust_duct",
      "center": [
-      328.66249999999997,
+      341.36249999999995,
       391.15999999999997,
       1171.2829
      ],
      "normal": [
-      -1,
-      0,
+      -0.9584076504353237,
+      -0.2854028303767192,
       0
      ],
      "shape": [
@@ -8696,10 +9569,10 @@
    {
     "name": "exhaust duct -> cyclone",
     "a": {
-     "part": "exhaust_duct",
+     "part": "exhaust_tee_lower",
      "center": [
-      716.6125,
-      454.4,
+      678.6290591117009,
+      462.75329999999997,
       672.67325
      ],
      "normal": [
@@ -8716,8 +9589,8 @@
     "b": {
      "part": "cyclone",
      "center": [
-      716.6125,
-      454.4,
+      678.6290591117009,
+      462.75329999999997,
       672.67325
      ],
      "normal": [
@@ -8742,7 +9615,7 @@
      "part": "cyclone",
      "center": [
       857.6125,
-      506.2795,
+      514.6328,
       712.2732500000001
      ],
      "normal": [
@@ -8760,7 +9633,7 @@
      "part": "fan_inlet_duct",
      "center": [
       857.6125,
-      506.2795,
+      514.6328,
       712.2732500000001
      ],
      "normal": [
@@ -8785,7 +9658,7 @@
      "part": "fan_inlet_duct",
      "center": [
       857.6125,
-      391.97950000000003,
+      400.3328,
       968.57325
      ],
      "normal": [
@@ -8803,7 +9676,7 @@
      "part": "exhaust_fan",
      "center": [
       857.6125,
-      391.97950000000003,
+      400.3328,
       968.57325
      ],
      "normal": [
@@ -8828,7 +9701,7 @@
      "part": "recirc_tee_capped",
      "center": [
       955.8625,
-      323.49512500000003,
+      331.848425,
       1225.542
      ],
      "normal": [
@@ -8846,7 +9719,7 @@
      "part": "stack",
      "center": [
       955.8625,
-      323.49512500000003,
+      331.848425,
       1225.542
      ],
      "normal": [
@@ -8869,53 +9742,48 @@
   "duct_routes": {
    "exhaust_duct": [
     [
-     328.66249999999997,
+     341.36249999999995,
      391.15999999999997,
      1171.2829
     ],
     [
-     564.2125,
-     391.15999999999997,
+     581.7790591117009,
+     462.75329999999997,
      1171.2829
     ],
     [
-     564.2125,
-     454.4,
-     976.6501931090369
-    ],
-    [
-     564.2125,
-     454.4,
+     581.7790591117009,
+     462.75329999999997,
      672.67325
     ],
     [
-     716.6125,
-     454.4,
+     678.6290591117009,
+     462.75329999999997,
      672.67325
     ]
    ],
    "fan_inlet_duct": [
     [
      857.6125,
-     506.2795,
+     514.6328,
      712.2732500000001
     ],
     [
      857.6125,
-     506.2795,
+     514.6328,
      968.57325
     ],
     [
      857.6125,
-     391.97950000000003,
+     400.3328,
      968.57325
     ]
    ]
   },
   "duct_runs": {
    "exhaust_duct": [
-    0.8965758820061235,
-    3
+    0.8463096499999999,
+    2
    ],
    "fan_inlet_duct": [
     0.37059999999999993,
@@ -9437,8 +10305,8 @@
       1580.0
      ],
      [
-      448.7,
-      443.0,
+      418.0,
+      465.8,
       1210.9
      ]
     ]
@@ -9737,12 +10605,12 @@
      ],
      [
       917.6,
-      506.3,
+      514.6,
       660.1
      ],
      [
       917.6,
-      506.3,
+      514.6,
       754.0
      ]
     ]
@@ -10096,7 +10964,7 @@
    "label": "Overall width",
    "a": [
     1212.6,
-    -18.832999999999995,
+    -12.140000000000008,
     0
    ],
    "b": [
@@ -10109,7 +10977,7 @@
     0,
     0
    ],
-   "value_mm": 640.6
+   "value_mm": 633.9
   },
   {
    "label": "Overall height",
@@ -10134,12 +11002,12 @@
    "label": "Deck top",
    "a": [
     -465.68269279951517,
-    -78.833,
+    -72.14000000000001,
     0
    ],
    "b": [
     -465.68269279951517,
-    -78.833,
+    -72.14000000000001,
     1025.2000001
    ],
    "off": [
@@ -10153,12 +11021,12 @@
    "label": "Drum axis",
    "a": [
     -535.6826927995152,
-    -78.833,
+    -72.14000000000001,
     0
    ],
    "b": [
     -535.6826927995152,
-    -78.833,
+    -72.14000000000001,
     943.6227000000001
    ],
    "off": [
@@ -10172,12 +11040,12 @@
    "label": "Cooling tray rim",
    "a": [
     -605.6826927995152,
-    -78.833,
+    -72.14000000000001,
     0
    ],
    "b": [
     -605.6826927995152,
-    -78.833,
+    -72.14000000000001,
     751.6
    ],
    "off": [
@@ -10191,12 +11059,12 @@
    "label": "Hopper top",
    "a": [
     -675.6826927995152,
-    -78.833,
+    -72.14000000000001,
     0
    ],
    "b": [
     -675.6826927995152,
-    -78.833,
+    -72.14000000000001,
     1423.8162333333335
    ],
    "off": [
@@ -10210,20 +11078,20 @@
  "fidelity": {
   "by_level": {
    "L0": 0,
-   "L1": 165,
+   "L1": 205,
    "L2": 110,
-   "L3": 4
+   "L3": 1
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 178.0,
-   "L2": 50.2,
-   "L3": 2.4
+   "L1": 184.1,
+   "L2": 50.4,
+   "L3": 1.2
   },
   "typed_masses": 21,
   "catalog_verified": 10,
-  "catalog_total": 111,
-  "params_assumed": 84,
+  "catalog_total": 117,
+  "params_assumed": 89,
   "physics": [
    {
     "key": "checks",
@@ -10416,7 +11284,7 @@
    "mass_L0_frac": 0.025,
    "typed_masses": 23,
    "catalog_verified": 7,
-   "params_assumed": 84,
+   "params_assumed": 85,
    "physics_cad_coupled": 6,
    "joints_unmodelled": 16,
    "fasteners_unsized": 25,
@@ -10437,7 +11305,7 @@
   },
   {
    "name": "Bean probe covered by the tumbling min batch (bed model)",
-   "value": 0.41686674386404976,
+   "value": 0.3812699318942051,
    "unit": "in",
    "limit": ">= 0.25 in",
    "passed": true,
@@ -10453,15 +11321,15 @@
   },
   {
    "name": "Flights keep a curtain at the max batch",
-   "value": 9.470904885993756,
+   "value": 10.789333715709542,
    "unit": "% of the batch",
    "limit": ">= 5 %",
    "passed": true,
-   "note": "3 flights x 1.1 in"
+   "note": "4 flights x 1.1 in"
   },
   {
    "name": "Cyclone inlet speed at min SCFM (hot)",
-   "value": 8.301349664338803,
+   "value": 8.301122309338197,
    "unit": "m/s",
    "limit": "8-25 m/s",
    "passed": true,
@@ -10469,7 +11337,7 @@
   },
   {
    "name": "Cyclone inlet speed at max SCFM (hot)",
-   "value": 12.318897135910712,
+   "value": 12.318746196642975,
    "unit": "m/s",
    "limit": "8-25 m/s",
    "passed": true,
@@ -10477,15 +11345,15 @@
   },
   {
    "name": "Cyclone catches the smallest chaff at min SCFM",
-   "value": 99.06064720730029,
+   "value": 99.23700000455923,
    "unit": "%",
    "limit": ">= 99 %",
    "passed": true,
-   "note": "Lapple d50 9.7 um vs 100 um fragments at 300 kg/m^3 (both assumed)"
+   "note": "Lapple d50 8.8 um vs 100 um fragments at 300 kg/m^3 (both assumed)"
   },
   {
    "name": "Cyclone cut size at min SCFM (Barth-Muschelknautz)",
-   "value": 9.791480702295143,
+   "value": 9.914242067791221,
    "unit": "um",
    "limit": "<= 10 um",
    "passed": true,
@@ -10493,15 +11361,15 @@
   },
   {
    "name": "Fan speed needed, hot max SCFM",
-   "value": 98.4189762117675,
+   "value": 99.04409462103966,
    "unit": "% of 60 Hz",
    "limit": "<= 100 %",
    "passed": true,
-   "note": "44 ACFM at 2.47 in WC, damper 46 deg, bleed 3 SCFM"
+   "note": "44 ACFM at 2.50 in WC, damper 46 deg, bleed 3 SCFM"
   },
   {
    "name": "Fan shaft power, hot max SCFM",
-   "value": 32.21176615738512,
+   "value": 32.31576508113234,
    "unit": "W",
    "limit": "<= 149 W (80 % of motor)",
    "passed": true,
@@ -10509,15 +11377,15 @@
   },
   {
    "name": "Fan speed needed, cold max SCFM",
-   "value": 67.9476190784811,
+   "value": 68.28626279008861,
    "unit": "% of 60 Hz",
    "limit": "<= 100 %",
    "passed": true,
-   "note": "27 ACFM at 1.77 in WC, damper 46 deg, bleed 0 SCFM"
+   "note": "27 ACFM at 1.79 in WC, damper 46 deg, bleed 0 SCFM"
   },
   {
    "name": "Fan shaft power, cold max SCFM",
-   "value": 13.971053571923017,
+   "value": 14.11266301428242,
    "unit": "W",
    "limit": "<= 149 W (80 % of motor)",
    "passed": true,
@@ -10525,11 +11393,11 @@
   },
   {
    "name": "Fan speed needed, cold min SCFM (VFD low end)",
-   "value": 40.059477931325965,
+   "value": 40.32823873464018,
    "unit": "% of 60 Hz",
    "limit": ">= 33 %",
    "passed": true,
-   "note": "18 ACFM at 0.61 in WC, damper wide open"
+   "note": "18 ACFM at 0.62 in WC, damper wide open"
   },
   {
    "name": "Fan inlet temperature within the fan's rating (with bleed)",
@@ -10537,7 +11405,7 @@
    "unit": "C",
    "limit": "<= 204 C",
    "passed": true,
-   "note": "before bleed 175 C; bleed 2 SCFM through 0.1 in^2"
+   "note": "before bleed 178 C; bleed 3 SCFM through 0.1 in^2"
   },
   {
    "name": "Fan-inlet safety trip between the bleed setpoint and the fan's rating",
@@ -10677,7 +11545,7 @@
   },
   {
    "name": "Running power on an inverter generator",
-   "value": 258.7966706747,
+   "value": 259.0222552624729,
    "unit": "W",
    "limit": "<= 1440 W (80 % of 1800 W)",
    "passed": true,
@@ -10701,15 +11569,15 @@
   },
   {
    "name": "drum_deck_plate: bending at the transport factor (plate model)",
-   "value": 8.144924664969889,
+   "value": 7.817723825696643,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "4.8 mm painted, 62 kg carried, 31 MPa at 2 g (PHY-70)"
+   "note": "4.8 mm painted, 67 kg carried, 32 MPa at 2 g (PHY-70)"
   },
   {
    "name": "drum_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.6078016977699539,
+   "value": 0.630979578657287,
    "unit": "mm",
    "limit": "<= 2.4 mm (span/250)",
    "passed": 1.0,
@@ -10717,15 +11585,15 @@
   },
   {
    "name": "hot_subplate: bending at the transport factor (plate model)",
-   "value": 10.81425722821787,
+   "value": 10.13726049324703,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "4.8 mm painted, 57 kg carried, 23 MPa at 2 g (PHY-70)"
+   "note": "4.8 mm painted, 61 kg carried, 25 MPa at 2 g (PHY-70)"
   },
   {
    "name": "hot_subplate: deflection at 1 g (plate model)",
-   "value": 0.2923772503770006,
+   "value": 0.31190308223431973,
    "unit": "mm",
    "limit": "<= 1.8 mm (span/250)",
    "passed": 1.0,
@@ -10733,15 +11601,15 @@
   },
   {
    "name": "rear_deck_plate: bending at the transport factor (plate model)",
-   "value": 3.8985371875086594,
+   "value": 3.926080244394546,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "2.7 mm painted, 31 kg carried, 64 MPa at 2 g (PHY-70)"
+   "note": "2.7 mm painted, 30 kg carried, 64 MPa at 2 g (PHY-70)"
   },
   {
    "name": "rear_deck_plate: deflection at 1 g (plate model)",
-   "value": 1.1269498088342054,
+   "value": 1.1166734706072534,
    "unit": "mm",
    "limit": "<= 2.1 mm (span/250)",
    "passed": 1.0,
@@ -10765,19 +11633,19 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 108.88718915399753,
+   "value": 109.1795093262234,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
-   "note": "static 82 kg x 1.33; CoM 18.3 in from the front"
+   "note": "static 82 kg x 1.33; CoM 18.4 in from the front"
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 104.21489886485502,
+   "value": 104.57267690014007,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
-   "note": "static 78 kg x 1.33; CoM 18.5 in from the front"
+   "note": "static 79 kg x 1.33; CoM 18.5 in from the front"
   },
   {
    "name": "Every lift-off group is a one-person lift",
@@ -10789,31 +11657,31 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 13.306633464014933,
+   "value": 13.557806713501831,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 26.4 in high, 232 kg; push-to-tip 373 N at the handle"
+   "note": "worst left (-Y); CoM 26.6 in high, 237 kg; push-to-tip 392 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 13.306633464014933,
+   "value": 13.557806713501831,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 26.4 in high, 232 kg; push-to-tip 373 N at the handle"
+   "note": "worst left (-Y); CoM 26.6 in high, 237 kg; push-to-tip 392 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 13.357949268939262,
+   "value": 13.61242502519942,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 25.7 in high, 219 kg; push-to-tip 346 N at the handle"
+   "note": "worst left (-Y); CoM 26.0 in high, 224 kg; push-to-tip 364 N at the handle"
   },
   {
    "name": "Overall width rolling (incl. caster swivel)",
-   "value": 25.241456692913385,
+   "value": 25.0,
    "unit": "in",
    "limit": "<= 29 in (32 in door)",
    "passed": true,
@@ -10821,15 +11689,15 @@
   },
   {
    "name": "Drum drive torque at start, max batch, vs gearmotor output",
-   "value": 9.801012768961828,
+   "value": 9.91355439489509,
    "unit": "% of motor",
    "limit": "<= 80 %",
    "passed": true,
-   "note": "bed 0.5 + lift 0.1 + seal 2.2 + start 0.2 N m vs 31 N m (250 W, 65% worm efficiency) (PHY-43)"
+   "note": "bed 0.5 + lift 0.1 + seal 2.2 + start 0.3 N m vs 31 N m (250 W, 65% worm efficiency) (PHY-43)"
   },
   {
    "name": "Drum drive torque vs gearbox rating",
-   "value": 7.604413193749414,
+   "value": 7.6917320295949425,
    "unit": "% of rating",
    "limit": "<= 100 %",
    "passed": true,
@@ -10837,23 +11705,23 @@
   },
   {
    "name": "Drum's first bending frequency vs the drum speed (overhung on the shaft)",
-   "value": 224.90418868244072,
+   "value": 213.28287089524702,
    "unit": "x running speed",
    "limit": ">= 10 x",
    "passed": true,
-   "note": "187 Hz vs 0.83 Hz at 50 rpm (0078)"
+   "note": "178 Hz vs 0.83 Hz at 50 rpm (0078)"
   },
   {
    "name": "Shaft fatigue at the front bearing (modified Goodman)",
-   "value": 7.950522997956146,
+   "value": 7.200144409822324,
    "unit": "x",
    "limit": ">= 2.0",
    "passed": true,
-   "note": "sigma_a 19 MPa (keyway Kf 2.14), sigma_m' 4.5 MPa, Se 159 MPa (PHY-40)"
+   "note": "sigma_a 21 MPa (keyway Kf 2.14), sigma_m' 4.6 MPa, Se 159 MPa (PHY-40)"
   },
   {
    "name": "Front bearing L10 life at max drum speed",
-   "value": 136722075.76596206,
+   "value": 99446441.49823315,
    "unit": "h",
    "limit": ">= 20,000 h",
    "passed": true,
@@ -10876,6 +11744,30 @@
    "note": "toward the faceplate from the front bearing; cold the gap is under a bean's least size (PHY-42, 0070)"
   },
   {
+   "name": "Rear-plate spokes: stress in the turning drum vs fatigue",
+   "value": 5.120479064175204,
+   "unit": "x",
+   "limit": ">= 3 x",
+   "passed": true,
+   "note": "16 MPa reversed each turn (drum + beans hung off the plate, plasma-cut edge factor 2) vs 160 MPa (0080)"
+  },
+  {
+   "name": "Rear-plate spokes: jam torque + 2 g transport vs yield",
+   "value": 3.552325123783663,
+   "unit": "x",
+   "limit": ">= 2 x",
+   "passed": true,
+   "note": "jam 11 MPa, transport 31 MPa (0080)"
+  },
+  {
+   "name": "Drum droop at its front edge from the spokes",
+   "value": 0.06442666795273738,
+   "unit": "mm",
+   "limit": "< 0.38 mm (half the runout budget)",
+   "passed": true,
+   "note": "(0080)"
+  },
+  {
    "name": "Gearbox key at the gearmotor's jam torque (crush on the hub side)",
    "value": 30.42668029697999,
    "unit": "MPa",
@@ -10885,7 +11777,7 @@
   },
   {
    "name": "Drum hub collar holds the roast's start torque",
-   "value": 13.150258600124046,
+   "value": 13.000972942795842,
    "unit": "x",
    "limit": ">= 3 x",
    "passed": true,
@@ -10893,7 +11785,7 @@
   },
   {
    "name": "Burner use, 2.2 lb at 25.0 SCFM (thermal model)",
-   "value": 81.40419946076547,
+   "value": 81.40419946073902,
    "unit": "% of max",
    "limit": "<= 85 % (15 % margin)",
    "passed": true,
@@ -10901,7 +11793,7 @@
   },
   {
    "name": "Burner use, 2.2 lb at 27.0 SCFM (thermal model)",
-   "value": 84.90290282869852,
+   "value": 84.90290282866201,
    "unit": "% of max",
    "limit": "<= 85 % (15 % margin)",
    "passed": true,
@@ -10909,7 +11801,7 @@
   },
   {
    "name": "0.66 lb batch reaches the target roast time at constant inlet",
-   "value": 10.304856055771099,
+   "value": 10.50388555218449,
    "unit": "min",
    "limit": ">= 10.5 min",
    "passed": true,
@@ -10917,11 +11809,27 @@
   },
   {
    "name": "Chaff can capacity, batches between emptying",
-   "value": 6.6242440251027706,
+   "value": 5.640278562196199,
    "unit": "batches",
    "limit": ">= 5",
    "passed": true,
-   "note": "2.2 L can, 0.25 L chaff per 1 kg batch (1 % at 40 kg/m3, 75 % fill) [assumed]"
+   "note": "1.9 L can, 0.25 L chaff per 1 kg batch (1 % at 40 kg/m3, 75 % fill) [assumed]"
+  },
+  {
+   "name": "Dirty exhaust pipe between cleanouts",
+   "value": 19.630301181102357,
+   "unit": "in",
+   "limit": "<= 24 in",
+   "passed": true,
+   "note": "3 straight leg(s), 33 in in all"
+  },
+  {
+   "name": "Made parts fit the home shop's tools",
+   "value": 8,
+   "unit": "parts outside",
+   "limit": "0",
+   "passed": false,
+   "note": "152 made parts; outside: housing_shell, housing_skin, housing_front_ring, drum_rear_seal_ring, drum_shaft, cyclone_bracket, hopper, agitator_shaft; accepted shop work: drum_pipe (0079)"
   },
   {
    "name": "Exhaust take-off speed vs bean terminal velocity",
@@ -10933,15 +11841,15 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.0086689073226327,
+   "value": 3.565288584828837,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
-   "note": "worst deck_cross_1: 105 MPa (transport)"
+   "note": "worst deck_cross_1: 89 MPa (transport)"
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 11.786429093913082,
+   "value": 11.649260588016304,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -10949,7 +11857,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.8248649904648807,
+   "value": 0.7916892985597953,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
