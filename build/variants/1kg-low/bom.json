@@ -1,12 +1,12 @@
 {
  "design": "1kg-low",
  "totals": {
-  "stage1": 8659.85,
-  "stage2": 9119.85
+  "stage1": 8607.85,
+  "stage2": 9067.85
  },
- "unverified_frac": 0.855,
+ "unverified_frac": 0.854,
  "by_category": {
-  "air": 2159.0,
+  "air": 2107.0,
   "cooling": 1098.0,
   "controls": 964.0,
   "safety": 938.0,
@@ -38,12 +38,12 @@
   {
    "key": "tc_tee",
    "category": "air",
-   "description": "3 in 304 tri-clamp tee (Zoro lists Steel & O'Brien 7MP-3-304 at $112; Wayland 316L $86) [1kg-low: the dirty exhaust run's two turns (0080)]",
-   "maker": "any",
-   "model": "7MP 3 in",
+   "description": "3 in stainless tri-clamp tee (Zoro lists Wayland 7MP 316L at $85.59; Steel & O'Brien 304 at $112) [1kg-low: the dirty exhaust run's two turns (0080)]",
+   "maker": "Wayland",
+   "model": "7MP 3 in 316L",
    "qty": 2,
-   "usd": 112,
-   "line_usd": 224,
+   "usd": 86,
+   "line_usd": 172,
    "stage": 1,
    "status": "base",
    "verified": false

@@ -6804,10 +6804,10 @@
    "mass_kg": 0.95,
    "mass_items": [],
    "catalog": "tc_tee",
-   "cat_maker": "any",
-   "cat_model": "7MP 3 in",
-   "cat_desc": "3 in 304 tri-clamp tee (Zoro lists Steel & O'Brien 7MP-3-304 at $112; Wayland 316L $86)",
-   "cat_usd": 112,
+   "cat_maker": "Wayland",
+   "cat_model": "7MP 3 in 316L",
+   "cat_desc": "3 in stainless tri-clamp tee (Zoro lists Wayland 7MP 316L at $85.59; Steel & O'Brien 304 at $112)",
+   "cat_usd": 86,
    "cat_verified": false
   },
   "exhaust_drop": {
@@ -6862,10 +6862,10 @@
    "mass_kg": 0.97,
    "mass_items": [],
    "catalog": "tc_tee",
-   "cat_maker": "any",
-   "cat_model": "7MP 3 in",
-   "cat_desc": "3 in 304 tri-clamp tee (Zoro lists Steel & O'Brien 7MP-3-304 at $112; Wayland 316L $86)",
-   "cat_usd": 112,
+   "cat_maker": "Wayland",
+   "cat_model": "7MP 3 in 316L",
+   "cat_desc": "3 in stainless tri-clamp tee (Zoro lists Wayland 7MP 316L at $85.59; Steel & O'Brien 304 at $112)",
+   "cat_usd": 86,
    "cat_verified": false
   },
   "exhaust_cleanout_upper": {
@@ -11284,7 +11284,7 @@
    "mass_L0_frac": 0.025,
    "typed_masses": 23,
    "catalog_verified": 7,
-   "params_assumed": 85,
+   "params_assumed": 89,
    "physics_cad_coupled": 6,
    "joints_unmodelled": 16,
    "fasteners_unsized": 25,
@@ -11633,7 +11633,7 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 109.1795093262234,
+   "value": 109.17950932622342,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -11641,7 +11641,7 @@
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 104.57267690014007,
+   "value": 104.57267690014008,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -11657,7 +11657,7 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 13.557806713501831,
+   "value": 13.557806713501819,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -11665,7 +11665,7 @@
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 13.557806713501831,
+   "value": 13.557806713501819,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -11673,7 +11673,7 @@
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 13.61242502519942,
+   "value": 13.612425025199418,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
