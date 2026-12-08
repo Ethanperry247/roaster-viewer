@@ -1701,7 +1701,7 @@
     647.7,
     812.8
    ],
-   "mass_kg": 1.98,
+   "mass_kg": 1.99,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
@@ -4930,17 +4930,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "fab-shop",
-   "note": "12 ga 304 rolled to 14.75 in ID x 14.93 in; plenum inlet, hood and IR port cut-outs",
+   "note": "16 ga 304 rolled to 14.75 in ID x 14.93 in; plenum inlet, hood and IR port cut-outs",
    "design_temp_c": 280,
    "bbox_mm": [
-    109.8,
-    152.9,
-    847.3,
-    484.2,
-    532.9,
-    1227.3
+    111.3,
+    154.1,
+    848.4,
+    482.6,
+    531.7,
+    1226.1
    ],
-   "mass_kg": 8.77,
+   "mass_kg": 4.95,
    "mass_items": [],
    "catalog": null
   },
@@ -4957,14 +4957,14 @@
    "note": "1 in ceramic fiber blanket, 8 lb/ft^3",
    "design_temp_c": 280,
    "bbox_mm": [
-    142.8,
-    127.5,
-    821.9,
+    109.8,
+    128.7,
+    823.0,
     484.2,
-    558.3,
-    1252.7
+    557.1,
+    1251.5
    ],
-   "mass_kg": 1.31,
+   "mass_kg": 1.41,
    "mass_items": [],
    "catalog": null
   },
@@ -4978,17 +4978,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "18 ga brushed 304 bent panels, chamfered corners",
+   "note": "18 ga brushed 304 upper cover, 4 bends: 4 x M5 off and it lifts away from the insulation (0083)",
    "design_temp_c": 70,
    "bbox_mm": [
     109.8,
     124.8,
-    819.2,
+    913.1,
     484.2,
     561.0,
     1255.4
    ],
-   "mass_kg": 5.51,
+   "mass_kg": 3.5,
    "mass_items": [],
    "catalog": null
   },
@@ -5002,7 +5002,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "3/16 in 304 ring, 8 x M6 to the front angle ring (0028, no weld); carries 4 M8 faceplate studs",
+   "note": "3/16 in 304 ring, all countersunk from the front: 5 x M6 to the rods, 4 x M6 to the feet, 4 x M5 to the skin clips; 4 x M8 faceplate studs (0083, no weld)",
    "design_temp_c": 150,
    "bbox_mm": [
     105.0,
@@ -5012,32 +5012,7 @@
     561.0,
     1255.4
    ],
-   "mass_kg": 2.74,
-   "mass_items": [],
-   "catalog": null
-  },
-  "housing_front_ring": {
-   "name": "housing_front_ring",
-   "subsystem": "drum",
-   "layers": [
-    "drum",
-    "structure"
-   ],
-   "fidelity": "L1",
-   "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "11 ga 304 rolled angle ring around the shell's front end: 8 x M5 into rivnuts in the shell, the flange bolts to its face (0028, replaces the weld)",
-   "design_temp_c": 200,
-   "bbox_mm": [
-    109.8,
-    129.5,
-    823.9,
-    139.8,
-    556.3,
-    1250.7
-   ],
-   "mass_kg": 1.35,
+   "mass_kg": 2.7,
    "mass_items": [],
    "catalog": null
   },
@@ -5052,7 +5027,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "3/16 in 304 rear plate, plain shaft clearance hole; floating face seal outside (0054)",
+   "note": "3/16 in 304 rear plate, plain shaft clearance hole; floating face seal outside (0054); 5 x M6 rods, 4 x M6 feet, 4 x M5 skin clips (0083)",
    "design_temp_c": 300,
    "bbox_mm": [
     484.2,
@@ -5062,7 +5037,7 @@
     561.0,
     1255.4
    ],
-   "mass_kg": 6.91,
+   "mass_kg": 6.9,
    "mass_items": [],
    "catalog": null
   },
@@ -5125,31 +5100,6 @@
    "cat_usd": 45,
    "cat_verified": false
   },
-  "drum_rear_seal_ring": {
-   "name": "drum_rear_seal_ring",
-   "subsystem": "drum",
-   "layers": [
-    "drum",
-    "air"
-   ],
-   "fidelity": "L1",
-   "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "11 ga 304 angle ring, rolled, 6 x M5 screws through the shell; retains the rear rope seal (0026, AIR-6)",
-   "design_temp_c": 260,
-   "bbox_mm": [
-    346.7,
-    155.6,
-    850.0,
-    381.2,
-    530.2,
-    1224.6
-   ],
-   "mass_kg": 1.09,
-   "mass_items": [],
-   "catalog": null
-  },
   "drum_rear_seal": {
    "name": "drum_rear_seal",
    "subsystem": "drum",
@@ -5165,13 +5115,13 @@
    "design_temp_c": 260,
    "bbox_mm": [
     368.7,
-    158.6,
-    853.0,
+    155.6,
+    850.0,
     378.2,
-    527.2,
-    1221.6
+    530.2,
+    1224.6
    ],
-   "mass_kg": 0.06,
+   "mass_kg": 0.08,
    "mass_items": [],
    "catalog": "rope_seal",
    "cat_maker": "generic",
@@ -5217,10 +5167,10 @@
    "note": "2 x M5 A2-70 + nut: spreader tab to the rear bulkhead (0029)",
    "design_temp_c": null,
    "bbox_mm": [
-    485.4,
+    476.9,
     319.9,
     935.0,
-    501.0,
+    492.4,
     365.9,
     945.0
    ],
@@ -5253,7 +5203,7 @@
     566.0,
     1260.4
    ],
-   "mass_kg": 6.72,
+   "mass_kg": 6.71,
    "mass_items": [],
    "catalog": null
   },
@@ -5291,17 +5241,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "16 ga 304 door throat (one blank, 3 bends, riveted seam) between the outer faceplate's door opening and the inner plate's (0072)",
+   "note": "16 ga 304 door throat: one blank, 3 bends, side flanges to the faceplate (4 x M5), lapped top seam (2 x M5), unbolts for cleaning (0083)",
    "design_temp_c": 200,
    "bbox_mm": [
     105.0,
-    284.2,
+    267.2,
     896.1,
     192.2,
-    401.6,
-    968.9
+    418.6,
+    970.4
    ],
-   "mass_kg": 0.39,
+   "mass_kg": 0.44,
    "mass_items": [],
    "catalog": null
   },
@@ -5373,17 +5323,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "304 bezel ring on 4 screws, high-temp gasket",
+   "note": "3/16 in 304 clamp ring, 4 x M5: off from the front to clean or change the glass (0083)",
    "design_temp_c": 150,
    "bbox_mm": [
-    92.2,
-    389.2,
-    1070.9,
-    100.2,
-    474.4,
-    1156.1
+    89.1,
+    381.2,
+    1062.9,
+    93.9,
+    482.4,
+    1164.1
    ],
-   "mass_kg": 0.23,
+   "mass_kg": 0.22,
    "mass_items": [],
    "catalog": null
   },
@@ -5400,10 +5350,10 @@
    "note": "borosilicate sight-glass disc (Loring 1009080)",
    "design_temp_c": null,
    "bbox_mm": [
-    95.2,
+    95.1,
     401.2,
     1082.9,
-    99.2,
+    99.1,
     462.4,
     1144.1
    ],
@@ -5572,7 +5522,7 @@
     1078.5,
     109.8,
     557.9,
-    1252.2
+    1215.5
    ],
    "mass_kg": 0.63,
    "mass_items": [],
@@ -5655,6 +5605,617 @@
    "mass_kg": 0.19,
    "mass_items": [],
    "catalog": null
+  },
+  "housing_gaskets": {
+   "name": "housing_gaskets",
+   "subsystem": "drum",
+   "layers": [
+    "drum",
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "black",
+   "source": "buy",
+   "note": "2 rings cut from 1/16 in graphite sheet: shell ends to the front ring and the rear plate (0083)",
+   "design_temp_c": 280,
+   "bbox_mm": [
+    109.8,
+    148.2,
+    842.4,
+    484.2,
+    537.7,
+    1232.1
+   ],
+   "mass_kg": 0.03,
+   "mass_items": [],
+   "catalog": "housing_rod_kit",
+   "cat_maker": "any",
+   "cat_model": "M6 DIN 976 / DIN 6334 / DIN 2093 12.5 x 6.2 x 0.7",
+   "cat_desc": "Housing rods: M6 A2 rod, coupling nuts, 70 stainless disc springs, spacers, graphite sheet",
+   "cat_usd": 110,
+   "cat_verified": false
+  },
+  "housing_rods": {
+   "name": "housing_rods",
+   "subsystem": "drum",
+   "layers": [
+    "drum",
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "5 x M6 A2 threaded rod + coupling nut (DIN 6334) + M6 x 12 countersunk screw at the front; 14 stainless disc springs 12.5 x 6.2 x 0.7 in series, washer and lock nut at the rear: nut snug, then 0.8 turn (0083)",
+   "design_temp_c": 200,
+   "bbox_mm": [
+    105.0,
+    140.7,
+    870.4,
+    511.9,
+    542.1,
+    1193.7
+   ],
+   "mass_kg": 0.58,
+   "mass_items": [],
+   "catalog": "housing_rod_kit",
+   "cat_maker": "any",
+   "cat_model": "M6 DIN 976 / DIN 6334 / DIN 2093 12.5 x 6.2 x 0.7",
+   "cat_desc": "Housing rods: M6 A2 rod, coupling nuts, 70 stainless disc springs, spacers, graphite sheet",
+   "cat_usd": 110,
+   "cat_verified": false
+  },
+  "housing_rod_spacers": {
+   "name": "housing_rod_spacers",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "10 x 1/2 in OD x 3/4 in 304 unthreaded spacer: loose on the rods at both ends, keep the shell centred (0083)",
+   "design_temp_c": 200,
+   "bbox_mm": [
+    128.8,
+    141.0,
+    870.8,
+    481.6,
+    541.8,
+    1193.4
+   ],
+   "mass_kg": 0.14,
+   "mass_items": [],
+   "catalog": "housing_rod_kit",
+   "cat_maker": "any",
+   "cat_model": "M6 DIN 976 / DIN 6334 / DIN 2093 12.5 x 6.2 x 0.7",
+   "cat_desc": "Housing rods: M6 A2 rod, coupling nuts, 70 stainless disc springs, spacers, graphite sheet",
+   "cat_usd": 110,
+   "cat_verified": false
+  },
+  "housing_foot_0": {
+   "name": "housing_foot_0",
+   "subsystem": "drum",
+   "layers": [
+    "drum",
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "make",
+   "note": "1-1/4 x 1-1/4 x 3/16 in stock 304 angle: housing to the drum deck plate, 2 x M6 tapped, 1 x M8 slot: nut snug, not tight, so it slides as the shell grows (0083)",
+   "design_temp_c": 150,
+   "bbox_mm": [
+    109.8,
+    215.9,
+    819.1,
+    141.5,
+    259.9,
+    850.9
+   ],
+   "mass_kg": 0.09,
+   "mass_items": [],
+   "catalog": null
+  },
+  "housing_foot_1": {
+   "name": "housing_foot_1",
+   "subsystem": "drum",
+   "layers": [
+    "drum",
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "make",
+   "note": "1-1/4 x 1-1/4 x 3/16 in stock 304 angle: housing to the drum deck plate, 2 x M6 tapped, 1 x M8 slot: nut snug, not tight, so it slides as the shell grows (0083)",
+   "design_temp_c": 150,
+   "bbox_mm": [
+    109.8,
+    425.9,
+    819.1,
+    141.5,
+    469.9,
+    850.9
+   ],
+   "mass_kg": 0.09,
+   "mass_items": [],
+   "catalog": null
+  },
+  "housing_foot_2": {
+   "name": "housing_foot_2",
+   "subsystem": "drum",
+   "layers": [
+    "drum",
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "make",
+   "note": "1-1/4 x 1-1/4 x 3/16 in stock 304 angle: housing to the drum deck plate, 2 x M6 tapped, 1 x M8 (0083)",
+   "design_temp_c": 150,
+   "bbox_mm": [
+    488.9,
+    215.9,
+    819.1,
+    520.7,
+    259.9,
+    850.9
+   ],
+   "mass_kg": 0.09,
+   "mass_items": [],
+   "catalog": null
+  },
+  "housing_foot_3": {
+   "name": "housing_foot_3",
+   "subsystem": "drum",
+   "layers": [
+    "drum",
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "make",
+   "note": "1-1/4 x 1-1/4 x 3/16 in stock 304 angle: housing to the drum deck plate, 2 x M6 tapped, 1 x M8 (0083)",
+   "design_temp_c": 150,
+   "bbox_mm": [
+    488.9,
+    425.9,
+    819.1,
+    520.7,
+    469.9,
+    850.9
+   ],
+   "mass_kg": 0.09,
+   "mass_items": [],
+   "catalog": null
+  },
+  "housing_foot_screws": {
+   "name": "housing_foot_screws",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "4 x M6 x 12 countersunk (front), 4 x M6 x 16 hex (rear, heads inside): into the tapped feet (0083)",
+   "design_temp_c": 150,
+   "bbox_mm": [
+    105.0,
+    219.2,
+    831.3,
+    495.3,
+    466.6,
+    844.7
+   ],
+   "mass_kg": 0.04,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "housing_skin_clip_0": {
+   "name": "housing_skin_clip_0",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "make",
+   "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the front ring (0083)",
+   "design_temp_c": 100,
+   "bbox_mm": [
+    109.8,
+    126.0,
+    887.7,
+    135.2,
+    151.4,
+    937.7
+   ],
+   "mass_kg": 0.06,
+   "mass_items": [],
+   "catalog": null
+  },
+  "housing_skin_clip_1": {
+   "name": "housing_skin_clip_1",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "make",
+   "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the front ring (0083)",
+   "design_temp_c": 100,
+   "bbox_mm": [
+    109.8,
+    534.4,
+    887.7,
+    135.2,
+    559.8,
+    937.7
+   ],
+   "mass_kg": 0.06,
+   "mass_items": [],
+   "catalog": null
+  },
+  "housing_skin_clip_2": {
+   "name": "housing_skin_clip_2",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "make",
+   "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the rear plate (0083)",
+   "design_temp_c": 100,
+   "bbox_mm": [
+    458.8,
+    126.0,
+    887.7,
+    484.2,
+    151.4,
+    937.7
+   ],
+   "mass_kg": 0.06,
+   "mass_items": [],
+   "catalog": null
+  },
+  "housing_skin_clip_3": {
+   "name": "housing_skin_clip_3",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "make",
+   "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the rear plate (0083)",
+   "design_temp_c": 100,
+   "bbox_mm": [
+    458.8,
+    534.4,
+    887.7,
+    484.2,
+    559.8,
+    937.7
+   ],
+   "mass_kg": 0.06,
+   "mass_items": [],
+   "catalog": null
+  },
+  "housing_clip_screws": {
+   "name": "housing_clip_screws",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "4 x M5 x 8 countersunk (front), 4 x M5 x 10 button head (rear): plates to the skin clips (0083)",
+   "design_temp_c": 100,
+   "bbox_mm": [
+    105.0,
+    135.4,
+    893.1,
+    491.7,
+    550.4,
+    932.3
+   ],
+   "mass_kg": 0.02,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "housing_skin_screws": {
+   "name": "housing_skin_screws",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "8 x M5 x 8 button head: skin halves to the clips; slots at the rear end (0083)",
+   "design_temp_c": 70,
+   "bbox_mm": [
+    121.0,
+    122.0,
+    893.9,
+    472.9,
+    563.8,
+    931.4
+   ],
+   "mass_kg": 0.02,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "housing_skin_lower": {
+   "name": "housing_skin_lower",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "18 ga brushed 304 lower trough, 2 bends: stays under the housing, notched round the front feet (0083)",
+   "design_temp_c": 70,
+   "bbox_mm": [
+    109.8,
+    124.8,
+    819.2,
+    484.2,
+    561.0,
+    912.2
+   ],
+   "mass_kg": 1.97,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_rear_seal_ring_0": {
+   "name": "drum_rear_seal_ring_0",
+   "subsystem": "drum",
+   "layers": [
+    "drum",
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "3/8 in 304 plate, a third of the ring that backs the rear rope seal; 2 x M5 tapped into its outer edge (0083)",
+   "design_temp_c": 260,
+   "bbox_mm": [
+    359.1,
+    343.8,
+    944.6,
+    368.7,
+    529.9,
+    1224.3
+   ],
+   "mass_kg": 0.21,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_rear_seal_ring_1": {
+   "name": "drum_rear_seal_ring_1",
+   "subsystem": "drum",
+   "layers": [
+    "drum",
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "3/8 in 304 plate, a third of the ring that backs the rear rope seal; 2 x M5 tapped into its outer edge (0083)",
+   "design_temp_c": 260,
+   "bbox_mm": [
+    359.1,
+    155.9,
+    944.6,
+    368.7,
+    342.0,
+    1224.3
+   ],
+   "mass_kg": 0.21,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_rear_seal_ring_2": {
+   "name": "drum_rear_seal_ring_2",
+   "subsystem": "drum",
+   "layers": [
+    "drum",
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "3/8 in 304 plate, a third of the ring that backs the rear rope seal; 2 x M5 tapped into its outer edge (0083)",
+   "design_temp_c": 260,
+   "bbox_mm": [
+    359.1,
+    181.4,
+    850.3,
+    368.7,
+    504.4,
+    946.6
+   ],
+   "mass_kg": 0.21,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drum_rear_seal_screws": {
+   "name": "drum_rear_seal_screws",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "6 x M5 x 8 button head from outside the shell into the seal ring's edge (0083)",
+   "design_temp_c": 260,
+   "bbox_mm": [
+    359.2,
+    156.6,
+    923.5,
+    368.7,
+    529.2,
+    1223.6
+   ],
+   "mass_kg": 0.02,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "sight_glass_spacer": {
+   "name": "sight_glass_spacer",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "1/4 in 304 spacer ring round the glass: sets how far its two gaskets are squeezed (0083)",
+   "design_temp_c": 150,
+   "bbox_mm": [
+    93.9,
+    381.2,
+    1062.9,
+    100.2,
+    482.4,
+    1164.1
+   ],
+   "mass_kg": 0.24,
+   "mass_items": [],
+   "catalog": null
+  },
+  "sight_glass_gaskets": {
+   "name": "sight_glass_gaskets",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "black",
+   "source": "buy",
+   "note": "2 x 1/16 in graphite washers, one each side of the glass (0083)",
+   "design_temp_c": 150,
+   "bbox_mm": [
+    93.9,
+    401.2,
+    1082.9,
+    100.2,
+    462.4,
+    1144.1
+   ],
+   "mass_kg": 0.0,
+   "mass_items": [],
+   "catalog": "housing_rod_kit",
+   "cat_maker": "any",
+   "cat_model": "M6 DIN 976 / DIN 6334 / DIN 2093 12.5 x 6.2 x 0.7",
+   "cat_desc": "Housing rods: M6 A2 rod, coupling nuts, 70 stainless disc springs, spacers, graphite sheet",
+   "cat_usd": 110,
+   "cat_verified": false
+  },
+  "sight_glass_screws": {
+   "name": "sight_glass_screws",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "4 x M5 x 16 button head into tapped holes in the faceplate, anti-seize (0083)",
+   "design_temp_c": 150,
+   "bbox_mm": [
+    86.4,
+    397.9,
+    1079.5,
+    105.0,
+    465.7,
+    1147.4
+   ],
+   "mass_kg": 0.02,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "faceplate_screws": {
+   "name": "faceplate_screws",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "flush in the faceplate: 4 x M5 x 12 to the door throat, 3 x M6 x 16 to the inner plate, lock nuts behind; 2 x M5 x 12 in the throat's seam (0083)",
+   "design_temp_c": 150,
+   "bbox_mm": [
+    100.2,
+    269.6,
+    906.0,
+    175.0,
+    416.1,
+    1088.0
+   ],
+   "mass_kg": 0.05,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
   },
   "drum_pipe": {
    "name": "drum_pipe",
@@ -6874,7 +7435,7 @@
     529.4,
     247.9,
     793.7,
-    806.7,
+    774.7,
     437.9,
     840.3
    ],
@@ -6965,11 +7526,11 @@
     105.0,
     110.9,
     812.8,
-    796.7,
+    811.7,
     574.9,
     819.1
    ],
-   "mass_kg": 15.5,
+   "mass_kg": 15.47,
    "mass_items": [],
    "catalog": null
   },
@@ -7130,14 +7691,14 @@
    "note": "2.7 mm rear deck plate between the deck long rails, on the rear cross member and the end rail, 4 x M6 through-bolts; carries the exhaust tower (0019) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    799.7,
+    783.7,
     40.1,
     812.8,
     1168.4,
     645.7,
     815.5
    ],
-   "mass_kg": 4.45,
+   "mass_kg": 4.44,
    "mass_items": [],
    "catalog": null
   },
@@ -8571,14 +9132,44 @@
    "note": "2 x M8 x 25 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    782.7,
+    789.7,
     142.9,
     794.1,
-    798.7,
+    805.7,
     542.9,
     824.4
    ],
    "mass_kg": 0.04,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_housing_foot": {
+   "name": "asm_bolts_housing_foot",
+   "subsystem": "drum",
+   "layers": [
+    "drum",
+    "structure"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "4 x M8 x 25 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    121.8,
+    229.9,
+    798.9,
+    516.9,
+    455.9,
+    829.2
+   ],
+   "mass_kg": 0.08,
    "mass_items": [],
    "catalog": "fasteners",
    "cat_maker": "any",
@@ -8600,11 +9191,11 @@
    "note": "4 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    801.7,
-    144.9,
+    789.7,
+    189.9,
     760.5,
     1157.3,
-    540.9,
+    495.9,
     820.8
    ],
    "mass_kg": 0.13,
@@ -8660,11 +9251,11 @@
    "note": "2 x M5 x 16 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    601.0,
-    519.0,
+    598.0,
+    523.0,
     468.1,
-    625.9,
-    542.3,
+    621.4,
+    545.0,
     487.6
    ],
    "mass_kg": 0.01,
@@ -11097,19 +11688,19 @@
  "fidelity": {
   "by_level": {
    "L0": 0,
-   "L1": 199,
-   "L2": 116,
+   "L1": 214,
+   "L2": 123,
    "L3": 1
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 254.6,
-   "L2": 65.6,
+   "L1": 250.7,
+   "L2": 65.8,
    "L3": 1.9
   },
   "typed_masses": 21,
   "catalog_verified": 10,
-  "catalog_total": 119,
+  "catalog_total": 120,
   "params_assumed": 89,
   "physics": [
    {
@@ -11348,7 +11939,7 @@
   },
   {
    "name": "Cyclone inlet speed at min SCFM (hot)",
-   "value": 10.103140771811262,
+   "value": 10.103388692065082,
    "unit": "m/s",
    "limit": "10-25 m/s",
    "passed": true,
@@ -11356,7 +11947,7 @@
   },
   {
    "name": "Cyclone inlet speed at max SCFM (hot)",
-   "value": 13.527586907311923,
+   "value": 13.527789091962436,
    "unit": "m/s",
    "limit": "10-25 m/s",
    "passed": true,
@@ -11364,7 +11955,7 @@
   },
   {
    "name": "Cyclone catches the smallest chaff at min SCFM",
-   "value": 99.21744054508454,
+   "value": 99.21744667468124,
    "unit": "%",
    "limit": ">= 99 %",
    "passed": true,
@@ -11372,7 +11963,7 @@
   },
   {
    "name": "Cyclone cut size at min SCFM (Barth-Muschelknautz)",
-   "value": 9.149522717316842,
+   "value": 9.14948660163557,
    "unit": "um",
    "limit": "<= 10 um",
    "passed": true,
@@ -11380,7 +11971,7 @@
   },
   {
    "name": "Fan speed needed, hot max SCFM",
-   "value": 97.17172999039799,
+   "value": 97.17246706459106,
    "unit": "% of 60 Hz",
    "limit": "<= 100 %",
    "passed": true,
@@ -11388,7 +11979,7 @@
   },
   {
    "name": "Fan shaft power, hot max SCFM",
-   "value": 70.9566533126028,
+   "value": 70.96002310203403,
    "unit": "W",
    "limit": "<= 298 W (80 % of motor)",
    "passed": true,
@@ -11424,7 +12015,7 @@
    "unit": "C",
    "limit": "<= 204 C",
    "passed": true,
-   "note": "before bleed 172 C; bleed 2 SCFM through 0.1 in^2"
+   "note": "before bleed 185 C; bleed 7 SCFM through 0.3 in^2"
   },
   {
    "name": "Fan-inlet safety trip between the bleed setpoint and the fan's rating",
@@ -11564,7 +12155,7 @@
   },
   {
    "name": "Running power on an inverter generator",
-   "value": 431.19220576025396,
+   "value": 431.1973900516866,
    "unit": "W",
    "limit": "<= 1440 W (80 % of 1800 W)",
    "passed": true,
@@ -11588,15 +12179,15 @@
   },
   {
    "name": "drum_deck_plate: bending at the transport factor (plate model)",
-   "value": 9.604946218566088,
+   "value": 11.476381605268246,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "6.4 mm painted, 93 kg carried, 26 MPa at 2 g (PHY-70)"
+   "note": "6.4 mm painted, 94 kg carried, 22 MPa at 2 g (PHY-70)"
   },
   {
    "name": "drum_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.5762533385786708,
+   "value": 0.321507799461304,
    "unit": "mm",
    "limit": "<= 2.8 mm (span/250)",
    "passed": 1.0,
@@ -11604,15 +12195,15 @@
   },
   {
    "name": "hot_subplate: bending at the transport factor (plate model)",
-   "value": 8.164283964684792,
+   "value": 8.545935497951117,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "4.8 mm painted, 87 kg carried, 31 MPa at 2 g (PHY-70)"
+   "note": "4.8 mm painted, 83 kg carried, 29 MPa at 2 g (PHY-70)"
   },
   {
    "name": "hot_subplate: deflection at 1 g (plate model)",
-   "value": 0.47290235615541687,
+   "value": 0.4517830873105501,
    "unit": "mm",
    "limit": "<= 2.1 mm (span/250)",
    "passed": 1.0,
@@ -11620,15 +12211,15 @@
   },
   {
    "name": "rear_deck_plate: bending at the transport factor (plate model)",
-   "value": 4.328691757661528,
+   "value": 5.950049037087114,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "2.7 mm painted, 40 kg carried, 58 MPa at 2 g (PHY-70)"
+   "note": "2.7 mm painted, 40 kg carried, 42 MPa at 2 g (PHY-70)"
   },
   {
    "name": "rear_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.8762491760689753,
+   "value": 0.4736892847521637,
    "unit": "mm",
    "limit": "<= 2.4 mm (span/250)",
    "passed": 1.0,
@@ -11652,19 +12243,19 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 94.60908821560626,
+   "value": 93.9072963933899,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
-   "note": "static 71 kg x 1.33; CoM 17.2 in from the front"
+   "note": "static 71 kg x 1.33; CoM 17.3 in from the front"
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 91.67576595739997,
+   "value": 90.97397413518357,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
-   "note": "static 69 kg x 1.33; CoM 17.2 in from the front"
+   "note": "static 68 kg x 1.33; CoM 17.3 in from the front"
   },
   {
    "name": "Every lift-off group is a one-person lift",
@@ -11676,27 +12267,27 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 15.35964919368858,
+   "value": 15.439270310513894,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 28.9 in high, 324 kg; push-to-tip 691 N at the handle"
+   "note": "worst left (-Y); CoM 28.7 in high, 321 kg; push-to-tip 683 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 15.35964919368858,
+   "value": 15.439270310513894,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 28.9 in high, 324 kg; push-to-tip 691 N at the handle"
+   "note": "worst left (-Y); CoM 28.7 in high, 321 kg; push-to-tip 683 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 15.558680180950068,
+   "value": 15.650583573026637,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 27.7 in high, 305 kg; push-to-tip 632 N at the handle"
+   "note": "worst left (-Y); CoM 27.6 in high, 301 kg; push-to-tip 625 N at the handle"
   },
   {
    "name": "Overall width rolling (incl. caster swivel)",
@@ -11804,7 +12395,7 @@
   },
   {
    "name": "Burner use, 5 lb at 50.0 SCFM (thermal model)",
-   "value": 80.56207135161256,
+   "value": 80.56207135161188,
    "unit": "% of max",
    "limit": "<= 85 % (15 % margin)",
    "passed": true,
@@ -11820,7 +12411,7 @@
   },
   {
    "name": "1 lb batch reaches the target roast time at constant inlet",
-   "value": 8.90737158580911,
+   "value": 8.61015298172378,
    "unit": "min",
    "limit": ">= 10.5 min",
    "passed": false,
@@ -11844,11 +12435,27 @@
   },
   {
    "name": "Made parts fit the home shop's tools",
-   "value": 14,
+   "value": 10,
    "unit": "parts outside",
    "limit": "0",
    "passed": false,
-   "note": "152 made parts; outside: firebrick_door, housing_shell, housing_skin, housing_front_ring, drum_rear_seal_ring, faceplate_lower, drum_shaft, cyclone, cyclone_bracket, hopper, cooling_plenum, cooling_tray, tray_gate, agitator_shaft; accepted shop work: drum_pipe (0079)"
+   "note": "163 made parts; outside: firebrick_door, faceplate_lower, drum_shaft, cyclone, cyclone_bracket, hopper, cooling_plenum, cooling_tray, tray_gate, agitator_shaft; accepted shop work: drum_pipe (0079)"
+  },
+  {
+   "name": "Housing rods: spring travel vs the hot shell's growth",
+   "value": 1.3544630150021288,
+   "unit": "x",
+   "limit": ">= 1.3 x",
+   "passed": true,
+   "note": "14 disc springs per rod: 2.31 mm left after tightening, the shell grows 1.71 mm past the rods at most (shell 280 C, rods 20 C); 502 N per rod hot, 25 MPa (0083)"
+  },
+  {
+   "name": "Flat parts can be cut as drawn (edges, webs, gauges, holes)",
+   "value": 7,
+   "unit": "parts",
+   "limit": "0",
+   "passed": false,
+   "note": "24 flat profiles; hot_subplate: 6 bolt holes drawn, the joints need 12; secondary_air_shutter: fasteners to secondary_air_slot not chosen; oven_baffle: fasteners to oven_liner not chosen; burner_blank: fasteners to oven_shell not chosen; drive_stand: fasteners to drive_torque_arm not chosen; drum_deck_plate: fasteners to drum_deck_standoffs not chosen; front_shelf_plate: fasteners to cooling_plenum not chosen (0082)"
   },
   {
    "name": "Exhaust take-off speed vs bean terminal velocity",
@@ -11860,15 +12467,15 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.245032954885258,
+   "value": 3.340522541125659,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
-   "note": "worst deck_cross_1: 98 MPa (transport)"
+   "note": "worst deck_cross_1: 95 MPa (transport)"
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 10.840784538824492,
+   "value": 10.95174467091498,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -11876,7 +12483,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 1.020690868953639,
+   "value": 0.9962118734757307,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,

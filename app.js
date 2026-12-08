@@ -400,7 +400,16 @@ function showInsideDrum(dur) {
   for (const id of ["ov-names", "ov-air"]) if ($(id)?.checked) $(id).click();       // out of the way
   frameBox(boxOf([...state.only].filter(n => n !== "drum_shaft")), VIEWS.iso, dur);
 }
+// the bolted drum housing with its skin, insulation and faceplate hidden: rods, shell, feet, clips (0083)
+function showHousing(dur) {
+  showAll();
+  state.only = new Set([...parts.keys()].filter(n => /^housing_(?!skin$|skin_screws|blanket)|^rear_bulkhead|^drum_(rear_seal|pipe|paddle|shaft$|fasteners)|^drum_deck_plate/.test(n)));
+  applyVisibility();
+  for (const id of ["ov-names", "ov-air"]) if ($(id)?.checked) $(id).click();
+  frameBox(boxOf([...state.only].filter(n => /^housing|^rear_bulkhead/.test(n))), VIEWS.iso, dur);
+}
 $("focus").addEventListener("change", e => {
+  if (e.target.value === "housing") { showHousing(); e.target.value = ""; return; }
   if (e.target.value === "inside") { showInsideDrum(); e.target.value = ""; return; }
   const f = FOCUS[e.target.value]; if (!f) return;
   frameBox(boxOf([...parts.values()].filter(f).map(p => p.name)), VIEWS.iso);
@@ -983,6 +992,7 @@ window.__twin = { parts, state, select: n => select(parts.get(n)), setView, appl
 applyVisibility(); applyColors(); renderLegend(); resize(); setBackground(); setView("iso", 0);
 { const deep = parts.get(new URLSearchParams(location.search).get("part") ?? ""); if (deep) { select(deep, true); } }
 if (new URLSearchParams(location.search).get("show") === "inside-drum") showInsideDrum(0);
+if (new URLSearchParams(location.search).get("show") === "housing") showHousing(0);
 const clock = new THREE.Clock();
 let flowPhase = 0, sinceAnim = 0, cfdT = 0;
 const ANIM_DT = 1 / 30;                                   // overlay animations alone run at 30 fps

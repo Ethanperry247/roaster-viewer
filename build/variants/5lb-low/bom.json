@@ -1,10 +1,10 @@
 {
  "design": "5lb-low",
  "totals": {
-  "stage1": 8792.85,
-  "stage2": 9252.85
+  "stage1": 8902.85,
+  "stage2": 9362.85
  },
- "unverified_frac": 0.853,
+ "unverified_frac": 0.855,
  "by_category": {
   "air": 1995.0,
   "cooling": 1389.0,
@@ -13,9 +13,9 @@
   "controls": 634.0,
   "gas": 555.0,
   "drive": 549.0,
+  "drum": 436.05,
   "heat": 430.0,
   "hardware": 333.9,
-  "drum": 326.05,
   "structure": 300.0,
   "sensors": 195.0,
   "mobility": 168.0,
@@ -437,6 +437,19 @@
    "stage": 1,
    "status": "base",
    "verified": true
+  },
+  {
+   "key": "housing_rod_kit",
+   "category": "drum",
+   "description": "Housing rods: M6 A2 rod, coupling nuts, 70 stainless disc springs, spacers, graphite sheet [5lb-low: the bolted drum housing; price [assumed] (0083)]",
+   "maker": "any",
+   "model": "M6 DIN 976 / DIN 6334 / DIN 2093 12.5 x 6.2 x 0.7",
+   "qty": 1,
+   "usd": 110,
+   "line_usd": 110,
+   "stage": 1,
+   "status": "base",
+   "verified": false
   },
   {
    "key": "drum_shaft_stock",
@@ -1280,17 +1293,17 @@
   {
    "process": "laser",
    "material": "stainless",
-   "parts": 42
+   "parts": 45
+  },
+  {
+   "process": "make",
+   "material": "stainless",
+   "parts": 34
   },
   {
    "process": "laser",
    "material": "painted",
    "parts": 33
-  },
-  {
-   "process": "make",
-   "material": "stainless",
-   "parts": 26
   },
   {
    "process": "fab-shop",
@@ -1722,7 +1735,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "16 ga 304 door throat (one blank, 3 bends, riveted seam) between the outer faceplate's door opening and the inner plate's (0072)"
+    "note": "16 ga 304 door throat: one blank, 3 bends, side flanges to the faceplate (4 x M5), lapped top seam (2 x M5), unbolts for cleaning (0083)"
    }
   ],
   [
@@ -2006,11 +2019,27 @@
    }
   ],
   [
-   "drum_rear_seal_ring",
+   "drum_rear_seal_ring_0",
    {
     "process": "laser",
     "material": "stainless",
-    "note": "11 ga 304 angle ring, rolled, 6 x M5 screws through the shell; retains the rear rope seal (0026, AIR-6)"
+    "note": "3/8 in 304 plate, a third of the ring that backs the rear rope seal; 2 x M5 tapped into its outer edge (0083)"
+   }
+  ],
+  [
+   "drum_rear_seal_ring_1",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "3/8 in 304 plate, a third of the ring that backs the rear rope seal; 2 x M5 tapped into its outer edge (0083)"
+   }
+  ],
+  [
+   "drum_rear_seal_ring_2",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "3/8 in 304 plate, a third of the ring that backs the rear rope seal; 2 x M5 tapped into its outer edge (0083)"
    }
   ],
   [
@@ -2206,19 +2235,43 @@
    }
   ],
   [
+   "housing_foot_0",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "1-1/4 x 1-1/4 x 3/16 in stock 304 angle: housing to the drum deck plate, 2 x M6 tapped, 1 x M8 slot: nut snug, not tight, so it slides as the shell grows (0083)"
+   }
+  ],
+  [
+   "housing_foot_1",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "1-1/4 x 1-1/4 x 3/16 in stock 304 angle: housing to the drum deck plate, 2 x M6 tapped, 1 x M8 slot: nut snug, not tight, so it slides as the shell grows (0083)"
+   }
+  ],
+  [
+   "housing_foot_2",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "1-1/4 x 1-1/4 x 3/16 in stock 304 angle: housing to the drum deck plate, 2 x M6 tapped, 1 x M8 (0083)"
+   }
+  ],
+  [
+   "housing_foot_3",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "1-1/4 x 1-1/4 x 3/16 in stock 304 angle: housing to the drum deck plate, 2 x M6 tapped, 1 x M8 (0083)"
+   }
+  ],
+  [
    "housing_front_flange",
    {
     "process": "laser",
     "material": "stainless",
-    "note": "3/16 in 304 ring, 8 x M6 to the front angle ring (0028, no weld); carries 4 M8 faceplate studs"
-   }
-  ],
-  [
-   "housing_front_ring",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "11 ga 304 rolled angle ring around the shell's front end: 8 x M5 into rivnuts in the shell, the flange bolts to its face (0028, replaces the weld)"
+    "note": "3/16 in 304 ring, all countersunk from the front: 5 x M6 to the rods, 4 x M6 to the feet, 4 x M5 to the skin clips; 4 x M8 faceplate studs (0083, no weld)"
    }
   ],
   [
@@ -2226,7 +2279,7 @@
    {
     "process": "fab-shop",
     "material": "stainless",
-    "note": "12 ga 304 rolled to 14.75 in ID x 14.93 in; plenum inlet, hood and IR port cut-outs"
+    "note": "16 ga 304 rolled to 14.75 in ID x 14.93 in; plenum inlet, hood and IR port cut-outs"
    }
   ],
   [
@@ -2234,7 +2287,47 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "18 ga brushed 304 bent panels, chamfered corners"
+    "note": "18 ga brushed 304 upper cover, 4 bends: 4 x M5 off and it lifts away from the insulation (0083)"
+   }
+  ],
+  [
+   "housing_skin_clip_0",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the front ring (0083)"
+   }
+  ],
+  [
+   "housing_skin_clip_1",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the front ring (0083)"
+   }
+  ],
+  [
+   "housing_skin_clip_2",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the rear plate (0083)"
+   }
+  ],
+  [
+   "housing_skin_clip_3",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the rear plate (0083)"
+   }
+  ],
+  [
+   "housing_skin_lower",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "18 ga brushed 304 lower trough, 2 bends: stays under the housing, notched round the front feet (0083)"
    }
   ],
   [
@@ -2434,7 +2527,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "3/16 in 304 rear plate, plain shaft clearance hole; floating face seal outside (0054)"
+    "note": "3/16 in 304 rear plate, plain shaft clearance hole; floating face seal outside (0054); 5 x M6 rods, 4 x M6 feet, 4 x M5 skin clips (0083)"
    }
   ],
   [
@@ -2466,7 +2559,15 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "304 bezel ring on 4 screws, high-temp gasket"
+    "note": "3/16 in 304 clamp ring, 4 x M5: off from the front to clean or change the glass (0083)"
+   }
+  ],
+  [
+   "sight_glass_spacer",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "1/4 in 304 spacer ring round the glass: sets how far its two gaskets are squeezed (0083)"
    }
   ],
   [
