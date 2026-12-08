@@ -1,14 +1,14 @@
 {
  "design": "5lb-low",
  "totals": {
-  "stage1": 8902.85,
-  "stage2": 9362.85
+  "stage1": 10727.85,
+  "stage2": 11187.85
  },
- "unverified_frac": 0.855,
+ "unverified_frac": 0.88,
  "by_category": {
+  "safety": 2763.0,
   "air": 1995.0,
   "cooling": 1389.0,
-  "safety": 938.0,
   "wiring": 879.9,
   "controls": 634.0,
   "gas": 555.0,
@@ -764,6 +764,45 @@
    "verified": false
   },
   {
+   "key": "gas_pressure_switch",
+   "category": "safety",
+   "description": "Gas pressure switch for propane and natural gas, manual reset (one low, one high) [5lb-low: merged safety chain; price [assumed] (0085)]",
+   "maker": "Honeywell",
+   "model": "C6097A3012 low; C6097B series high, TBC",
+   "qty": 2,
+   "usd": 390,
+   "line_usd": 780,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "exhaust_limit",
+   "category": "safety",
+   "description": "Exhaust high limit, manual reset, own sensor, about 270 C [5lb-low: merged safety chain; price [assumed] (0085)]",
+   "maker": "TBD",
+   "model": "TBD, listed",
+   "qty": 1,
+   "usd": 510,
+   "line_usd": 510,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "safety_relays",
+   "category": "safety",
+   "description": "Monitored e-stop relay, latching lockout relay, 30 s timer, 2 control relays, 2 reset buttons [5lb-low: merged safety chain; price [assumed] (0085)]",
+   "maker": "TBD",
+   "model": "TBD, listed (Dold LG5925 + Releco C9-R21 class)",
+   "qty": 1,
+   "usd": 450,
+   "line_usd": 450,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "flame_safeguard",
    "category": "safety",
    "description": "DSI flame safeguard, 24 V, prepurge + listed latch relay",
@@ -803,6 +842,19 @@
    "verified": false
   },
   {
+   "key": "door_switch",
+   "category": "safety",
+   "description": "Safety door switch (firebrick door) [5lb-low: brick door + faceplate (0085)]",
+   "maker": "Omron",
+   "model": "D4NS",
+   "qty": 2,
+   "usd": 50,
+   "line_usd": 100,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "airflow_switch",
    "category": "safety",
    "description": "Air-proving switch on the oven-box tap (box depression vs. room), 0.07-0.15 in WC, set 0.075 in WC falling (0010)",
@@ -829,19 +881,6 @@
    "verified": false
   },
   {
-   "key": "door_switch",
-   "category": "safety",
-   "description": "Safety door switch (firebrick door)",
-   "maker": "Omron",
-   "model": "D4NS",
-   "qty": 1,
-   "usd": 50,
-   "line_usd": 50,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
    "key": "ignition_box",
    "category": "safety",
    "description": "Ignition box by the burner for the DSI flame safeguard: 16 ga 304, folded, gasketed lid, 7 x 5 x 3 in (the 35-60 is 5.69 x 3.94 x 1.87 in), under the deck (keeps the spark lead under 3 ft)",
@@ -850,6 +889,19 @@
    "qty": 1,
    "usd": 40,
    "line_usd": 40,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "operator_station",
+   "category": "safety",
+   "description": "3-hole 22 mm pushbutton enclosure for the e-stop and two resets [5lb-low: price [assumed] (0086)]",
+   "maker": "TBD",
+   "model": "TBD, listed",
+   "qty": 1,
+   "usd": 35,
+   "line_usd": 35,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1288,22 +1340,22 @@
   {
    "process": "make",
    "material": "painted",
-   "parts": 45
+   "parts": 46
   },
   {
    "process": "laser",
    "material": "stainless",
    "parts": 45
+  },
+  {
+   "process": "laser",
+   "material": "painted",
+   "parts": 36
   },
   {
    "process": "make",
    "material": "stainless",
    "parts": 34
-  },
-  {
-   "process": "laser",
-   "material": "painted",
-   "parts": 33
   },
   {
    "process": "fab-shop",
@@ -1336,6 +1388,14 @@
     "process": "make",
     "material": "stainless",
     "note": "16 mm 304 shaft through a sealed bushing in the plenum floor"
+   }
+  ],
+  [
+   "air_switch_plate",
+   {
+    "process": "laser",
+    "material": "painted",
+    "note": "3/16 in flat plate: airflow switch to the front post (0086)"
    }
   ],
   [
@@ -2099,6 +2159,14 @@
    }
   ],
   [
+   "faceplate_switch_strap",
+   {
+    "process": "laser",
+    "material": "painted",
+    "note": "3/16 in flat strap: faceplate switch to the station post (0086)"
+   }
+  ],
+  [
    "fan_inlet_duct",
    {
     "process": "make",
@@ -2347,6 +2415,14 @@
    }
   ],
   [
+   "limit_box_strap",
+   {
+    "process": "laser",
+    "material": "painted",
+    "note": "3/16 in flat strap: fan-inlet limit's box to the deck rail (0086)"
+   }
+  ],
+  [
    "oven_baffle",
    {
     "process": "laser",
@@ -2568,6 +2644,14 @@
     "process": "laser",
     "material": "stainless",
     "note": "1/4 in 304 spacer ring round the glass: sets how far its two gaskets are squeezed (0083)"
+   }
+  ],
+  [
+   "station_post",
+   {
+    "process": "make",
+    "material": "painted",
+    "note": "2 x 2 x 3/16 in stock angle on the deck rail: operator station, faceplate switch and their cables (0086)"
    }
   ],
   [

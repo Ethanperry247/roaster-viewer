@@ -291,7 +291,7 @@
     685.8,
     769.9
    ],
-   "mass_kg": 1.86,
+   "mass_kg": 1.85,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
@@ -1515,7 +1515,7 @@
    "design_temp_c": 60,
    "bbox_mm": [
     65.0,
-    0.0,
+    -0.0,
     774.7,
     1168.4,
     38.1,
@@ -8992,13 +8992,432 @@
     644.6,
     1500.0
    ],
-   "mass_kg": 0.67,
+   "mass_kg": 0.53,
    "mass_items": [],
    "catalog": "cable_clips",
    "cat_maker": "any",
    "cat_model": "304 P-clip",
    "cat_desc": "304 P-clips with silicone cushion + M5 hardware, assorted",
    "cat_usd": 1.0,
+   "cat_verified": false
+  },
+  "station_post": {
+   "name": "station_post",
+   "subsystem": "controls",
+   "layers": [
+    "controls",
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "painted",
+   "source": "make",
+   "note": "2 x 2 x 3/16 in stock angle on the deck rail: operator station, faceplate switch and their cables (0086)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    113.0,
+    38.1,
+    774.7,
+    163.8,
+    88.9,
+    1122.8
+   ],
+   "mass_kg": 1.25,
+   "mass_items": [],
+   "catalog": null
+  },
+  "operator_station": {
+   "name": "operator_station",
+   "subsystem": "controls",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "controls",
+   "source": "buy",
+   "note": "3-hole 22 mm pushbutton box at the operator's right hand (0086)",
+   "design_temp_c": 45,
+   "bbox_mm": [
+    43.0,
+    13.5,
+    942.8,
+    113.0,
+    89.5,
+    1122.8
+   ],
+   "mass_kg": 0.18,
+   "mass_items": [],
+   "catalog": "operator_station",
+   "cat_maker": "TBD",
+   "cat_model": "TBD, listed",
+   "cat_desc": "3-hole 22 mm pushbutton enclosure for the e-stop and two resets",
+   "cat_usd": 35,
+   "cat_verified": false
+  },
+  "estop_button": {
+   "name": "estop_button",
+   "subsystem": "controls",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "accent",
+   "source": "buy",
+   "note": "red 40 mm twist-release e-stop, 2 NC; below it e-stop reset and burner lockout reset (0085, 0086)",
+   "design_temp_c": 45,
+   "bbox_mm": [
+    3.0,
+    31.5,
+    960.3,
+    88.0,
+    71.5,
+    1100.8
+   ],
+   "mass_kg": 0.81,
+   "mass_items": [],
+   "catalog": "estop",
+   "cat_maker": "IDEC / Schneider",
+   "cat_model": "3-NC",
+   "cat_desc": "E-stop, 3 NC contact blocks: gas string, hardwired drum + agitator stop, controller status (0039)",
+   "cat_usd": 60,
+   "cat_verified": false
+  },
+  "faceplate_switch_strap": {
+   "name": "faceplate_switch_strap",
+   "subsystem": "controls",
+   "layers": [
+    "controls",
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "painted",
+   "source": "laser",
+   "note": "3/16 in flat strap: faceplate switch to the station post (0086)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    117.8,
+    52.1,
+    884.2,
+    122.5,
+    120.9,
+    934.2
+   ],
+   "mass_kg": 0.12,
+   "mass_items": [],
+   "catalog": null
+  },
+  "faceplate_switch": {
+   "name": "faceplate_switch",
+   "subsystem": "controls",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "controls",
+   "source": "buy",
+   "note": "keyed safety switch: faceplate off stops gas, drum and agitator (0085, 0086)",
+   "design_temp_c": 70,
+   "bbox_mm": [
+    122.5,
+    89.9,
+    884.2,
+    152.5,
+    120.9,
+    974.2
+   ],
+   "mass_kg": 0.12,
+   "mass_items": [],
+   "catalog": "door_switch",
+   "cat_maker": "Omron",
+   "cat_model": "D4NS",
+   "cat_desc": "Safety door switch (firebrick door)",
+   "cat_usd": 50,
+   "cat_verified": false
+  },
+  "faceplate_switch_key": {
+   "name": "faceplate_switch_key",
+   "subsystem": "controls",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "the switch's key on its maker's plate, 2 x M4 tapped into the faceplate: pulls straight out as the faceplate comes off (0086)",
+   "design_temp_c": 150,
+   "bbox_mm": [
+    97.2,
+    97.4,
+    944.2,
+    136.5,
+    151.8,
+    968.2
+   ],
+   "mass_kg": 0.04,
+   "mass_items": [],
+   "catalog": "door_switch",
+   "cat_maker": "Omron",
+   "cat_model": "D4NS",
+   "cat_desc": "Safety door switch (firebrick door)",
+   "cat_usd": 50,
+   "cat_verified": false
+  },
+  "faceplate_switch_screws": {
+   "name": "faceplate_switch_screws",
+   "subsystem": "controls",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M4 x 8 button head into the faceplate (0086)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    95.0,
+    128.0,
+    952.4,
+    105.0,
+    147.6,
+    960.0
+   ],
+   "mass_kg": 0.0,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "door_switch_body": {
+   "name": "door_switch_body",
+   "subsystem": "controls",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "controls",
+   "source": "buy",
+   "note": "keyed safety switch on the oven shell: firebrick door open stops the gas (0085, 0086)",
+   "design_temp_c": 70,
+   "bbox_mm": [
+    501.3,
+    495.3,
+    574.3,
+    532.3,
+    525.3,
+    664.3
+   ],
+   "mass_kg": 0.12,
+   "mass_items": [],
+   "catalog": "door_switch",
+   "cat_maker": "Omron",
+   "cat_model": "D4NS",
+   "cat_desc": "Safety door switch (firebrick door)",
+   "cat_usd": 50,
+   "cat_verified": false
+  },
+  "door_switch_screws": {
+   "name": "door_switch_screws",
+   "subsystem": "controls",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M5 x 35 button head, tapped into the oven shell (0086)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    512.0,
+    492.3,
+    581.5,
+    521.5,
+    528.0,
+    617.0
+   ],
+   "mass_kg": 0.01,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "door_switch_key": {
+   "name": "door_switch_key",
+   "subsystem": "controls",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "the switch's key on a flat plate, held off the door by two spacers (0086)",
+   "design_temp_c": 120,
+   "bbox_mm": [
+    433.3,
+    512.3,
+    635.3,
+    524.8,
+    529.3,
+    657.3
+   ],
+   "mass_kg": 0.05,
+   "mass_items": [],
+   "catalog": "door_switch",
+   "cat_maker": "Omron",
+   "cat_model": "D4NS",
+   "cat_desc": "Safety door switch (firebrick door)",
+   "cat_usd": 50,
+   "cat_verified": false
+  },
+  "door_switch_key_screws": {
+   "name": "door_switch_key_screws",
+   "subsystem": "controls",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M5 x 40 + 10 mm OD spacers, tapped into the door plate (0086)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    437.3,
+    495.3,
+    641.3,
+    467.3,
+    532.0,
+    651.3
+   ],
+   "mass_kg": 0.04,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "air_switch_plate": {
+   "name": "air_switch_plate",
+   "subsystem": "controls",
+   "layers": [
+    "controls",
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "painted",
+   "source": "laser",
+   "note": "3/16 in flat plate: airflow switch to the front post (0086)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    103.1,
+    561.8,
+    479.9,
+    107.9,
+    685.8,
+    579.9
+   ],
+   "mass_kg": 0.46,
+   "mass_items": [],
+   "catalog": null
+  },
+  "air_switch": {
+   "name": "air_switch",
+   "subsystem": "controls",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "controls",
+   "source": "buy",
+   "note": "Dwyer 1910-00 airflow switch, diaphragm upright, tube to the oven tap; 180 F limit (0086)",
+   "design_temp_c": 50,
+   "bbox_mm": [
+    107.9,
+    562.8,
+    487.9,
+    173.9,
+    646.8,
+    571.9
+   ],
+   "mass_kg": 0.44,
+   "mass_items": [],
+   "catalog": "airflow_switch",
+   "cat_maker": "Dwyer",
+   "cat_model": "1910-00",
+   "cat_desc": "Air-proving switch on the oven-box tap (box depression vs. room), 0.07-0.15 in WC, set 0.075 in WC falling (0010)",
+   "cat_usd": 80,
+   "cat_verified": false
+  },
+  "limit_box_strap": {
+   "name": "limit_box_strap",
+   "subsystem": "controls",
+   "layers": [
+    "controls",
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "painted",
+   "source": "laser",
+   "note": "3/16 in flat strap: fan-inlet limit's box to the deck rail (0086)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    870.0,
+    642.9,
+    628.8,
+    930.0,
+    647.7,
+    808.8
+   ],
+   "mass_kg": 0.4,
+   "mass_items": [],
+   "catalog": null
+  },
+  "fan_limit_box": {
+   "name": "fan_limit_box",
+   "subsystem": "controls",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "controls",
+   "source": "buy",
+   "note": "fan-inlet capillary limit in a small box, manual reset button underneath (0011, 0086)",
+   "design_temp_c": 50,
+   "bbox_mm": [
+    860.0,
+    572.9,
+    633.7,
+    940.0,
+    642.9,
+    754.7
+   ],
+   "mass_kg": 0.13,
+   "mass_items": [],
+   "catalog": "fan_inlet_trip",
+   "cat_maker": "Jumo / E.G.O. / IMIT",
+   "cat_model": "TBC",
+   "cat_desc": "Manual-reset capillary safety limit (STB), set 175-180 C, + thermowell",
+   "cat_usd": 125,
    "cat_verified": false
   },
   "asm_bolts_opost0_rod": {
@@ -9735,6 +10154,242 @@
     210.1
    ],
    "mass_kg": 0.04,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_station_post": {
+   "name": "asm_bolts_station_post",
+   "subsystem": "controls",
+   "layers": [
+    "controls",
+    "structure"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    124.0,
+    -5.3,
+    785.8,
+    160.0,
+    55.0,
+    801.8
+   ],
+   "mass_kg": 0.07,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_station_box": {
+   "name": "asm_bolts_station_box",
+   "subsystem": "controls",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M5 x 16 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    107.5,
+    59.1,
+    952.8,
+    127.0,
+    69.1,
+    1112.8
+   ],
+   "mass_kg": 0.01,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_fp_strap": {
+   "name": "asm_bolts_fp_strap",
+   "subsystem": "controls",
+   "layers": [
+    "controls",
+    "structure"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M5 x 20 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    102.5,
+    63.1,
+    891.2,
+    126.0,
+    73.1,
+    927.2
+   ],
+   "mass_kg": 0.01,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_fp_switch": {
+   "name": "asm_bolts_fp_switch",
+   "subsystem": "controls",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M5 x 45 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    107.5,
+    100.4,
+    891.2,
+    156.0,
+    110.4,
+    927.2
+   ],
+   "mass_kg": 0.02,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_air_plate": {
+   "name": "asm_bolts_air_plate",
+   "subsystem": "controls",
+   "layers": [
+    "controls",
+    "structure"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M6 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    52.9,
+    660.8,
+    493.9,
+    111.9,
+    672.8,
+    565.9
+   ],
+   "mass_kg": 0.03,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_air_switch": {
+   "name": "asm_bolts_air_switch",
+   "subsystem": "controls",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M5 x 45 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    92.9,
+    599.8,
+    488.9,
+    141.4,
+    609.8,
+    570.9
+   ],
+   "mass_kg": 0.02,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_limit_strap": {
+   "name": "asm_bolts_limit_strap",
+   "subsystem": "controls",
+   "layers": [
+    "controls",
+    "structure"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M6 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    879.0,
+    638.9,
+    787.8,
+    921.0,
+    697.9,
+    799.8
+   ],
+   "mass_kg": 0.03,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_limit_box": {
+   "name": "asm_bolts_limit_box",
+   "subsystem": "controls",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M5 x 16 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    880.0,
+    637.4,
+    714.7,
+    920.0,
+    656.9,
+    724.7
+   ],
+   "mass_kg": 0.01,
    "mass_items": [],
    "catalog": "fasteners",
    "cat_maker": "any",
@@ -11688,19 +12343,19 @@
  "fidelity": {
   "by_level": {
    "L0": 0,
-   "L1": 214,
-   "L2": 123,
+   "L1": 226,
+   "L2": 134,
    "L3": 1
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 250.7,
-   "L2": 65.8,
+   "L1": 254.6,
+   "L2": 66.1,
    "L3": 1.9
   },
   "typed_masses": 21,
   "catalog_verified": 10,
-  "catalog_total": 120,
+  "catalog_total": 124,
   "params_assumed": 89,
   "physics": [
    {
@@ -12179,7 +12834,7 @@
   },
   {
    "name": "drum_deck_plate: bending at the transport factor (plate model)",
-   "value": 11.476381605268246,
+   "value": 11.419975367794978,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
@@ -12187,7 +12842,7 @@
   },
   {
    "name": "drum_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.321507799461304,
+   "value": 0.322059462229187,
    "unit": "mm",
    "limit": "<= 2.8 mm (span/250)",
    "passed": 1.0,
@@ -12195,7 +12850,7 @@
   },
   {
    "name": "hot_subplate: bending at the transport factor (plate model)",
-   "value": 8.545935497951117,
+   "value": 8.517911269495565,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
@@ -12203,7 +12858,7 @@
   },
   {
    "name": "hot_subplate: deflection at 1 g (plate model)",
-   "value": 0.4517830873105501,
+   "value": 0.4532694695996928,
    "unit": "mm",
    "limit": "<= 2.1 mm (span/250)",
    "passed": 1.0,
@@ -12243,19 +12898,19 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 93.9072963933899,
+   "value": 94.86753884895207,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
-   "note": "static 71 kg x 1.33; CoM 17.3 in from the front"
+   "note": "static 71 kg x 1.33; CoM 17.2 in from the front"
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 90.97397413518357,
+   "value": 91.93421659074579,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
-   "note": "static 68 kg x 1.33; CoM 17.3 in from the front"
+   "note": "static 69 kg x 1.33; CoM 17.2 in from the front"
   },
   {
    "name": "Every lift-off group is a one-person lift",
@@ -12267,27 +12922,27 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 15.439270310513894,
+   "value": 15.36643023654151,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 28.7 in high, 321 kg; push-to-tip 683 N at the handle"
+   "note": "worst left (-Y); CoM 28.8 in high, 325 kg; push-to-tip 690 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 15.439270310513894,
+   "value": 15.36643023654151,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 28.7 in high, 321 kg; push-to-tip 683 N at the handle"
+   "note": "worst left (-Y); CoM 28.8 in high, 325 kg; push-to-tip 690 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 15.650583573026637,
+   "value": 15.566600239707222,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 27.6 in high, 301 kg; push-to-tip 625 N at the handle"
+   "note": "worst left (-Y); CoM 27.6 in high, 305 kg; push-to-tip 631 N at the handle"
   },
   {
    "name": "Overall width rolling (incl. caster swivel)",
@@ -12439,7 +13094,7 @@
    "unit": "parts outside",
    "limit": "0",
    "passed": false,
-   "note": "163 made parts; outside: firebrick_door, faceplate_lower, drum_shaft, cyclone, cyclone_bracket, hopper, cooling_plenum, cooling_tray, tray_gate, agitator_shaft; accepted shop work: drum_pipe (0079)"
+   "note": "167 made parts; outside: firebrick_door, faceplate_lower, drum_shaft, cyclone, cyclone_bracket, hopper, cooling_plenum, cooling_tray, tray_gate, agitator_shaft; accepted shop work: drum_pipe (0079)"
   },
   {
    "name": "Housing rods: spring travel vs the hot shell's growth",
@@ -12455,7 +13110,207 @@
    "unit": "parts",
    "limit": "0",
    "passed": false,
-   "note": "24 flat profiles; hot_subplate: 6 bolt holes drawn, the joints need 12; secondary_air_shutter: fasteners to secondary_air_slot not chosen; oven_baffle: fasteners to oven_liner not chosen; burner_blank: fasteners to oven_shell not chosen; drive_stand: fasteners to drive_torque_arm not chosen; drum_deck_plate: fasteners to drum_deck_standoffs not chosen; front_shelf_plate: fasteners to cooling_plenum not chosen (0082)"
+   "note": "27 flat profiles; hot_subplate: 6 bolt holes drawn, the joints need 12; secondary_air_shutter: fasteners to secondary_air_slot not chosen; oven_baffle: fasteners to oven_liner not chosen; burner_blank: fasteners to oven_shell not chosen; drive_stand: fasteners to drive_torque_arm not chosen; drum_deck_plate: fasteners to drum_deck_standoffs not chosen; front_shelf_plate: fasteners to cooling_plenum not chosen (0082)"
+  },
+  {
+   "name": "Every part is drawn as it will be on the finished machine",
+   "value": 171,
+   "unit": "to do",
+   "limit": "0",
+   "passed": false,
+   "note": "205 parts final, 147 unfinished, 9 stand-ins, 15 things not in the model at all (roaster-twin vet, 0084)"
+  },
+  {
+   "name": "Housing skin: heat network agrees with the thermal model",
+   "value": 22.759316127523658,
+   "unit": "C",
+   "limit": "51 +/- 20 C",
+   "passed": false,
+   "note": "two independent estimates of the same surface (network: blanket conduction + room losses)"
+  },
+  {
+   "name": "Touchable frame and guard surfaces below the brief-contact limit",
+   "value": 20.94721031357744,
+   "unit": "C",
+   "limit": "<= 60 C",
+   "passed": true,
+   "note": "hottest: hopper_chute"
+  },
+  {
+   "name": "Push handle below the grip limit",
+   "value": 20.238314842151873,
+   "unit": "C",
+   "limit": "<= 43 C",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "name": "Casters below their temperature limit",
+   "value": 20.24875562221785,
+   "unit": "C",
+   "limit": "<= 70 C",
+   "passed": true,
+   "note": "hottest: caster_4"
+  },
+  {
+   "name": "Drum bearings below the grease limit (heat network)",
+   "value": 104.22980978090008,
+   "unit": "C",
+   "limit": "<= 120 C",
+   "passed": true,
+   "note": "through the shaft and the glass-mica heat breaks"
+  },
+  {
+   "name": "Reachable hot surfaces are guarded, insulated or labelled",
+   "value": 11,
+   "unit": "parts",
+   "limit": "0",
+   "passed": false,
+   "note": "burner_tubes 500 C; cyclone 228 C; chaff_can 208 C; fan_inlet_duct 208 C; exhaust_fan 165 C; recirc_tee_capped 165 C; stack 165 C; tray_gate 149 C; fan_inlet_bleed 113 C; discharge_spout 111 C; burner_manifold 85 C (>60 C within 120 mm of the outside, 500-1900 mm up)"
+  },
+  {
+   "name": "Heat-sensitive bought parts below their makers' ratings",
+   "value": -7.132807621543797,
+   "unit": "C over",
+   "limit": "<= 0 C over",
+   "passed": true,
+   "note": "closest: agitator_gearmotor 33 C vs 40 C (5IK induction motor rated ambient 40 C [datasheet, verify])"
+  },
+  {
+   "name": "Cables clear hot surfaces above their rating",
+   "value": 53,
+   "unit": "runs",
+   "limit": "0 within 6 in",
+   "passed": false,
+   "note": "HS-406 (cable_sihf, 180 C) 127 mm from cooling_tray (220 C); HS-406 (cable_sihf, 180 C) 117 mm from housing_blanket (280 C); HS-406 (cable_sihf, 180 C) 139 mm from housing_gaskets (280 C); HS-406 (cable_sihf, 180 C) 146 mm from housing_shell (280 C)"
+  },
+  {
+   "name": "Cables do not pass through parts",
+   "value": 39,
+   "unit": "runs",
+   "limit": "0",
+   "passed": false,
+   "note": "HS-406 passes through gas_combination_valve (centre 2.9 mm from it, radius 3.7); HS-406 passes through station_post (centre 2.2 mm from it, radius 3.7); HS-406 passes through faceplate_switch_strap (centre 0.5 mm from it, radius 3.7); JB-505 passes through gas_combination_valve (centre 3.3 mm from it, radius 4.2)"
+  },
+  {
+   "name": "Thermocouple / analog runs separated from VFD and spark leads",
+   "value": 6.962934142472103,
+   "unit": "in",
+   "limit": ">= 6 in",
+   "passed": true,
+   "note": "ZC-601 vs M-802"
+  },
+  {
+   "name": "Every bend fits the cable's minimum radius",
+   "value": 18,
+   "unit": "segments",
+   "limit": "0 (R >= 6 x OD)",
+   "passed": false,
+   "note": "TSH-403 segment 4 is 9 mm, bends need 36 mm (R 36 mm); JB-505 segment 4 is 75 mm, bends need 88 mm (R 51 mm); M-802 segment 3 is 125 mm, bends need 126 mm (R 63 mm); M-803 segment 1 is 87 mm, bends need 115 mm (R 58 mm)"
+  },
+  {
+   "name": "Cables to parts that lift off or open end in a connector",
+   "value": 0,
+   "unit": "cables",
+   "limit": "0",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "name": "Cable glands fit the top half of an enclosure end face",
+   "value": 13,
+   "unit": "glands",
+   "limit": "<= 36",
+   "passed": true,
+   "note": "32 mm pitch"
+  },
+  {
+   "name": "Catalog cable quantities cover the routed cut lengths",
+   "value": 0,
+   "unit": "types",
+   "limit": "0",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "name": "Spark lead from the flame safeguard to the igniter",
+   "value": 4.911509887441057,
+   "unit": "ft",
+   "limit": "<= 3 ft",
+   "passed": false,
+   "note": "DSI modules limit the high-voltage lead [datasheet, verify]"
+  },
+  {
+   "name": "I/O tags are unique",
+   "value": 0,
+   "unit": "duplicates",
+   "limit": "0",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "name": "Every I/O device, cable and connector is in the parts catalog",
+   "value": 0,
+   "unit": "missing",
+   "limit": "0",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "name": "TC1 TC channels with spares",
+   "value": 5,
+   "unit": "of 8",
+   "limit": "spare >= 1",
+   "passed": true,
+   "note": "3 spare (ME31-XEXX0800-485)"
+  },
+  {
+   "name": "AIO1 AI channels with spares",
+   "value": 4,
+   "unit": "of 8",
+   "limit": "spare >= 1",
+   "passed": true,
+   "note": "4 spare (TBD)"
+  },
+  {
+   "name": "AIO1 AO channels with spares",
+   "value": 1,
+   "unit": "of 2",
+   "limit": "spare >= 1",
+   "passed": true,
+   "note": "1 spare (TBD)"
+  },
+  {
+   "name": "DIO1 DI channels with spares",
+   "value": 3,
+   "unit": "of 8",
+   "limit": "spare >= 1",
+   "passed": true,
+   "note": "5 spare (ME31-series 8DI/8DO (TBC))"
+  },
+  {
+   "name": "DIO1 DO channels with spares",
+   "value": 5,
+   "unit": "of 8",
+   "limit": "spare >= 1",
+   "passed": true,
+   "note": "3 spare (ME31-series 8DI/8DO (TBC))"
+  },
+  {
+   "name": "Artisan-logged channels",
+   "value": 8,
+   "unit": "channels",
+   "limit": "<= 8",
+   "passed": true,
+   "note": "TE-101, TE-102, TE-103, TE-104, TE-105, TT-106, PDT-201, ZT-602"
+  },
+  {
+   "name": "Gas train: pressures, orifices, valve sizes and cylinder",
+   "value": 0,
+   "unit": "problems",
+   "limit": "0",
+   "passed": true,
+   "note": "regulates on both fuels, input within 5 %"
   },
   {
    "name": "Exhaust take-off speed vs bean terminal velocity",
@@ -12467,7 +13322,7 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.340522541125659,
+   "value": 3.3351431353608483,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -12475,7 +13330,7 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 10.95174467091498,
+   "value": 10.907690227915621,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -12483,7 +13338,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.9962118734757307,
+   "value": 1.0003971586630984,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
