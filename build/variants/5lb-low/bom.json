@@ -1,13 +1,13 @@
 {
  "design": "5lb-low",
  "totals": {
-  "stage1": 8469.15,
-  "stage2": 8929.15
+  "stage1": 8792.85,
+  "stage2": 9252.85
  },
- "unverified_frac": 0.858,
+ "unverified_frac": 0.853,
  "by_category": {
-  "air": 1979.0,
-  "cooling": 1294.0,
+  "air": 1995.0,
+  "cooling": 1389.0,
   "safety": 938.0,
   "wiring": 879.9,
   "controls": 634.0,
@@ -15,10 +15,10 @@
   "drive": 549.0,
   "heat": 430.0,
   "hardware": 333.9,
-  "structure": 294.0,
+  "drum": 326.05,
+  "structure": 300.0,
   "sensors": 195.0,
-  "drum": 175.35,
-  "mobility": 112.0,
+  "mobility": 168.0,
   "commissioning": 100.0
  },
  "lines": [
@@ -38,12 +38,12 @@
   {
    "key": "duct_4in",
    "category": "air",
-   "description": "4.0 in OD T304 tube + mandrel bends + cleanout ports",
+   "description": "4.0 in OD T304 tube + mandrel bends + cleanout ports [5lb-low: only the U-bend, one elbow and the hot riser are left (0081) [assumed]]",
    "maker": "automotive exhaust suppliers",
    "model": "T304 4.0 x 0.065",
    "qty": 1,
-   "usd": 300,
-   "line_usd": 300,
+   "usd": 180.0,
+   "line_usd": 180.0,
    "stage": 1,
    "status": "value",
    "verified": false
@@ -88,6 +88,19 @@
    "verified": false
   },
   {
+   "key": "tc_spool_4in",
+   "category": "air",
+   "description": "4 in 304 tri-clamp spool, 8 in long: hood straight into the cyclone [5lb-low: the whole dirty run; price [assumed] (0081)]",
+   "maker": "any",
+   "model": "4 in TC spool 8 in",
+   "qty": 1,
+   "usd": 100,
+   "line_usd": 100,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "tee_4in",
    "category": "air",
    "description": "4 in 304 tee with blanked branch, V-band ends (recirculation reserved)",
@@ -122,6 +135,19 @@
    "qty": 1,
    "usd": 50,
    "line_usd": 50,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "tc_clamp_4in",
+   "category": "air",
+   "description": "4 in 304 single-pin tri-clamp + graphite sheet gasket [5lb-low: price [assumed] (0081)]",
+   "maker": "any",
+   "model": "13MHHM 4 in",
+   "qty": 2,
+   "usd": 18,
+   "line_usd": 36,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -283,6 +309,45 @@
    "verified": false
   },
   {
+   "key": "cooling_hose",
+   "category": "cooling",
+   "description": "4 in stock duct stub with a beaded hose cuff + 8 ft of 4 in high-temperature flexible duct and two clamps: the cooling air out to a window or wall vent (0071) [5lb-low: low hose outlet instead of a cooling stack (0071)]",
+   "maker": "generic",
+   "model": "4 in stub + 4 in x 8 ft flex duct",
+   "qty": 1,
+   "usd": 55,
+   "line_usd": 55,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "mesh_basket",
+   "category": "cooling",
+   "description": "304 stainless mesh basket (strainer) in the plenum's outlet slot: catches fine chaff before the cooling blower (0071) [5lb-low: chaff basket in the plenum outlet (0071)]",
+   "maker": "generic",
+   "model": "stainless mesh strainer basket, ~3 x 1.5 x 2 in",
+   "qty": 1,
+   "usd": 25,
+   "line_usd": 25,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "hvac_boot",
+   "category": "cooling",
+   "description": "90 deg HVAC end boot, rectangular top to a 4 in round collar, galvanized (the cooling air peaks ~160 C for ~10 s): plenum slot to the cooling blower's inlet (0071) [5lb-low: stock boot instead of a made inlet box (0071)]",
+   "maker": "generic HVAC",
+   "model": "4 x 10 x 4 in end boot",
+   "qty": 1,
+   "usd": 15,
+   "line_usd": 15,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "drum_gearmotor",
    "category": "drive",
    "description": "Worm gearbox NMRV040 30:1 + 0.25 kW IEC 71 3-ph motor",
@@ -363,15 +428,28 @@
   {
    "key": "drum_collar",
    "category": "drum",
-   "description": "Mountable two-piece clamp collar, 1 in bore, 303 stainless: the drum hub (0046)",
+   "description": "Mountable two-piece clamp collar, 1 in bore, 303 stainless: the drum hub (0046) [5lb-low: the drum hub + the centre blades' two spiders (0080)]",
    "maker": "Ruland",
    "model": "OF-SP-16-SS",
-   "qty": 1,
+   "qty": 3,
    "usd": 45.35,
-   "line_usd": 45.35,
+   "line_usd": 136.05,
    "stage": 1,
    "status": "base",
    "verified": true
+  },
+  {
+   "key": "drum_shaft_stock",
+   "category": "drum",
+   "description": "1 in 304 precision-ground shafting (h6), 18 in length, cut to size (0046) [5lb-low: 24 in length: the shaft runs on into the drum (0080) [assumed]]",
+   "maker": "any",
+   "model": "1 in 304 precision shaft",
+   "qty": 1,
+   "usd": 60.0,
+   "line_usd": 60.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
   },
   {
    "key": "shaft_seal_kit",
@@ -387,14 +465,14 @@
    "verified": false
   },
   {
-   "key": "drum_shaft_stock",
+   "key": "perf_sheet",
    "category": "drum",
-   "description": "1 in 304 precision-ground shafting (h6), 18 in length, cut to size (0046)",
+   "description": "Perforated 304 sheet, 18 ga, 1/8 in holes on 3/16 in staggered centres (40 % open), 12 x 12 in: the drum's rear disc (0080) [5lb-low: 14 in square for the drum's rear disc (0080) [assumed]]",
    "maker": "any",
-   "model": "1 in 304 precision shaft",
+   "model": "304 perf 1/8 on 3/16",
    "qty": 1,
-   "usd": 45,
-   "line_usd": 45,
+   "usd": 45.0,
+   "line_usd": 45.0,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -665,9 +743,9 @@
    "description": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
    "maker": "Service Caster",
    "model": "zinc total-lock (PN TBC)",
-   "qty": 4,
+   "qty": 6,
    "usd": 28,
-   "line_usd": 112,
+   "line_usd": 168,
    "stage": 1,
    "status": "value",
    "verified": false
@@ -842,6 +920,19 @@
    "verified": false
   },
   {
+   "key": "frame_gusset",
+   "category": "structure",
+   "description": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "maker": "SendCutSend / OSH Cut",
+   "model": "custom DXF",
+   "qty": 25,
+   "usd": 3.0,
+   "line_usd": 75.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "paint",
    "category": "structure",
    "description": "Frame paint: etching primer + enamel (rattle-can / brush), 1200 F high-temp paint for the hot sub-plate and drum deck plate (0045)",
@@ -850,19 +941,6 @@
    "qty": 1,
    "usd": 70,
    "line_usd": 70,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
-   "key": "frame_gusset",
-   "category": "structure",
-   "description": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
-   "maker": "SendCutSend / OSH Cut",
-   "model": "custom DXF",
-   "qty": 23,
-   "usd": 3.0,
-   "line_usd": 69.0,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1197,17 +1275,17 @@
   {
    "process": "make",
    "material": "painted",
-   "parts": 47
+   "parts": 45
   },
   {
    "process": "laser",
    "material": "stainless",
-   "parts": 41
+   "parts": 42
   },
   {
    "process": "laser",
    "material": "painted",
-   "parts": 31
+   "parts": 33
   },
   {
    "process": "make",
@@ -1317,22 +1395,6 @@
     "process": "make",
     "material": "painted",
     "note": "cut 17.48 in; front of the base extension (0023) (painted)"
-   }
-  ],
-  [
-   "base_ext_front_strap_left",
-   {
-    "process": "make",
-    "material": "painted",
-    "note": "1/4 x 1-1/2 in stock flat bar strap under the extension's front corner (exp OPT-4, no caster) (painted)"
-   }
-  ],
-  [
-   "base_ext_front_strap_right",
-   {
-    "process": "make",
-    "material": "painted",
-    "note": "1/4 x 1-1/2 in stock flat bar strap under the extension's front corner (exp OPT-4, no caster) (painted)"
    }
   ],
   [
@@ -1453,6 +1515,14 @@
     "process": "make",
     "material": "painted",
     "note": "2 x 2 x 1/8 in stock steel angle cable ledge (floor + outer wall, 0047) under the deck's +Y long rail on flat-bar strap hangers (0013) (painted)"
+   }
+  ],
+  [
+   "chaff_can_shield",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "16 ga 304 heat shield between the oven and the chaff can, one bend, 2 x M5 to the sub-plate (0081)"
    }
   ],
   [
@@ -1588,7 +1658,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 24.00 in (painted)"
+    "note": "cut 24.00 in, 120 thou wall (painted)"
    }
   ],
   [
@@ -1968,6 +2038,22 @@
    }
   ],
   [
+   "ext_corner_plate_0",
+   {
+    "process": "laser",
+    "material": "painted",
+    "note": "1/4 in mild steel corner plate under the extension rails, carries the front caster (4 x M8) (0023) (painted)"
+   }
+  ],
+  [
+   "ext_corner_plate_2",
+   {
+    "process": "laser",
+    "material": "painted",
+    "note": "1/4 in mild steel corner plate under the extension rails, carries the front caster (4 x M8) (0023) (painted)"
+   }
+  ],
+  [
    "faceplate",
    {
     "process": "laser",
@@ -2188,7 +2274,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "1.5 in tube post under a ceramic standoff, cut 12.75 in, 3/16 in cap plate; clamped to the cross by an M8 rod up its middle (0068, 0069)"
+    "note": "1.5 in tube post under a ceramic standoff, cut 8.75 in, 3/16 in cap plate; clamped to the cross by an M8 rod up its middle (0068, 0069)"
    }
   ],
   [
@@ -2196,7 +2282,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "1.5 in tube post under a ceramic standoff, cut 12.75 in, 3/16 in cap plate; clamped to the cross by an M8 rod up its middle (0068, 0069)"
+    "note": "1.5 in tube post under a ceramic standoff, cut 8.75 in, 3/16 in cap plate; clamped to the cross by an M8 rod up its middle (0068, 0069)"
    }
   ],
   [
@@ -2204,7 +2290,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "1.5 in tube post under a ceramic standoff, cut 12.75 in, 3/16 in cap plate; clamped to the cross by an M8 rod up its middle (0068, 0069)"
+    "note": "1.5 in tube post under a ceramic standoff, cut 8.75 in, 3/16 in cap plate; clamped to the cross by an M8 rod up its middle (0068, 0069)"
    }
   ],
   [
@@ -2212,7 +2298,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "1.5 in tube post under a ceramic standoff, cut 12.75 in, 3/16 in cap plate; clamped to the cross by an M8 rod up its middle (0068, 0069)"
+    "note": "1.5 in tube post under a ceramic standoff, cut 8.75 in, 3/16 in cap plate; clamped to the cross by an M8 rod up its middle (0068, 0069)"
    }
   ],
   [
@@ -2236,7 +2322,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 26.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
+    "note": "cut 22.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
    }
   ],
   [
@@ -2244,7 +2330,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 26.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
+    "note": "cut 22.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
    }
   ],
   [
@@ -2252,7 +2338,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 26.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
+    "note": "cut 22.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
    }
   ],
   [
@@ -2260,7 +2346,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 26.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
+    "note": "cut 22.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
    }
   ],
   [
@@ -2396,7 +2482,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "1.5 in tube post, cut 21.05 in, 3/16 in cap: the tray frame's front leg on the extension's front rail (0071)"
+    "note": "1.5 in tube post, cut 17.05 in, 3/16 in cap: the tray frame's front leg on the extension's front rail (0071)"
    }
   ],
   [
@@ -2404,7 +2490,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "1.5 in tube post, cut 21.05 in, 3/16 in cap: the tray frame's front leg on the extension's front rail (0071)"
+    "note": "1.5 in tube post, cut 17.05 in, 3/16 in cap: the tray frame's front leg on the extension's front rail (0071)"
    }
   ],
   [

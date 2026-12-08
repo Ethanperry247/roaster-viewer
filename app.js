@@ -122,7 +122,7 @@ if (VARIANT.startsWith("1kg")) document.getElementById("brand-sub").textContent 
   "1kg-e": "0.3–1 kg gas hot-air drum roaster (variant, Elektror compact blowers)",
   "1kg-low": "0.3–1 kg gas hot-air drum roaster (variant, oven in the lower frame)",
 }[VARIANT] ?? "0.3–1 kg gas hot-air drum roaster (variant)";
-if (VARIANT === "5lb-low") document.getElementById("brand-sub").textContent = "1–5 lb gas hot-air drum roaster (new low layout: first draft, checks still running)";
+if (VARIANT === "5lb-low") document.getElementById("brand-sub").textContent = "1–5 lb gas hot-air drum roaster (new low layout, design in progress)";
 let meta, gltf, cfd = null;
 try {
   [gltf, meta] = await Promise.all([
