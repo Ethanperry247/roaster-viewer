@@ -81,7 +81,7 @@
     38.1,
     200.0
    ],
-   "mass_kg": 1.64,
+   "mass_kg": 1.63,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
@@ -831,7 +831,7 @@
     110.0,
     161.9
    ],
-   "mass_kg": 0.29,
+   "mass_kg": 0.28,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
@@ -1111,9 +1111,9 @@
    ],
    "catalog": "caster",
    "cat_maker": "Service Caster",
-   "cat_model": "zinc total-lock (PN TBC)",
+   "cat_model": "SCC-TTL20S514-SPUS",
    "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
-   "cat_usd": 28,
+   "cat_usd": 55.89,
    "cat_verified": false
   },
   "caster_wheel_0": {
@@ -1146,9 +1146,9 @@
    ],
    "catalog": "caster",
    "cat_maker": "Service Caster",
-   "cat_model": "zinc total-lock (PN TBC)",
+   "cat_model": "SCC-TTL20S514-SPUS",
    "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
-   "cat_usd": 28,
+   "cat_usd": 55.89,
    "cat_verified": false
   },
   "caster_1": {
@@ -1181,9 +1181,9 @@
    ],
    "catalog": "caster",
    "cat_maker": "Service Caster",
-   "cat_model": "zinc total-lock (PN TBC)",
+   "cat_model": "SCC-TTL20S514-SPUS",
    "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
-   "cat_usd": 28,
+   "cat_usd": 55.89,
    "cat_verified": false
   },
   "caster_wheel_1": {
@@ -1216,9 +1216,9 @@
    ],
    "catalog": "caster",
    "cat_maker": "Service Caster",
-   "cat_model": "zinc total-lock (PN TBC)",
+   "cat_model": "SCC-TTL20S514-SPUS",
    "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
-   "cat_usd": 28,
+   "cat_usd": 55.89,
    "cat_verified": false
   },
   "caster_2": {
@@ -1251,9 +1251,9 @@
    ],
    "catalog": "caster",
    "cat_maker": "Service Caster",
-   "cat_model": "zinc total-lock (PN TBC)",
+   "cat_model": "SCC-TTL20S514-SPUS",
    "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
-   "cat_usd": 28,
+   "cat_usd": 55.89,
    "cat_verified": false
   },
   "caster_wheel_2": {
@@ -1286,9 +1286,9 @@
    ],
    "catalog": "caster",
    "cat_maker": "Service Caster",
-   "cat_model": "zinc total-lock (PN TBC)",
+   "cat_model": "SCC-TTL20S514-SPUS",
    "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
-   "cat_usd": 28,
+   "cat_usd": 55.89,
    "cat_verified": false
   },
   "caster_3": {
@@ -1321,9 +1321,9 @@
    ],
    "catalog": "caster",
    "cat_maker": "Service Caster",
-   "cat_model": "zinc total-lock (PN TBC)",
+   "cat_model": "SCC-TTL20S514-SPUS",
    "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
-   "cat_usd": 28,
+   "cat_usd": 55.89,
    "cat_verified": false
   },
   "caster_wheel_3": {
@@ -1356,9 +1356,9 @@
    ],
    "catalog": "caster",
    "cat_maker": "Service Caster",
-   "cat_model": "zinc total-lock (PN TBC)",
+   "cat_model": "SCC-TTL20S514-SPUS",
    "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
-   "cat_usd": 28,
+   "cat_usd": 55.89,
    "cat_verified": false
   },
   "deck_long_rail_left": {
@@ -1581,17 +1581,17 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "3/16 in mild steel bent deck corner: L-plate under both rail ends, sitting on the post top, leg bolted to the post with 2 x M8 (0028, 0031) (painted)",
+   "note": "3/16 in deck corner plate (flat): L-plate under both rail ends, sitting on the post top (0028, 0031, VET-1) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     100.0,
     0.0,
-    609.1,
+    719.1,
     250.0,
-    38.2,
+    50.0,
     723.9
    ],
-   "mass_kg": 0.36,
+   "mass_kg": 0.27,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
@@ -1599,6 +1599,36 @@
    "cat_model": "custom DXF",
    "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
    "cat_usd": 3.0,
+   "cat_verified": false
+  },
+  "deck_corner_leg_0": {
+   "name": "deck_corner_leg_0",
+   "subsystem": "cart",
+   "layers": [
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "painted",
+   "source": "make",
+   "note": "stock angle clip: post to the deck corner plate, 2 x M8 to the post, foot under the plate on the long-rail bolt (VET-1) (painted)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    138.1,
+    0.0,
+    609.1,
+    188.9,
+    38.1,
+    719.1
+   ],
+   "mass_kg": 0.22,
+   "mass_items": [],
+   "catalog": "frame_angle",
+   "group": "cart_deck",
+   "cat_maker": "local metal supplier",
+   "cat_model": "A36 angle",
+   "cat_desc": "Stock steel angle 2-1/2 x 2-1/2 x 3/16 in and 3 x 3 x 3/16 in (A36), ~4 ft total, saw-cut into the post brackets and clips (0046: were bent laser parts)",
+   "cat_usd": 35,
    "cat_verified": false
   },
   "deck_corner_1": {
@@ -1611,17 +1641,17 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "3/16 in mild steel bent deck corner: L-plate under both rail ends, sitting on the post top, leg bolted to the post with 2 x M8 (0028, 0031) (painted)",
+   "note": "3/16 in deck corner plate (flat): L-plate under both rail ends, sitting on the post top (0028, 0031, VET-1) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     927.0,
     0.0,
-    609.1,
+    719.1,
     1077.0,
     150.0,
     723.9
    ],
-   "mass_kg": 0.61,
+   "mass_kg": 0.46,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
@@ -1629,6 +1659,36 @@
    "cat_model": "custom DXF",
    "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
    "cat_usd": 3.0,
+   "cat_verified": false
+  },
+  "deck_corner_leg_1": {
+   "name": "deck_corner_leg_1",
+   "subsystem": "cart",
+   "layers": [
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "painted",
+   "source": "make",
+   "note": "stock angle clip: post to the deck corner plate, 2 x M8 to the post, foot under the plate on the long-rail bolt (VET-1) (painted)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    988.1,
+    0.0,
+    609.1,
+    1038.9,
+    38.1,
+    719.1
+   ],
+   "mass_kg": 0.22,
+   "mass_items": [],
+   "catalog": "frame_angle",
+   "group": "cart_deck",
+   "cat_maker": "local metal supplier",
+   "cat_model": "A36 angle",
+   "cat_desc": "Stock steel angle 2-1/2 x 2-1/2 x 3/16 in and 3 x 3 x 3/16 in (A36), ~4 ft total, saw-cut into the post brackets and clips (0046: were bent laser parts)",
+   "cat_usd": 35,
    "cat_verified": false
   },
   "deck_corner_2": {
@@ -1641,17 +1701,17 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "3/16 in mild steel bent deck corner: L-plate under both rail ends, sitting on the post top, leg bolted to the post with 2 x M8 (0028, 0031) (painted)",
+   "note": "3/16 in deck corner plate (flat): L-plate under both rail ends, sitting on the post top (0028, 0031, VET-1) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     100.0,
-    571.4,
-    609.1,
+    559.6,
+    719.1,
     250.0,
     609.6,
     723.9
    ],
-   "mass_kg": 0.36,
+   "mass_kg": 0.28,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
@@ -1659,6 +1719,36 @@
    "cat_model": "custom DXF",
    "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
    "cat_usd": 3.0,
+   "cat_verified": false
+  },
+  "deck_corner_leg_2": {
+   "name": "deck_corner_leg_2",
+   "subsystem": "cart",
+   "layers": [
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "painted",
+   "source": "make",
+   "note": "stock angle clip: post to the deck corner plate, 2 x M8 to the post, foot under the plate on the long-rail bolt (VET-1) (painted)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    138.1,
+    571.5,
+    609.1,
+    188.9,
+    609.6,
+    719.1
+   ],
+   "mass_kg": 0.22,
+   "mass_items": [],
+   "catalog": "frame_angle",
+   "group": "cart_deck",
+   "cat_maker": "local metal supplier",
+   "cat_model": "A36 angle",
+   "cat_desc": "Stock steel angle 2-1/2 x 2-1/2 x 3/16 in and 3 x 3 x 3/16 in (A36), ~4 ft total, saw-cut into the post brackets and clips (0046: were bent laser parts)",
+   "cat_usd": 35,
    "cat_verified": false
   },
   "deck_corner_3": {
@@ -1671,17 +1761,17 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "3/16 in mild steel bent deck corner: L-plate under both rail ends, sitting on the post top, leg bolted to the post with 2 x M8 (0028, 0031) (painted)",
+   "note": "3/16 in deck corner plate (flat): L-plate under both rail ends, sitting on the post top (0028, 0031, VET-1) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     927.0,
     459.6,
-    609.1,
+    719.1,
     1077.0,
     609.6,
     723.9
    ],
-   "mass_kg": 0.61,
+   "mass_kg": 0.46,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
@@ -1689,6 +1779,36 @@
    "cat_model": "custom DXF",
    "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
    "cat_usd": 3.0,
+   "cat_verified": false
+  },
+  "deck_corner_leg_3": {
+   "name": "deck_corner_leg_3",
+   "subsystem": "cart",
+   "layers": [
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "painted",
+   "source": "make",
+   "note": "stock angle clip: post to the deck corner plate, 2 x M8 to the post, foot under the plate on the long-rail bolt (VET-1) (painted)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    988.1,
+    571.5,
+    609.1,
+    1038.9,
+    609.6,
+    719.1
+   ],
+   "mass_kg": 0.22,
+   "mass_items": [],
+   "catalog": "frame_angle",
+   "group": "cart_deck",
+   "cat_maker": "local metal supplier",
+   "cat_model": "A36 angle",
+   "cat_desc": "Stock steel angle 2-1/2 x 2-1/2 x 3/16 in and 3 x 3 x 3/16 in (A36), ~4 ft total, saw-cut into the post brackets and clips (0046: were bent laser parts)",
+   "cat_usd": 35,
    "cat_verified": false
   },
   "deck_tee_1_0": {
@@ -3269,13 +3389,13 @@
    "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
    "material": "stainless",
    "source": "buy",
-   "note": "2 x M8 x 60 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    84.4,
+    87.9,
     11.0,
     621.1,
-    149.7,
+    148.2,
     27.0,
     697.1
    ],
@@ -3298,15 +3418,15 @@
    "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
    "material": "stainless",
    "source": "buy",
-   "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "note": "2 x M8 x 55/60 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    190.1,
+    165.1,
     11.1,
-    713.8,
-    266.1,
+    709.1,
+    241.1,
     27.1,
-    774.1
+    774.4
    ],
    "mass_kg": 0.07,
    "mass_items": [],
@@ -3327,13 +3447,13 @@
    "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
    "material": "stainless",
    "source": "buy",
-   "note": "2 x M8 x 60 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1027.3,
+    1028.8,
     11.0,
     621.1,
-    1092.6,
+    1089.1,
     27.0,
     697.1
    ],
@@ -3356,15 +3476,15 @@
    "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
    "material": "stainless",
    "source": "buy",
-   "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "note": "2 x M8 x 55/60 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    910.9,
+    935.9,
     11.1,
-    713.8,
-    986.9,
+    709.1,
+    1011.9,
     27.1,
-    774.1
+    774.4
    ],
    "mass_kg": 0.07,
    "mass_items": [],
@@ -3389,10 +3509,10 @@
    "design_temp_c": null,
    "bbox_mm": [
     1049.9,
-    90.1,
+    50.1,
     713.8,
     1065.9,
-    166.1,
+    106.1,
     774.1
    ],
    "mass_kg": 0.07,
@@ -3414,13 +3534,13 @@
    "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
    "material": "stainless",
    "source": "buy",
-   "note": "2 x M8 x 60 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    84.4,
+    87.9,
     582.5,
     621.1,
-    149.7,
+    148.2,
     598.5,
     697.1
    ],
@@ -3443,15 +3563,15 @@
    "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
    "material": "stainless",
    "source": "buy",
-   "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "note": "2 x M8 x 55/60 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    190.1,
+    165.1,
     582.5,
-    713.8,
-    266.1,
+    709.1,
+    241.1,
     598.5,
-    774.1
+    774.4
    ],
    "mass_kg": 0.07,
    "mass_items": [],
@@ -3472,13 +3592,13 @@
    "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
    "material": "stainless",
    "source": "buy",
-   "note": "2 x M8 x 60 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    1027.3,
+    1028.8,
     582.5,
     621.1,
-    1092.6,
+    1089.1,
     598.5,
     697.1
    ],
@@ -3501,15 +3621,15 @@
    "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
    "material": "stainless",
    "source": "buy",
-   "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "note": "2 x M8 x 55/60 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    910.9,
+    935.9,
     582.5,
-    713.8,
-    986.9,
+    709.1,
+    1011.9,
     598.5,
-    774.1
+    774.4
    ],
    "mass_kg": 0.07,
    "mass_items": [],
@@ -3534,10 +3654,10 @@
    "design_temp_c": null,
    "bbox_mm": [
     1049.9,
-    443.5,
+    503.5,
     713.8,
     1065.9,
-    519.5,
+    559.5,
     774.1
    ],
    "mass_kg": 0.07,
@@ -3686,7 +3806,7 @@
     534.1,
     482.6
    ],
-   "mass_kg": 5.73,
+   "mass_kg": 5.72,
    "mass_items": [],
    "catalog": null
   },
@@ -3950,7 +4070,7 @@
     419.1,
     685.8
    ],
-   "mass_kg": 7.61,
+   "mass_kg": 7.58,
    "mass_items": [],
    "catalog": null
   },
@@ -3974,7 +4094,7 @@
     416.1,
     682.8
    ],
-   "mass_kg": 4.93,
+   "mass_kg": 4.88,
    "mass_items": [],
    "catalog": null
   },
@@ -4077,8 +4197,8 @@
    "mass_kg": 0.05,
    "mass_items": [],
    "catalog": "rollout_switch",
-   "cat_maker": "White-Rodgers / Therm-O-Disc class",
-   "cat_model": "manual-reset rollout limit (rating TBC)",
+   "cat_maker": "White-Rodgers",
+   "cat_model": "3L12-300 (300 F, manual reset)",
    "cat_desc": "Manual-reset flame rollout switch (furnace type), over the secondary-air slot",
    "cat_usd": 20,
    "cat_verified": false
@@ -4124,17 +4244,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "16 ga 310S baffle; combustion gas passes over it into the mixing plenum",
+   "note": "16 ga 310S baffle; combustion gas passes over it into the mixing plenum; two tabs through slots in the liner floor, bent over underneath (VET-1)",
    "design_temp_c": 700,
    "bbox_mm": [
     378.9,
     220.5,
-    512.6,
+    501.5,
     380.5,
     315.6,
     592.3
    ],
-   "mass_kg": 0.09,
+   "mass_kg": 0.1,
    "mass_items": [],
    "catalog": null
   },
@@ -4153,14 +4273,43 @@
    "bbox_mm": [
     270.0,
     321.6,
-    515.4,
+    512.6,
     394.3,
     388.1,
-    553.5
+    550.7
    ],
    "mass_kg": 0.32,
    "mass_items": [],
    "catalog": null
+  },
+  "firebrick_rail_screws": {
+   "name": "firebrick_rail_screws",
+   "subsystem": "heat",
+   "layers": [
+    "heat"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "4 x M5 x 12 A2 ISO 10642 flat-head screws + nuts (VET-1)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    290.4,
+    342.1,
+    505.0,
+    373.9,
+    373.7,
+    515.7
+   ],
+   "mass_kg": 0.01,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
   },
   "firebrick_0": {
    "name": "firebrick_0",
@@ -4177,10 +4326,10 @@
    "bbox_mm": [
     275.0,
     325.6,
-    518.6,
+    515.7,
     389.3,
     387.1,
-    620.2
+    617.3
    ],
    "mass_kg": 3.63,
    "mass_items": [
@@ -4191,10 +4340,10 @@
     }
    ],
    "catalog": "firebrick",
-   "cat_maker": "any refractory supplier",
-   "cat_model": "dense firebrick 9x4.5x2.5",
+   "cat_maker": "Sheffield Pottery",
+   "cat_model": "Super Duty Hardbrick straight 9 x 4.5 x 2.5 in, LVSDFS 4-pack",
    "cat_desc": "Dense fireclay firebrick 9 x 4.5 x 2.5 in (heat storage)",
-   "cat_usd": 6,
+   "cat_usd": 17,
    "cat_verified": false
   },
   "firebrick_door": {
@@ -4220,10 +4369,10 @@
    "mass_kg": 1.15,
    "mass_items": [],
    "catalog": "draw_latch",
-   "cat_maker": "generic",
-   "cat_model": "304 draw latch",
+   "cat_maker": "Zoro Select",
+   "cat_model": "4RRK6",
    "cat_desc": "Draw latch, 304",
-   "cat_usd": 7.5,
+   "cat_usd": 17.65,
    "cat_verified": false
   },
   "firebrick_door_board": {
@@ -4249,10 +4398,10 @@
    "mass_kg": 0.27,
    "mass_items": [],
    "catalog": "fiber_board",
-   "cat_maker": "any refractory supplier",
-   "cat_model": "1 in x 24 x 36 board",
+   "cat_maker": "Lynn Manufacturing",
+   "cat_model": "1021 Kaowool board 1 x 24 x 36 in",
    "cat_desc": "Ceramic fiber board 1 in, 2300 F (oven lining + firewall)",
-   "cat_usd": 45,
+   "cat_usd": 150,
    "cat_verified": false
   },
   "burner_tubes": {
@@ -4270,7 +4419,7 @@
    "bbox_mm": [
     279.9,
     106.2,
-    520.9,
+    532.9,
     369.8,
     220.5,
     572.0
@@ -4314,10 +4463,64 @@
    "mass_kg": 0.35,
    "mass_items": [],
    "catalog": "gas_fittings",
-   "cat_maker": "any",
-   "cat_model": "1/2 in NPT",
+   "cat_maker": "Anvil",
+   "cat_model": "B16.3 malleable black iron + union 8700162954",
    "cat_desc": "1/2 in black-iron stock nipples, B16.3 tee + caps, B16.39 union, 3/4 x 1/2 bushings, pipe U-bolt (cut list: `roaster-twin gas`)",
    "cat_usd": 60,
+   "cat_verified": false
+  },
+  "burner_rail": {
+   "name": "burner_rail",
+   "subsystem": "heat",
+   "layers": [
+    "heat",
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "0.120 in 304 burner shelf, 2 bends: burners screwed on at their mounting holes, manifold U-bolted on spacer blocks, inner flange 3 x M5 to the shell's outside face (VET-1, CAD-22)",
+   "design_temp_c": 150,
+   "bbox_mm": [
+    259.9,
+    10.8,
+    502.9,
+    374.8,
+    190.5,
+    532.9
+   ],
+   "mass_kg": 0.6,
+   "mass_items": [],
+   "catalog": null
+  },
+  "burner_manifold_clamps": {
+   "name": "burner_manifold_clamps",
+   "subsystem": "gas",
+   "layers": [
+    "heat"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x 1/2 in pipe U-bolt (1/4-20, nuts under the shelf) over 304 spacer blocks (VET-1)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    316.8,
+    18.7,
+    519.9,
+    332.8,
+    52.9,
+    566.1
+   ],
+   "mass_kg": 0.05,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
    "cat_verified": false
   },
   "igniter_flame_rod": {
@@ -4374,10 +4577,10 @@
    "mass_kg": 1.2,
    "mass_items": [],
    "catalog": "damper",
-   "cat_maker": "any sanitary supplier",
-   "cat_model": "2.0 in tri-clamp butterfly, 304, silicone seat",
+   "cat_maker": "Steel & O'Brien",
+   "cat_model": "BFVTC-2-304-SILICONE-RED",
    "cat_desc": "2.0 in 304 sanitary tri-clamp butterfly valve, multi-position locking handle (room-air dilution inlet; sized in 0010, was a 4 in Nordfab QF)",
-   "cat_usd": 60,
+   "cat_usd": 150,
    "cat_verified": false
   },
   "damper_actuator_reserved": {
@@ -4423,19 +4626,19 @@
    "design_temp_c": null,
    "bbox_mm": [
     232.0,
-    221.4,
-    523.4,
+    214.4,
+    516.4,
     240.0,
-    279.5,
-    581.5
+    286.5,
+    588.5
    ],
    "mass_kg": 0.15,
    "mass_items": [],
    "catalog": "sight_glass",
-   "cat_maker": "Loring",
-   "cat_model": "1009080",
+   "cat_maker": "McMaster-Carr",
+   "cat_model": "8477K78 borosilicate 2-1/2 in (faceplate) + 84815K41 glass-ceramic (oven port)",
    "cat_desc": "Roaster sight-glass disc (in our 304 bezel)",
-   "cat_usd": 19.45,
+   "cat_usd": 40,
    "cat_verified": false
   },
   "oven_thermowells": {
@@ -4452,10 +4655,10 @@
    "note": "1/4 in thermowells: TE-104 oven TC and TSH-401 high-limit TC",
    "design_temp_c": null,
    "bbox_mm": [
-    463.8,
+    450.8,
     359.1,
     619.8,
-    510.8,
+    492.8,
     459.1,
     631.8
    ],
@@ -4486,8 +4689,8 @@
    "mass_kg": 1.27,
    "mass_items": [],
    "catalog": "gas_fittings",
-   "cat_maker": "any",
-   "cat_model": "1/2 in NPT",
+   "cat_maker": "Anvil",
+   "cat_model": "B16.3 malleable black iron + union 8700162954",
    "cat_desc": "1/2 in black-iron stock nipples, B16.3 tee + caps, B16.39 union, 3/4 x 1/2 bushings, pipe U-bolt (cut list: `roaster-twin gas`)",
    "cat_usd": 60,
    "cat_verified": false
@@ -4516,8 +4719,8 @@
    "mass_kg": 0.4,
    "mass_items": [],
    "catalog": "needle_valve",
-   "cat_maker": "TBD",
-   "cat_model": "brass gas needle",
+   "cat_maker": "McMaster-Carr",
+   "cat_model": "45065K48",
    "cat_desc": "1/2 in FNPT gas needle valve, Cv >= 0.6 open, fixed min-fire bypass (0032 spec)",
    "cat_usd": 60,
    "cat_verified": false
@@ -4581,8 +4784,8 @@
    "mass_kg": 0.2,
    "mass_items": [],
    "catalog": "gas_fittings",
-   "cat_maker": "any",
-   "cat_model": "1/2 in NPT",
+   "cat_maker": "Anvil",
+   "cat_model": "B16.3 malleable black iron + union 8700162954",
    "cat_desc": "1/2 in black-iron stock nipples, B16.3 tee + caps, B16.39 union, 3/4 x 1/2 bushings, pipe U-bolt (cut list: `roaster-twin gas`)",
    "cat_usd": 60,
    "cat_verified": false
@@ -4646,31 +4849,6 @@
    "cat_usd": 120,
    "cat_verified": false
   },
-  "gas_pipe_bracket": {
-   "name": "gas_pipe_bracket",
-   "subsystem": "gas",
-   "layers": [
-    "heat",
-    "structure"
-   ],
-   "fidelity": "L1",
-   "evidence": "",
-   "material": "painted",
-   "source": "laser",
-   "note": "3/16 in mild steel bent strap (laser + 2 bends) from under the sub-plate (2 x M6), arm round the vertical QD nipple with a 1/2 in pipe U-bolt (0076) (painted)",
-   "design_temp_c": 80,
-   "bbox_mm": [
-    702.5,
-    13.8,
-    433.3,
-    732.5,
-    108.8,
-    477.8
-   ],
-   "mass_kg": 0.14,
-   "mass_items": [],
-   "catalog": null
-  },
   "drum_deck_standoffs": {
    "name": "drum_deck_standoffs",
    "subsystem": "drum",
@@ -4683,7 +4861,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "make",
-   "note": "2 x 1 in 304 tube standoffs from the oven-box top through the firewall board (front support of the drum deck)",
+   "note": "2 x 1 in 304 tube standoffs from the oven-box top through the firewall board (front support of the drum deck); an M8 bolt down the middle of each clamps the plate, the tube and the shell's top (VET-1)",
    "design_temp_c": 250,
    "bbox_mm": [
     287.3,
@@ -4952,10 +5130,10 @@
    "mass_kg": 0.04,
    "mass_items": [],
    "catalog": "rope_seal",
-   "cat_maker": "generic",
-   "cat_model": "GFO-type packing 3/8 in",
+   "cat_maker": "Palmetto",
+   "cat_model": "1382",
    "cat_desc": "Braided graphite/PTFE packing 3/8 in square, ~288 C, for the drum's rear seal",
-   "cat_usd": 40,
+   "cat_usd": 48.69,
    "cat_verified": false
   },
   "plenum_spreader": {
@@ -4995,10 +5173,10 @@
    "note": "2 x M5 A2-70 + nut: spreader tab to the rear bulkhead (0029)",
    "design_temp_c": null,
    "bbox_mm": [
-    421.9,
+    413.4,
     281.8,
     882.6,
-    437.5,
+    428.9,
     327.8,
     892.6
    ],
@@ -5106,10 +5284,10 @@
    "mass_kg": 0.53,
    "mass_items": [],
    "catalog": "hinge",
-   "cat_maker": "generic",
-   "cat_model": "304 lift-off hinge",
+   "cat_maker": "Sugatsune (Lamp)",
+   "cat_model": "S-6173-2",
    "cat_desc": "Lift-off hinge, 304",
-   "cat_usd": 8,
+   "cat_usd": 38,
    "cat_verified": false
   },
   "drop_door_hinge": {
@@ -5135,10 +5313,10 @@
    "mass_kg": 0.15,
    "mass_items": [],
    "catalog": "hinge",
-   "cat_maker": "generic",
-   "cat_model": "304 lift-off hinge",
+   "cat_maker": "Sugatsune (Lamp)",
+   "cat_model": "S-6173-2",
    "cat_desc": "Lift-off hinge, 304",
-   "cat_usd": 8,
+   "cat_usd": 38,
    "cat_verified": false
   },
   "sight_glass_bezel": {
@@ -5151,17 +5329,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "304 bezel ring on 4 screws, high-temp gasket",
+   "note": "1/4 in 304 bezel ring on 4 screws, high-temp gasket",
    "design_temp_c": 150,
    "bbox_mm": [
-    127.2,
+    128.9,
     330.5,
     959.6,
     135.2,
     415.6,
     1044.7
    ],
-   "mass_kg": 0.23,
+   "mass_kg": 0.18,
    "mass_items": [],
    "catalog": null
   },
@@ -5194,10 +5372,10 @@
     }
    ],
    "catalog": "sight_glass",
-   "cat_maker": "Loring",
-   "cat_model": "1009080",
+   "cat_maker": "McMaster-Carr",
+   "cat_model": "8477K78 borosilicate 2-1/2 in (faceplate) + 84815K41 glass-ceramic (oven port)",
    "cat_desc": "Roaster sight-glass disc (in our 304 bezel)",
-   "cat_usd": 19.45,
+   "cat_usd": 40,
    "cat_verified": false
   },
   "quench_port": {
@@ -5302,9 +5480,9 @@
    "mass_items": [],
    "catalog": "probes",
    "cat_maker": "Omega",
-   "cat_model": "KQXL-18U-6 + 1/16 in EJ",
+   "cat_model": "KMQXL-125U-6 (bean) + 2 x KMQXL-062E-6 (air)",
    "cat_desc": "Type K: 1/8 in bean probe + 1/16 in exposed-junction air probes",
-   "cat_usd": 80,
+   "cat_usd": 230,
    "cat_verified": false
   },
   "bean_probe_port_1": {
@@ -5350,15 +5528,44 @@
     977.8,
     144.8,
     478.5,
-    1117.3
+    1089.8
    ],
    "mass_kg": 0.63,
    "mass_items": [],
    "catalog": "hand_knob",
-   "cat_maker": "generic",
-   "cat_model": "304 M8 star knob",
+   "cat_maker": "Kipp",
+   "cat_model": "K0150.540082",
    "cat_desc": "Star knob M8, 304",
-   "cat_usd": 8,
+   "cat_usd": 21.99,
+   "cat_verified": false
+  },
+  "exhaust_hood_latches": {
+   "name": "exhaust_hood_latches",
+   "subsystem": "air",
+   "layers": [
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "4 quarter-turn studs (wing head) + rivet-on receptacles under the skin (VET-1)",
+   "design_temp_c": 230,
+   "bbox_mm": [
+    158.8,
+    312.7,
+    1084.5,
+    305.9,
+    471.4,
+    1125.5
+   ],
+   "mass_kg": 0.01,
+   "mass_items": [],
+   "catalog": "quarter_turn",
+   "cat_maker": "Southco",
+   "cat_model": "82-series quarter-turn, stainless (PN TBC)",
+   "cat_desc": "Quarter-turn stud (wing head) + rivet-on receptacle, stainless: exhaust hood (0087)",
+   "cat_usd": 9,
    "cat_verified": false
   },
   "exhaust_hood": {
@@ -5375,13 +5582,13 @@
    "design_temp_c": 230,
    "bbox_mm": [
     148.3,
-    328.7,
+    308.7,
     1079.7,
     354.3,
-    453.6,
+    471.8,
     1222.1
    ],
-   "mass_kg": 1.51,
+   "mass_kg": 1.53,
    "mass_items": [],
    "catalog": null
   },
@@ -6519,10 +6726,10 @@
     }
    ],
    "catalog": "drum_gearmotor",
-   "cat_maker": "generic",
-   "cat_model": "NMRV040-30 + IEC71",
+   "cat_maker": "Motovario + NORD",
+   "cat_model": "NMRV040 i=30 PAM 71B14 18 mm hollow + NORD 71 S/4 IEC B14 C105 (32010053)",
    "cat_desc": "Worm gearbox NMRV040 30:1 + 0.25 kW IEC 71 3-ph motor",
-   "cat_usd": 180,
+   "cat_usd": 550,
    "cat_verified": false
   },
   "drum_motor": {
@@ -6555,10 +6762,10 @@
     }
    ],
    "catalog": "drum_gearmotor",
-   "cat_maker": "generic",
-   "cat_model": "NMRV040-30 + IEC71",
+   "cat_maker": "Motovario + NORD",
+   "cat_model": "NMRV040 i=30 PAM 71B14 18 mm hollow + NORD 71 S/4 IEC B14 C105 (32010053)",
    "cat_desc": "Worm gearbox NMRV040 30:1 + 0.25 kW IEC 71 3-ph motor",
-   "cat_usd": 180,
+   "cat_usd": 550,
    "cat_verified": false
   },
   "drive_stand": {
@@ -6582,7 +6789,7 @@
     404.8,
     776.3
    ],
-   "mass_kg": 4.38,
+   "mass_kg": 4.36,
    "mass_items": [],
    "catalog": null
   },
@@ -6621,20 +6828,49 @@
    "fidelity": "L1",
    "evidence": "",
    "material": "stainless",
-   "source": "make",
-   "note": "1-1/2 x 1/4 in flat-bar torque arm, gearbox foot to the stand, rubber-bushed (0065)",
+   "source": "laser",
+   "note": "3/16 in torque arm bent into a C: bottom flange 2 x M8 into the stand plate, top flange 1 x M6 up into the gearbox foot through a rubber bush (0065, VET-1)",
    "design_temp_c": 60,
    "bbox_mm": [
     666.5,
-    301.6,
+    304.8,
     776.3,
     704.6,
-    308.0,
+    336.8,
     868.6
    ],
-   "mass_kg": 0.18,
+   "mass_kg": 0.21,
    "mass_items": [],
    "catalog": null
+  },
+  "drive_torque_arm_bolts": {
+   "name": "drive_torque_arm_bolts",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M8 x 12 into the stand plate, 1 x M6 x 12 + rubber bush into the gearbox foot, A2-70",
+   "design_temp_c": null,
+   "bbox_mm": [
+    669.0,
+    318.3,
+    769.1,
+    702.1,
+    331.3,
+    875.9
+   ],
+   "mass_kg": 0.02,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
   },
   "drive_stand_bolts": {
    "name": "drive_stand_bolts",
@@ -6652,7 +6888,7 @@
     468.2,
     209.8,
     741.3,
-    745.5,
+    713.5,
     399.8,
     787.9
    ],
@@ -6689,10 +6925,40 @@
    "mass_kg": 0.46,
    "mass_items": [],
    "catalog": "duct_4in",
-   "cat_maker": "automotive exhaust suppliers",
-   "cat_model": "T304 4.0 x 0.065",
+   "cat_maker": "Vibrant Performance",
+   "cat_model": "2644 straight + 13044 90 deg",
    "cat_desc": "4.0 in OD T304 tube + mandrel bends + cleanout ports",
-   "cat_usd": 300,
+   "cat_usd": 260,
+   "cat_verified": false
+  },
+  "hot_air_duct_gasket": {
+   "name": "hot_air_duct_gasket",
+   "subsystem": "air",
+   "layers": [
+    "air",
+    "heat"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "ceramic",
+   "source": "buy",
+   "note": "1/8 in ceramic fibre rope round the neck in the shell's slot, high-temperature cement (VET-1)",
+   "design_temp_c": 320,
+   "bbox_mm": [
+    365.3,
+    245.0,
+    791.6,
+    412.5,
+    364.6,
+    805.6
+   ],
+   "mass_kg": 0.01,
+   "mass_items": [],
+   "catalog": "ceramic_rope",
+   "cat_maker": "any refractory supplier",
+   "cat_model": "1/8 in ceramic fibre rope, 10 ft (PN TBC)",
+   "cat_desc": "Ceramic fibre rope 1/8 in (2300 F) + high-temperature cement: the hot-air neck's slip joint in the housing slot (0087)",
+   "cat_usd": 15,
    "cat_verified": false
   },
   "firewall_board": {
@@ -6719,10 +6985,10 @@
    "mass_items": [],
    "catalog": "fiber_board",
    "surface_temp_c": 150,
-   "cat_maker": "any refractory supplier",
-   "cat_model": "1 in x 24 x 36 board",
+   "cat_maker": "Lynn Manufacturing",
+   "cat_model": "1021 Kaowool board 1 x 24 x 36 in",
    "cat_desc": "Ceramic fiber board 1 in, 2300 F (oven lining + firewall)",
-   "cat_usd": 45,
+   "cat_usd": 150,
    "cat_verified": false
   },
   "drum_deck_plate": {
@@ -6743,11 +7009,11 @@
     140.0,
     72.8,
     762.0,
-    735.5,
+    750.5,
     536.8,
     766.8
    ],
-   "mass_kg": 9.66,
+   "mass_kg": 9.64,
    "mass_items": [],
    "catalog": null
   },
@@ -7179,10 +7445,10 @@
    "catalog": "chaff_can",
    "volume_l": 1.8800928540653996,
    "temp_source": "airflow model, hottest case (decision 0011)",
-   "cat_maker": "generic",
-   "cat_model": "304 can 8 in",
+   "cat_maker": "Vollrath",
+   "cat_model": "78780 (+ our latch ring and bails)",
    "cat_desc": "8 in 304 chaff can with cam-latch ring and handles",
-   "cat_usd": 50,
+   "cat_usd": 44,
    "cat_verified": false
   },
   "rear_deck_plate": {
@@ -7198,14 +7464,14 @@
    "note": "2.7 mm rear deck plate between the deck long rails, on the rear cross member and the end rail, 4 x M6 through-bolts; carries the exhaust tower (0019) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    738.5,
+    722.5,
     40.1,
     762.0,
     1077.0,
     569.5,
     764.7
    ],
-   "mass_kg": 3.22,
+   "mass_kg": 3.28,
    "mass_items": [],
    "catalog": null
   },
@@ -7238,10 +7504,10 @@
    "bend_mitred": false,
    "tube_od_mm": 79.19999999999999,
    "temp_source": "airflow model, hottest case (decision 0011)",
-   "cat_maker": "automotive exhaust suppliers",
-   "cat_model": "T304 4.0 x 0.065",
+   "cat_maker": "Vibrant Performance",
+   "cat_model": "2644 straight + 13044 90 deg",
    "cat_desc": "4.0 in OD T304 tube + mandrel bends + cleanout ports",
-   "cat_usd": 300,
+   "cat_usd": 260,
    "cat_verified": false
   },
   "fan_inlet_wrap": {
@@ -7268,10 +7534,39 @@
    "mass_kg": 0.22,
    "mass_items": [],
    "catalog": "fiber_blanket",
-   "cat_maker": "any refractory supplier",
-   "cat_model": "1 in x 24 in roll, 8 lb",
+   "cat_maker": "Sterling Seal",
+   "cat_model": "2300CFB8LB1X24X25X1",
    "cat_desc": "Ceramic fiber blanket 1 in, 8 lb/ft^3 (housing)",
-   "cat_usd": 60,
+   "cat_usd": 158,
+   "cat_verified": false
+  },
+  "fan_inlet_wrap_bands": {
+   "name": "fan_inlet_wrap_bands",
+   "subsystem": "air",
+   "layers": [
+    "air"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x 304 annular end rings (laser, 16 ga) closing the jacket (the top one crimped in) + a 304 band clamp on the duct at the lower end (VET-1)",
+   "design_temp_c": 200,
+   "bbox_mm": [
+    784.6,
+    398.6,
+    852.6,
+    930.6,
+    587.6,
+    1041.6
+   ],
+   "mass_kg": 0.25,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
    "cat_verified": false
   },
   "fan_inlet_bleed": {
@@ -7298,10 +7593,10 @@
    "mass_kg": 1.55,
    "mass_items": [],
    "catalog": "fan_inlet_bleed",
-   "cat_maker": "any",
-   "cat_model": "1 in NPT 304 ball valve + bung",
+   "cat_maker": "Proflow Dynamics",
+   "cat_model": "1 in 2-piece full-port 304 ball valve",
    "cat_desc": "Fan-inlet bleed: 1 in 304 ball valve on a bolt-on saddle, no weld (room air into the fan inlet to hold <= 165 C; needs ~0.2-0.3 in^2 open)",
-   "cat_usd": 25,
+   "cat_usd": 19.32,
    "cat_verified": false
   },
   "fan_inlet_tc_well": {
@@ -7425,10 +7720,10 @@
    "mass_items": [],
    "catalog": "tee_4in",
    "temp_source": "airflow model, hottest case (decision 0011)",
-   "cat_maker": "generic",
-   "cat_model": "304 tee 4 in",
-   "cat_desc": "4 in 304 tee with blanked branch, V-band ends (recirculation reserved)",
-   "cat_usd": 60,
+   "cat_maker": "Steel & O'Brien",
+   "cat_model": "7MP-4-304 clamp tee + 16AMP-4 cap",
+   "cat_desc": "4 in 304 tee with blanked branch, tri-clamp ends (stock; 0087: was V-band) (recirculation reserved)",
+   "cat_usd": 158,
    "cat_verified": false
   },
   "stack": {
@@ -7634,6 +7929,31 @@
    "mass_items": [],
    "catalog": null
   },
+  "hopper_bracket": {
+   "name": "hopper_bracket",
+   "subsystem": "drum",
+   "layers": [
+    "drum",
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "3/16 in 304 L bracket (1 bend): 2 x M5 into the faceplate's front, the hopper's bayonet collar on its top arm (VET-1)",
+   "design_temp_c": 80,
+   "bbox_mm": [
+    12.5,
+    208.7,
+    1050.5,
+    135.2,
+    308.7,
+    1240.5
+   ],
+   "mass_kg": 1.09,
+   "mass_items": [],
+   "catalog": null
+  },
   "hopper_chute": {
    "name": "hopper_chute",
    "subsystem": "drum",
@@ -7684,7 +8004,7 @@
     473.8,
     590.0
    ],
-   "mass_kg": 2.74,
+   "mass_kg": 2.73,
    "mass_items": [],
    "catalog": null
   },
@@ -7992,7 +8312,7 @@
    "bbox_mm": [
     -80.8,
     134.8,
-    483.0,
+    481.0,
     49.2,
     349.8,
     586.9
@@ -8011,10 +8331,39 @@
     }
    ],
    "catalog": "agitator_motor",
-   "cat_maker": "generic",
-   "cat_model": "5IK40 + 5GU-150K",
+   "cat_maker": "Oriental Motor",
+   "cat_model": "5IK40GN-AW2U + 5GN150KA",
    "cat_desc": "120 V 40 W gearmotor ~12 rpm + shear pin (0053: was 180 W; torque check)",
-   "cat_usd": 70,
+   "cat_usd": 250,
+   "cat_verified": false
+  },
+  "agitator_mount_spacers": {
+   "name": "agitator_mount_spacers",
+   "subsystem": "cooling",
+   "layers": [
+    "cooling"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "4 x 304 round spacer 14 mm OD x 12 mm, 8.4 mm bore: air gap between the gearhead and the shelf (VET-1)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    -79.6,
+    261.0,
+    575.0,
+    8.0,
+    348.6,
+    587.0
+   ],
+   "mass_kg": 0.03,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
    "cat_verified": false
   },
   "cooling_fan": {
@@ -8078,13 +8427,13 @@
     491.2,
     587.0
    ],
-   "mass_kg": 0.96,
+   "mass_kg": 0.95,
    "mass_items": [],
    "catalog": "hvac_boot",
-   "cat_maker": "generic HVAC",
-   "cat_model": "4 x 10 x 4 in end boot",
+   "cat_maker": "Imperial",
+   "cat_model": "GV0651",
    "cat_desc": "90 deg HVAC end boot, rectangular top to a 4 in round collar, galvanized (the cooling air peaks ~160 C for ~10 s): plenum slot to the cooling blower's inlet (0071)",
-   "cat_usd": 15,
+   "cat_usd": 21.99,
    "cat_verified": false
   },
   "cooling_mesh_basket": {
@@ -8325,6 +8674,31 @@
    "cat_usd": 3.0,
    "cat_verified": false
   },
+  "gas_pipe_bracket": {
+   "name": "gas_pipe_bracket",
+   "subsystem": "gas",
+   "layers": [
+    "heat",
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "painted",
+   "source": "laser",
+   "note": "3/16 in plate bent into an L (laser + 1 bend): foot 2 x M8 through the -Y base rail and its tee gusset, leg up beside the QD nipple; 1/2 in pipe U-bolt (1/4-20, nuts behind the leg) (VET-1) (painted)",
+   "design_temp_c": 60,
+   "bbox_mm": [
+    703.8,
+    12.8,
+    200.0,
+    778.5,
+    58.8,
+    461.6
+   ],
+   "mass_kg": 0.53,
+   "mass_items": [],
+   "catalog": null
+  },
   "drive_guard": {
    "name": "drive_guard",
    "subsystem": "drum",
@@ -8346,7 +8720,7 @@
     407.8,
     995.1
    ],
-   "mass_kg": 2.1,
+   "mass_kg": 2.16,
    "mass_items": [],
    "catalog": null
   },
@@ -8421,7 +8795,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "ignition box (16 ga mild steel, gasketed lid) holding the DSI flame safeguard by the burner; hung from deck cross member 1 (0036) (painted)",
+   "note": "ignition box body, 16 ga, 4 sides bent up, holding the DSI flame safeguard by the burner (0036, VET-1) (painted)",
    "design_temp_c": 60,
    "bbox_mm": [
     554.8,
@@ -8429,13 +8803,13 @@
     540.0,
     732.8,
     227.0,
-    762.0
+    667.0
    ],
-   "mass_kg": 2.83,
+   "mass_kg": 1.4,
    "mass_items": [
     {
      "label": "16 ga 304 box (solid)",
-     "kg": 2.607,
+     "kg": 1.173,
      "source": "solid"
     },
     {
@@ -8450,6 +8824,56 @@
    "cat_desc": "Ignition box by the burner for the DSI flame safeguard: 16 ga 304, folded, gasketed lid, 7 x 5 x 3 in (the 35-60 is 5.69 x 3.94 x 1.87 in), under the deck (keeps the spark lead under 3 ft)",
    "cat_usd": 40,
    "cat_verified": false
+  },
+  "ignition_box_lid": {
+   "name": "ignition_box_lid",
+   "subsystem": "controls",
+   "layers": [
+    "controls",
+    "heat"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "ignition box lid, 16 ga, edges turned down 15 mm over the body, gasketed, 4 x M4 (VET-1)",
+   "design_temp_c": 60,
+   "bbox_mm": [
+    553.0,
+    98.2,
+    653.5,
+    734.6,
+    227.0,
+    668.5
+   ],
+   "mass_kg": 0.35,
+   "mass_items": [],
+   "catalog": null
+  },
+  "ignition_box_hanger": {
+   "name": "ignition_box_hanger",
+   "subsystem": "controls",
+   "layers": [
+    "controls",
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "16 ga hanger strap: 2 rivets to the box's +Y side, foot under the drum deck plate, 2 x M6 into tapped holes (VET-1)",
+   "design_temp_c": 60,
+   "bbox_mm": [
+    623.8,
+    198.5,
+    560.0,
+    663.8,
+    228.5,
+    762.0
+   ],
+   "mass_kg": 0.11,
+   "mass_items": [],
+   "catalog": null
   },
   "cable_posts": {
    "name": "cable_posts",
@@ -8597,6 +9021,96 @@
    "cat_usd": 120,
    "cat_verified": false
   },
+  "asm_bolts_liner_float": {
+   "name": "asm_bolts_liner_float",
+   "subsystem": "heat",
+   "layers": [
+    "heat",
+    "air"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "6 x M6 x 40 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    325.4,
+    229.5,
+    537.6,
+    548.8,
+    380.1,
+    689.8
+   ],
+   "mass_kg": 0.08,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_oven_floor": {
+   "name": "asm_bolts_oven_floor",
+   "subsystem": "heat",
+   "layers": [
+    "heat"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "4 x M8 x 20 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    277.0,
+    227.5,
+    472.5,
+    507.8,
+    382.1,
+    497.8
+   ],
+   "mass_kg": 0.08,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_dstandoff": {
+   "name": "asm_bolts_dstandoff",
+   "subsystem": "drum",
+   "layers": [
+    "drum",
+    "structure",
+    "heat"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M8 A2 threaded rod (DIN 976) x 84 mm",
+   "design_temp_c": null,
+   "bbox_mm": [
+    296.0,
+    210.8,
+    682.8,
+    304.0,
+    398.8,
+    766.8
+   ],
+   "mass_kg": 0.07,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
   "asm_bolts_dplate_rear": {
    "name": "asm_bolts_dplate_rear",
    "subsystem": "drum",
@@ -8612,10 +9126,10 @@
    "note": "2 x M8 x 20 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    721.5,
+    728.5,
     104.8,
     746.8,
-    737.5,
+    744.5,
     504.8,
     772.1
    ],
@@ -8641,11 +9155,11 @@
    "note": "4 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    740.5,
-    106.8,
+    728.5,
+    151.8,
     709.7,
     1065.9,
-    502.8,
+    457.8,
     770.0
    ],
    "mass_kg": 0.13,
@@ -8825,6 +9339,36 @@
     830.0
    ],
    "mass_kg": 0.07,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_hopper_bracket": {
+   "name": "asm_bolts_hopper_bracket",
+   "subsystem": "drum",
+   "layers": [
+    "drum",
+    "structure"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M5 A2-70 ISO 4017 screw, tapped x 8 mm",
+   "design_temp_c": null,
+   "bbox_mm": [
+    127.0,
+    224.7,
+    1065.9,
+    138.5,
+    292.7,
+    1075.1
+   ],
+   "mass_kg": 0.0,
    "mass_items": [],
    "catalog": "fasteners",
    "cat_maker": "any",
@@ -9073,6 +9617,65 @@
    "cat_usd": 120,
    "cat_verified": false
   },
+  "asm_bolts_agit_mount": {
+   "name": "asm_bolts_agit_mount",
+   "subsystem": "cooling",
+   "layers": [
+    "cooling",
+    "controls"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "4 x M8 A2-70 ISO 4762 cap screw into an M8 self-clinching nut (PEM CLS-M8-2, flush top) x 75 mm",
+   "design_temp_c": null,
+   "bbox_mm": [
+    -80.1,
+    261.5,
+    509.7,
+    8.5,
+    348.1,
+    590.0
+   ],
+   "mass_kg": 0.13,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_inlet_boot": {
+   "name": "asm_bolts_inlet_boot",
+   "subsystem": "cooling",
+   "layers": [
+    "cooling"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "6 x M5 x 16 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    -76.6,
+    412.3,
+    575.5,
+    45.9,
+    460.0,
+    595.0
+   ],
+   "mass_kg": 0.03,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
   "asm_bolts_encl_brk0": {
    "name": "asm_bolts_encl_brk0",
    "subsystem": "cart",
@@ -9088,10 +9691,10 @@
    "design_temp_c": null,
    "bbox_mm": [
     817.0,
-    1.0,
+    11.0,
     184.8,
     853.0,
-    17.0,
+    27.0,
     210.1
    ],
    "mass_kg": 0.04,
@@ -9118,13 +9721,103 @@
    "design_temp_c": null,
    "bbox_mm": [
     864.0,
-    1.0,
+    11.0,
     184.8,
     900.0,
-    17.0,
+    27.0,
     210.1
    ],
    "mass_kg": 0.04,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_gas_post": {
+   "name": "asm_bolts_gas_post",
+   "subsystem": "gas",
+   "layers": [
+    "heat",
+    "structure"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M8 x 60 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    743.5,
+    19.0,
+    144.8,
+    776.5,
+    35.0,
+    210.1
+   ],
+   "mass_kg": 0.07,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_drive_guard": {
+   "name": "asm_bolts_drive_guard",
+   "subsystem": "drum",
+   "layers": [
+    "drum",
+    "structure"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "6 x M6 A2-70 ISO 4017 screw, tapped x 10 mm",
+   "design_temp_c": null,
+   "bbox_mm": [
+    502.1,
+    211.8,
+    767.8,
+    620.8,
+    397.8,
+    781.8
+   ],
+   "mass_kg": 0.03,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_ign_hanger": {
+   "name": "asm_bolts_ign_hanger",
+   "subsystem": "controls",
+   "layers": [
+    "controls",
+    "structure"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M6 A2 threaded rod (DIN 976) x 15 mm",
+   "design_temp_c": null,
+   "bbox_mm": [
+    630.8,
+    207.5,
+    751.5,
+    656.8,
+    213.5,
+    766.8
+   ],
+   "mass_kg": 0.01,
    "mass_items": [],
    "catalog": "fasteners",
    "cat_maker": "any",
@@ -9193,8 +9886,8 @@
      672.67325
     ],
     [
-     801.6125,
-     462.75329999999997,
+     818.7482277141509,
+     448.9285317981443,
      672.67325
     ],
     [
@@ -9571,8 +10264,8 @@
     "a": {
      "part": "exhaust_tee_lower",
      "center": [
-      678.6290591117009,
-      462.75329999999997,
+      700.8799570899446,
+      413.82870967915585,
       672.67325
      ],
      "normal": [
@@ -9589,8 +10282,8 @@
     "b": {
      "part": "cyclone",
      "center": [
-      678.6290591117009,
-      462.75329999999997,
+      700.8799570899446,
+      413.82870967915585,
       672.67325
      ],
      "normal": [
@@ -10354,12 +11047,12 @@
       669.0
      ],
      [
-      475.8,
+      462.8,
       543.1,
       669.0
      ],
      [
-      475.8,
+      462.8,
       459.1,
       625.8
      ]
@@ -10658,12 +11351,12 @@
       669.0
      ],
      [
-      498.8,
+      480.8,
       543.1,
       669.0
      ],
      [
-      498.8,
+      480.8,
       459.1,
       625.8
      ]
@@ -10949,7 +11642,7 @@
     0
    ],
    "b": [
-    1092.6,
+    1089.1,
     741.7399999999999,
     0
    ],
@@ -10958,17 +11651,17 @@
     1,
     0
    ],
-   "value_mm": 1438.3
+   "value_mm": 1434.8
   },
   {
    "label": "Overall width",
    "a": [
-    1212.6,
+    1209.1,
     -12.140000000000008,
     0
    ],
    "b": [
-    1212.6,
+    1209.1,
     621.7399999999999,
     0
    ],
@@ -10982,12 +11675,12 @@
   {
    "label": "Overall height",
    "a": [
-    1212.6,
+    1209.1,
     741.7399999999999,
     0
    ],
    "b": [
-    1212.6,
+    1209.1,
     741.7399999999999,
     1982.0
    ],
@@ -11078,19 +11771,19 @@
  "fidelity": {
   "by_level": {
    "L0": 0,
-   "L1": 205,
-   "L2": 110,
+   "L1": 215,
+   "L2": 124,
    "L3": 1
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 184.1,
-   "L2": 50.4,
+   "L1": 185.6,
+   "L2": 51.3,
    "L3": 1.2
   },
   "typed_masses": 21,
   "catalog_verified": 10,
-  "catalog_total": 117,
+  "catalog_total": 126,
   "params_assumed": 89,
   "physics": [
    {
@@ -11289,7 +11982,7 @@
    "joints_unmodelled": 16,
    "fasteners_unsized": 25,
    "welds": 0,
-   "mass_estimate_parts": 37,
+   "mass_estimate_parts": 39,
    "mass_real_frac": 0.92
   }
  },
@@ -11569,15 +12262,15 @@
   },
   {
    "name": "drum_deck_plate: bending at the transport factor (plate model)",
-   "value": 7.817723825696643,
+   "value": 9.177139261666992,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "4.8 mm painted, 67 kg carried, 32 MPa at 2 g (PHY-70)"
+   "note": "4.8 mm painted, 67 kg carried, 27 MPa at 2 g (PHY-70)"
   },
   {
    "name": "drum_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.630979578657287,
+   "value": 0.39137389692748736,
    "unit": "mm",
    "limit": "<= 2.4 mm (span/250)",
    "passed": 1.0,
@@ -11585,15 +12278,15 @@
   },
   {
    "name": "hot_subplate: bending at the transport factor (plate model)",
-   "value": 10.13726049324703,
+   "value": 10.572890525389244,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "4.8 mm painted, 61 kg carried, 25 MPa at 2 g (PHY-70)"
+   "note": "4.8 mm painted, 59 kg carried, 24 MPa at 2 g (PHY-70)"
   },
   {
    "name": "hot_subplate: deflection at 1 g (plate model)",
-   "value": 0.31190308223431973,
+   "value": 0.299051880435457,
    "unit": "mm",
    "limit": "<= 1.8 mm (span/250)",
    "passed": 1.0,
@@ -11601,15 +12294,15 @@
   },
   {
    "name": "rear_deck_plate: bending at the transport factor (plate model)",
-   "value": 3.926080244394546,
+   "value": 6.246625960576737,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "2.7 mm painted, 30 kg carried, 64 MPa at 2 g (PHY-70)"
+   "note": "2.7 mm painted, 30 kg carried, 40 MPa at 2 g (PHY-70)"
   },
   {
    "name": "rear_deck_plate: deflection at 1 g (plate model)",
-   "value": 1.1166734706072534,
+   "value": 0.49464258158528146,
    "unit": "mm",
    "limit": "<= 2.1 mm (span/250)",
    "passed": 1.0,
@@ -11617,7 +12310,7 @@
   },
   {
    "name": "front_shelf_plate: bending at the transport factor (plate model)",
-   "value": 49.860071998449385,
+   "value": 49.86636374272111,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
@@ -11625,7 +12318,7 @@
   },
   {
    "name": "front_shelf_plate: deflection at 1 g (plate model)",
-   "value": 0.047580270936047754,
+   "value": 0.04757316345502855,
    "unit": "mm",
    "limit": "<= 1.4 mm (span/250)",
    "passed": 1.0,
@@ -11633,19 +12326,19 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 109.17950932622342,
+   "value": 110.8155995698715,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
-   "note": "static 82 kg x 1.33; CoM 18.4 in from the front"
+   "note": "static 83 kg x 1.33; CoM 18.3 in from the front"
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 104.57267690014008,
+   "value": 106.24269888206867,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
-   "note": "static 79 kg x 1.33; CoM 18.5 in from the front"
+   "note": "static 80 kg x 1.33; CoM 18.4 in from the front"
   },
   {
    "name": "Every lift-off group is a one-person lift",
@@ -11657,27 +12350,27 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 13.557806713501819,
+   "value": 13.504278011499563,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 26.6 in high, 237 kg; push-to-tip 392 N at the handle"
+   "note": "worst left (-Y); CoM 26.6 in high, 239 kg; push-to-tip 394 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 13.557806713501819,
+   "value": 13.504278011499563,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 26.6 in high, 237 kg; push-to-tip 392 N at the handle"
+   "note": "worst left (-Y); CoM 26.6 in high, 239 kg; push-to-tip 394 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 13.612425025199418,
+   "value": 13.544660100886057,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 26.0 in high, 224 kg; push-to-tip 364 N at the handle"
+   "note": "worst left (-Y); CoM 26.0 in high, 226 kg; push-to-tip 366 N at the handle"
   },
   {
    "name": "Overall width rolling (incl. caster swivel)",
@@ -11829,7 +12522,15 @@
    "unit": "parts outside",
    "limit": "0",
    "passed": false,
-   "note": "152 made parts; outside: housing_shell, housing_skin, housing_front_ring, drum_rear_seal_ring, drum_shaft, cyclone_bracket, hopper, agitator_shaft; accepted shop work: drum_pipe (0079)"
+   "note": "160 made parts; outside: housing_shell, housing_skin, housing_front_ring, drum_rear_seal_ring, drum_shaft, cyclone_bracket, hopper, agitator_shaft; accepted shop work: drum_pipe (0079)"
+  },
+  {
+   "name": "Flat parts can be cut as drawn (edges, webs, gauges, holes)",
+   "value": 8,
+   "unit": "parts",
+   "limit": "0",
+   "passed": false,
+   "note": "39 flat profiles; deck_corner_0: 9.0 mm hole 2.8 mm from the edge (needs 4.8); housing_front_flange: fasteners to housing_skin not chosen; rear_bulkhead: fasteners to housing_shell not chosen; faceplate: fasteners to door_throat not chosen; faceplate_lower: 2 bolt holes drawn, the joints need 3; door_throat: fasteners to faceplate not chosen; sight_glass_bezel: 0 bolt holes drawn, the joints need 4; drum_deck_plate: 10 bolt holes drawn, the joints need 14 (0082)"
   },
   {
    "name": "Exhaust take-off speed vs bean terminal velocity",
@@ -11841,7 +12542,7 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.565288584828837,
+   "value": 3.581369748403162,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -11849,7 +12550,7 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 11.649260588016304,
+   "value": 11.62072040011463,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -11857,7 +12558,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.7916892985597953,
+   "value": 0.7906441788216857,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
