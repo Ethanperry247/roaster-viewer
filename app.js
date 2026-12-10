@@ -123,6 +123,7 @@ if (VARIANT.startsWith("1kg")) document.getElementById("brand-sub").textContent 
   "1kg-low": "0.3–1 kg gas hot-air drum roaster (variant, oven in the lower frame)",
 }[VARIANT] ?? "0.3–1 kg gas hot-air drum roaster (variant)";
 if (VARIANT === "5lb-low") document.getElementById("brand-sub").textContent = "1–5 lb gas hot-air drum roaster (new low layout, design in progress)";
+if (VARIANT === "5lb-low-rc") document.getElementById("brand-sub").textContent = "1–5 lb gas hot-air drum roaster (study: hopper on the exhaust, blower on the cyclone)";
 let meta, gltf, cfd = null;
 try {
   [gltf, meta] = await Promise.all([
