@@ -1346,7 +1346,7 @@
   {
    "process": "laser",
    "material": "stainless",
-   "parts": 45
+   "parts": 48
   },
   {
    "process": "laser",
@@ -1356,7 +1356,7 @@
   {
    "process": "make",
    "material": "stainless",
-   "parts": 27
+   "parts": 26
   },
   {
    "process": "fab-shop",
@@ -1604,7 +1604,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "pull-out chaff drawer, front of the plenum"
+    "note": "pull-out chaff drawer, front of the plenum: 16 ga 304, one blank with four sides bent up, a finger hole in the front, a 90 mm hole round the agitator drive"
    }
   ],
   [
@@ -1868,7 +1868,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "3/16 in 304 drop door with silicone gasket on the stepped lower face, top hinge, lift tab + latch (0049)"
+    "note": "3/16 in 304 drop door with silicone gasket on the stepped lower face, top hinge, lift tab bent out at the bottom + latch (0049)"
    }
   ],
   [
@@ -2148,7 +2148,15 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "16 ga 304 hood, 31 in^2 opening, 4 in V-band outlet collar on the rear wall (0021)"
+    "note": "16 ga 304 hood, 31 in^2 opening: one blank, top and four walls bent down, corners closed with riveted 16 ga corner angles (0021)"
+   }
+  ],
+  [
+   "exhaust_hood_tabs",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "4 x 16 ga 304 latch clips, one bend: a leg riveted to the hood's side wall (2 rivets), the tab carrying a quarter-turn stud (VET-1)"
    }
   ],
   [
@@ -2156,7 +2164,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "slide-out 304 perforated screen, 1/8 in holes; pull tab at the front"
+    "note": "slide-out 16 ga 304 screen perforated 1/8 in (the perforation by the cutter's pattern, not drawn); pull tab bent up at the front"
    }
   ],
   [
@@ -2196,7 +2204,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "hinged, gasketed, latched side door with 1 in board backing; door switch interlock"
+    "note": "1/4 in 304 plate: hinged, gasketed, draw-latched side door with 1 in board backing (4 x M5); door switch interlock key on 2 x M5"
    }
   ],
   [
@@ -2284,7 +2292,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "16 ga 304 cone hopper (~5.7 L), rolled rim, slide gate with limit switch (ZS-301), bayonet collar onto the chute"
+    "note": "16 ga 304 cone hopper (~5.7 L): cone rolled from one blank (riveted seam), flat rim ring, rolled neck on a flat top plate riveted to the slide-gate guide (VET-1"
    }
   ],
   [
@@ -2301,6 +2309,22 @@
     "process": "make",
     "material": "stainless",
     "note": "chute into the faceplate, away from the hood"
+   }
+  ],
+  [
+   "hopper_gate_blade",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "16 ga 304 gate blade, pull tab bent up with a finger hole; shown open; limit switch ZS-301 reads it (VET-1)"
+   }
+  ],
+  [
+   "hopper_gate_guide",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "16 ga 304 slide-gate guide, one blank, 4 bends: floor with the outlet hole, two walls, two return lips the blade slides under; 4 rivets up into the hopper's top"
    }
   ],
   [
@@ -2552,14 +2576,6 @@
    }
   ],
   [
-   "quench_port",
-   {
-    "process": "make",
-    "material": "stainless",
-    "note": "water quench port assembled from stock 1/4 in NPT 304 parts: bulkhead, ball valve, sprayer quick-connect (0040)"
-   }
-  ],
-  [
    "rear_bulkhead",
    {
     "process": "laser",
@@ -2604,7 +2620,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "16 ga 304 curved sliding discharge gate over a 3.5 in opening at the tray floor, in two guides riveted to the wall; bent handle tab with a phenolic knob (0073)"
+    "note": "16 ga 304 curved sliding discharge gate over a 3.5 in opening at the tray floor, in two guides riveted to the wall; bent-out handle tab with an 18 mm finger hol"
    }
   ],
   [
@@ -2644,7 +2660,7 @@
    {
     "process": "make",
     "material": "stainless",
-    "note": "removable 304 trier (sample scoop) with wood handle"
+    "note": "removable 304 trier (sample scoop): stock tube slotted open on top at the reach end, end crimped; hardwood dowel handle"
    }
   ],
   [

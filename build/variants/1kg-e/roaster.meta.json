@@ -4500,14 +4500,14 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "hinged, gasketed, latched side door with 1 in board backing; door switch interlock",
+   "note": "1/4 in 304 plate: hinged, gasketed, draw-latched side door with 1 in board backing (4 x M5); door switch interlock key on 2 x M5",
    "design_temp_c": 120,
    "bbox_mm": [
     130.0,
     419.1,
     678.5,
-    292.0,
-    459.1,
+    287.0,
+    425.4,
     822.8
    ],
    "mass_kg": 1.15,
@@ -5263,7 +5263,7 @@
     481.7,
     1301.5
    ],
-   "mass_kg": 3.02,
+   "mass_kg": 2.94,
    "mass_items": [],
    "catalog": null
   },
@@ -5566,17 +5566,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "3/16 in 304 drop door with silicone gasket on the stepped lower face, top hinge, lift tab + latch (0049)",
+   "note": "3/16 in 304 drop door with silicone gasket on the stepped lower face, top hinge, lift tab bent out at the bottom + latch (0049)",
    "design_temp_c": 150,
    "bbox_mm": [
-    147.5,
+    151.2,
     247.8,
     1005.4,
     191.2,
     361.7,
     1083.8
    ],
-   "mass_kg": 0.53,
+   "mass_kg": 0.42,
    "mass_items": [],
    "catalog": "hinge",
    "cat_maker": "Sugatsune (Lamp)",
@@ -5682,7 +5682,7 @@
    "fidelity": "L1",
    "evidence": "",
    "material": "stainless",
-   "source": "make",
+   "source": "buy",
    "note": "water quench port assembled from stock 1/4 in NPT 304 parts: bulkhead, ball valve, sprayer quick-connect (0040)",
    "design_temp_c": 150,
    "bbox_mm": [
@@ -5736,7 +5736,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "make",
-   "note": "removable 304 trier (sample scoop) with wood handle",
+   "note": "removable 304 trier (sample scoop): stock tube slotted open on top at the reach end, end crimped; hardwood dowel handle",
    "design_temp_c": null,
    "bbox_mm": [
     82.2,
@@ -5746,7 +5746,7 @@
     248.2,
     1107.0
    ],
-   "mass_kg": 0.82,
+   "mass_kg": 0.24,
    "mass_items": [],
    "catalog": null
   },
@@ -5849,9 +5849,9 @@
    "bbox_mm": [
     148.8,
     312.7,
-    1265.5,
+    1268.4,
     283.2,
-    471.4,
+    468.5,
     1306.5
    ],
    "mass_kg": 0.01,
@@ -5873,19 +5873,72 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "16 ga 304 hood, 29 in^2 opening, 4 in V-band outlet collar on the rear wall (0021)",
+   "note": "16 ga 304 hood, 29 in^2 opening: one blank, top and four walls bent down, corners closed with riveted 16 ga corner angles (0021)",
    "design_temp_c": 230,
    "bbox_mm": [
     138.3,
-    308.7,
+    328.7,
     1260.6,
-    318.7,
-    471.8,
+    293.7,
+    453.6,
     1403.1
    ],
-   "mass_kg": 1.4,
+   "mass_kg": 1.1,
    "mass_items": [],
    "catalog": null
+  },
+  "exhaust_hood_tabs": {
+   "name": "exhaust_hood_tabs",
+   "subsystem": "air",
+   "layers": [
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "4 x 16 ga 304 latch clips, one bend: a leg riveted to the hood's side wall (2 rivets), the tab carrying a quarter-turn stud (VET-1)",
+   "design_temp_c": 230,
+   "bbox_mm": [
+    144.8,
+    308.7,
+    1264.6,
+    287.2,
+    468.8,
+    1322.0
+   ],
+   "mass_kg": 0.04,
+   "mass_items": [],
+   "catalog": null
+  },
+  "exhaust_hood_collar": {
+   "name": "exhaust_hood_collar",
+   "subsystem": "air",
+   "layers": [
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "stock 4 in 304 V-band ferrule on a short flared stub, riveted through the hood's rear wall (6 rivets, high-temp sealant; 0015: no welds) (0021, VET-1)",
+   "design_temp_c": 230,
+   "bbox_mm": [
+    292.7,
+    351.6,
+    1312.7,
+    318.7,
+    430.8,
+    1391.9
+   ],
+   "mass_kg": 0.08,
+   "mass_items": [],
+   "catalog": "vband_4in",
+   "cat_maker": "generic",
+   "cat_model": "304 V-band 4.0 in",
+   "cat_desc": "4 in V-band clamp + flange sets",
+   "cat_usd": 35,
+   "cat_verified": false
   },
   "exhaust_screen": {
    "name": "exhaust_screen",
@@ -5897,7 +5950,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "slide-out 304 perforated screen, 1/8 in holes; pull tab at the front",
+   "note": "slide-out 16 ga 304 screen perforated 1/8 in (the perforation by the cutter's pattern, not drawn); pull tab bent up at the front",
    "design_temp_c": 230,
    "bbox_mm": [
     99.8,
@@ -5905,9 +5958,9 @@
     1306.7,
     290.2,
     450.1,
-    1323.5
+    1322.7
    ],
-   "mass_kg": 0.36,
+   "mass_kg": 0.28,
    "mass_items": [],
    "catalog": null
   },
@@ -7355,17 +7408,65 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "16 ga 304 cone hopper (~5.7 L), rolled rim, slide gate with limit switch (ZS-301), bayonet collar onto the chute",
+   "note": "16 ga 304 cone hopper (~5.7 L): cone rolled from one blank (riveted seam), flat rim ring, rolled neck on a flat top plate riveted to the slide-gate guide (VET-1)",
    "design_temp_c": null,
    "bbox_mm": [
     -81.7,
     137.1,
-    1421.5,
+    1426.5,
     161.7,
     380.4,
     1604.8
    ],
-   "mass_kg": 1.77,
+   "mass_kg": 1.11,
+   "mass_items": [],
+   "catalog": null
+  },
+  "hopper_gate_guide": {
+   "name": "hopper_gate_guide",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "16 ga 304 slide-gate guide, one blank, 4 bends: floor with the outlet hole, two walls, two return lips the blade slides under; 4 rivets up into the hopper's top plate (VET-1)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    2.5,
+    221.2,
+    1421.5,
+    77.5,
+    296.2,
+    1426.5
+   ],
+   "mass_kg": 0.07,
+   "mass_items": [],
+   "catalog": null
+  },
+  "hopper_gate_blade": {
+   "name": "hopper_gate_blade",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "16 ga 304 gate blade, pull tab bent up with a finger hole; shown open; limit switch ZS-301 reads it (VET-1)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    66.7,
+    223.2,
+    1423.2,
+    166.7,
+    294.2,
+    1453.2
+   ],
+   "mass_kg": 0.11,
    "mass_items": [],
    "catalog": null
   },
@@ -7737,10 +7838,10 @@
    "note": "16 ga 304 chute from the drop door into the tray, 36 deg",
    "design_temp_c": 220,
    "bbox_mm": [
-    -127.4,
+    -125.5,
     229.0,
     804.9,
-    169.8,
+    171.7,
     380.5,
     1044.0
    ],
@@ -9574,7 +9675,7 @@
    {
     "name": "hood -> exhaust duct",
     "a": {
-     "part": "exhaust_hood",
+     "part": "exhaust_hood_collar",
      "center": [
       318.66249999999997,
       391.15999999999997,
@@ -10467,7 +10568,7 @@
      ],
      [
       255.0,
-      459.1,
+      425.4,
       763.6
      ]
     ]
@@ -10814,18 +10915,18 @@
       850.0
      ],
      [
-      314.0,
+      309.0,
       543.1,
       850.0
      ],
      [
-      314.0,
-      471.1,
+      309.0,
+      471.4,
       850.0
      ],
      [
-      314.0,
-      451.1,
+      309.0,
+      451.4,
       767.0
      ]
     ]
@@ -11126,13 +11227,13 @@
  "fidelity": {
   "by_level": {
    "L0": 0,
-   "L1": 180,
+   "L1": 184,
    "L2": 127,
    "L3": 4
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 200.8,
+   "L1": 199.3,
    "L2": 36.2,
    "L3": 2.7
   },
@@ -11337,7 +11438,7 @@
    "joints_unmodelled": 16,
    "fasteners_unsized": 25,
    "welds": 0,
-   "mass_estimate_parts": 39,
+   "mass_estimate_parts": 41,
    "mass_real_frac": 0.92
   }
  },
@@ -11617,15 +11718,15 @@
   },
   {
    "name": "drum_deck_plate: bending at the transport factor (plate model)",
-   "value": 7.209098771606779,
+   "value": 7.4007190529637725,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "4.8 mm painted, 63 kg carried, 35 MPa at 2 g (PHY-70)"
+   "note": "4.8 mm painted, 62 kg carried, 34 MPa at 2 g (PHY-70)"
   },
   {
    "name": "drum_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.9868308124838482,
+   "value": 0.9707062833088558,
    "unit": "mm",
    "limit": "<= 2.4 mm (span/250)",
    "passed": 1.0,
@@ -11633,15 +11734,15 @@
   },
   {
    "name": "hot_subplate: bending at the transport factor (plate model)",
-   "value": 4.394711342456356,
+   "value": 4.418174069364872,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": 1.0,
-   "note": "3.2 mm painted, 88 kg carried, 57 MPa at 2 g (PHY-70)"
+   "note": "3.2 mm painted, 87 kg carried, 57 MPa at 2 g (PHY-70)"
   },
   {
    "name": "hot_subplate: deflection at 1 g (plate model)",
-   "value": 1.1989972565678269,
+   "value": 1.1795270382845124,
    "unit": "mm",
    "limit": "<= 2.5 mm (span/250)",
    "passed": 1.0,
@@ -11681,15 +11782,15 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 91.88250703856893,
+   "value": 91.10296776023353,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
-   "note": "static 69 kg x 1.33; CoM 19.6 in from the front"
+   "note": "static 68 kg x 1.33; CoM 19.6 in from the front"
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 84.44665305845791,
+   "value": 83.95647267690775,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -11705,27 +11806,27 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 11.34056792558118,
+   "value": 11.387587676119793,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 29.7 in high, 241 kg; push-to-tip 371 N at the handle"
+   "note": "worst left (-Y); CoM 29.6 in high, 239 kg; push-to-tip 368 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 11.34056792558118,
+   "value": 11.387587676119793,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 29.7 in high, 241 kg; push-to-tip 371 N at the handle"
+   "note": "worst left (-Y); CoM 29.6 in high, 239 kg; push-to-tip 368 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 12.184556103297703,
+   "value": 12.217003741901241,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 28.4 in high, 224 kg; push-to-tip 353 N at the handle"
+   "note": "worst left (-Y); CoM 28.3 in high, 222 kg; push-to-tip 352 N at the handle"
   },
   {
    "name": "Overall width rolling (incl. caster swivel)",
@@ -11857,15 +11958,15 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.641800975253592,
+   "value": 3.6829060999375303,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
-   "note": "worst deck_long_rail_left: 87 MPa (transport)"
+   "note": "worst deck_long_rail_left: 86 MPa (transport)"
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 14.218085670118807,
+   "value": 14.28141042337894,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -11873,7 +11974,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 1.4700173945215202,
+   "value": 1.457481448365454,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
