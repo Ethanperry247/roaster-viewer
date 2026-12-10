@@ -26,8 +26,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 9.07,
-   "frame_stress_mpa": 35.0,
+   "frame_sf": 9.04,
+   "frame_stress_mpa": 35.1,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -96,8 +96,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 4.09,
-   "frame_stress_mpa": 77.6,
+   "frame_sf": 4.08,
+   "frame_stress_mpa": 77.7,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -166,7 +166,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 22.68,
+   "frame_sf": 22.67,
    "frame_stress_mpa": 14.0,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -201,7 +201,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 25.42,
+   "frame_sf": 25.41,
    "frame_stress_mpa": 12.5,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -306,7 +306,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.58,
+   "frame_sf": 8.57,
    "frame_stress_mpa": 37.0,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -341,7 +341,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.55,
+   "frame_sf": 8.54,
    "frame_stress_mpa": 37.1,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -888,8 +888,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 14.4,
-   "frame_stress_mpa": 22.0,
+   "frame_sf": 14.35,
+   "frame_stress_mpa": 22.1,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -958,7 +958,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 28.8,
+   "frame_sf": 28.71,
    "frame_stress_mpa": 11.0,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -1565,7 +1565,7 @@
    "group": "cart_deck",
    "surface_temp_c": 20.6,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.95,
+   "frame_sf": 7.94,
    "frame_stress_mpa": 39.9,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -1740,7 +1740,7 @@
    "group": "cart_deck",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 13.11,
+   "frame_sf": 13.12,
    "frame_stress_mpa": 24.2,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -1775,8 +1775,8 @@
    "group": "cart_deck",
    "surface_temp_c": 34.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 10.39,
-   "frame_stress_mpa": 30.5,
+   "frame_sf": 10.37,
+   "frame_stress_mpa": 30.6,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1810,7 +1810,7 @@
    "group": "cart_deck",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 26.74,
+   "frame_sf": 26.73,
    "frame_stress_mpa": 11.9,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -7631,17 +7631,43 @@
    "note": "6.7 in Lapple cyclone, 16 ga 304: tangential 4.02 x 1.23 in inlet, 4.50 in vortex finder, 13.4 + 13.4 in body + cone (0011, 0019)",
    "design_temp_c": 223,
    "bbox_mm": [
-    837.4,
-    417.6,
+    912.4,
+    452.8,
     868.5,
     1085.1,
     624.5,
     1549.2
    ],
-   "mass_kg": 4.66,
+   "mass_kg": 4.39,
    "mass_items": [],
    "catalog": null,
    "temp_source": "airflow model, hottest case (decision 0011)"
+  },
+  "cyclone_inlet_transition": {
+   "name": "cyclone_inlet_transition",
+   "subsystem": "air",
+   "layers": [
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "16 ga 304 rect-to-round from the round duct to the cyclone's inlet box: one blank, 4 flat triangles and 4 corner fans, seamed at a corner (riveted lap); its rectangular end laps 12 mm over the inlet box, 8 rivets and high-temp sealant (VET-1)",
+   "design_temp_c": 220,
+   "bbox_mm": [
+    837.4,
+    417.6,
+    1442.6,
+    924.4,
+    522.2,
+    1550.7
+   ],
+   "mass_kg": 0.33,
+   "mass_items": [],
+   "catalog": null,
+   "surface_temp_c": 147.2,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "chaff_can": {
    "name": "chaff_can",
@@ -8461,22 +8487,82 @@
    "fidelity": "L1",
    "evidence": "",
    "material": "stainless",
-   "source": "make",
-   "note": "two 304 agitator arms with PTFE wear strips on a keyed hub + shear pin; lift off",
+   "source": "laser",
+   "note": "10 ga 304 channel, one blank: the two legs bent down are the sweep blades, 2 mm off the tray floor; screwed to the flanged collar (VET-1)",
    "design_temp_c": null,
    "bbox_mm": [
     -487.2,
-    335.6,
-    774.1,
+    337.6,
+    776.1,
     -90.0,
-    375.6,
-    817.6
+    373.6,
+    801.1
    ],
-   "mass_kg": 0.8,
+   "mass_kg": 0.85,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 24.7,
+   "surface_temp_c": 22.4,
    "surface_temp_source": "heat network (PHY-63)"
+  },
+  "agitator_hub": {
+   "name": "agitator_hub",
+   "subsystem": "cooling",
+   "layers": [
+    "cooling"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "stock 304 flanged shaft collar, 16 mm bore, cross-drilled for a 3 mm shear pin (VET-1)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    -313.6,
+    330.6,
+    801.1,
+    -263.6,
+    380.6,
+    827.1
+   ],
+   "mass_kg": 0.18,
+   "mass_items": [],
+   "catalog": "agitator_hub",
+   "surface_temp_c": 23.3,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "Ruland or any",
+   "cat_model": "16 mm flange-mount collar [datasheet, verify]",
+   "cat_desc": "304 flanged shaft collar, 16 mm bore (set-screw type), cross-drilled for the shear pin",
+   "cat_usd": 25,
+   "cat_verified": false
+  },
+  "agitator_hub_fasteners": {
+   "name": "agitator_hub_fasteners",
+   "subsystem": "cooling",
+   "layers": [
+    "cooling"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M5 x 16 button head + nyloc nuts; 3 mm 304 shear pin through the collar and shaft (VET-1)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    -312.4,
+    350.8,
+    792.7,
+    -264.9,
+    360.3,
+    818.6
+   ],
+   "mass_kg": 0.01,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
   },
   "agitator_shaft": {
    "name": "agitator_shaft",
@@ -8496,12 +8582,12 @@
     599.6,
     -280.6,
     363.6,
-    774.1
+    825.1
    ],
-   "mass_kg": 0.28,
+   "mass_kg": 0.36,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 27.8,
+   "surface_temp_c": 26.9,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "agitator_gearmotor": {
@@ -8539,7 +8625,7 @@
     }
    ],
    "catalog": "agitator_motor",
-   "surface_temp_c": 32.2,
+   "surface_temp_c": 32.1,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Oriental Motor",
    "cat_model": "5IK40GN-AW2U + 5GN150KA",
@@ -8919,8 +9005,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.8,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 23.67,
-   "frame_stress_mpa": 13.4,
+   "frame_sf": 23.37,
+   "frame_stress_mpa": 13.6,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -11915,7 +12001,7 @@
      "rim_tol": 2.5
     },
     "b": {
-     "part": "cyclone",
+     "part": "cyclone_inlet_transition",
      "center": [
       837.41,
       469.9,
@@ -13946,19 +14032,19 @@
  "fidelity": {
   "by_level": {
    "L0": 0,
-   "L1": 210,
-   "L2": 157,
+   "L1": 212,
+   "L2": 158,
    "L3": 4
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 301.5,
+   "L1": 301.8,
    "L2": 69.0,
    "L3": 4.6
   },
-  "typed_masses": 23,
+  "typed_masses": 22,
   "catalog_verified": 10,
-  "catalog_total": 126,
+  "catalog_total": 128,
   "params_assumed": 89,
   "physics": [
    {
@@ -14637,23 +14723,23 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 15.390419606801991,
+   "value": 15.38982822774317,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 30.5 in high, 377 kg; push-to-tip 818 N at the handle"
+   "note": "worst left (-Y); CoM 30.5 in high, 378 kg; push-to-tip 819 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 15.390419606801991,
+   "value": 15.38982822774317,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 30.5 in high, 377 kg; push-to-tip 818 N at the handle"
+   "note": "worst left (-Y); CoM 30.5 in high, 378 kg; push-to-tip 819 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 16.528417897089824,
+   "value": 16.52695976870263,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -14669,7 +14755,7 @@
   },
   {
    "name": "Frame model in equilibrium (reactions = weight)",
-   "value": 99.9999999974225,
+   "value": 99.99999999483087,
    "unit": "%",
    "limit": "100 +/- 1 %",
    "passed": 1.0,
@@ -14677,7 +14763,7 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 4.0851691680116495,
+   "value": 4.0805810166604095,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -14685,7 +14771,7 @@
   },
   {
    "name": "Deck long rails at the transport factor (3D frame model)",
-   "value": 7.946120537823128,
+   "value": 7.939322918112788,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -14693,7 +14779,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.516040173253201,
+   "value": 0.5163157985292419,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
@@ -14701,7 +14787,7 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 16.183035515550337,
+   "value": 16.163279694451255,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -14709,7 +14795,7 @@
   },
   {
    "name": "Housing skin: heat network agrees with the thermal model",
-   "value": 42.06748039685139,
+   "value": 42.06748039685126,
    "unit": "C",
    "limit": "51 +/- 20 C",
    "passed": true,
@@ -14717,7 +14803,7 @@
   },
   {
    "name": "Touchable frame and guard surfaces below the brief-contact limit",
-   "value": 44.58300994931333,
+   "value": 44.583009949313315,
    "unit": "C",
    "limit": "<= 60 C",
    "passed": true,
@@ -14725,7 +14811,7 @@
   },
   {
    "name": "Push handle below the grip limit",
-   "value": 20.024423274965606,
+   "value": 20.024423267808352,
    "unit": "C",
    "limit": "<= 43 C",
    "passed": true,
@@ -14733,15 +14819,15 @@
   },
   {
    "name": "Casters below their temperature limit",
-   "value": 20.05717211849625,
+   "value": 20.057108586083892,
    "unit": "C",
    "limit": "<= 70 C",
    "passed": true,
-   "note": "hottest: caster_4"
+   "note": "hottest: caster_5"
   },
   {
    "name": "Drum bearings below the grease limit (heat network)",
-   "value": 104.60280774334596,
+   "value": 104.60280774334593,
    "unit": "C",
    "limit": "<= 120 C",
    "passed": true,
@@ -14757,7 +14843,7 @@
   },
   {
    "name": "Heat-sensitive bought parts below their makers' ratings",
-   "value": -7.751356445723836,
+   "value": -7.850608363301539,
    "unit": "C over",
    "limit": "<= 0 C over",
    "passed": true,
@@ -14925,15 +15011,15 @@
   },
   {
    "name": "drum_deck_plate: bending at the transport factor (plate model)",
-   "value": 6.037828852886236,
+   "value": 6.016742267858617,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "6.4 mm painted, 94 kg carried, 41 MPa at 2 g (PHY-70)"
+   "note": "6.4 mm painted, 94 kg carried, 42 MPa at 2 g (PHY-70)"
   },
   {
    "name": "drum_deck_plate: deflection at 1 g (plate model)",
-   "value": 1.4825240238645112,
+   "value": 1.4875230451170278,
    "unit": "mm",
    "limit": "<= 3.1 mm (span/250)",
    "passed": 1.0,
@@ -14941,15 +15027,15 @@
   },
   {
    "name": "hot_subplate: bending at the transport factor (plate model)",
-   "value": 5.360841782700521,
+   "value": 5.342902187879856,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": 1.0,
-   "note": "4.8 mm painted, 133 kg carried, 47 MPa at 2 g (PHY-70)"
+   "note": "4.8 mm painted, 134 kg carried, 47 MPa at 2 g (PHY-70)"
   },
   {
    "name": "hot_subplate: deflection at 1 g (plate model)",
-   "value": 1.5333804737226913,
+   "value": 1.5385290284663593,
    "unit": "mm",
    "limit": "<= 3.1 mm (span/250)",
    "passed": 1.0,
@@ -14957,7 +15043,7 @@
   },
   {
    "name": "rear_deck_plate: bending at the transport factor (plate model)",
-   "value": 12.25763727253909,
+   "value": 12.253856093362195,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
@@ -14965,7 +15051,7 @@
   },
   {
    "name": "rear_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.4377140464008785,
+   "value": 0.43750054388359044,
    "unit": "mm",
    "limit": "<= 3.2 mm (span/250)",
    "passed": 1.0,
@@ -14973,7 +15059,7 @@
   },
   {
    "name": "front_shelf_plate: bending at the transport factor (plate model)",
-   "value": 12.101751949849788,
+   "value": 12.038832835403905,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
@@ -14981,7 +15067,7 @@
   },
   {
    "name": "front_shelf_plate: deflection at 1 g (plate model)",
-   "value": 0.8773072980174402,
+   "value": 0.883247320194872,
    "unit": "mm",
    "limit": "<= 2.8 mm (span/250)",
    "passed": 1.0,

@@ -7954,17 +7954,70 @@
    "note": "6.7 in Lapple cyclone, 16 ga 304: tangential 4.02 x 1.23 in inlet, 4.50 in vortex finder, 13.4 + 13.4 in body + cone (0011, 0019)",
    "design_temp_c": 228,
    "bbox_mm": [
-    537.4,
-    434.6,
+    610.6,
+    489.4,
     691.7,
     780.8,
     675.0,
-    1379.3
+    1372.4
    ],
-   "mass_kg": 4.77,
+   "mass_kg": 4.39,
    "mass_items": [],
    "catalog": null,
    "temp_source": "airflow model, hottest case (decision 0011)"
+  },
+  "cyclone_inlet_transition": {
+   "name": "cyclone_inlet_transition",
+   "subsystem": "air",
+   "layers": [
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "16 ga 304 rect-to-round from the round duct to the cyclone's inlet box: one blank, 4 flat triangles and 4 corner fans, seamed at a corner (riveted lap); its rectangular end laps 12 mm over the inlet box, 8 rivets and high-temp sealant (VET-1)",
+   "design_temp_c": 220,
+   "bbox_mm": [
+    543.5,
+    442.5,
+    1265.8,
+    636.6,
+    549.0,
+    1373.9
+   ],
+   "mass_kg": 0.31,
+   "mass_items": [],
+   "catalog": null
+  },
+  "cyclone_inlet_ferrule": {
+   "name": "cyclone_inlet_ferrule",
+   "subsystem": "air",
+   "layers": [
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "stock 304 tri-clamp long ferrule, its stub riveted inside the transition's round end (6 rivets, high-temp sealant; 0015: no welds) (VET-1)",
+   "design_temp_c": 220,
+   "bbox_mm": [
+    537.4,
+    434.6,
+    1260.4,
+    579.2,
+    552.6,
+    1379.3
+   ],
+   "mass_kg": 0.21,
+   "mass_items": [],
+   "catalog": "tc_ferrule",
+   "cat_maker": "Steel & O'Brien",
+   "cat_model": "14WMP 3 in / 4 in [datasheet, verify]",
+   "cat_desc": "304 tri-clamp long ferrule (3 in on the 1 kg low, 4 in on the 5 lb low), its stub riveted inside the cyclone inlet transition's round end",
+   "cat_usd": 12,
+   "cat_verified": false
   },
   "chaff_can": {
    "name": "chaff_can",
@@ -8878,20 +8931,78 @@
    "fidelity": "L1",
    "evidence": "",
    "material": "stainless",
-   "source": "make",
-   "note": "two 304 agitator arms with PTFE wear strips on a keyed hub + shear pin; lift off",
+   "source": "laser",
+   "note": "10 ga 304 channel, one blank: the two legs bent down are the sweep blades, 2 mm off the tray floor; screwed to the flanged collar (VET-1)",
    "design_temp_c": null,
    "bbox_mm": [
     -302.2,
-    322.9,
-    702.3,
+    324.9,
+    704.3,
     95.0,
-    362.9,
-    745.8
+    360.9,
+    729.3
    ],
-   "mass_kg": 0.8,
+   "mass_kg": 0.85,
    "mass_items": [],
    "catalog": null
+  },
+  "agitator_hub": {
+   "name": "agitator_hub",
+   "subsystem": "cooling",
+   "layers": [
+    "cooling"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "stock 304 flanged shaft collar, 16 mm bore, cross-drilled for a 3 mm shear pin (VET-1)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    -128.6,
+    317.9,
+    729.3,
+    -78.6,
+    367.9,
+    755.3
+   ],
+   "mass_kg": 0.18,
+   "mass_items": [],
+   "catalog": "agitator_hub",
+   "cat_maker": "Ruland or any",
+   "cat_model": "16 mm flange-mount collar [datasheet, verify]",
+   "cat_desc": "304 flanged shaft collar, 16 mm bore (set-screw type), cross-drilled for the shear pin",
+   "cat_usd": 25,
+   "cat_verified": false
+  },
+  "agitator_hub_fasteners": {
+   "name": "agitator_hub_fasteners",
+   "subsystem": "cooling",
+   "layers": [
+    "cooling"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M5 x 16 button head + nyloc nuts; 3 mm 304 shear pin through the collar and shaft (VET-1)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    -127.3,
+    338.1,
+    720.9,
+    -79.8,
+    347.6,
+    746.8
+   ],
+   "mass_kg": 0.01,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
   },
   "agitator_shaft": {
    "name": "agitator_shaft",
@@ -8911,9 +9022,9 @@
     627.8,
     -95.6,
     350.9,
-    702.3
+    753.3
    ],
-   "mass_kg": 0.12,
+   "mass_kg": 0.2,
    "mass_items": [],
    "catalog": null
   },
@@ -11646,7 +11757,7 @@
      "rim_tol": 2.5
     },
     "b": {
-     "part": "cyclone",
+     "part": "cyclone_inlet_ferrule",
      "center": [
       547.7101500268819,
       493.1353970139481,
@@ -13137,19 +13248,19 @@
  "fidelity": {
   "by_level": {
    "L0": 0,
-   "L1": 240,
-   "L2": 148,
+   "L1": 243,
+   "L2": 149,
    "L3": 1
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 254.4,
+   "L1": 254.8,
    "L2": 67.1,
    "L3": 1.9
   },
-  "typed_masses": 21,
+  "typed_masses": 20,
   "catalog_verified": 10,
-  "catalog_total": 126,
+  "catalog_total": 128,
   "params_assumed": 89,
   "physics": [
    {
@@ -13628,15 +13739,15 @@
   },
   {
    "name": "drum_deck_plate: bending at the transport factor (plate model)",
-   "value": 11.568179443384635,
+   "value": 11.472784267392704,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "6.4 mm painted, 93 kg carried, 22 MPa at 2 g (PHY-70)"
+   "note": "6.4 mm painted, 94 kg carried, 22 MPa at 2 g (PHY-70)"
   },
   {
    "name": "drum_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.3210061033360475,
+   "value": 0.3219274555313331,
    "unit": "mm",
    "limit": "<= 2.8 mm (span/250)",
    "passed": 1.0,
@@ -13644,15 +13755,15 @@
   },
   {
    "name": "hot_subplate: bending at the transport factor (plate model)",
-   "value": 8.49524342766139,
+   "value": 8.448617083223999,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "4.8 mm painted, 83 kg carried, 29 MPa at 2 g (PHY-70)"
+   "note": "4.8 mm painted, 84 kg carried, 30 MPa at 2 g (PHY-70)"
   },
   {
    "name": "hot_subplate: deflection at 1 g (plate model)",
-   "value": 0.45447892766083897,
+   "value": 0.45698711223252986,
    "unit": "mm",
    "limit": "<= 2.1 mm (span/250)",
    "passed": 1.0,
@@ -13664,7 +13775,7 @@
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "2.7 mm painted, 40 kg carried, 42 MPa at 2 g (PHY-70)"
+   "note": "2.7 mm painted, 39 kg carried, 42 MPa at 2 g (PHY-70)"
   },
   {
    "name": "rear_deck_plate: deflection at 1 g (plate model)",
@@ -13676,15 +13787,15 @@
   },
   {
    "name": "front_shelf_plate: bending at the transport factor (plate model)",
-   "value": 32.464589755075714,
+   "value": 32.25344152654881,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "3.0 mm painted, 15 kg carried, 8 MPa at 2 g (PHY-70)"
+   "note": "3.0 mm painted, 16 kg carried, 8 MPa at 2 g (PHY-70)"
   },
   {
    "name": "front_shelf_plate: deflection at 1 g (plate model)",
-   "value": 0.13073467831234709,
+   "value": 0.13169627563741443,
    "unit": "mm",
    "limit": "<= 1.8 mm (span/250)",
    "passed": 1.0,
@@ -13692,7 +13803,7 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 95.37725815571952,
+   "value": 95.39067447870352,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -13700,7 +13811,7 @@
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 92.38847869064922,
+   "value": 92.40929902470343,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -13716,23 +13827,23 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 15.383204373365608,
+   "value": 15.384042022610256,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 28.7 in high, 326 kg; push-to-tip 690 N at the handle"
+   "note": "worst left (-Y); CoM 28.7 in high, 326 kg; push-to-tip 692 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 15.383204373365608,
+   "value": 15.384042022610256,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 28.7 in high, 326 kg; push-to-tip 690 N at the handle"
+   "note": "worst left (-Y); CoM 28.7 in high, 326 kg; push-to-tip 692 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 15.526796995548866,
+   "value": 15.526938796822792,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -13884,11 +13995,11 @@
   },
   {
    "name": "Made parts fit the home shop's tools",
-   "value": 9,
+   "value": 8,
    "unit": "parts outside",
    "limit": "0",
    "passed": false,
-   "note": "177 made parts; outside: oven_shell, drum_shaft, cyclone, cyclone_bracket, hopper, cooling_plenum, cooling_tray, tray_gate, agitator_shaft; accepted shop work: drum_pipe (0079)"
+   "note": "178 made parts; outside: oven_shell, drum_shaft, cyclone, cyclone_bracket, hopper, cooling_plenum, cooling_tray, tray_gate; accepted shop work: drum_pipe (0079)"
   },
   {
    "name": "Housing rods: spring travel vs the hot shell's growth",
@@ -13904,19 +14015,19 @@
    "unit": "parts",
    "limit": "0",
    "passed": true,
-   "note": "56 flat profiles; all clean (0082)"
+   "note": "58 flat profiles; all clean (0082)"
   },
   {
    "name": "Every part is drawn as it will be on the finished machine",
-   "value": 115,
+   "value": 114,
    "unit": "to do",
    "limit": "0",
    "passed": false,
-   "note": "288 parts final, 92 unfinished, 9 stand-ins, 14 things not in the model at all (roaster-twin vet, 0084)"
+   "note": "293 parts final, 92 unfinished, 8 stand-ins, 14 things not in the model at all (roaster-twin vet, 0084)"
   },
   {
    "name": "Housing skin: heat network agrees with the thermal model",
-   "value": 33.59616717768861,
+   "value": 33.5961671619395,
    "unit": "C",
    "limit": "51 +/- 20 C",
    "passed": true,
@@ -13924,7 +14035,7 @@
   },
   {
    "name": "Touchable frame and guard surfaces below the brief-contact limit",
-   "value": 22.965949030355397,
+   "value": 22.965949002179176,
    "unit": "C",
    "limit": "<= 60 C",
    "passed": true,
@@ -13932,7 +14043,7 @@
   },
   {
    "name": "Push handle below the grip limit",
-   "value": 20.304692691100765,
+   "value": 20.30469085764696,
    "unit": "C",
    "limit": "<= 43 C",
    "passed": true,
@@ -13940,15 +14051,15 @@
   },
   {
    "name": "Casters below their temperature limit",
-   "value": 20.083269541459714,
+   "value": 20.083116049071485,
    "unit": "C",
    "limit": "<= 70 C",
    "passed": true,
-   "note": "hottest: caster_4"
+   "note": "hottest: caster_5"
   },
   {
    "name": "Drum bearings below the grease limit (heat network)",
-   "value": 104.12280568270215,
+   "value": 104.12280565095307,
    "unit": "C",
    "limit": "<= 120 C",
    "passed": true,
@@ -13964,7 +14075,7 @@
   },
   {
    "name": "Heat-sensitive bought parts below their makers' ratings",
-   "value": -6.301448943753023,
+   "value": -6.301448969191007,
    "unit": "C over",
    "limit": "<= 0 C over",
    "passed": true,
@@ -14116,7 +14227,7 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.3765266369445546,
+   "value": 3.3762145075735237,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -14124,7 +14235,7 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 10.929753748693134,
+   "value": 10.922870521016518,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -14132,7 +14243,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.9900307156745782,
+   "value": 0.9906043886048518,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,

@@ -6869,17 +6869,41 @@
    "note": "5.0 in Lapple cyclone, 16 ga 304: tangential 3.00 x 0.92 in inlet, 3.36 in vortex finder, 10.0 + 10.0 in body + cone (0011, 0019)",
    "design_temp_c": 219,
    "bbox_mm": [
-    690.0,
-    351.6,
+    765.0,
+    378.0,
     880.1,
     894.5,
     506.5,
     1388.1
    ],
-   "mass_kg": 2.64,
+   "mass_kg": 2.44,
    "mass_items": [],
    "catalog": null,
    "temp_source": "airflow model, hottest case (decision 0011)"
+  },
+  "cyclone_inlet_transition": {
+   "name": "cyclone_inlet_transition",
+   "subsystem": "air",
+   "layers": [
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "16 ga 304 rect-to-round from the round duct to the cyclone's inlet box: one blank, 4 flat triangles and 4 corner fans, seamed at a corner (riveted lap); its rectangular end laps 12 mm over the inlet box, 8 rivets and high-temp sealant (VET-1)",
+   "design_temp_c": 220,
+   "bbox_mm": [
+    690.0,
+    351.6,
+    1307.4,
+    777.0,
+    430.8,
+    1389.6
+   ],
+   "mass_kg": 0.25,
+   "mass_items": [],
+   "catalog": null
   },
   "chaff_can": {
    "name": "chaff_can",
@@ -7630,20 +7654,78 @@
    "fidelity": "L1",
    "evidence": "",
    "material": "stainless",
-   "source": "make",
-   "note": "two 304 agitator arms with PTFE wear strips on a keyed hub + shear pin; lift off",
+   "source": "laser",
+   "note": "10 ga 304 channel, one blank: the two legs bent down are the sweep blades, 2 mm off the tray floor; screwed to the flanged collar (VET-1)",
    "design_temp_c": null,
    "bbox_mm": [
     -334.8,
-    284.8,
-    720.8,
+    286.8,
+    722.8,
     -90.0,
-    324.8,
-    764.3
+    322.8,
+    747.8
    ],
-   "mass_kg": 0.8,
+   "mass_kg": 0.52,
    "mass_items": [],
    "catalog": null
+  },
+  "agitator_hub": {
+   "name": "agitator_hub",
+   "subsystem": "cooling",
+   "layers": [
+    "cooling"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "stock 304 flanged shaft collar, 16 mm bore, cross-drilled for a 3 mm shear pin (VET-1)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    -237.4,
+    279.8,
+    747.8,
+    -187.4,
+    329.8,
+    773.8
+   ],
+   "mass_kg": 0.18,
+   "mass_items": [],
+   "catalog": "agitator_hub",
+   "cat_maker": "Ruland or any",
+   "cat_model": "16 mm flange-mount collar [datasheet, verify]",
+   "cat_desc": "304 flanged shaft collar, 16 mm bore (set-screw type), cross-drilled for the shear pin",
+   "cat_usd": 25,
+   "cat_verified": false
+  },
+  "agitator_hub_fasteners": {
+   "name": "agitator_hub_fasteners",
+   "subsystem": "cooling",
+   "layers": [
+    "cooling"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M5 x 16 button head + nyloc nuts; 3 mm 304 shear pin through the collar and shaft (VET-1)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    -236.1,
+    300.0,
+    739.4,
+    -188.6,
+    309.5,
+    765.3
+   ],
+   "mass_kg": 0.01,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
   },
   "agitator_shaft": {
    "name": "agitator_shaft",
@@ -7663,9 +7745,9 @@
     599.6,
     -204.4,
     312.8,
-    720.8
+    771.8
    ],
-   "mass_kg": 0.19,
+   "mass_kg": 0.28,
    "mass_items": [],
    "catalog": null
   },
@@ -9736,7 +9818,7 @@
      "rim_tol": 2.5
     },
     "b": {
-     "part": "cyclone",
+     "part": "cyclone_inlet_transition",
      "center": [
       690.05,
       391.15999999999997,
@@ -11227,8 +11309,8 @@
  "fidelity": {
   "by_level": {
    "L0": 0,
-   "L1": 184,
-   "L2": 127,
+   "L1": 186,
+   "L2": 128,
    "L3": 4
   },
   "mass_by_level": {
@@ -11237,9 +11319,9 @@
    "L2": 51.8,
    "L3": 2.7
   },
-  "typed_masses": 23,
+  "typed_masses": 22,
   "catalog_verified": 10,
-  "catalog_total": 126,
+  "catalog_total": 128,
   "params_assumed": 89,
   "physics": [
    {
@@ -11718,15 +11800,15 @@
   },
   {
    "name": "drum_deck_plate: bending at the transport factor (plate model)",
-   "value": 7.4007190529637725,
+   "value": 7.353291906232977,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "4.8 mm painted, 62 kg carried, 34 MPa at 2 g (PHY-70)"
+   "note": "4.8 mm painted, 63 kg carried, 34 MPa at 2 g (PHY-70)"
   },
   {
    "name": "drum_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.9707062833088558,
+   "value": 0.97461924765344,
    "unit": "mm",
    "limit": "<= 2.4 mm (span/250)",
    "passed": 1.0,
@@ -11734,7 +11816,7 @@
   },
   {
    "name": "hot_subplate: bending at the transport factor (plate model)",
-   "value": 4.418174069364872,
+   "value": 4.412454723032798,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": 1.0,
@@ -11742,7 +11824,7 @@
   },
   {
    "name": "hot_subplate: deflection at 1 g (plate model)",
-   "value": 1.1795270382845124,
+   "value": 1.1842020163139173,
    "unit": "mm",
    "limit": "<= 2.5 mm (span/250)",
    "passed": 1.0,
@@ -11750,7 +11832,7 @@
   },
   {
    "name": "rear_deck_plate: bending at the transport factor (plate model)",
-   "value": 7.898363928399297,
+   "value": 7.89820594015125,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
@@ -11758,7 +11840,7 @@
   },
   {
    "name": "rear_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.4906014030688808,
+   "value": 0.4906043857475671,
    "unit": "mm",
    "limit": "<= 2.9 mm (span/250)",
    "passed": 1.0,
@@ -11766,7 +11848,7 @@
   },
   {
    "name": "front_shelf_plate: bending at the transport factor (plate model)",
-   "value": 11.126123195645986,
+   "value": 11.255579172821955,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
@@ -11774,7 +11856,7 @@
   },
   {
    "name": "front_shelf_plate: deflection at 1 g (plate model)",
-   "value": 0.6891583652698529,
+   "value": 0.6806084125960276,
    "unit": "mm",
    "limit": "<= 2.4 mm (span/250)",
    "passed": 1.0,
@@ -11782,7 +11864,7 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 96.43227579147045,
+   "value": 96.43296278027283,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -11790,7 +11872,7 @@
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 89.1929675852257,
+   "value": 89.24765575168156,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -11806,23 +11888,23 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 11.161178477586166,
+   "value": 11.160953709370592,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 29.2 in high, 254 kg; push-to-tip 378 N at the handle"
+   "note": "worst left (-Y); CoM 29.2 in high, 254 kg; push-to-tip 379 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 11.161178477586166,
+   "value": 11.160953709370592,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 29.2 in high, 254 kg; push-to-tip 378 N at the handle"
+   "note": "worst left (-Y); CoM 29.2 in high, 254 kg; push-to-tip 379 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 11.955607121087475,
+   "value": 11.955569877087187,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -11958,7 +12040,7 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.5787452692130044,
+   "value": 3.578319647986428,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -11966,7 +12048,7 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 14.272119232638355,
+   "value": 14.270924749682019,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -11974,7 +12056,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 1.466188038620819,
+   "value": 1.4664184442190458,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,

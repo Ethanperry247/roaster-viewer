@@ -1,14 +1,14 @@
 {
  "design": "5lb-low",
  "totals": {
-  "stage1": 12581.55,
-  "stage2": 13041.55
+  "stage1": 12618.55,
+  "stage2": 13078.55
  },
- "unverified_frac": 0.897,
+ "unverified_frac": 0.898,
  "by_category": {
   "safety": 2813.0,
-  "air": 2191.42,
-  "cooling": 1575.99,
+  "air": 2203.42,
+  "cooling": 1600.99,
   "drive": 919.0,
   "wiring": 879.9,
   "heat": 760.0,
@@ -180,6 +180,19 @@
    "verified": false
   },
   {
+   "key": "tc_ferrule",
+   "category": "air",
+   "description": "304 tri-clamp long ferrule (3 in on the 1 kg low, 4 in on the 5 lb low), its stub riveted inside the cyclone inlet transition's round end [5lb-low: 4 in, at the cyclone inlet (0087) [assumed price]]",
+   "maker": "Steel & O'Brien",
+   "model": "14WMP 3 in / 4 in [datasheet, verify]",
+   "qty": 1,
+   "usd": 12,
+   "line_usd": 12,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "analyzer_rental",
    "category": "commissioning",
    "description": "Combustion analyzer rental / gas fitter's analyzer",
@@ -331,6 +344,19 @@
    "qty": 1,
    "usd": 55,
    "line_usd": 55,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "agitator_hub",
+   "category": "cooling",
+   "description": "304 flanged shaft collar, 16 mm bore (set-screw type), cross-drilled for the shear pin",
+   "maker": "Ruland or any",
+   "model": "16 mm flange-mount collar [datasheet, verify]",
+   "qty": 1,
+   "usd": 25,
+   "line_usd": 25,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1367,7 +1393,7 @@
   {
    "process": "laser",
    "material": "stainless",
-   "parts": 53
+   "parts": 55
   },
   {
    "process": "make",
@@ -1382,7 +1408,7 @@
   {
    "process": "make",
    "material": "stainless",
-   "parts": 32
+   "parts": 31
   },
   {
    "process": "fab-shop",
@@ -1404,9 +1430,9 @@
   [
    "agitator_arms",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
-    "note": "two 304 agitator arms with PTFE wear strips on a keyed hub + shear pin; lift off"
+    "note": "10 ga 304 channel, one blank: the two legs bent down are the sweep blades, 2 mm off the tray floor; screwed to the flanged collar (VET-1)"
    }
   ],
   [
@@ -1727,6 +1753,14 @@
     "process": "laser",
     "material": "stainless",
     "note": "band round the cyclone's body and two 3/16 in legs with bent feet, one on the drum deck plate, one on the +Y deck rail, 2 x M6 each; carries the cyclone and its"
+   }
+  ],
+  [
+   "cyclone_inlet_transition",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "16 ga 304 rect-to-round from the round duct to the cyclone's inlet box: one blank, 4 flat triangles and 4 corner fans, seamed at a corner (riveted lap); its rec"
    }
   ],
   [

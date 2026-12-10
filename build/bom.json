@@ -1,13 +1,13 @@
 {
  "design": "5lb",
  "totals": {
-  "stage1": 10414.76,
-  "stage2": 10874.76
+  "stage1": 10439.76,
+  "stage2": 10899.76
  },
- "unverified_frac": 0.879,
+ "unverified_frac": 0.88,
  "by_category": {
   "air": 2130.32,
-  "cooling": 1474.0,
+  "cooling": 1499.0,
   "drive": 974.0,
   "safety": 958.0,
   "wiring": 879.9,
@@ -295,6 +295,19 @@
    "stage": 1,
    "status": "base",
    "verified": true
+  },
+  {
+   "key": "agitator_hub",
+   "category": "cooling",
+   "description": "304 flanged shaft collar, 16 mm bore (set-screw type), cross-drilled for the shear pin",
+   "maker": "Ruland or any",
+   "model": "16 mm flange-mount collar [datasheet, verify]",
+   "qty": 1,
+   "usd": 25,
+   "line_usd": 25,
+   "stage": 1,
+   "status": "base",
+   "verified": false
   },
   {
    "key": "drum_gearmotor",
@@ -1247,12 +1260,12 @@
   {
    "process": "laser",
    "material": "stainless",
-   "parts": 32
+   "parts": 34
   },
   {
    "process": "make",
    "material": "stainless",
-   "parts": 15
+   "parts": 14
   },
   {
    "process": "make",
@@ -1274,9 +1287,9 @@
   [
    "agitator_arms",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
-    "note": "two 304 agitator arms with PTFE wear strips on a keyed hub + shear pin; lift off"
+    "note": "10 ga 304 channel, one blank: the two legs bent down are the sweep blades, 2 mm off the tray floor; screwed to the flanged collar (VET-1)"
    }
   ],
   [
@@ -1573,6 +1586,14 @@
     "process": "fab-shop",
     "material": "stainless",
     "note": "6.7 in Lapple cyclone, 16 ga 304: tangential 4.02 x 1.23 in inlet, 4.50 in vortex finder, 13.4 + 13.4 in body + cone (0011, 0019)"
+   }
+  ],
+  [
+   "cyclone_inlet_transition",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "16 ga 304 rect-to-round from the round duct to the cyclone's inlet box: one blank, 4 flat triangles and 4 corner fans, seamed at a corner (riveted lap); its rec"
    }
   ],
   [
