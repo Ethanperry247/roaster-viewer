@@ -1,19 +1,19 @@
 {
  "design": "5lb-low",
  "totals": {
-  "stage1": 12618.55,
-  "stage2": 13078.55
+  "stage1": 12783.55,
+  "stage2": 13243.55
  },
- "unverified_frac": 0.898,
+ "unverified_frac": 0.899,
  "by_category": {
   "safety": 2813.0,
   "air": 2203.42,
   "cooling": 1600.99,
   "drive": 919.0,
-  "wiring": 879.9,
+  "wiring": 909.9,
+  "controls": 769.0,
   "heat": 760.0,
   "hardware": 692.16,
-  "controls": 634.0,
   "gas": 555.0,
   "drum": 444.74,
   "sensors": 345.0,
@@ -219,6 +219,19 @@
    "verified": false
   },
   {
+   "key": "door_actuator",
+   "category": "controls",
+   "description": "24 VDC linear actuator, 1 in stroke, ~35 lb, built-in end stops: opens the drop door (0088) [5lb-low: the drop door under the controller (0088)]",
+   "maker": "Progressive Automations",
+   "model": "PA-14-1-35, 24 V [datasheet, verify]",
+   "qty": 1,
+   "usd": 110,
+   "line_usd": 110,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "enclosure",
    "category": "controls",
    "description": "Polycarbonate enclosure, NEMA 12 with a filtered 120 mm inlet fan and exhaust grille (0052: sealed 4X would put the drives at ~60 C)",
@@ -294,6 +307,19 @@
    "line_usd": 50,
    "stage": 1,
    "status": "value",
+   "verified": false
+  },
+  {
+   "key": "door_reed_switch",
+   "category": "controls",
+   "description": "Stainless reed switch + magnet: drop door closed (0088) [5lb-low: drop door closed (0088)]",
+   "maker": "any",
+   "model": "stainless reed switch, N.O. [verify]",
+   "qty": 1,
+   "usd": 25,
+   "line_usd": 25,
+   "stage": 1,
+   "status": "base",
    "verified": false
   },
   {
@@ -1116,6 +1142,19 @@
    "verified": false
   },
   {
+   "key": "cable_mgt",
+   "category": "wiring",
+   "description": "MGT 450 C 18 AWG leads in 304 braided sleeve (burner-zone and hot-side 24 V)",
+   "maker": "any (UL 5107 MGT)",
+   "model": "MGT 18 AWG + 304 braid sleeve",
+   "qty": 70,
+   "usd": 1.5,
+   "line_usd": 105.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "cable_vfd",
    "category": "wiring",
    "description": "Shielded silicone cable 4G1.5 mm2, Cu braid, 180 C, as VFD motor cable (runs within 6 in of the 170 C cooling plenum; a 90 C VFD cable would not)",
@@ -1124,19 +1163,6 @@
    "qty": 20,
    "usd": 5.0,
    "line_usd": 100.0,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
-   "key": "cable_mgt",
-   "category": "wiring",
-   "description": "MGT 450 C 18 AWG leads in 304 braided sleeve (burner-zone and hot-side 24 V)",
-   "maker": "any (UL 5107 MGT)",
-   "model": "MGT 18 AWG + 304 braid sleeve",
-   "qty": 50,
-   "usd": 1.5,
-   "line_usd": 75.0,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1393,7 +1419,7 @@
   {
    "process": "laser",
    "material": "stainless",
-   "parts": 55
+   "parts": 57
   },
   {
    "process": "make",
@@ -1937,6 +1963,22 @@
     "process": "laser",
     "material": "stainless",
     "note": "3/16 in 304 drop door with silicone gasket on the stepped lower face, top hinge, lift tab bent out at the bottom + latch (0049)"
+   }
+  ],
+  [
+   "drop_door_actuator_bracket",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "3/16 in 304 L bracket (1 bend): its foot on the faceplate's front (2 x M5 into tapped holes), the arm beside the actuator's top lug (0088)"
+   }
+  ],
+  [
+   "drop_door_lever",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "3/16 in 304 lever, one bend: a strap screwed to the drop door's front (2 x M5), bent forward past its right edge to the rod eye 25 mm ahead of the hinge line; a"
    }
   ],
   [

@@ -5491,6 +5491,142 @@
    "cat_usd": 38,
    "cat_verified": false
   },
+  "drop_door_lever": {
+   "name": "drop_door_lever",
+   "subsystem": "drum",
+   "layers": [
+    "drum",
+    "controls"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "3/16 in 304 lever, one bend: a strap screwed to the drop door's front (2 x M5), bent forward past its right edge to the rod eye 25 mm ahead of the hinge line; a magnet on the strap (0088)",
+   "design_temp_c": 150,
+   "bbox_mm": [
+    52.5,
+    372.5,
+    942.4,
+    94.5,
+    491.9,
+    1006.4
+   ],
+   "mass_kg": 0.23,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drop_door_actuator": {
+   "name": "drop_door_actuator",
+   "subsystem": "drum",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "controls",
+   "source": "buy",
+   "note": "24 VDC linear actuator, 1 in stroke, ~35 lb, IP-rated, built-in end stops (Progressive Automations PA-14 class) [datasheet, verify]: retracts to swing the drop door 90 deg open, holds unpowered (0088)",
+   "design_temp_c": 65,
+   "bbox_mm": [
+    44.0,
+    481.4,
+    983.4,
+    85.0,
+    514.4,
+    1156.4
+   ],
+   "mass_kg": 0.23,
+   "mass_items": [],
+   "catalog": "door_actuator",
+   "cat_maker": "Progressive Automations",
+   "cat_model": "PA-14-1-35, 24 V [datasheet, verify]",
+   "cat_desc": "24 VDC linear actuator, 1 in stroke, ~35 lb, built-in end stops: opens the drop door (0088)",
+   "cat_usd": 110,
+   "cat_verified": false
+  },
+  "drop_door_actuator_pins": {
+   "name": "drop_door_actuator_pins",
+   "subsystem": "drum",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x 5/16 in 304 pins: a quick-release pin at the rod eye (open by hand), a clevis pin at the top (0088)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    60.5,
+    483.9,
+    987.4,
+    68.5,
+    523.9,
+    1156.4
+   ],
+   "mass_kg": 0.03,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "drop_door_actuator_bracket": {
+   "name": "drop_door_actuator_bracket",
+   "subsystem": "drum",
+   "layers": [
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "3/16 in 304 L bracket (1 bend): its foot on the faceplate's front (2 x M5 into tapped holes), the arm beside the actuator's top lug (0088)",
+   "design_temp_c": 120,
+   "bbox_mm": [
+    52.5,
+    489.7,
+    1092.4,
+    100.2,
+    519.7,
+    1162.4
+   ],
+   "mass_kg": 0.19,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drop_door_switch": {
+   "name": "drop_door_switch",
+   "subsystem": "drum",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "controls",
+   "source": "buy",
+   "note": "stainless reed switch on the faceplate's front (2 x M4) beside the lever, reading the magnet on its strap: ZS-303 drop door closed (0088)",
+   "design_temp_c": 120,
+   "bbox_mm": [
+    84.2,
+    455.9,
+    979.4,
+    100.2,
+    471.9,
+    1003.4
+   ],
+   "mass_kg": 0.01,
+   "mass_items": [],
+   "catalog": "door_reed_switch",
+   "cat_maker": "any",
+   "cat_model": "stainless reed switch, N.O. [verify]",
+   "cat_desc": "Stainless reed switch + magnet: drop door closed (0088)",
+   "cat_usd": 25,
+   "cat_verified": false
+  },
   "sight_glass_bezel": {
    "name": "sight_glass_bezel",
    "subsystem": "drum",
@@ -12903,10 +13039,10 @@
     ]
    },
    {
-    "tag": "TSH-401",
-    "cable": "cable_tc",
-    "cls": "signal",
-    "od": 4.0,
+    "tag": "ZY-303",
+    "cable": "cable_mgt",
+    "cls": "control",
+    "od": 6.0,
     "stage": 1,
     "pts": [
      [
@@ -12917,6 +13053,119 @@
      [
       1188.4,
       249.0,
+      553.7
+     ],
+     [
+      1188.4,
+      619.3,
+      553.7
+     ],
+     [
+      650.0,
+      619.3,
+      553.7
+     ],
+     [
+      650.0,
+      619.3,
+      710.9
+     ],
+     [
+      60.0,
+      619.3,
+      710.9
+     ],
+     [
+      60.0,
+      619.3,
+      1053.4
+     ],
+     [
+      29.0,
+      529.4,
+      1053.4
+     ],
+     [
+      44.0,
+      497.9,
+      1053.4
+     ]
+    ]
+   },
+   {
+    "tag": "ZS-303",
+    "cable": "cable_mgt",
+    "cls": "control",
+    "od": 6.0,
+    "stage": 1,
+    "pts": [
+     [
+      1138.4,
+      280.8,
+      553.7
+     ],
+     [
+      1188.4,
+      280.8,
+      553.7
+     ],
+     [
+      1188.4,
+      619.3,
+      553.7
+     ],
+     [
+      650.0,
+      619.3,
+      553.7
+     ],
+     [
+      650.0,
+      619.3,
+      710.9
+     ],
+     [
+      60.0,
+      619.3,
+      710.9
+     ],
+     [
+      60.0,
+      619.3,
+      1053.4
+     ],
+     [
+      29.0,
+      529.4,
+      1053.4
+     ],
+     [
+      29.0,
+      463.9,
+      1015.4
+     ],
+     [
+      84.2,
+      463.9,
+      991.4
+     ]
+    ]
+   },
+   {
+    "tag": "TSH-401",
+    "cable": "cable_tc",
+    "cls": "signal",
+    "od": 4.0,
+    "stage": 1,
+    "pts": [
+     [
+      1138.4,
+      312.5,
+      553.7
+     ],
+     [
+      1188.4,
+      312.5,
       553.7
      ],
      [
@@ -12965,23 +13214,23 @@
     "pts": [
      [
       1138.4,
-      280.8,
-      553.7
+      153.8,
+      521.9
      ],
      [
       1188.4,
-      280.8,
-      553.7
+      153.8,
+      521.9
      ],
      [
       1188.4,
       619.3,
-      553.7
+      521.9
      ],
      [
       650.0,
       619.3,
-      553.7
+      521.9
      ],
      [
       650.0,
@@ -13019,23 +13268,23 @@
     "pts": [
      [
       1138.4,
-      312.5,
-      553.7
+      185.5,
+      521.9
      ],
      [
       1188.4,
-      312.5,
-      553.7
+      185.5,
+      521.9
      ],
      [
       1188.4,
       619.3,
-      553.7
+      521.9
      ],
      [
       650.0,
       619.3,
-      553.7
+      521.9
      ],
      [
       650.0,
@@ -13078,12 +13327,12 @@
     "pts": [
      [
       1138.4,
-      153.8,
+      217.2,
       521.9
      ],
      [
       1188.4,
-      153.8,
+      217.2,
       521.9
      ],
      [
@@ -13365,19 +13614,19 @@
  "fidelity": {
   "by_level": {
    "L0": 0,
-   "L1": 247,
-   "L2": 150,
+   "L1": 251,
+   "L2": 151,
    "L3": 1
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 272.9,
+   "L1": 273.5,
    "L2": 67.8,
    "L3": 1.9
   },
   "typed_masses": 20,
   "catalog_verified": 10,
-  "catalog_total": 128,
+  "catalog_total": 130,
   "params_assumed": 89,
   "physics": [
    {
@@ -13920,7 +14169,7 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 99.7807417848037,
+   "value": 99.78035916635955,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -13928,7 +14177,7 @@
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 97.67767863098759,
+   "value": 97.67729601254344,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -13944,27 +14193,27 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 14.334669143603737,
+   "value": 14.30782093399174,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst right (+Y); CoM 31.9 in high, 345 kg; push-to-tip 754 N at the handle"
+   "note": "worst right (+Y); CoM 31.9 in high, 346 kg; push-to-tip 755 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 14.334669143603737,
+   "value": 14.30782093399174,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst right (+Y); CoM 31.9 in high, 345 kg; push-to-tip 754 N at the handle"
+   "note": "worst right (+Y); CoM 31.9 in high, 346 kg; push-to-tip 755 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 14.671483824974928,
+   "value": 14.642059469148457,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst right (+Y); CoM 31.2 in high, 330 kg; push-to-tip 726 N at the handle"
+   "note": "worst right (+Y); CoM 31.2 in high, 331 kg; push-to-tip 726 N at the handle"
   },
   {
    "name": "Overall width rolling (incl. caster swivel)",
@@ -14116,7 +14365,7 @@
    "unit": "parts outside",
    "limit": "0",
    "passed": false,
-   "note": "180 made parts; outside: oven_shell, drum_shaft, cyclone, cyclone_bracket, hopper, cooling_plenum, cooling_tray, tray_gate; accepted shop work: drum_pipe (0079)"
+   "note": "182 made parts; outside: oven_shell, drum_shaft, cyclone, cyclone_bracket, hopper, cooling_plenum, cooling_tray, tray_gate; accepted shop work: drum_pipe (0079)"
   },
   {
    "name": "Housing rods: spring travel vs the hot shell's growth",
@@ -14132,19 +14381,19 @@
    "unit": "parts",
    "limit": "0",
    "passed": true,
-   "note": "57 flat profiles; all clean (0082)"
+   "note": "59 flat profiles; all clean (0082)"
   },
   {
    "name": "Every part is drawn as it will be on the finished machine",
-   "value": 117,
+   "value": 119,
    "unit": "to do",
    "limit": "0",
    "passed": false,
-   "note": "295 parts final, 95 unfinished, 8 stand-ins, 14 things not in the model at all (roaster-twin vet, 0084)"
+   "note": "298 parts final, 97 unfinished, 8 stand-ins, 14 things not in the model at all (roaster-twin vet, 0084)"
   },
   {
    "name": "Housing skin: heat network agrees with the thermal model",
-   "value": 33.46613591165223,
+   "value": 33.45920269509651,
    "unit": "C",
    "limit": "51 +/- 20 C",
    "passed": true,
@@ -14160,7 +14409,7 @@
   },
   {
    "name": "Push handle below the grip limit",
-   "value": 20.0301852681159,
+   "value": 20.030177326278487,
    "unit": "C",
    "limit": "<= 43 C",
    "passed": true,
@@ -14168,7 +14417,7 @@
   },
   {
    "name": "Casters below their temperature limit",
-   "value": 20.082552008602715,
+   "value": 20.082551976710988,
    "unit": "C",
    "limit": "<= 70 C",
    "passed": true,
@@ -14176,7 +14425,7 @@
   },
   {
    "name": "Drum bearings below the grease limit (heat network)",
-   "value": 104.02874269922398,
+   "value": 104.02859279359463,
    "unit": "C",
    "limit": "<= 120 C",
    "passed": true,
@@ -14192,7 +14441,7 @@
   },
   {
    "name": "Heat-sensitive bought parts below their makers' ratings",
-   "value": -6.376784141908409,
+   "value": -6.376904153825677,
    "unit": "C over",
    "limit": "<= 0 C over",
    "passed": true,
@@ -14240,7 +14489,7 @@
   },
   {
    "name": "Cable glands fit the top half of an enclosure end face",
-   "value": 13,
+   "value": 15,
    "unit": "glands",
    "limit": "<= 36",
    "passed": true,
@@ -14304,19 +14553,19 @@
   },
   {
    "name": "DIO1 DI channels with spares",
-   "value": 3,
+   "value": 4,
    "unit": "of 8",
    "limit": "spare >= 1",
    "passed": true,
-   "note": "5 spare (ME31-series 8DI/8DO (TBC))"
+   "note": "4 spare (ME31-series 8DI/8DO (TBC))"
   },
   {
    "name": "DIO1 DO channels with spares",
-   "value": 5,
+   "value": 6,
    "unit": "of 8",
-   "limit": "spare >= 1",
+   "limit": "spare >= 2",
    "passed": true,
-   "note": "3 spare (ME31-series 8DI/8DO (TBC))"
+   "note": "2 spare (ME31-series 8DI/8DO (TBC))"
   },
   {
    "name": "Artisan-logged channels",
@@ -14344,7 +14593,7 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.1530096582935414,
+   "value": 3.141836425707708,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -14352,7 +14601,7 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 10.480173405563102,
+   "value": 10.46463559880726,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -14360,7 +14609,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 1.0852160500693508,
+   "value": 1.0888897750050972,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
