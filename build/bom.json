@@ -1,8 +1,8 @@
 {
  "design": "5lb",
  "totals": {
-  "stage1": 10439.76,
-  "stage2": 10899.76
+  "stage1": 10469.76,
+  "stage2": 10929.76
  },
  "unverified_frac": 0.88,
  "by_category": {
@@ -10,7 +10,7 @@
   "cooling": 1499.0,
   "drive": 974.0,
   "safety": 958.0,
-  "wiring": 879.9,
+  "wiring": 909.9,
   "heat": 760.0,
   "hardware": 692.16,
   "controls": 634.0,
@@ -973,6 +973,19 @@
    "verified": false
   },
   {
+   "key": "cable_mgt",
+   "category": "wiring",
+   "description": "MGT 450 C 18 AWG leads in 304 braided sleeve (burner-zone and hot-side 24 V)",
+   "maker": "any (UL 5107 MGT)",
+   "model": "MGT 18 AWG + 304 braid sleeve",
+   "qty": 70,
+   "usd": 1.5,
+   "line_usd": 105.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "cable_vfd",
    "category": "wiring",
    "description": "Shielded silicone cable 4G1.5 mm2, Cu braid, 180 C, as VFD motor cable (runs within 6 in of the 170 C cooling plenum; a 90 C VFD cable would not)",
@@ -981,19 +994,6 @@
    "qty": 20,
    "usd": 5.0,
    "line_usd": 100.0,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
-   "key": "cable_mgt",
-   "category": "wiring",
-   "description": "MGT 450 C 18 AWG leads in 304 braided sleeve (burner-zone and hot-side 24 V)",
-   "maker": "any (UL 5107 MGT)",
-   "model": "MGT 18 AWG + 304 braid sleeve",
-   "qty": 50,
-   "usd": 1.5,
-   "line_usd": 75.0,
    "stage": 1,
    "status": "base",
    "verified": false
