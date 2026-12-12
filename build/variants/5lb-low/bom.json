@@ -1419,7 +1419,7 @@
   {
    "process": "laser",
    "material": "stainless",
-   "parts": 57
+   "parts": 58
   },
   {
    "process": "make",
@@ -1730,7 +1730,15 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "18 in 304 tray, 16 ga floor perforated 0.125 in (40 % open), 4 in wall; lifts off"
+    "note": "20 in 304 tray, 16 ga floor perforated 0.125 in (40 % open), 3 in wall; lifts off"
+   }
+  ],
+  [
+   "cooling_vent",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "5 in 304 pipe and stock elbows: back under the oven, a 45 deg jog behind it, up through the rear deck plate on the cyclone side and beside the main stack to 78 "
    }
   ],
   [
@@ -2258,7 +2266,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "16 ga 304 hood, 50 in^2 opening: one blank, top and four walls bent down, corners closed with riveted 16 ga corner angles (0021)"
+    "note": "16 ga 304 hood, 66 in^2 opening: one blank, top and four walls bent down, corners closed with riveted 16 ga corner angles (0021)"
    }
   ],
   [
@@ -2330,7 +2338,7 @@
    {
     "process": "make",
     "material": "blanket",
-    "note": "1 in ceramic-fibre blanket with a 304 foil jacket and bands on the fan-inlet down-leg (0024)"
+    "note": "0.5 in ceramic-fibre blanket with a 304 foil jacket and bands on the fan-inlet down-leg (0024)"
    }
   ],
   [
@@ -2394,7 +2402,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "1.5 in mild steel tube upright for the push handle, cut 6.76 in (0024) (painted)"
+    "note": "1.5 in mild steel tube upright for the push handle, cut 8.76 in (0024) (painted)"
    }
   ],
   [
@@ -2402,7 +2410,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "1.5 in mild steel tube upright for the push handle, cut 6.76 in (0024) (painted)"
+    "note": "1.5 in mild steel tube upright for the push handle, cut 8.76 in (0024) (painted)"
    }
   ],
   [
@@ -2430,19 +2438,19 @@
    }
   ],
   [
-   "hopper_bracket",
+   "hopper_chute",
    {
     "process": "laser",
     "material": "stainless",
-    "note": "3/16 in 304 L bracket (1 bend): 2 x M5 into the faceplate's front, the hopper's bayonet collar on its top arm (VET-1)"
+    "note": "16 ga 304 trough, one blank with two 25 mm side walls, 40 deg from inside the faceplate into the drum mouth; the beans drop onto it through the exhaust shaft (e"
    }
   ],
   [
-   "hopper_chute",
+   "hopper_chute_clips",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
-    "note": "chute into the faceplate, away from the hood"
+    "note": "2 x 16 ga 304 angle clips, one bend: riveted to the faceplate's inside and the trough's side walls (exp)"
    }
   ],
   [
@@ -2634,7 +2642,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "1.5 in tube post under a ceramic standoff, cut 8.75 in, 3/16 in cap plate; clamped to the cross by an M8 rod up its middle (0068, 0069)"
+    "note": "1.5 in tube post under a ceramic standoff, cut 6.75 in, 3/16 in cap plate; clamped to the cross by an M8 rod up its middle (0068, 0069)"
    }
   ],
   [
@@ -2642,7 +2650,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "1.5 in tube post under a ceramic standoff, cut 8.75 in, 3/16 in cap plate; clamped to the cross by an M8 rod up its middle (0068, 0069)"
+    "note": "1.5 in tube post under a ceramic standoff, cut 6.75 in, 3/16 in cap plate; clamped to the cross by an M8 rod up its middle (0068, 0069)"
    }
   ],
   [
@@ -2650,7 +2658,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "1.5 in tube post under a ceramic standoff, cut 8.75 in, 3/16 in cap plate; clamped to the cross by an M8 rod up its middle (0068, 0069)"
+    "note": "1.5 in tube post under a ceramic standoff, cut 6.75 in, 3/16 in cap plate; clamped to the cross by an M8 rod up its middle (0068, 0069)"
    }
   ],
   [
@@ -2658,7 +2666,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "1.5 in tube post under a ceramic standoff, cut 8.75 in, 3/16 in cap plate; clamped to the cross by an M8 rod up its middle (0068, 0069)"
+    "note": "1.5 in tube post under a ceramic standoff, cut 6.75 in, 3/16 in cap plate; clamped to the cross by an M8 rod up its middle (0068, 0069)"
    }
   ],
   [
@@ -2682,7 +2690,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 22.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
+    "note": "cut 20.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
    }
   ],
   [
@@ -2690,7 +2698,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 22.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
+    "note": "cut 20.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
    }
   ],
   [
@@ -2698,7 +2706,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 22.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
+    "note": "cut 20.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
    }
   ],
   [
@@ -2706,7 +2714,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 22.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
+    "note": "cut 20.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
    }
   ],
   [

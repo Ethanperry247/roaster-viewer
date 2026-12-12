@@ -8391,10 +8391,10 @@
    "note": "16 ga 304 discharge chute, one bent blank: a level lip at floor height over the plenum's rim, a 35 deg floor with 40 mm side walls, riveted to the gate guides' lips (lifts off with the tray); into a bucket on the floor in front (0073)",
    "design_temp_c": 220,
    "bbox_mm": [
-    -345.7,
+    -347.2,
     253.8,
     566.2,
-    -195.6,
+    -197.1,
     355.7,
     690.0
    ],
@@ -11849,7 +11849,7 @@
   {
    "label": "Overall length",
    "a": [
-    -345.68269279951517,
+    -347.18269279951517,
     741.7399999999999,
     0
    ],
@@ -11863,7 +11863,7 @@
     1,
     0
    ],
-   "value_mm": 1434.8
+   "value_mm": 1436.3
   },
   {
    "label": "Overall width",
@@ -11906,12 +11906,12 @@
   {
    "label": "Deck top",
    "a": [
-    -465.68269279951517,
+    -467.18269279951517,
     -72.14000000000001,
     0
    ],
    "b": [
-    -465.68269279951517,
+    -467.18269279951517,
     -72.14000000000001,
     1025.2000001
    ],
@@ -11925,12 +11925,12 @@
   {
    "label": "Drum axis",
    "a": [
-    -535.6826927995152,
+    -537.1826927995152,
     -72.14000000000001,
     0
    ],
    "b": [
-    -535.6826927995152,
+    -537.1826927995152,
     -72.14000000000001,
     943.6227000000001
    ],
@@ -11944,12 +11944,12 @@
   {
    "label": "Cooling tray rim",
    "a": [
-    -605.6826927995152,
+    -607.1826927995152,
     -72.14000000000001,
     0
    ],
    "b": [
-    -605.6826927995152,
+    -607.1826927995152,
     -72.14000000000001,
     751.6
    ],
@@ -11963,12 +11963,12 @@
   {
    "label": "Hopper top",
    "a": [
-    -675.6826927995152,
+    -677.1826927995152,
     -72.14000000000001,
     0
    ],
    "b": [
-    -675.6826927995152,
+    -677.1826927995152,
     -72.14000000000001,
     1423.8162333333335
    ],
@@ -12538,7 +12538,7 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 109.840295456707,
+   "value": 109.84071538833422,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -12742,7 +12742,7 @@
    "unit": "parts",
    "limit": "0",
    "passed": false,
-   "note": "49 flat profiles; deck_corner_0: 9.0 mm hole 2.8 mm from the edge (needs 4.8); housing_skin: fasteners to housing_front_flange not chosen; housing_front_flange: fasteners to housing_skin not chosen; rear_bulkhead: fasteners to housing_shell not chosen; faceplate: fasteners to door_throat not chosen; faceplate_lower: 2 bolt holes drawn, the joints need 3; door_throat: fasteners to faceplate not chosen; sight_glass_bezel: 0 bolt holes drawn, the joints need 4; exhaust_hood: 79.2 mm hole 0.0 mm from the edge (needs 1.5); drum_deck_plate: 10 bolt holes drawn, the joints need 14 (0082)"
+   "note": "50 flat profiles; deck_corner_0: 9.0 mm hole 2.8 mm from the edge (needs 4.8); housing_skin: fasteners to housing_front_flange not chosen; housing_front_flange: fasteners to housing_skin not chosen; rear_bulkhead: fasteners to housing_shell not chosen; faceplate: fasteners to door_throat not chosen; faceplate_lower: 2 bolt holes drawn, the joints need 3; door_throat: fasteners to faceplate not chosen; sight_glass_bezel: 0 bolt holes drawn, the joints need 4; exhaust_hood: 79.2 mm hole 0.0 mm from the edge (needs 1.5); drum_deck_plate: 10 bolt holes drawn, the joints need 14 (0082)"
   },
   {
    "name": "Exhaust take-off speed vs bean terminal velocity",
