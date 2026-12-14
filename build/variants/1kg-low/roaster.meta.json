@@ -4922,7 +4922,8 @@
    ],
    "mass_kg": 0.73,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "ins_t_mm": 25.4
   },
   "housing_skin": {
    "name": "housing_skin",
@@ -5685,12 +5686,12 @@
    "bbox_mm": [
     206.3,
     481.7,
-    924.9,
+    910.9,
     243.7,
     521.7,
-    962.3
+    976.3
    ],
-   "mass_kg": 0.19,
+   "mass_kg": 0.2,
    "mass_items": [],
    "catalog": null
   },
@@ -11989,7 +11990,7 @@
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 184.3,
+   "L1": 184.4,
    "L2": 51.3,
    "L3": 1.2
   },
@@ -12474,7 +12475,7 @@
   },
   {
    "name": "drum_deck_plate: bending at the transport factor (plate model)",
-   "value": 9.181726379603203,
+   "value": 9.181560535709105,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
@@ -12482,7 +12483,7 @@
   },
   {
    "name": "drum_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.3912942291609567,
+   "value": 0.39129710812858703,
    "unit": "mm",
    "limit": "<= 2.4 mm (span/250)",
    "passed": 1.0,
@@ -12490,15 +12491,15 @@
   },
   {
    "name": "hot_subplate: bending at the transport factor (plate model)",
-   "value": 10.64003032937824,
+   "value": 10.637645755378708,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "4.8 mm painted, 58 kg carried, 23 MPa at 2 g (PHY-70)"
+   "note": "4.8 mm painted, 58 kg carried, 24 MPa at 2 g (PHY-70)"
   },
   {
    "name": "hot_subplate: deflection at 1 g (plate model)",
-   "value": 0.2971648289879371,
+   "value": 0.2972314425545927,
    "unit": "mm",
    "limit": "<= 1.8 mm (span/250)",
    "passed": 1.0,
@@ -12538,7 +12539,7 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 109.84071538833422,
+   "value": 109.84536014427307,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -12546,7 +12547,7 @@
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 105.695932501449,
+   "value": 105.7005772573878,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -12562,7 +12563,7 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 13.559765378950484,
+   "value": 13.560303454564886,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -12570,7 +12571,7 @@
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 13.559765378950484,
+   "value": 13.560303454564886,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -12578,7 +12579,7 @@
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 13.574123975297477,
+   "value": 13.574702279491222,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -12754,7 +12755,7 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.617372282676143,
+   "value": 3.616997947696288,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -12762,7 +12763,7 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 11.665554693411574,
+   "value": 11.665079019421698,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -12770,7 +12771,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.7833763971293063,
+   "value": 0.7834513848726493,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,

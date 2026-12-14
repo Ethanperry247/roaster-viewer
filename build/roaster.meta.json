@@ -958,7 +958,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 28.71,
+   "frame_sf": 28.72,
    "frame_stress_mpa": 11.0,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -5209,7 +5209,7 @@
    "mass_kg": 0.63,
    "mass_items": [],
    "catalog": "fiber_board",
-   "surface_temp_c": 21.8,
+   "surface_temp_c": 21.9,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Lynn Manufacturing",
    "cat_model": "1021 Kaowool board 1 x 24 x 36 in",
@@ -5276,7 +5276,7 @@
    "mass_kg": 0.08,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 37.2,
+   "surface_temp_c": 37.3,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "burner_manifold": {
@@ -5302,7 +5302,7 @@
    "mass_kg": 0.71,
    "mass_items": [],
    "catalog": "gas_fittings",
-   "surface_temp_c": 21.4,
+   "surface_temp_c": 21.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Anvil",
    "cat_model": "B16.3 malleable black iron + union 8700162954",
@@ -5828,7 +5828,7 @@
    "mass_kg": 0.23,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 48.2,
+   "surface_temp_c": 48.5,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drum_deck_legs": {
@@ -5972,7 +5972,8 @@
    "mass_kg": 1.19,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 25.5,
+   "ins_t_mm": 25.4,
+   "surface_temp_c": 63.3,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "housing_skin": {
@@ -5999,7 +6000,7 @@
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air",
-   "surface_temp_c": 42.1,
+   "surface_temp_c": 48.2,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "housing_front_flange": {
@@ -6026,7 +6027,7 @@
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air",
-   "surface_temp_c": 90.9,
+   "surface_temp_c": 92.2,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "housing_front_ring": {
@@ -6053,7 +6054,7 @@
    "mass_kg": 0.54,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 127.7,
+   "surface_temp_c": 128.3,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "rear_bulkhead": {
@@ -6081,7 +6082,7 @@
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air",
-   "surface_temp_c": 67.6,
+   "surface_temp_c": 67.7,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "shaft_face_seal": {
@@ -6108,7 +6109,7 @@
    "mass_kg": 0.04,
    "mass_items": [],
    "catalog": "shaft_seal_kit",
-   "surface_temp_c": 108.4,
+   "surface_temp_c": 108.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "McMaster / Ruland",
    "cat_model": "stock items",
@@ -6225,7 +6226,7 @@
    "mass_kg": 0.13,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 61.9,
+   "surface_temp_c": 62.0,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "plenum_spreader_screws": {
@@ -6280,7 +6281,7 @@
    "mass_kg": 2.9,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 58.2,
+   "surface_temp_c": 58.7,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "faceplate_lower": {
@@ -6306,7 +6307,7 @@
    "mass_kg": 3.33,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 56.7,
+   "surface_temp_c": 57.0,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drop_door": {
@@ -6332,7 +6333,7 @@
    "mass_kg": 0.58,
    "mass_items": [],
    "catalog": "hinge",
-   "surface_temp_c": 42.1,
+   "surface_temp_c": 42.3,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Sugatsune (Lamp)",
    "cat_model": "S-6173-2",
@@ -6394,7 +6395,7 @@
    "mass_kg": 0.18,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 56.2,
+   "surface_temp_c": 56.7,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "sight_glass": {
@@ -6426,7 +6427,7 @@
     }
    ],
    "catalog": "sight_glass",
-   "surface_temp_c": 51.9,
+   "surface_temp_c": 52.3,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "McMaster-Carr",
    "cat_model": "8477K78 borosilicate 2-1/2 in (faceplate) + 84815K41 glass-ceramic (oven port)",
@@ -6457,7 +6458,7 @@
    "mass_kg": 0.23,
    "mass_items": [],
    "catalog": "quench_port",
-   "surface_temp_c": 51.4,
+   "surface_temp_c": 51.6,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any",
    "cat_model": "1/4 NPT 304",
@@ -6488,7 +6489,7 @@
    "mass_kg": 0.07,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 44.4,
+   "surface_temp_c": 44.5,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "trier": {
@@ -6514,7 +6515,7 @@
    "mass_kg": 0.24,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 36.6,
+   "surface_temp_c": 36.7,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "bean_probe_port_0": {
@@ -6541,7 +6542,7 @@
    "mass_kg": 0.04,
    "mass_items": [],
    "catalog": "probes",
-   "surface_temp_c": 55.2,
+   "surface_temp_c": 55.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Omega",
    "cat_model": "KMQXL-125U-6 (bean) + 2 x KMQXL-062E-6 (air)",
@@ -6573,7 +6574,7 @@
    "mass_kg": 0.04,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 55.6,
+   "surface_temp_c": 55.9,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "faceplate_knobs": {
@@ -6759,15 +6760,15 @@
    "bbox_mm": [
     206.3,
     573.7,
-    1201.2,
+    1187.2,
     243.7,
     613.7,
-    1238.6
+    1252.6
    ],
-   "mass_kg": 0.19,
+   "mass_kg": 0.2,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 41.3,
+   "surface_temp_c": 46.6,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drum_pipe": {
@@ -7377,7 +7378,7 @@
    "mass_kg": 5.78,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 35.8,
+   "surface_temp_c": 35.9,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drive_pedestal_bearing": {
@@ -7404,7 +7405,7 @@
    "mass_kg": 9.54,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 32.3,
+   "surface_temp_c": 32.4,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drive_pedestal_gearbox": {
@@ -7431,7 +7432,7 @@
    "mass_kg": 3.01,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 34.9,
+   "surface_temp_c": 35.0,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drive_stand_bolts": {
@@ -7582,7 +7583,7 @@
    "mass_kg": 14.98,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 63.2,
+   "surface_temp_c": 63.8,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "exhaust_duct": {
@@ -8263,7 +8264,7 @@
    "mass_kg": 0.09,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 29.7,
+   "surface_temp_c": 29.8,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "hopper_gate_blade": {
@@ -8289,7 +8290,7 @@
    "mass_kg": 0.15,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 26.4,
+   "surface_temp_c": 26.5,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "hopper_bracket": {
@@ -8316,7 +8317,7 @@
    "mass_kg": 1.08,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 44.6,
+   "surface_temp_c": 45.0,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "hopper_chute": {
@@ -8347,7 +8348,7 @@
    ],
    "bend_mitred": false,
    "tube_od_mm": 60,
-   "surface_temp_c": 29.2,
+   "surface_temp_c": 29.3,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "front_shelf_arms": {
@@ -9907,7 +9908,7 @@
    "mass_kg": 0.14,
    "mass_items": [],
    "catalog": "tray_angle",
-   "surface_temp_c": 48.0,
+   "surface_temp_c": 48.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "local metal supplier",
    "cat_model": "A36 angle + flat bar",
@@ -9938,7 +9939,7 @@
    "mass_kg": 0.14,
    "mass_items": [],
    "catalog": "tray_angle",
-   "surface_temp_c": 45.2,
+   "surface_temp_c": 45.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "local metal supplier",
    "cat_model": "A36 angle + flat bar",
@@ -14038,7 +14039,7 @@
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 301.8,
+   "L1": 301.9,
    "L2": 69.0,
    "L3": 4.6
   },
@@ -14723,7 +14724,7 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 15.38982822774317,
+   "value": 15.390079658596246,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -14731,7 +14732,7 @@
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 15.38982822774317,
+   "value": 15.390079658596246,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -14739,7 +14740,7 @@
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 16.52695976870263,
+   "value": 16.527170105369358,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -14755,7 +14756,7 @@
   },
   {
    "name": "Frame model in equilibrium (reactions = weight)",
-   "value": 99.99999999483087,
+   "value": 99.99999999526227,
    "unit": "%",
    "limit": "100 +/- 1 %",
    "passed": 1.0,
@@ -14763,7 +14764,7 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 4.0805810166604095,
+   "value": 4.080540916356018,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -14771,7 +14772,7 @@
   },
   {
    "name": "Deck long rails at the transport factor (3D frame model)",
-   "value": 7.939322918112788,
+   "value": 7.939327426696077,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -14779,7 +14780,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.5163157985292419,
+   "value": 0.5163230119547125,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
@@ -14787,7 +14788,7 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 16.163279694451255,
+   "value": 16.1630006742473,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -14795,7 +14796,7 @@
   },
   {
    "name": "Housing skin: heat network agrees with the thermal model",
-   "value": 42.06748039685126,
+   "value": 48.21748288253227,
    "unit": "C",
    "limit": "51 +/- 20 C",
    "passed": true,
@@ -14803,7 +14804,7 @@
   },
   {
    "name": "Touchable frame and guard surfaces below the brief-contact limit",
-   "value": 44.583009949313315,
+   "value": 44.95391681874487,
    "unit": "C",
    "limit": "<= 60 C",
    "passed": true,
@@ -14811,7 +14812,7 @@
   },
   {
    "name": "Push handle below the grip limit",
-   "value": 20.024423267808352,
+   "value": 20.024423396267668,
    "unit": "C",
    "limit": "<= 43 C",
    "passed": true,
@@ -14819,15 +14820,15 @@
   },
   {
    "name": "Casters below their temperature limit",
-   "value": 20.057108586083892,
+   "value": 20.057108587220718,
    "unit": "C",
    "limit": "<= 70 C",
    "passed": true,
-   "note": "hottest: caster_5"
+   "note": "hottest: caster_4"
   },
   {
    "name": "Drum bearings below the grease limit (heat network)",
-   "value": 104.60280774334593,
+   "value": 104.61447768704895,
    "unit": "C",
    "limit": "<= 120 C",
    "passed": true,
@@ -14843,7 +14844,7 @@
   },
   {
    "name": "Heat-sensitive bought parts below their makers' ratings",
-   "value": -7.850608363301539,
+   "value": -7.85060836327618,
    "unit": "C over",
    "limit": "<= 0 C over",
    "passed": true,
@@ -15011,7 +15012,7 @@
   },
   {
    "name": "drum_deck_plate: bending at the transport factor (plate model)",
-   "value": 6.016742267858617,
+   "value": 6.016777562762868,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
@@ -15019,7 +15020,7 @@
   },
   {
    "name": "drum_deck_plate: deflection at 1 g (plate model)",
-   "value": 1.4875230451170278,
+   "value": 1.4875146484507924,
    "unit": "mm",
    "limit": "<= 3.1 mm (span/250)",
    "passed": 1.0,
@@ -15027,7 +15028,7 @@
   },
   {
    "name": "hot_subplate: bending at the transport factor (plate model)",
-   "value": 5.342902187879856,
+   "value": 5.342932219660074,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": 1.0,
@@ -15035,7 +15036,7 @@
   },
   {
    "name": "hot_subplate: deflection at 1 g (plate model)",
-   "value": 1.5385290284663593,
+   "value": 1.5385203806370993,
    "unit": "mm",
    "limit": "<= 3.1 mm (span/250)",
    "passed": 1.0,

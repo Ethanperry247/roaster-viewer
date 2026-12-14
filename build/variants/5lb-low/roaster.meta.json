@@ -5108,17 +5108,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "fab-shop",
-   "note": "16 ga 304 rolled to 14.75 in ID x 14.93 in; plenum inlet, hood and IR port cut-outs",
+   "note": "16 ga 304 rolled to 14.75 in ID x 11.31 in; plenum inlet, hood and IR port cut-outs",
    "design_temp_c": 280,
    "bbox_mm": [
-    111.3,
+    203.3,
     154.1,
     797.6,
     482.6,
     531.7,
     1175.3
    ],
-   "mass_kg": 4.75,
+   "mass_kg": 3.93,
    "mass_items": [],
    "catalog": null
   },
@@ -5135,16 +5135,17 @@
    "note": "1 in ceramic fiber blanket, 8 lb/ft^3",
    "design_temp_c": 280,
    "bbox_mm": [
-    109.8,
+    201.8,
     128.7,
     772.2,
     484.2,
     557.1,
     1200.7
    ],
-   "mass_kg": 1.36,
+   "mass_kg": 1.13,
    "mass_items": [],
-   "catalog": null
+   "catalog": null,
+   "ins_t_mm": 25.4
   },
   "housing_skin": {
    "name": "housing_skin",
@@ -5159,14 +5160,14 @@
    "note": "18 ga brushed 304 upper cover, 4 bends: 4 x M5 off and it lifts away from the insulation (0083)",
    "design_temp_c": 70,
    "bbox_mm": [
-    109.8,
+    201.8,
     124.8,
-    862.3,
+    862.4,
     484.2,
     561.0,
     1204.6
    ],
-   "mass_kg": 3.37,
+   "mass_kg": 2.87,
    "mass_items": [],
    "catalog": null
   },
@@ -5183,10 +5184,10 @@
    "note": "3/16 in 304 ring, all countersunk from the front: 5 x M6 to the rods, 4 x M6 to the feet, 4 x M5 to the skin clips; 4 x M8 faceplate studs (0083, no weld)",
    "design_temp_c": 150,
    "bbox_mm": [
-    105.0,
+    197.0,
     124.8,
     768.4,
-    109.8,
+    201.8,
     561.0,
     1204.6
    ],
@@ -5371,65 +5372,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "3/16 in 304 flat outer faceplate on 4 hand knobs: sight glass, hopper chute, drop door, trier, probe and quench ports; the hidden exhaust chamber behind it (0072)",
-   "design_temp_c": 150,
+   "note": "3/16 in 304 flat faceplate, removable on 4 hand knobs, 3 mm from the drum's front edge (the wall the bed rubs against): exhaust opening into the hood's front chamber, drop door, hopper chute, trier, probe and quench ports (0070)",
+   "design_temp_c": 200,
    "bbox_mm": [
-    100.2,
+    192.2,
     119.8,
     763.4,
-    105.0,
+    197.0,
     566.0,
     1209.6
    ],
-   "mass_kg": 6.83,
-   "mass_items": [],
-   "catalog": null
-  },
-  "faceplate_lower": {
-   "name": "faceplate_lower",
-   "subsystem": "drum",
-   "layers": [
-    "drum"
-   ],
-   "fidelity": "L1",
-   "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "3/16 in 304 inner front plate (2 bends): the wall the bed rubs against, 3 mm from the drum, open above the split into the hidden exhaust chamber, whose floor is its step (0072); door, trier, probe and quench holes. 3/16 in 304 stepped lower face (2 bends): the stationary front wall the bed rubs against, 3 mm from the drum's front edge; drop door, trier, probe ports, quench port (0049)",
-   "design_temp_c": 200,
-   "bbox_mm": [
-    105.0,
-    157.6,
-    801.2,
-    197.0,
-    528.2,
-    1041.5
-   ],
-   "mass_kg": 3.4,
-   "mass_items": [],
-   "catalog": null
-  },
-  "door_throat": {
-   "name": "door_throat",
-   "subsystem": "drum",
-   "layers": [
-    "drum"
-   ],
-   "fidelity": "L1",
-   "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "16 ga 304 door throat: one blank, 3 bends, side flanges to the faceplate (4 x M5), lapped top seam (2 x M5), unbolts for cleaning (0083)",
-   "design_temp_c": 200,
-   "bbox_mm": [
-    105.0,
-    267.2,
-    845.3,
-    192.2,
-    418.6,
-    919.6
-   ],
-   "mass_kg": 0.44,
+   "mass_kg": 6.4,
    "mass_items": [],
    "catalog": null
   },
@@ -5446,10 +5399,10 @@
    "note": "3/16 in 304 drop door with silicone gasket on the stepped lower face, top hinge, lift tab bent out at the bottom + latch (0049)",
    "design_temp_c": 150,
    "bbox_mm": [
-    59.2,
+    151.2,
     273.2,
     834.3,
-    99.2,
+    191.2,
     412.6,
     929.1
    ],
@@ -5475,10 +5428,10 @@
    "note": "304 lift-off hinge",
    "design_temp_c": null,
    "bbox_mm": [
-    83.5,
+    175.5,
     290.8,
     930.6,
-    95.5,
+    187.5,
     395.1,
     950.6
    ],
@@ -5505,10 +5458,10 @@
    "note": "3/16 in 304 lever, one bend: a strap screwed to the drop door's front (2 x M5), bent forward past its right edge to the rod eye 25 mm ahead of the hinge line; a magnet on the strap (0088)",
    "design_temp_c": 150,
    "bbox_mm": [
-    52.5,
+    144.5,
     372.5,
     891.6,
-    94.5,
+    186.5,
     491.9,
     955.6
    ],
@@ -5529,10 +5482,10 @@
    "note": "24 VDC linear actuator, 1 in stroke, ~35 lb, IP-rated, built-in end stops (Progressive Automations PA-14 class) [datasheet, verify]: retracts to swing the drop door 90 deg open, holds unpowered (0088)",
    "design_temp_c": 65,
    "bbox_mm": [
-    44.0,
+    136.0,
     481.4,
     932.6,
-    85.0,
+    177.0,
     514.4,
     1105.6
    ],
@@ -5558,10 +5511,10 @@
    "note": "2 x 5/16 in 304 pins: a quick-release pin at the rod eye (open by hand), a clevis pin at the top (0088)",
    "design_temp_c": null,
    "bbox_mm": [
-    60.5,
+    152.5,
     483.9,
     936.6,
-    68.5,
+    160.5,
     523.9,
     1105.6
    ],
@@ -5587,10 +5540,10 @@
    "note": "3/16 in 304 L bracket (1 bend): its foot on the faceplate's front (2 x M5 into tapped holes), the arm beside the actuator's top lug (0088)",
    "design_temp_c": 120,
    "bbox_mm": [
-    52.5,
+    144.5,
     489.7,
     1041.6,
-    100.2,
+    192.2,
     519.7,
     1111.6
    ],
@@ -5611,10 +5564,10 @@
    "note": "stainless reed switch on the faceplate's front (2 x M4) beside the lever, reading the magnet on its strap: ZS-303 drop door closed (0088)",
    "design_temp_c": 120,
    "bbox_mm": [
-    84.2,
+    176.2,
     455.9,
     928.6,
-    100.2,
+    192.2,
     471.9,
     952.6
    ],
@@ -5625,65 +5578,6 @@
    "cat_model": "stainless reed switch, N.O. [verify]",
    "cat_desc": "Stainless reed switch + magnet: drop door closed (0088)",
    "cat_usd": 25,
-   "cat_verified": false
-  },
-  "sight_glass_bezel": {
-   "name": "sight_glass_bezel",
-   "subsystem": "drum",
-   "layers": [
-    "drum"
-   ],
-   "fidelity": "L1",
-   "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "3/16 in 304 clamp ring, 4 x M5: off from the front to clean or change the glass (0083)",
-   "design_temp_c": 150,
-   "bbox_mm": [
-    89.1,
-    381.2,
-    1012.1,
-    93.9,
-    482.4,
-    1113.3
-   ],
-   "mass_kg": 0.22,
-   "mass_items": [],
-   "catalog": null
-  },
-  "sight_glass": {
-   "name": "sight_glass",
-   "subsystem": "drum",
-   "layers": [
-    "drum"
-   ],
-   "fidelity": "L1",
-   "evidence": "",
-   "material": "glass",
-   "source": "buy",
-   "note": "borosilicate sight-glass disc (Loring 1009080)",
-   "design_temp_c": null,
-   "bbox_mm": [
-    95.1,
-    401.2,
-    1032.1,
-    99.1,
-    462.4,
-    1093.3
-   ],
-   "mass_kg": 0.14,
-   "mass_items": [
-    {
-     "label": "Loring 1009080 (S70 sight glass for discharge door, 3.950 in)",
-     "kg": 0.136,
-     "source": "shipping"
-    }
-   ],
-   "catalog": "sight_glass",
-   "cat_maker": "McMaster-Carr",
-   "cat_model": "8477K78 borosilicate 2-1/2 in (faceplate) + 84815K41 glass-ceramic (oven port)",
-   "cat_desc": "Roaster sight-glass disc (in our 304 bezel)",
-   "cat_usd": 40,
    "cat_verified": false
   },
   "quench_port": {
@@ -5699,14 +5593,14 @@
    "note": "water quench port assembled from stock 1/4 in NPT 304 parts: bulkhead, ball valve, sprayer quick-connect (0040)",
    "design_temp_c": 150,
    "bbox_mm": [
-    25.2,
+    117.2,
     406.8,
     975.5,
     209.0,
     456.8,
     1002.0
    ],
-   "mass_kg": 0.34,
+   "mass_kg": 0.23,
    "mass_items": [],
    "catalog": "quench_port",
    "cat_maker": "any",
@@ -5728,14 +5622,14 @@
    "note": "1 in 304 tube sleeve with spring-loaded cap",
    "design_temp_c": 150,
    "bbox_mm": [
-    55.2,
+    147.2,
     239.3,
     933.7,
     200.0,
     268.7,
     963.1
    ],
-   "mass_kg": 0.2,
+   "mass_kg": 0.07,
    "mass_items": [],
    "catalog": null
   },
@@ -5752,14 +5646,14 @@
    "note": "removable 304 trier (sample scoop): stock tube slotted open on top at the reach end, end crimped; hardwood dowel handle",
    "design_temp_c": null,
    "bbox_mm": [
-    -9.8,
+    82.2,
     242.3,
     936.7,
     245.0,
     265.7,
     960.1
    ],
-   "mass_kg": 0.28,
+   "mass_kg": 0.2,
    "mass_items": [],
    "catalog": null
   },
@@ -5777,14 +5671,14 @@
    "note": "1/8 in compression fitting + Type K bean probe (TE-101)",
    "design_temp_c": 150,
    "bbox_mm": [
-    40.2,
+    132.2,
     429.1,
     844.2,
     218.0,
     445.1,
     860.2
    ],
-   "mass_kg": 0.05,
+   "mass_kg": 0.04,
    "mass_items": [],
    "catalog": "probes",
    "cat_maker": "Omega",
@@ -5807,10 +5701,10 @@
    "note": "1/8 in compression fitting (spare, plugged)",
    "design_temp_c": 150,
    "bbox_mm": [
-    78.2,
+    170.2,
     252.3,
     861.6,
-    100.2,
+    192.2,
     268.3,
     877.6
    ],
@@ -5831,11 +5725,11 @@
    "note": "4 x M8 studs in the flange, 304 washers and 40 mm stainless star knobs (GN 5335-40-M8-D envelope): hand-tight, no tools, to lift the upper faceplate off for cleaning (0049)",
    "design_temp_c": null,
    "bbox_mm": [
-    68.1,
-    127.9,
-    1027.7,
-    109.8,
-    557.9,
+    160.1,
+    164.7,
+    808.2,
+    201.8,
+    521.1,
     1164.7
    ],
    "mass_kg": 0.63,
@@ -5845,35 +5739,6 @@
    "cat_model": "K0150.540082",
    "cat_desc": "Star knob M8, 304",
    "cat_usd": 21.99,
-   "cat_verified": false
-  },
-  "exhaust_hood_latches": {
-   "name": "exhaust_hood_latches",
-   "subsystem": "air",
-   "layers": [
-    "air"
-   ],
-   "fidelity": "L1",
-   "evidence": "",
-   "material": "stainless",
-   "source": "buy",
-   "note": "4 quarter-turn studs (wing head) + rivet-on receptacles under the skin (VET-1)",
-   "design_temp_c": 230,
-   "bbox_mm": [
-    123.8,
-    265.4,
-    1197.5,
-    309.0,
-    509.2,
-    1209.6
-   ],
-   "mass_kg": 0.01,
-   "mass_items": [],
-   "catalog": "quarter_turn",
-   "cat_maker": "Southco",
-   "cat_model": "82-series quarter-turn, stainless (PN TBC)",
-   "cat_desc": "Quarter-turn stud (wing head) + rivet-on receptacle, stainless: exhaust hood (0087)",
-   "cat_usd": 9,
    "cat_verified": false
   },
   "exhaust_hood": {
@@ -5886,22 +5751,46 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "16 ga 304 hood, 66 in^2 opening: one blank, top and four walls bent down, corners closed with riveted 16 ga corner angles (0021)",
+   "note": "16 ga 304 square stem on the faceplate's front (0090): beans down, exhaust up; the trough is its floor, the hopper stands on its top, the pipe leaves its back wall",
    "design_temp_c": 230,
    "bbox_mm": [
-    113.3,
-    281.4,
-    1163.8,
-    319.5,
-    494.4,
+    70.7,
+    259.4,
+    1055.0,
+    190.6,
+    426.4,
     1337.6
    ],
-   "mass_kg": 2.09,
+   "mass_kg": 1.25,
    "mass_items": [],
    "catalog": null
   },
-  "exhaust_hood_tabs": {
-   "name": "exhaust_hood_tabs",
+  "stem_gasket": {
+   "name": "stem_gasket",
+   "subsystem": "air",
+   "layers": [
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "ceramic",
+   "source": "make",
+   "note": "1/16 in ceramic-fibre paper gasket, cut to the stem's U of flange: seals it on the faceplate and breaks the heat path into the plate (0090)",
+   "design_temp_c": 230,
+   "bbox_mm": [
+    190.6,
+    259.4,
+    1053.7,
+    192.2,
+    426.4,
+    1209.6
+   ],
+   "mass_kg": 0.01,
+   "mass_items": [],
+   "catalog": null
+  },
+  "exhaust_stem_pipe": {
+   "name": "exhaust_stem_pipe",
    "subsystem": "air",
    "layers": [
     "air"
@@ -5909,20 +5798,29 @@
    "fidelity": "L1",
    "evidence": "",
    "material": "stainless",
-   "source": "laser",
-   "note": "4 x 16 ga 304 latch clips, one bend: a leg riveted to the hood's side wall (2 rivets), the tab carrying a quarter-turn stud (VET-1)",
+   "source": "make",
+   "note": "stock 4 in 304 tube with one mandrel bend (cut from a stock 45 deg bend): flared and riveted into the stem's back wall, over the skin, one 6 in-radius bend onto the spool's line, the outlet's V-band ferrule riveted on its end (0090)",
    "design_temp_c": 230,
    "bbox_mm": [
-    119.8,
-    261.4,
-    1193.6,
-    313.0,
-    509.6,
-    1227.8
+    188.8,
+    290.6,
+    1218.8,
+    379.3,
+    410.5,
+    1323.4
    ],
-   "mass_kg": 0.04,
+   "mass_kg": 0.67,
    "mass_items": [],
-   "catalog": null
+   "catalog": "duct_4in",
+   "run": [
+    0.19702320347730826,
+    1
+   ],
+   "cat_maker": "Vibrant Performance",
+   "cat_model": "2644 straight + 13044 90 deg",
+   "cat_desc": "4.0 in OD T304 tube + mandrel bends + cleanout ports",
+   "cat_usd": 260,
+   "cat_verified": false
   },
   "exhaust_hood_collar": {
    "name": "exhaust_hood_collar",
@@ -5937,11 +5835,11 @@
    "note": "stock 4 in 304 V-band ferrule on a short flared stub, riveted through the hood's rear wall (6 rivets, high-temp sealant; 0015: no welds) (0021, VET-1)",
    "design_temp_c": 230,
    "bbox_mm": [
-    319.5,
-    376.1,
+    335.8,
+    315.3,
     1211.7,
-    358.4,
-    493.7,
+    405.0,
+    427.4,
     1330.6
    ],
    "mass_kg": 0.2,
@@ -5952,30 +5850,6 @@
    "cat_desc": "4 in V-band clamp + flange sets",
    "cat_usd": 35,
    "cat_verified": false
-  },
-  "exhaust_screen": {
-   "name": "exhaust_screen",
-   "subsystem": "air",
-   "layers": [
-    "air"
-   ],
-   "fidelity": "L1",
-   "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "slide-out 16 ga 304 screen perforated 1/8 in (the perforation by the cutter's pattern, not drawn); pull tab bent up at the front",
-   "design_temp_c": 230,
-   "bbox_mm": [
-    273.0,
-    284.9,
-    1150.3,
-    289.0,
-    490.9,
-    1357.6
-   ],
-   "mass_kg": 0.49,
-   "mass_items": [],
-   "catalog": null
   },
   "ir_sensor_mount": {
    "name": "ir_sensor_mount",
@@ -5993,12 +5867,12 @@
    "bbox_mm": [
     206.3,
     561.0,
-    967.8,
+    953.8,
     243.7,
     601.0,
-    1005.2
+    1019.2
    ],
-   "mass_kg": 0.19,
+   "mass_kg": 0.2,
    "mass_items": [],
    "catalog": null
   },
@@ -6016,7 +5890,7 @@
    "note": "2 rings cut from 1/16 in graphite sheet: shell ends to the front ring and the rear plate (0083)",
    "design_temp_c": 280,
    "bbox_mm": [
-    109.8,
+    201.8,
     148.2,
     791.6,
     484.2,
@@ -6046,14 +5920,14 @@
    "note": "5 x M6 A2 threaded rod + coupling nut (DIN 6334) + M6 x 12 countersunk screw at the front; 14 stainless disc springs 12.5 x 6.2 x 0.7 in series, washer and lock nut at the rear: nut snug, then 0.8 turn (0083)",
    "design_temp_c": 200,
    "bbox_mm": [
-    105.0,
+    197.0,
     140.7,
     819.6,
     511.9,
     542.1,
     1142.9
    ],
-   "mass_kg": 0.58,
+   "mass_kg": 0.47,
    "mass_items": [],
    "catalog": "housing_rod_kit",
    "cat_maker": "any",
@@ -6075,7 +5949,7 @@
    "note": "10 x 1/2 in OD x 3/4 in 304 unthreaded spacer: loose on the rods at both ends, keep the shell centred (0083)",
    "design_temp_c": 200,
    "bbox_mm": [
-    128.8,
+    220.8,
     141.0,
     820.0,
     481.6,
@@ -6105,10 +5979,10 @@
    "note": "1-1/4 x 1-1/4 x 3/16 in stock 304 angle: housing to the drum deck plate, 2 x M6 tapped, 1 x M8 slot: nut snug, not tight, so it slides as the shell grows (0083)",
    "design_temp_c": 150,
    "bbox_mm": [
-    109.8,
+    201.8,
     215.9,
     768.4,
-    141.5,
+    233.5,
     259.9,
     800.1
    ],
@@ -6130,10 +6004,10 @@
    "note": "1-1/4 x 1-1/4 x 3/16 in stock 304 angle: housing to the drum deck plate, 2 x M6 tapped, 1 x M8 slot: nut snug, not tight, so it slides as the shell grows (0083)",
    "design_temp_c": 150,
    "bbox_mm": [
-    109.8,
+    201.8,
     425.9,
     768.4,
-    141.5,
+    233.5,
     469.9,
     800.1
    ],
@@ -6204,7 +6078,7 @@
    "note": "4 x M6 x 12 countersunk (front), 4 x M6 x 16 hex (rear, heads inside): into the tapped feet (0083)",
    "design_temp_c": 150,
    "bbox_mm": [
-    105.0,
+    197.0,
     219.2,
     780.5,
     495.3,
@@ -6233,10 +6107,10 @@
    "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the front ring (0083)",
    "design_temp_c": 100,
    "bbox_mm": [
-    109.8,
+    201.8,
     126.0,
     836.9,
-    135.2,
+    227.2,
     151.4,
     886.9
    ],
@@ -6257,10 +6131,10 @@
    "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the front ring (0083)",
    "design_temp_c": 100,
    "bbox_mm": [
-    109.8,
+    201.8,
     534.4,
     836.9,
-    135.2,
+    227.2,
     559.8,
     886.9
    ],
@@ -6329,7 +6203,7 @@
    "note": "4 x M5 x 8 countersunk (front), 4 x M5 x 10 button head (rear): plates to the skin clips (0083)",
    "design_temp_c": 100,
    "bbox_mm": [
-    105.0,
+    197.0,
     135.4,
     842.3,
     491.7,
@@ -6358,7 +6232,7 @@
    "note": "8 x M5 x 8 button head: skin halves to the clips; slots at the rear end (0083)",
    "design_temp_c": 70,
    "bbox_mm": [
-    121.0,
+    213.0,
     122.0,
     843.1,
     472.9,
@@ -6387,14 +6261,14 @@
    "note": "18 ga brushed 304 lower trough, 2 bends: stays under the housing, notched round the front feet (0083)",
    "design_temp_c": 70,
    "bbox_mm": [
-    109.8,
+    201.8,
     124.8,
     768.4,
     484.2,
     561.0,
     861.4
    ],
-   "mass_kg": 1.89,
+   "mass_kg": 1.4,
    "mass_items": [],
    "catalog": null
   },
@@ -6494,117 +6368,6 @@
     1172.8
    ],
    "mass_kg": 0.02,
-   "mass_items": [],
-   "catalog": "fasteners",
-   "cat_maker": "any",
-   "cat_model": "ISO / ASME",
-   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
-   "cat_usd": 120,
-   "cat_verified": false
-  },
-  "sight_glass_spacer": {
-   "name": "sight_glass_spacer",
-   "subsystem": "drum",
-   "layers": [
-    "drum"
-   ],
-   "fidelity": "L1",
-   "evidence": "",
-   "material": "stainless",
-   "source": "laser",
-   "note": "1/4 in 304 spacer ring round the glass: sets how far its two gaskets are squeezed (0083)",
-   "design_temp_c": 150,
-   "bbox_mm": [
-    93.9,
-    381.2,
-    1012.1,
-    100.2,
-    482.4,
-    1113.3
-   ],
-   "mass_kg": 0.24,
-   "mass_items": [],
-   "catalog": null
-  },
-  "sight_glass_gaskets": {
-   "name": "sight_glass_gaskets",
-   "subsystem": "drum",
-   "layers": [
-    "drum"
-   ],
-   "fidelity": "L1",
-   "evidence": "",
-   "material": "black",
-   "source": "buy",
-   "note": "2 x 1/16 in graphite washers, one each side of the glass (0083)",
-   "design_temp_c": 150,
-   "bbox_mm": [
-    93.9,
-    401.2,
-    1032.1,
-    100.2,
-    462.4,
-    1093.3
-   ],
-   "mass_kg": 0.0,
-   "mass_items": [],
-   "catalog": "housing_rod_kit",
-   "cat_maker": "any",
-   "cat_model": "M6 DIN 976 / DIN 6334 / DIN 2093 12.5 x 6.2 x 0.7",
-   "cat_desc": "Housing rods: M6 A2 rod, coupling nuts, 70 stainless disc springs, spacers, graphite sheet",
-   "cat_usd": 110,
-   "cat_verified": false
-  },
-  "sight_glass_screws": {
-   "name": "sight_glass_screws",
-   "subsystem": "drum",
-   "layers": [
-    "drum"
-   ],
-   "fidelity": "L2",
-   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
-   "material": "stainless",
-   "source": "buy",
-   "note": "4 x M5 x 16 button head into tapped holes in the faceplate, anti-seize (0083)",
-   "design_temp_c": 150,
-   "bbox_mm": [
-    86.4,
-    397.9,
-    1028.7,
-    105.0,
-    465.7,
-    1096.6
-   ],
-   "mass_kg": 0.02,
-   "mass_items": [],
-   "catalog": "fasteners",
-   "cat_maker": "any",
-   "cat_model": "ISO / ASME",
-   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
-   "cat_usd": 120,
-   "cat_verified": false
-  },
-  "faceplate_screws": {
-   "name": "faceplate_screws",
-   "subsystem": "drum",
-   "layers": [
-    "drum"
-   ],
-   "fidelity": "L2",
-   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
-   "material": "stainless",
-   "source": "buy",
-   "note": "flush in the faceplate: 4 x M5 x 12 to the door throat, 3 x M6 x 16 to the inner plate, lock nuts behind; 2 x M5 x 12 in the throat's seam (0083)",
-   "design_temp_c": 150,
-   "bbox_mm": [
-    100.2,
-    269.6,
-    855.2,
-    175.0,
-    416.1,
-    1037.2
-   ],
-   "mass_kg": 0.05,
    "mass_items": [],
    "catalog": "fasteners",
    "cat_maker": "any",
@@ -7978,14 +7741,14 @@
    "note": "1/4 in mild steel plate: drum housing + drive stand; slot for the plenum inlet (painted)",
    "design_temp_c": 120,
    "bbox_mm": [
-    105.0,
+    197.0,
     110.9,
     762.0,
     811.7,
     574.9,
     768.4
    ],
-   "mass_kg": 15.46,
+   "mass_kg": 13.33,
    "mass_items": [],
    "catalog": null
   },
@@ -8002,11 +7765,11 @@
    "note": "stock 4 in x 8 in 304 tri-clamp spool, hood straight into the cyclone; graphite gaskets; two clamps off and it lifts out to brush (0081)",
    "design_temp_c": 233,
    "bbox_mm": [
-    331.6,
-    378.5,
+    356.8,
+    319.9,
     1209.6,
-    558.0,
-    541.7,
+    591.5,
+    512.5,
     1330.6
    ],
    "mass_kg": 1.1,
@@ -8032,11 +7795,11 @@
    "note": "stock 4 in 304 single-pin tri-clamp, wing nut (0081)",
    "design_temp_c": 200,
    "bbox_mm": [
-    321.6,
-    370.9,
+    346.1,
+    310.9,
     1206.1,
-    368.9,
-    501.3,
+    415.9,
+    436.3,
     1336.2
    ],
    "mass_kg": 0.35,
@@ -8061,11 +7824,11 @@
    "note": "stock 4 in 304 single-pin tri-clamp, wing nut (0081)",
    "design_temp_c": 200,
    "bbox_mm": [
-    520.7,
-    418.9,
+    532.3,
+    396.1,
     1204.1,
-    568.0,
-    549.2,
+    602.2,
+    521.5,
     1334.1
    ],
    "mass_kg": 0.35,
@@ -8088,12 +7851,12 @@
    "material": "stainless",
    "source": "fab-shop",
    "note": "6.7 in Lapple cyclone, 16 ga 304: tangential 4.02 x 1.23 in inlet, 4.50 in vortex finder, 13.4 + 13.4 in body + cone (0011, 0019)",
-   "design_temp_c": 228,
+   "design_temp_c": 224,
    "bbox_mm": [
-    601.8,
-    485.2,
+    601.9,
+    474.7,
     640.9,
-    772.0,
+    772.1,
     675.0,
     1321.6
    ],
@@ -8115,11 +7878,11 @@
    "note": "16 ga 304 rect-to-round from the round duct to the cyclone's inlet box: one blank, 4 flat triangles and 4 corner fans, seamed at a corner (riveted lap); its rectangular end laps 12 mm over the inlet box, 8 rivets and high-temp sealant (VET-1)",
    "design_temp_c": 220,
    "bbox_mm": [
-    537.7,
-    434.6,
+    550.8,
+    413.6,
     1215.0,
-    634.1,
-    540.9,
+    654.8,
+    517.1,
     1323.1
    ],
    "mass_kg": 0.31,
@@ -8139,11 +7902,11 @@
    "note": "stock 304 tri-clamp long ferrule, its stub riveted inside the transition's round end (6 rivets, high-temp sealant; 0015: no welds) (VET-1)",
    "design_temp_c": 220,
    "bbox_mm": [
-    531.2,
-    426.4,
+    543.3,
+    405.0,
     1209.6,
-    579.4,
-    543.2,
+    610.0,
+    515.3,
     1328.5
    ],
    "mass_kg": 0.21,
@@ -8166,7 +7929,7 @@
    "material": "stainless",
    "source": "buy",
    "note": "6.7 in 304 chaff can (3.8 L), 22 ga wall, rolled rim on a quick-release cam latch ring, two handles; hangs from the cyclone's dust outlet on the latch ring (0069)",
-   "design_temp_c": 208,
+   "design_temp_c": 205,
    "bbox_mm": [
     601.1,
     504.9,
@@ -8221,9 +7984,9 @@
    "material": "stainless",
    "source": "make",
    "note": "reducer, a stock 4 in U-bend that lifts off on two clamps, a straight and a stock elbow into the blower's inlet (0081)",
-   "design_temp_c": 208,
+   "design_temp_c": 205,
    "bbox_mm": [
-    628.2,
+    628.3,
     437.5,
     929.9,
     983.8,
@@ -8417,7 +8180,7 @@
    "note": "16 ga 304 heat shield between the oven and the chaff can, one bend, 2 x M5 to the sub-plate (0081)",
    "design_temp_c": 120,
    "bbox_mm": [
-    587.8,
+    587.9,
     455.9,
     431.8,
     686.5,
@@ -8677,17 +8440,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "16 ga 304 cone hopper (~5.7 L): cone rolled from one blank (riveted seam), flat rim ring, rolled neck on a flat top plate riveted to the slide-gate guide (VET-1)",
+   "note": "16 ga 304 square hopper (~6 L): 4 flat panels riveted at the corners, on a flat top plate riveted to the slide-gate guide (0090)",
    "design_temp_c": null,
    "bbox_mm": [
-    9.9,
-    196.9,
+    2.2,
+    212.9,
     1355.4,
-    301.9,
-    488.9,
-    1570.3
+    262.2,
+    472.9,
+    1536.9
    ],
-   "mass_kg": 1.61,
+   "mass_kg": 1.74,
    "mass_items": [],
    "catalog": null
   },
@@ -8704,10 +8467,10 @@
    "note": "16 ga 304 slide-gate guide, one blank, 4 bends: floor with the outlet hole, two walls, two return lips the blade slides under; 4 rivets up into the hopper's top plate (VET-1)",
    "design_temp_c": null,
    "bbox_mm": [
-    110.9,
+    87.2,
     297.9,
     1350.3,
-    200.9,
+    177.2,
     387.9,
     1355.4
    ],
@@ -8728,10 +8491,10 @@
    "note": "16 ga 304 gate blade, pull tab bent up with a finger hole; shown open; limit switch ZS-301 reads it (VET-1)",
    "design_temp_c": null,
    "bbox_mm": [
-    3.9,
+    -19.8,
     299.9,
     1352.1,
-    123.9,
+    100.2,
     385.9,
     1382.1
    ],
@@ -8753,10 +8516,10 @@
    "note": "1/2 in glass-mica plate under the hopper's gate guide, the beans' hole through it: keeps the guide and the gate's pull below the touch limit on the hot hood (exp)",
    "design_temp_c": 230,
    "bbox_mm": [
-    110.9,
+    87.2,
     297.9,
     1337.6,
-    200.9,
+    177.2,
     387.9,
     1350.3
    ],
@@ -8774,43 +8537,48 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "16 ga 304 trough, one blank with two 25 mm side walls, 40 deg from inside the faceplate into the drum mouth; the beans drop onto it through the exhaust shaft (exp)",
+   "note": "16 ga 304 trough, one blank with two 25 mm side walls: the stem's sloped floor, 40 deg from its front wall through the faceplate's opening into the drum mouth, its walls riveted to the stem's (0090)",
    "design_temp_c": 230,
    "bbox_mm": [
-    112.0,
-    310.9,
-    1050.3,
+    74.3,
+    285.4,
+    1020.3,
     245.1,
-    374.9,
-    1167.6
+    400.4,
+    1169.3
    ],
-   "mass_kg": 0.21,
+   "mass_kg": 0.4,
    "mass_items": [],
    "catalog": null
   },
-  "hopper_chute_clips": {
-   "name": "hopper_chute_clips",
-   "subsystem": "drum",
+  "stem_studs": {
+   "name": "stem_studs",
+   "subsystem": "air",
    "layers": [
-    "drum"
+    "air"
    ],
-   "fidelity": "L1",
-   "evidence": "",
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
    "material": "stainless",
-   "source": "laser",
-   "note": "2 x 16 ga 304 angle clips, one bend: riveted to the faceplate's inside and the trough's side walls (exp)",
+   "source": "buy",
+   "note": "6 x M5 x 12 self-clinching studs (PEM FHS type) pressed into the faceplate, flush behind it; 304 flange nuts on the stem's flanges, high-temp gasket under them (0090)",
    "design_temp_c": 230,
    "bbox_mm": [
-    105.0,
-    285.9,
-    1119.7,
-    135.0,
-    399.9,
-    1155.7
+    182.2,
+    266.4,
+    1067.7,
+    196.5,
+    419.4,
+    1195.6
    ],
-   "mass_kg": 0.05,
+   "mass_kg": 0.02,
    "mass_items": [],
-   "catalog": null
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
   },
   "front_shelf_plate": {
    "name": "front_shelf_plate",
@@ -8829,11 +8597,11 @@
     -295.0,
     120.9,
     637.8,
-    132.0,
+    200.0,
     564.8,
     640.8
    ],
-   "mass_kg": 4.24,
+   "mass_kg": 4.95,
    "mass_items": [],
    "catalog": null
   },
@@ -8970,14 +8738,14 @@
    "note": "16 ga 304 round plenum (rolled band + bottom disc, riveted lip) the tray seats on, cut flat at the oven's front; outlet slot with a mesh basket; chaff-drawer slot at the front (0071)",
    "design_temp_c": 170,
    "bbox_mm": [
-    -416.0,
+    -323.0,
     83.9,
     640.8,
-    102.0,
+    190.0,
     601.9,
     700.8
    ],
-   "mass_kg": 3.65,
+   "mass_kg": 3.66,
    "mass_items": [],
    "catalog": null
   },
@@ -8994,10 +8762,10 @@
    "note": "pull-out chaff drawer, front of the plenum: 16 ga 304, one blank with four sides bent up, a finger hole in the front, a 90 mm hole round the agitator drive",
    "design_temp_c": null,
    "bbox_mm": [
-    -421.0,
+    -328.0,
     187.5,
     646.3,
-    -21.6,
+    71.4,
     498.3,
     686.3
    ],
@@ -9018,10 +8786,10 @@
    "note": "20 in 304 tray, 16 ga floor perforated 0.125 in (40 % open), 3 in wall; lifts off",
    "design_temp_c": 220,
    "bbox_mm": [
-    -412.1,
+    -319.1,
     88.9,
     700.8,
-    97.0,
+    190.0,
     596.9,
     777.0
    ],
@@ -9042,10 +8810,10 @@
    "note": "16 ga 304 curved sliding discharge gate over a 3.5 in opening at the tray floor, in two guides riveted to the wall; bent-out handle tab with an 18 mm finger hole (0073)",
    "design_temp_c": 220,
    "bbox_mm": [
-    -442.5,
+    -349.5,
     287.9,
     702.3,
-    -407.1,
+    -314.1,
     397.9,
     770.5
    ],
@@ -9066,10 +8834,10 @@
    "note": "16 ga 304 discharge chute, one bent blank: a level lip at floor height over the plenum's rim, a 35 deg floor with 40 mm side walls, riveted to the gate guides' lips (lifts off with the tray); into a bucket on the floor in front (0073)",
    "design_temp_c": 220,
    "bbox_mm": [
-    -562.6,
+    -469.6,
     291.9,
     617.0,
-    -412.5,
+    -319.5,
     393.8,
     740.8
    ],
@@ -9090,10 +8858,10 @@
    "note": "10 ga 304 channel, one blank: the two legs bent down are the sweep blades, 2 mm off the tray floor; screwed to the flanged collar (VET-1)",
    "design_temp_c": null,
    "bbox_mm": [
-    -381.0,
+    -288.0,
     324.9,
     704.3,
-    67.0,
+    160.0,
     360.9,
     729.3
    ],
@@ -9114,10 +8882,10 @@
    "note": "stock 304 flanged shaft collar, 16 mm bore, cross-drilled for a 3 mm shear pin (VET-1)",
    "design_temp_c": null,
    "bbox_mm": [
-    -182.0,
+    -89.0,
     317.9,
     729.3,
-    -132.0,
+    -39.0,
     367.9,
     755.3
    ],
@@ -9143,10 +8911,10 @@
    "note": "2 x M5 x 16 button head + nyloc nuts; 3 mm 304 shear pin through the collar and shaft (VET-1)",
    "design_temp_c": null,
    "bbox_mm": [
-    -180.8,
+    -87.8,
     338.1,
     720.9,
-    -133.2,
+    -40.2,
     347.6,
     746.8
    ],
@@ -9172,10 +8940,10 @@
    "note": "16 mm 304 shaft through a sealed bushing in the plenum floor",
    "design_temp_c": null,
    "bbox_mm": [
-    -165.0,
+    -72.0,
     334.9,
     627.8,
-    -149.0,
+    -56.0,
     350.9,
     753.3
    ],
@@ -9197,10 +8965,10 @@
    "note": "5IK40 120 V 40 W motor + 5GU150K gearhead (12 rpm) hanging under the shelf (0053; generic table, unverified; 0068: right-angle gearhead when the cooling blower is crosswise under it)",
    "design_temp_c": null,
    "bbox_mm": [
-    -220.0,
+    -127.0,
     172.9,
     531.8,
-    -90.0,
+    3.0,
     387.9,
     637.7
    ],
@@ -9237,10 +9005,10 @@
    "note": "4 x 304 round spacer 14 mm OD x 12 mm, 8.4 mm bore: air gap between the gearhead and the shelf (VET-1)",
    "design_temp_c": null,
    "bbox_mm": [
-    -218.8,
+    -125.8,
     299.1,
     625.8,
-    -131.2,
+    -38.2,
     386.7,
     637.8
    ],
@@ -9311,10 +9079,10 @@
     447.9,
     352.5,
     -52.1,
-    598.0,
+    584.2,
     637.8
    ],
-   "mass_kg": 1.75,
+   "mass_kg": 1.63,
    "mass_items": [],
    "catalog": "hvac_boot",
    "cat_maker": "Imperial",
@@ -9340,10 +9108,10 @@
     467.9,
     592.3,
     -77.1,
-    583.0,
+    569.2,
     643.8
    ],
-   "mass_kg": 0.25,
+   "mass_kg": 0.23,
    "mass_items": [],
    "catalog": "mesh_basket",
    "cat_maker": "generic",
@@ -9374,6 +9142,31 @@
     200.0
    ],
    "mass_kg": 1.67,
+   "mass_items": [],
+   "catalog": null
+  },
+  "drop_chute": {
+   "name": "drop_chute",
+   "subsystem": "cooling",
+   "layers": [
+    "cooling",
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "16 ga 304 chute from the drop door into the tray, 36 deg",
+   "design_temp_c": 220,
+   "bbox_mm": [
+    84.7,
+    267.1,
+    786.4,
+    171.7,
+    418.6,
+    872.8
+   ],
+   "mass_kg": 0.2,
    "mass_items": [],
    "catalog": null
   },
@@ -9888,10 +9681,10 @@
    "note": "2 x 2 x 3/16 in stock angle on the deck rail: operator station, faceplate switch and their cables (0086)",
    "design_temp_c": null,
    "bbox_mm": [
-    113.0,
+    205.0,
     38.1,
     723.9,
-    163.8,
+    255.8,
     88.9,
     1072.0
    ],
@@ -9912,10 +9705,10 @@
    "note": "3-hole 22 mm pushbutton box at the operator's right hand (0086)",
    "design_temp_c": 45,
    "bbox_mm": [
-    43.0,
+    135.0,
     13.5,
     892.0,
-    113.0,
+    205.0,
     89.5,
     1072.0
    ],
@@ -9941,10 +9734,10 @@
    "note": "red 40 mm twist-release e-stop, 2 NC; below it e-stop reset and burner lockout reset (0085, 0086)",
    "design_temp_c": 45,
    "bbox_mm": [
-    3.0,
+    95.0,
     31.5,
     909.5,
-    88.0,
+    180.0,
     71.5,
     1050.0
    ],
@@ -9971,10 +9764,10 @@
    "note": "3/16 in flat strap: faceplate switch to the station post (0086)",
    "design_temp_c": null,
    "bbox_mm": [
-    117.8,
+    209.8,
     52.1,
     833.4,
-    122.5,
+    214.5,
     120.9,
     883.4
    ],
@@ -9995,10 +9788,10 @@
    "note": "keyed safety switch: faceplate off stops gas, drum and agitator (0085, 0086)",
    "design_temp_c": 70,
    "bbox_mm": [
-    122.5,
+    214.5,
     89.9,
     833.4,
-    152.5,
+    244.5,
     120.9,
     923.4
    ],
@@ -10024,10 +9817,10 @@
    "note": "the switch's key on its maker's plate, 2 x M4 tapped into the faceplate: pulls straight out as the faceplate comes off (0086)",
    "design_temp_c": 150,
    "bbox_mm": [
-    97.2,
+    189.2,
     97.4,
     893.4,
-    136.5,
+    228.5,
     151.8,
     917.4
    ],
@@ -10053,10 +9846,10 @@
    "note": "2 x M4 x 8 button head into the faceplate (0086)",
    "design_temp_c": null,
    "bbox_mm": [
-    95.0,
+    187.0,
     128.0,
     901.6,
-    105.0,
+    197.0,
     147.6,
     909.2
    ],
@@ -10544,7 +10337,7 @@
    "note": "4 x M8 x 25 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    121.8,
+    213.8,
     229.9,
     748.1,
     516.9,
@@ -10634,7 +10427,7 @@
    "design_temp_c": null,
    "bbox_mm": [
     594.0,
-    521.2,
+    521.3,
     417.3,
     618.1,
     542.5,
@@ -10663,10 +10456,10 @@
    "note": "2 x M6 x 20 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    669.9,
+    670.0,
     475.4,
     753.1,
-    703.9,
+    704.0,
     487.4,
     777.1
    ],
@@ -10693,10 +10486,10 @@
    "note": "2 x M6 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    669.9,
+    670.0,
     650.4,
     711.8,
-    703.9,
+    704.0,
     662.4,
     770.8
    ],
@@ -11079,10 +10872,10 @@
    "note": "4 x M8 A2-70 ISO 4762 cap screw into an M8 self-clinching nut (PEM CLS-M8-2, flush top) x 75 mm",
    "design_temp_c": null,
    "bbox_mm": [
-    -219.3,
+    -126.3,
     299.6,
     560.5,
-    -130.7,
+    -37.7,
     386.2,
     640.8
    ],
@@ -11288,10 +11081,10 @@
    "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    124.0,
+    216.0,
     -5.3,
     735.0,
-    160.0,
+    252.0,
     55.0,
     751.0
    ],
@@ -11317,10 +11110,10 @@
    "note": "2 x M5 x 16 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    107.5,
+    199.5,
     59.1,
     902.0,
-    127.0,
+    219.0,
     69.1,
     1062.0
    ],
@@ -11347,10 +11140,10 @@
    "note": "2 x M5 x 20 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    102.5,
+    194.5,
     63.1,
     840.4,
-    126.0,
+    218.0,
     73.1,
     876.4
    ],
@@ -11376,10 +11169,10 @@
    "note": "2 x M5 x 45 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    107.5,
+    199.5,
     100.4,
     840.4,
-    156.0,
+    248.0,
     110.4,
     876.4
    ],
@@ -11525,17 +11318,17 @@
      645.83816
     ],
     [
-     446.06250000000006,
+     446.0625,
      342.9,
      625.8
     ],
     [
-     446.06250000000006,
+     446.0625,
      342.9,
      685.8
     ],
     [
-     446.06250000000006,
+     446.0625,
      342.9,
      807.1602
     ],
@@ -11545,49 +11338,49 @@
      926.4852000000001
     ],
     [
-     344.4625,
-     435.9,
+     380.2625,
+     373.29999999999995,
      1153.8102000000001
     ],
     [
-     344.4625,
-     435.9,
+     380.2625,
+     373.29999999999995,
      1271.1204
     ],
     [
-     545.1225563568121,
-     484.2373745964858,
+     567.9882493254665,
+     459.090460076818,
      1269.0884
     ],
     [
-     627.7587229766233,
-     504.14375463864314,
+     645.2977875651209,
+     494.420833654965,
      1269.0884
     ],
     [
-     686.9102275634355,
+     686.9722750534875,
      538.846,
      1021.2824000000002
     ],
     [
-     686.9102275634355,
+     686.9722750534875,
      589.9,
      1041.2824
     ],
     [
-     686.9102275634355,
+     686.9722750534875,
      589.9,
      1321.6424000000002
     ],
     [
-     686.9102275634355,
+     686.9722750534875,
      589.9,
-     1526.4372862182825
+     1526.4062624732564
     ],
     [
      926.5,
      589.9,
-     1526.4372862182825
+     1526.4062624732564
     ],
     [
      926.5,
@@ -11632,7 +11425,7 @@
      546.0999999999999
     ],
     [
-     446.06250000000006,
+     446.0625,
      342.9,
      625.8
     ]
@@ -11652,7 +11445,7 @@
     "tag": "TE-102",
     "name": "Inlet air, fast (Type K 1/16 in exposed)",
     "pos": [
-     446.06250000000006,
+     446.0625,
      342.9,
      826.4852000000001
     ]
@@ -11661,8 +11454,8 @@
     "tag": "TE-103",
     "name": "Exhaust air (Type K)",
     "pos": [
-     422.2377156421752,
-     454.63541651026577,
+     453.02441834320405,
+     406.5521163088441,
      1323.4204
     ]
    },
@@ -11697,7 +11490,7 @@
     "tag": "PDT-201",
     "name": "Drum pressure drop (0-2 in WC)",
     "pos": [
-     484.1625,
+     484.16249999999997,
      442.9,
      1046.4852
     ]
@@ -11706,7 +11499,7 @@
     "tag": "PT-202",
     "name": "Drum suction (0-1 in WC)",
     "pos": [
-     165.0,
+     257.0,
      561.0352,
      986.4852000000001
     ]
@@ -11715,7 +11508,7 @@
     "tag": "ZS-301",
     "name": "Hopper slide gate switch",
     "pos": [
-     155.88125,
+     132.2375,
      282.9,
      1350.3204000000003
     ]
@@ -11739,43 +11532,43 @@
   "ducts": {
    "hot_air_duct": [
     [
-     446.06250000000006,
+     446.0625,
      342.9,
      685.8
     ],
     [
-     446.06250000000006,
+     446.0625,
      342.9,
      746.5999999999999
     ]
    ],
    "exhaust_duct": [
     [
-     344.4625,
-     435.9,
+     380.2625,
+     373.29999999999995,
      1271.1204
     ],
     [
-     545.1225563568121,
-     484.2373745964858,
+     567.9882493254665,
+     459.090460076818,
      1269.0884
     ]
    ],
    "fan_inlet_duct": [
     [
-     686.9102275634355,
+     686.9722750534875,
      589.9,
      1321.6424000000002
     ],
     [
-     686.9102275634355,
+     686.9722750534875,
      589.9,
-     1526.4372862182825
+     1526.4062624732564
     ],
     [
      926.5,
      589.9,
-     1526.4372862182825
+     1526.4062624732564
     ],
     [
      926.5,
@@ -11807,7 +11600,7 @@
     "a": {
      "part": "hot_air_duct",
      "center": [
-      446.06250000000006,
+      446.0625,
       342.9,
       685.8
      ],
@@ -11825,7 +11618,7 @@
     "b": {
      "part": "oven_shell",
      "center": [
-      446.06250000000006,
+      446.0625,
       342.9,
       685.8
      ],
@@ -11850,7 +11643,7 @@
     "a": {
      "part": "hot_air_duct",
      "center": [
-      446.06250000000006,
+      446.0625,
       342.9,
       807.1602
      ],
@@ -11874,7 +11667,7 @@
     "b": {
      "part": "housing_shell",
      "center": [
-      446.06250000000006,
+      446.0625,
       342.9,
       799.1602
      ],
@@ -11905,13 +11698,13 @@
     "a": {
      "part": "exhaust_hood_collar",
      "center": [
-      344.4625,
-      435.9,
+      380.2625,
+      373.29999999999995,
       1271.1204
      ],
      "normal": [
-      0.9721901955271905,
-      0.2341927063783223,
+      0.909523979290051,
+      0.4156514538605524,
       0
      ],
      "shape": [
@@ -11923,13 +11716,13 @@
     "b": {
      "part": "exhaust_duct",
      "center": [
-      344.4625,
-      435.9,
+      380.2625,
+      373.29999999999995,
       1271.1204
      ],
      "normal": [
-      -0.9721901955271905,
-      -0.2341927063783223,
+      -0.909523979290051,
+      -0.4156514538605524,
       0
      ],
      "shape": [
@@ -11948,13 +11741,13 @@
     "a": {
      "part": "exhaust_duct",
      "center": [
-      545.1225563568121,
-      484.2373745964858,
+      567.9882493254665,
+      459.090460076818,
       1269.0884
      ],
      "normal": [
-      0.9721901955271905,
-      0.2341927063783223,
+      0.909523979290051,
+      0.4156514538605524,
       0
      ],
      "shape": [
@@ -11966,13 +11759,13 @@
     "b": {
      "part": "cyclone_inlet_ferrule",
      "center": [
-      545.1225563568121,
-      484.2373745964858,
+      567.9882493254665,
+      459.090460076818,
       1269.0884
      ],
      "normal": [
-      -0.9721901955271905,
-      -0.2341927063783223,
+      -0.909523979290051,
+      -0.4156514538605524,
       0
      ],
      "shape": [
@@ -11991,7 +11784,7 @@
     "a": {
      "part": "cyclone",
      "center": [
-      686.9102275634355,
+      686.9722750534875,
       589.9,
       1321.6424000000002
      ],
@@ -12009,7 +11802,7 @@
     "b": {
      "part": "fan_inlet_duct",
      "center": [
-      686.9102275634355,
+      686.9722750534875,
       589.9,
       1321.6424000000002
      ],
@@ -12119,31 +11912,31 @@
   "duct_routes": {
    "exhaust_duct": [
     [
-     344.4625,
-     435.9,
+     380.2625,
+     373.29999999999995,
      1271.1204
     ],
     [
-     545.1225563568121,
-     484.2373745964858,
+     567.9882493254665,
+     459.090460076818,
      1269.0884
     ]
    ],
    "fan_inlet_duct": [
     [
-     686.9102275634355,
+     686.9722750534875,
      589.9,
      1321.6424000000002
     ],
     [
-     686.9102275634355,
+     686.9722750534875,
      589.9,
-     1526.4372862182825
+     1526.4062624732564
     ],
     [
      926.5,
      589.9,
-     1526.4372862182825
+     1526.4062624732564
     ],
     [
      926.5,
@@ -12159,11 +11952,11 @@
   },
   "duct_runs": {
    "exhaust_duct": [
-    0.20641000223826364,
-    0
+    0.40343320571557195,
+    1
    ],
    "fan_inlet_duct": [
-    1.1410549448731293,
+    1.1409308498930253,
     3
    ],
    "stack": 0.7337330000000002,
@@ -12519,17 +12312,17 @@
       553.7
      ],
      [
-      -155.0,
+      -62.0,
       66.5,
       553.7
      ],
      [
-      -155.0,
+      -62.0,
       66.5,
       660.1
      ],
      [
-      -155.0,
+      -62.0,
       172.9,
       470.0
      ]
@@ -12578,7 +12371,7 @@
       852.2
      ],
      [
-      40.2,
+      132.2,
       437.1,
       852.2
      ]
@@ -12686,8 +12479,8 @@
       1580.0
      ],
      [
-      422.2,
-      506.4,
+      453.0,
+      458.4,
       1323.4
      ]
     ]
@@ -12942,7 +12735,7 @@
      ],
      [
       0.0,
-      488.9,
+      472.9,
       1600.0
      ]
     ]
@@ -12980,17 +12773,17 @@
       660.1
      ],
      [
-      746.9,
+      747.0,
       619.3,
       660.1
      ],
      [
-      746.9,
+      747.0,
       589.9,
       660.1
      ],
      [
-      746.9,
+      747.0,
       589.9,
       754.0
      ]
@@ -13039,12 +12832,12 @@
       1002.6
      ],
      [
-      29.0,
+      121.0,
       529.4,
       1002.6
      ],
      [
-      44.0,
+      136.0,
       497.9,
       1002.6
      ]
@@ -13093,17 +12886,17 @@
       1002.6
      ],
      [
-      29.0,
+      121.0,
       529.4,
       1002.6
      ],
      [
-      29.0,
+      121.0,
       463.9,
       964.6
      ],
      [
-      84.2,
+      176.2,
       463.9,
       940.6
      ]
@@ -13438,7 +13231,7 @@
   {
    "label": "Overall length",
    "a": [
-    -562.5826927995154,
+    -469.58269279951526,
     817.9399999999999,
     0
    ],
@@ -13452,7 +13245,7 @@
     1,
     0
    ],
-   "value_mm": 1743.1
+   "value_mm": 1650.1
   },
   {
    "label": "Overall width",
@@ -13495,12 +13288,12 @@
   {
    "label": "Deck top",
    "a": [
-    -682.5826927995154,
+    -589.5826927995153,
     -72.14000000000001,
     0
    ],
    "b": [
-    -682.5826927995154,
+    -589.5826927995153,
     -72.14000000000001,
     987.1000000999999
    ],
@@ -13514,12 +13307,12 @@
   {
    "label": "Drum axis",
    "a": [
-    -752.5826927995154,
+    -659.5826927995153,
     -72.14000000000001,
     0
    ],
    "b": [
-    -752.5826927995154,
+    -659.5826927995153,
     -72.14000000000001,
     986.4852000000001
    ],
@@ -13533,12 +13326,12 @@
   {
    "label": "Cooling tray rim",
    "a": [
-    -822.5826927995154,
+    -729.5826927995153,
     -72.14000000000001,
     0
    ],
    "b": [
-    -822.5826927995154,
+    -729.5826927995153,
     -72.14000000000001,
     777.0
    ],
@@ -13552,33 +13345,33 @@
   {
    "label": "Hopper top",
    "a": [
-    -892.5826927995154,
+    -799.5826927995153,
     -72.14000000000001,
     0
    ],
    "b": [
-    -892.5826927995154,
+    -799.5826927995153,
     -72.14000000000001,
-    1570.3204000000003
+    1536.8960801000005
    ],
    "off": [
     -1,
     0,
     0
    ],
-   "value_mm": 1570.3
+   "value_mm": 1536.9
   }
  ],
  "fidelity": {
   "by_level": {
    "L0": 0,
-   "L1": 249,
-   "L2": 150,
+   "L1": 242,
+   "L2": 149,
    "L3": 1
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 263.2,
+   "L1": 254.1,
    "L2": 67.8,
    "L3": 1.9
   },
@@ -13823,7 +13616,7 @@
   },
   {
    "name": "Cyclone inlet speed at min SCFM (hot)",
-   "value": 10.103388692065082,
+   "value": 10.103555121048734,
    "unit": "m/s",
    "limit": "10-25 m/s",
    "passed": true,
@@ -13831,7 +13624,7 @@
   },
   {
    "name": "Cyclone inlet speed at max SCFM (hot)",
-   "value": 13.527789091962436,
+   "value": 13.527921451914812,
    "unit": "m/s",
    "limit": "10-25 m/s",
    "passed": true,
@@ -13839,7 +13632,7 @@
   },
   {
    "name": "Cyclone catches the smallest chaff at min SCFM",
-   "value": 99.21744667468124,
+   "value": 99.2174507894095,
    "unit": "%",
    "limit": ">= 99 %",
    "passed": true,
@@ -13847,7 +13640,7 @@
   },
   {
    "name": "Cyclone cut size at min SCFM (Barth-Muschelknautz)",
-   "value": 9.14948660163557,
+   "value": 9.149462357513698,
    "unit": "um",
    "limit": "<= 10 um",
    "passed": true,
@@ -13855,15 +13648,15 @@
   },
   {
    "name": "Fan speed needed, hot max SCFM",
-   "value": 93.78085254213798,
+   "value": 94.5051661505332,
    "unit": "% of 60 Hz",
    "limit": "<= 100 %",
    "passed": true,
-   "note": "91 ACFM at 2.45 in WC, damper 30 deg, bleed 8 SCFM"
+   "note": "90 ACFM at 2.49 in WC, damper 30 deg, bleed 7 SCFM"
   },
   {
    "name": "Fan shaft power, hot max SCFM",
-   "value": 65.71090867225043,
+   "value": 65.63016824888793,
    "unit": "W",
    "limit": "<= 298 W (80 % of motor)",
    "passed": true,
@@ -13871,15 +13664,15 @@
   },
   {
    "name": "Fan speed needed, cold max SCFM",
-   "value": 63.70167893700083,
+   "value": 64.32055822523883,
    "unit": "% of 60 Hz",
    "limit": "<= 100 %",
    "passed": true,
-   "note": "53 ACFM at 1.72 in WC, damper 30 deg, bleed 0 SCFM"
+   "note": "53 ACFM at 1.75 in WC, damper 30 deg, bleed 0 SCFM"
   },
   {
    "name": "Fan shaft power, cold max SCFM",
-   "value": 26.648060530571453,
+   "value": 27.191217027712444,
    "unit": "W",
    "limit": "<= 298 W (80 % of motor)",
    "passed": true,
@@ -13887,11 +13680,11 @@
   },
   {
    "name": "Fan speed needed, cold min SCFM (VFD low end)",
-   "value": 41.00274530566573,
+   "value": 41.550902406404,
    "unit": "% of 60 Hz",
    "limit": ">= 33 %",
    "passed": true,
-   "note": "40 ACFM at 0.70 in WC, damper wide open"
+   "note": "40 ACFM at 0.72 in WC, damper wide open"
   },
   {
    "name": "Fan inlet temperature within the fan's rating (with bleed)",
@@ -13899,7 +13692,7 @@
    "unit": "C",
    "limit": "<= 204 C",
    "passed": true,
-   "note": "before bleed 188 C; bleed 8 SCFM through 0.3 in^2"
+   "note": "before bleed 167 C; bleed 1 SCFM through 0.0 in^2"
   },
   {
    "name": "Fan-inlet safety trip between the bleed setpoint and the fan's rating",
@@ -14039,7 +13832,7 @@
   },
   {
    "name": "Running power on an inverter generator",
-   "value": 469.2624192505582,
+   "value": 469.13820321461594,
    "unit": "W",
    "limit": "<= 1440 W (80 % of 1800 W)",
    "passed": true,
@@ -14063,31 +13856,31 @@
   },
   {
    "name": "drum_deck_plate: bending at the transport factor (plate model)",
-   "value": 11.29219281186248,
+   "value": 12.161065546357266,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "6.4 mm painted, 95 kg carried, 22 MPa at 2 g (PHY-70)"
+   "note": "6.4 mm painted, 82 kg carried, 21 MPa at 2 g (PHY-70)"
   },
   {
    "name": "drum_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.3237141853568564,
+   "value": 0.3463494675573247,
    "unit": "mm",
-   "limit": "<= 2.8 mm (span/250)",
+   "limit": "<= 2.5 mm (span/250)",
    "passed": 1.0,
    "note": "PHY-70"
   },
   {
    "name": "hot_subplate: bending at the transport factor (plate model)",
-   "value": 8.359640372568062,
+   "value": 9.89482302028248,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "4.8 mm painted, 85 kg carried, 30 MPa at 2 g (PHY-70)"
+   "note": "4.8 mm painted, 71 kg carried, 25 MPa at 2 g (PHY-70)"
   },
   {
    "name": "hot_subplate: deflection at 1 g (plate model)",
-   "value": 0.4618511025773929,
+   "value": 0.39019486405233333,
    "unit": "mm",
    "limit": "<= 2.1 mm (span/250)",
    "passed": 1.0,
@@ -14095,7 +13888,7 @@
   },
   {
    "name": "rear_deck_plate: bending at the transport factor (plate model)",
-   "value": 5.964339050595064,
+   "value": 5.964381272603239,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
@@ -14103,7 +13896,7 @@
   },
   {
    "name": "rear_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.4725543683397613,
+   "value": 0.4725510231152425,
    "unit": "mm",
    "limit": "<= 2.4 mm (span/250)",
    "passed": 1.0,
@@ -14111,35 +13904,35 @@
   },
   {
    "name": "front_shelf_plate: bending at the transport factor (plate model)",
-   "value": 25.53382143999751,
+   "value": 34.01871238962641,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "3.0 mm painted, 17 kg carried, 10 MPa at 2 g (PHY-70)"
+   "note": "3.0 mm painted, 17 kg carried, 7 MPa at 2 g (PHY-70)"
   },
   {
    "name": "front_shelf_plate: deflection at 1 g (plate model)",
-   "value": 0.17034350927823036,
+   "value": 0.12498095375848223,
    "unit": "mm",
-   "limit": "<= 1.8 mm (span/250)",
+   "limit": "<= 2.0 mm (span/250)",
    "passed": 1.0,
    "note": "PHY-70"
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 98.29016955210682,
+   "value": 99.02604729384976,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
-   "note": "static 74 kg x 1.33; CoM 17.6 in from the front"
+   "note": "static 74 kg x 1.33; CoM 18.3 in from the front"
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 95.61413020118476,
+   "value": 96.03407532699384,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
-   "note": "static 72 kg x 1.33; CoM 17.6 in from the front"
+   "note": "static 72 kg x 1.33; CoM 18.3 in from the front"
   },
   {
    "name": "Every lift-off group is a one-person lift",
@@ -14151,27 +13944,27 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 16.324941083031536,
+   "value": 16.42130178204513,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 27.6 in high, 335 kg; push-to-tip 727 N at the handle"
+   "note": "worst left (-Y); CoM 27.3 in high, 326 kg; push-to-tip 704 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 16.324941083031536,
+   "value": 16.42130178204513,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 27.6 in high, 335 kg; push-to-tip 727 N at the handle"
+   "note": "worst left (-Y); CoM 27.3 in high, 326 kg; push-to-tip 704 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 16.49396106997314,
+   "value": 16.618063274786994,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 26.6 in high, 317 kg; push-to-tip 670 N at the handle"
+   "note": "worst left (-Y); CoM 26.2 in high, 307 kg; push-to-tip 646 N at the handle"
   },
   {
    "name": "Overall width rolling (incl. caster swivel)",
@@ -14279,7 +14072,7 @@
   },
   {
    "name": "Burner use, 5 lb at 50.0 SCFM (thermal model)",
-   "value": 80.56207135161188,
+   "value": 80.56207135161159,
    "unit": "% of max",
    "limit": "<= 85 % (15 % margin)",
    "passed": true,
@@ -14287,15 +14080,15 @@
   },
   {
    "name": "Burner use, 5 lb at 53.0 SCFM (thermal model)",
-   "value": 83.13785562373359,
+   "value": 83.00428195865945,
    "unit": "% of max",
    "limit": "<= 85 % (15 % margin)",
    "passed": true,
-   "note": "inlet 263 C for a 10.5 min roast; 32,424 BTU/h of 39,000"
+   "note": "inlet 263 C for a 10.5 min roast; 32,372 BTU/h of 39,000"
   },
   {
    "name": "1 lb batch reaches the target roast time at constant inlet",
-   "value": 8.61015298172378,
+   "value": 9.17524676724863,
    "unit": "min",
    "limit": ">= 10.5 min",
    "passed": false,
@@ -14323,15 +14116,15 @@
    "unit": "parts outside",
    "limit": "0",
    "passed": false,
-   "note": "181 made parts; outside: oven_shell, drum_shaft, cyclone, cyclone_bracket, hopper, cooling_plenum, cooling_tray, tray_gate; accepted shop work: drum_pipe (0079)"
+   "note": "177 made parts; outside: oven_shell, drum_shaft, cyclone, cyclone_bracket, hopper, cooling_plenum, cooling_tray, tray_gate; accepted shop work: drum_pipe (0079)"
   },
   {
    "name": "Housing rods: spring travel vs the hot shell's growth",
-   "value": 1.3544630150021288,
+   "value": 1.7884005847760232,
    "unit": "x",
    "limit": ">= 1.3 x",
    "passed": true,
-   "note": "14 disc springs per rod: 2.31 mm left after tightening, the shell grows 1.71 mm past the rods at most (shell 280 C, rods 20 C); 502 N per rod hot, 25 MPa (0083)"
+   "note": "14 disc springs per rod: 2.31 mm left after tightening, the shell grows 1.29 mm past the rods at most (shell 280 C, rods 20 C); 427 N per rod hot, 21 MPa (0083)"
   },
   {
    "name": "Flat parts can be cut as drawn (edges, webs, gauges, holes)",
@@ -14339,7 +14132,7 @@
    "unit": "parts",
    "limit": "0",
    "passed": true,
-   "note": "61 flat profiles; all clean (0082)"
+   "note": "57 flat profiles; all clean (0082)"
   },
   {
    "name": "Every part is drawn as it will be on the finished machine",
@@ -14347,11 +14140,11 @@
    "unit": "to do",
    "limit": "0",
    "passed": false,
-   "note": "297 parts final, 95 unfinished, 8 stand-ins, 14 things not in the model at all (roaster-twin vet, 0084)"
+   "note": "289 parts final, 95 unfinished, 8 stand-ins, 14 things not in the model at all (roaster-twin vet, 0084)"
   },
   {
    "name": "Housing skin: heat network agrees with the thermal model",
-   "value": 33.79206178520327,
+   "value": 39.824205463026715,
    "unit": "C",
    "limit": "51 +/- 20 C",
    "passed": true,
@@ -14359,7 +14152,7 @@
   },
   {
    "name": "Touchable frame and guard surfaces below the brief-contact limit",
-   "value": 122.58619052780055,
+   "value": 122.50415400440487,
    "unit": "C",
    "limit": "<= 60 C",
    "passed": false,
@@ -14367,7 +14160,7 @@
   },
   {
    "name": "Push handle below the grip limit",
-   "value": 20.274408236689194,
+   "value": 20.278242477099777,
    "unit": "C",
    "limit": "<= 43 C",
    "passed": true,
@@ -14375,15 +14168,15 @@
   },
   {
    "name": "Casters below their temperature limit",
-   "value": 20.08423857152088,
+   "value": 20.07979284274479,
    "unit": "C",
    "limit": "<= 70 C",
    "passed": true,
-   "note": "hottest: caster_4"
+   "note": "hottest: caster_5"
   },
   {
    "name": "Drum bearings below the grease limit (heat network)",
-   "value": 104.12407526485707,
+   "value": 104.1805327207921,
    "unit": "C",
    "limit": "<= 120 C",
    "passed": true,
@@ -14395,11 +14188,11 @@
    "unit": "parts",
    "limit": "0",
    "passed": false,
-   "note": "burner_tubes 500 C; cyclone 228 C; chaff_can 208 C; fan_inlet_duct 208 C; cooling_plenum 170 C; exhaust_fan 165 C; recirc_tee_capped 165 C; stack 165 C; fan_inlet_bleed 113 C; discharge_spout 111 C; cooling_mesh_basket 86 C (>60 C within 120 mm of the outside, 500-1900 mm up)"
+   "note": "burner_tubes 500 C; cyclone 224 C; chaff_can 205 C; fan_inlet_duct 205 C; cooling_plenum 170 C; exhaust_fan 165 C; recirc_tee_capped 165 C; stack 165 C; fan_inlet_bleed 112 C; discharge_spout 111 C; faceplate_switch_key 67 C (>60 C within 120 mm of the outside, 500-1900 mm up)"
   },
   {
    "name": "Heat-sensitive bought parts below their makers' ratings",
-   "value": -6.3004317236256355,
+   "value": -6.258272499530229,
    "unit": "C over",
    "limit": "<= 0 C over",
    "passed": true,
@@ -14407,15 +14200,15 @@
   },
   {
    "name": "Cables clear hot surfaces above their rating",
-   "value": 53,
+   "value": 50,
    "unit": "runs",
    "limit": "0 within 6 in",
    "passed": false,
-   "note": "HS-406 (cable_sihf, 180 C) 137 mm from cooling_tray (220 C); HS-406 (cable_sihf, 180 C) 102 mm from housing_blanket (280 C); HS-406 (cable_sihf, 180 C) 127 mm from housing_gaskets (280 C); HS-406 (cable_sihf, 180 C) 134 mm from housing_shell (280 C)"
+   "note": "HS-406 (cable_sihf, 180 C) 78 mm from cooling_tray (220 C); HS-406 (cable_sihf, 180 C) 90 mm from faceplate (200 C); HS-406 (cable_sihf, 180 C) 131 mm from housing_blanket (280 C); HS-406 (cable_sihf, 180 C) 151 mm from housing_gaskets (280 C)"
   },
   {
    "name": "Cables do not pass through parts",
-   "value": 47,
+   "value": 42,
    "unit": "runs",
    "limit": "0",
    "passed": false,
@@ -14543,23 +14336,31 @@
   },
   {
    "name": "Exhaust take-off speed vs bean terminal velocity",
-   "value": 20.65835120507294,
+   "value": 26.279421523849262,
    "unit": "% of v_t",
    "limit": "< 50 %",
    "passed": true,
-   "note": "take-off 2.7 m/s at fan max, v_t 13.2 m/s (0071)"
+   "note": "take-off 3.5 m/s at fan max, v_t 13.2 m/s (0071)"
+  },
+  {
+   "name": "Pipe mouth in the stem vs bean terminal velocity",
+   "value": 47.01166209589698,
+   "unit": "% of v_t",
+   "limit": "< 50 %",
+   "passed": true,
+   "note": "6.2 m/s into the 4 in pipe at fan max, v_t 13.2 m/s: a falling bean isn't drawn in, so the stem needs no screen (0090)"
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.3905121629444546,
+   "value": 3.578531167097408,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
-   "note": "worst deck_cross_1: 93 MPa (transport)"
+   "note": "worst deck_cross_1: 89 MPa (transport)"
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 11.661033255273228,
+   "value": 11.884655478197095,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -14567,7 +14368,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.9878898692979458,
+   "value": 0.9429531481562347,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,

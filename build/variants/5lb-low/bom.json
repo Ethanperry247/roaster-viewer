@@ -1,26 +1,25 @@
 {
  "design": "5lb-low",
  "totals": {
-  "stage1": 12783.55,
-  "stage2": 13243.55
+  "stage1": 12742.55,
+  "stage2": 13202.55
  },
  "unverified_frac": 0.899,
  "by_category": {
   "safety": 2813.0,
-  "air": 2203.42,
+  "air": 2238.42,
   "cooling": 1600.99,
   "drive": 919.0,
   "wiring": 909.9,
   "controls": 769.0,
   "heat": 760.0,
-  "hardware": 692.16,
+  "hardware": 652.16,
   "gas": 555.0,
   "drum": 444.74,
   "sensors": 345.0,
   "mobility": 335.34,
   "structure": 300.0,
-  "commissioning": 100.0,
-  "fasteners": 36.0
+  "commissioning": 100.0
  },
  "lines": [
   {
@@ -39,12 +38,12 @@
   {
    "key": "duct_4in",
    "category": "air",
-   "description": "4.0 in OD T304 tube + mandrel bends + cleanout ports [5lb-low: only the U-bend, one elbow and the hot riser are left (0081) [assumed]]",
+   "description": "4.0 in OD T304 tube + mandrel bends + cleanout ports [5lb-low: only the U-bend, one elbow, the hot riser and the stem's pipe with its bend are left (0081, 0090) [assumed]]",
    "maker": "Vibrant Performance",
    "model": "2644 straight + 13044 90 deg",
    "qty": 1,
-   "usd": 180.0,
-   "line_usd": 180.0,
+   "usd": 215.0,
+   "line_usd": 215.0,
    "stage": 1,
    "status": "value",
    "verified": false
@@ -570,19 +569,6 @@
    "verified": false
   },
   {
-   "key": "quarter_turn",
-   "category": "fasteners",
-   "description": "Quarter-turn stud (wing head) + rivet-on receptacle, stainless: exhaust hood (0087)",
-   "maker": "Southco",
-   "model": "82-series quarter-turn, stainless (PN TBC)",
-   "qty": 4,
-   "usd": 9,
-   "line_usd": 36,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
    "key": "gas_valve",
    "category": "gas",
    "description": "Two-stage 24 V combination gas valve + LP kit",
@@ -715,12 +701,12 @@
   {
    "key": "sight_glass",
    "category": "hardware",
-   "description": "Roaster sight-glass disc (in our 304 bezel)",
+   "description": "Roaster sight-glass disc (in our 304 bezel) [5lb-low: the oven's flame port only: the faceplate has none (0090)]",
    "maker": "McMaster-Carr",
    "model": "8477K78 borosilicate 2-1/2 in (faceplate) + 84815K41 glass-ceramic (oven port)",
-   "qty": 2,
+   "qty": 1,
    "usd": 40,
-   "line_usd": 80,
+   "line_usd": 40,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1419,7 +1405,7 @@
   {
    "process": "laser",
    "material": "stainless",
-   "parts": 58
+   "parts": 52
   },
   {
    "process": "make",
@@ -1434,7 +1420,7 @@
   {
    "process": "make",
    "material": "stainless",
-   "parts": 31
+   "parts": 32
   },
   {
    "process": "fab-shop",
@@ -1445,6 +1431,11 @@
    "process": "make",
    "material": "steel",
    "parts": 2
+  },
+  {
+   "process": "make",
+   "material": "ceramic",
+   "parts": 1
   },
   {
    "process": "make",
@@ -1926,14 +1917,6 @@
    }
   ],
   [
-   "door_throat",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "16 ga 304 door throat: one blank, 3 bends, side flanges to the faceplate (4 x M5), lapped top seam (2 x M5), unbolts for cleaning (0083)"
-   }
-  ],
-  [
    "drive_guard",
    {
     "process": "laser",
@@ -1963,6 +1946,14 @@
     "process": "laser",
     "material": "stainless",
     "note": "3/16 in torque arm bent into a C: bottom flange 2 x M8 into the stand plate, top flange 1 x M6 up into the gearbox foot through a rubber bush (0065, VET-1)"
+   }
+  ],
+  [
+   "drop_chute",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "16 ga 304 chute from the drop door into the tray, 36 deg"
    }
   ],
   [
@@ -2266,23 +2257,15 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "16 ga 304 hood, 66 in^2 opening: one blank, top and four walls bent down, corners closed with riveted 16 ga corner angles (0021)"
+    "note": "16 ga 304 square stem on the faceplate's front (0090): beans down, exhaust up; the trough is its floor, the hopper stands on its top, the pipe leaves its back w"
    }
   ],
   [
-   "exhaust_hood_tabs",
+   "exhaust_stem_pipe",
    {
-    "process": "laser",
+    "process": "make",
     "material": "stainless",
-    "note": "4 x 16 ga 304 latch clips, one bend: a leg riveted to the hood's side wall (2 rivets), the tab carrying a quarter-turn stud (VET-1)"
-   }
-  ],
-  [
-   "exhaust_screen",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "slide-out 16 ga 304 screen perforated 1/8 in (the perforation by the cutter's pattern, not drawn); pull tab bent up at the front"
+    "note": "stock 4 in 304 tube with one mandrel bend (cut from a stock 45 deg bend): flared and riveted into the stem's back wall, over the skin, one 6 in-radius bend onto"
    }
   ],
   [
@@ -2306,15 +2289,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "3/16 in 304 flat outer faceplate on 4 hand knobs: sight glass, hopper chute, drop door, trier, probe and quench ports; the hidden exhaust chamber behind it (007"
-   }
-  ],
-  [
-   "faceplate_lower",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "3/16 in 304 inner front plate (2 bends): the wall the bed rubs against, 3 mm from the drum, open above the split into the hidden exhaust chamber, whose floor is"
+    "note": "3/16 in 304 flat faceplate, removable on 4 hand knobs, 3 mm from the drum's front edge (the wall the bed rubs against): exhaust opening into the hood's front ch"
    }
   ],
   [
@@ -2434,7 +2409,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "16 ga 304 cone hopper (~5.7 L): cone rolled from one blank (riveted seam), flat rim ring, rolled neck on a flat top plate riveted to the slide-gate guide (VET-1"
+    "note": "16 ga 304 square hopper (~6 L): 4 flat panels riveted at the corners, on a flat top plate riveted to the slide-gate guide (0090)"
    }
   ],
   [
@@ -2442,15 +2417,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "16 ga 304 trough, one blank with two 25 mm side walls, 40 deg from inside the faceplate into the drum mouth; the beans drop onto it through the exhaust shaft (e"
-   }
-  ],
-  [
-   "hopper_chute_clips",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "2 x 16 ga 304 angle clips, one bend: riveted to the faceplate's inside and the trough's side walls (exp)"
+    "note": "16 ga 304 trough, one blank with two 25 mm side walls: the stem's sloped floor, 40 deg from its front wall through the faceplate's opening into the drum mouth, "
    }
   ],
   [
@@ -2530,7 +2497,7 @@
    {
     "process": "fab-shop",
     "material": "stainless",
-    "note": "16 ga 304 rolled to 14.75 in ID x 14.93 in; plenum inlet, hood and IR port cut-outs"
+    "note": "16 ga 304 rolled to 14.75 in ID x 11.31 in; plenum inlet, hood and IR port cut-outs"
    }
   ],
   [
@@ -2822,27 +2789,19 @@
    }
   ],
   [
-   "sight_glass_bezel",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "3/16 in 304 clamp ring, 4 x M5: off from the front to clean or change the glass (0083)"
-   }
-  ],
-  [
-   "sight_glass_spacer",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "1/4 in 304 spacer ring round the glass: sets how far its two gaskets are squeezed (0083)"
-   }
-  ],
-  [
    "station_post",
    {
     "process": "make",
     "material": "painted",
     "note": "2 x 2 x 3/16 in stock angle on the deck rail: operator station, faceplate switch and their cables (0086)"
+   }
+  ],
+  [
+   "stem_gasket",
+   {
+    "process": "make",
+    "material": "ceramic",
+    "note": "1/16 in ceramic-fibre paper gasket, cut to the stem's U of flange: seals it on the faceplate and breaks the heat path into the plate (0090)"
    }
   ],
   [
