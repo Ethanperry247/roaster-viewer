@@ -5756,12 +5756,12 @@
    "bbox_mm": [
     70.7,
     259.4,
-    1055.0,
+    1051.9,
     190.6,
     426.4,
     1337.6
    ],
-   "mass_kg": 1.25,
+   "mass_kg": 1.27,
    "mass_items": [],
    "catalog": null
   },
@@ -8540,14 +8540,14 @@
    "note": "16 ga 304 trough, one blank with two 25 mm side walls: the stem's sloped floor, 40 deg from its front wall through the faceplate's opening into the drum mouth, its walls riveted to the stem's (0090)",
    "design_temp_c": 230,
    "bbox_mm": [
-    74.3,
-    285.4,
+    72.5,
+    283.1,
     1020.3,
     245.1,
-    400.4,
-    1169.3
+    402.6,
+    1170.8
    ],
-   "mass_kg": 0.4,
+   "mass_kg": 0.41,
    "mass_items": [],
    "catalog": null
   },
@@ -13920,7 +13920,7 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 99.02604729384976,
+   "value": 99.02938743881964,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -13928,7 +13928,7 @@
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 96.03407532699384,
+   "value": 96.03582145516212,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -13944,7 +13944,7 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 16.42130178204513,
+   "value": 16.420267440198295,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -13952,7 +13952,7 @@
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 16.42130178204513,
+   "value": 16.420267440198295,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -13960,7 +13960,7 @@
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 16.618063274786994,
+   "value": 16.61737520976103,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -14136,11 +14136,11 @@
   },
   {
    "name": "Every part is drawn as it will be on the finished machine",
-   "value": 117,
+   "value": 116,
    "unit": "to do",
    "limit": "0",
    "passed": false,
-   "note": "289 parts final, 95 unfinished, 8 stand-ins, 14 things not in the model at all (roaster-twin vet, 0084)"
+   "note": "290 parts final, 94 unfinished, 8 stand-ins, 14 things not in the model at all (roaster-twin vet, 0084)"
   },
   {
    "name": "Housing skin: heat network agrees with the thermal model",
@@ -14352,7 +14352,7 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.578531167097408,
+   "value": 3.577673977174387,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -14360,7 +14360,7 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 11.884655478197095,
+   "value": 11.883630834741867,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -14368,7 +14368,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.9429531481562347,
+   "value": 0.9431577325832184,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
