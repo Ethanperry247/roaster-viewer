@@ -1,26 +1,25 @@
 {
- "design": "5lb",
+ "design": "5lb-low",
  "totals": {
-  "stage1": 10469.76,
-  "stage2": 10929.76
+  "stage1": 12742.55,
+  "stage2": 13202.55
  },
- "unverified_frac": 0.88,
+ "unverified_frac": 0.899,
  "by_category": {
-  "air": 2130.32,
-  "cooling": 1499.0,
-  "drive": 974.0,
-  "safety": 958.0,
+  "safety": 2813.0,
+  "air": 2238.42,
+  "cooling": 1600.99,
+  "drive": 919.0,
   "wiring": 909.9,
+  "controls": 769.0,
   "heat": 760.0,
-  "hardware": 692.16,
-  "controls": 634.0,
+  "hardware": 652.16,
   "gas": 555.0,
-  "structure": 357.0,
+  "drum": 444.74,
   "sensors": 345.0,
   "mobility": 335.34,
-  "drum": 184.04,
-  "commissioning": 100.0,
-  "fasteners": 36.0
+  "structure": 300.0,
+  "commissioning": 100.0
  },
  "lines": [
   {
@@ -39,12 +38,12 @@
   {
    "key": "duct_4in",
    "category": "air",
-   "description": "4.0 in OD T304 tube + mandrel bends + cleanout ports",
+   "description": "4.0 in OD T304 tube + mandrel bends + cleanout ports [5lb-low: only the U-bend, one elbow, the hot riser and the stem's pipe with its bend are left (0081, 0090) [assumed]]",
    "maker": "Vibrant Performance",
    "model": "2644 straight + 13044 90 deg",
    "qty": 1,
-   "usd": 260,
-   "line_usd": 260,
+   "usd": 215.0,
+   "line_usd": 215.0,
    "stage": 1,
    "status": "value",
    "verified": false
@@ -115,6 +114,19 @@
    "verified": false
   },
   {
+   "key": "tc_spool_4in",
+   "category": "air",
+   "description": "4 in 304 tri-clamp spool, 8 in long: hood straight into the cyclone [5lb-low: the whole dirty run; price [assumed] (0081)]",
+   "maker": "Glacier Tanks",
+   "model": "SP-G400-008",
+   "qty": 1,
+   "usd": 100,
+   "line_usd": 100,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "chaff_can",
    "category": "air",
    "description": "8 in 304 chaff can with cam-latch ring and handles",
@@ -123,6 +135,19 @@
    "qty": 1,
    "usd": 44,
    "line_usd": 44,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "tc_clamp_4in",
+   "category": "air",
+   "description": "4 in 304 single-pin tri-clamp + graphite sheet gasket [5lb-low: price [assumed] (0081)]",
+   "maker": "Steel & O'Brien",
+   "model": "13MHHM-4-304",
+   "qty": 2,
+   "usd": 20.55,
+   "line_usd": 41.1,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -154,6 +179,19 @@
    "verified": false
   },
   {
+   "key": "tc_ferrule",
+   "category": "air",
+   "description": "304 tri-clamp long ferrule (3 in on the 1 kg low, 4 in on the 5 lb low), its stub riveted inside the cyclone inlet transition's round end [5lb-low: 4 in, at the cyclone inlet (0087) [assumed price]]",
+   "maker": "Steel & O'Brien",
+   "model": "14WMP 3 in / 4 in [datasheet, verify]",
+   "qty": 1,
+   "usd": 12,
+   "line_usd": 12,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "analyzer_rental",
    "category": "commissioning",
    "description": "Combustion analyzer rental / gas fitter's analyzer",
@@ -177,6 +215,19 @@
    "line_usd": 260,
    "stage": 1,
    "status": "value",
+   "verified": false
+  },
+  {
+   "key": "door_actuator",
+   "category": "controls",
+   "description": "24 VDC linear actuator, 1 in stroke, ~35 lb, built-in end stops: opens the drop door (0088) [5lb-low: the drop door under the controller (0088)]",
+   "maker": "Progressive Automations",
+   "model": "PA-14-1-35, 24 V [datasheet, verify]",
+   "qty": 1,
+   "usd": 110,
+   "line_usd": 110,
+   "stage": 1,
+   "status": "base",
    "verified": false
   },
   {
@@ -258,6 +309,19 @@
    "verified": false
   },
   {
+   "key": "door_reed_switch",
+   "category": "controls",
+   "description": "Stainless reed switch + magnet: drop door closed (0088) [5lb-low: drop door closed (0088)]",
+   "maker": "any",
+   "model": "stainless reed switch, N.O. [verify]",
+   "qty": 1,
+   "usd": 25,
+   "line_usd": 25,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "cooling_fan",
    "category": "cooling",
    "description": "Radial blower, 8 x 2.75 in wheel, arr. 4, 151-400 F build (heat slinger, motor out of the airstream), 1/2 hp 56-frame 230 V 3-ph TEFC on its own VFD: same motor and wheel as the exhaust blower (0035, 0037)",
@@ -297,6 +361,19 @@
    "verified": true
   },
   {
+   "key": "cooling_hose",
+   "category": "cooling",
+   "description": "4 in stock duct stub with a beaded hose cuff + 8 ft of 4 in high-temperature flexible duct and two clamps: the cooling air out to a window or wall vent (0071) [5lb-low: low hose outlet instead of a cooling stack (0071)]",
+   "maker": "generic",
+   "model": "4 in stub + 4 in x 8 ft flex duct",
+   "qty": 1,
+   "usd": 55,
+   "line_usd": 55,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "agitator_hub",
    "category": "cooling",
    "description": "304 flanged shaft collar, 16 mm bore (set-screw type), cross-drilled for the shear pin",
@@ -305,6 +382,32 @@
    "qty": 1,
    "usd": 25,
    "line_usd": 25,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "mesh_basket",
+   "category": "cooling",
+   "description": "304 stainless mesh basket (strainer) in the plenum's outlet slot: catches fine chaff before the cooling blower (0071) [5lb-low: chaff basket in the plenum outlet (0071)]",
+   "maker": "generic",
+   "model": "stainless mesh strainer basket, ~3 x 1.5 x 2 in",
+   "qty": 1,
+   "usd": 25,
+   "line_usd": 25,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "hvac_boot",
+   "category": "cooling",
+   "description": "90 deg HVAC end boot, rectangular top to a 4 in round collar, galvanized (the cooling air peaks ~160 C for ~10 s): plenum slot to the cooling blower's inlet (0071) [5lb-low: stock boot instead of a made inlet box (0071)]",
+   "maker": "Imperial",
+   "model": "GV0651",
+   "qty": 1,
+   "usd": 21.99,
+   "line_usd": 21.99,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -349,19 +452,6 @@
    "verified": true
   },
   {
-   "key": "coupling",
-   "category": "drive",
-   "description": "Jaw coupling L-095, 1 in x motor bore, Hytrel spider (0056: the coupling runs ~108 C beside the rear bearing; Buna/NBR is rated to 100 C; Hytrel spider price unverified)",
-   "maker": "Lovejoy (Timken)",
-   "model": "L-095 + Hytrel spider",
-   "qty": 1,
-   "usd": 55,
-   "line_usd": 55,
-   "stage": 1,
-   "status": "base",
-   "verified": true
-  },
-  {
    "key": "pedestal_stock",
    "category": "drive",
    "description": "Stock HSS 6 x 6 x 1/4 in (9 in) + 5 x 5 x 1/4 in (4 in) + 1/2 x 6 and 1/4 x 5 in flat bar + pillow-block shims: the drive pedestals (0047: were formed 3/8 in plate hat channels)",
@@ -401,6 +491,45 @@
    "verified": false
   },
   {
+   "key": "drum_collar",
+   "category": "drum",
+   "description": "Mountable two-piece clamp collar, 1 in bore, 303 stainless: the drum hub (0046) [5lb-low: the drum hub + the centre blades' two spiders (0080)]",
+   "maker": "Ruland",
+   "model": "OF-SP-16-SS",
+   "qty": 3,
+   "usd": 45.35,
+   "line_usd": 136.05,
+   "stage": 1,
+   "status": "base",
+   "verified": true
+  },
+  {
+   "key": "housing_rod_kit",
+   "category": "drum",
+   "description": "Housing rods: M6 A2 rod, coupling nuts, 70 stainless disc springs, spacers, graphite sheet [5lb-low: the bolted drum housing; price [assumed] (0083)]",
+   "maker": "any",
+   "model": "M6 DIN 976 / DIN 6334 / DIN 2093 12.5 x 6.2 x 0.7",
+   "qty": 1,
+   "usd": 110,
+   "line_usd": 110,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "drum_shaft_stock",
+   "category": "drum",
+   "description": "1 in 304 precision-ground shafting (h6), 18 in length, cut to size (0046) [5lb-low: 24 in length: the shaft runs on into the drum (0080) [assumed]]",
+   "maker": "any",
+   "model": "1 in 304 precision shaft",
+   "qty": 1,
+   "usd": 60.0,
+   "line_usd": 60.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "rope_seal",
    "category": "drum",
    "description": "Braided graphite/PTFE packing 3/8 in square, ~288 C, for the drum's rear seal",
@@ -412,19 +541,6 @@
    "stage": 1,
    "status": "base",
    "verified": false
-  },
-  {
-   "key": "drum_collar",
-   "category": "drum",
-   "description": "Mountable two-piece clamp collar, 1 in bore, 303 stainless: the drum hub (0046)",
-   "maker": "Ruland",
-   "model": "OF-SP-16-SS",
-   "qty": 1,
-   "usd": 45.35,
-   "line_usd": 45.35,
-   "stage": 1,
-   "status": "base",
-   "verified": true
   },
   {
    "key": "shaft_seal_kit",
@@ -440,27 +556,14 @@
    "verified": false
   },
   {
-   "key": "drum_shaft_stock",
+   "key": "perf_sheet",
    "category": "drum",
-   "description": "1 in 304 precision-ground shafting (h6), 18 in length, cut to size (0046)",
+   "description": "Perforated 304 sheet, 18 ga, 1/8 in holes on 3/16 in staggered centres (40 % open), 12 x 12 in: the drum's rear disc (0080) [5lb-low: 14 in square for the drum's rear disc (0080) [assumed]]",
    "maker": "any",
-   "model": "1 in 304 precision shaft",
+   "model": "304 perf 1/8 on 3/16",
    "qty": 1,
-   "usd": 45,
-   "line_usd": 45,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
-   "key": "quarter_turn",
-   "category": "fasteners",
-   "description": "Quarter-turn stud (wing head) + rivet-on receptacle, stainless: exhaust hood (0087)",
-   "maker": "Southco",
-   "model": "82-series quarter-turn, stainless (PN TBC)",
-   "qty": 4,
-   "usd": 9,
-   "line_usd": 36,
+   "usd": 45.0,
+   "line_usd": 45.0,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -598,12 +701,12 @@
   {
    "key": "sight_glass",
    "category": "hardware",
-   "description": "Roaster sight-glass disc (in our 304 bezel)",
+   "description": "Roaster sight-glass disc (in our 304 bezel) [5lb-low: the oven's flame port only: the faceplate has none (0090)]",
    "maker": "McMaster-Carr",
    "model": "8477K78 borosilicate 2-1/2 in (faceplate) + 84815K41 glass-ceramic (oven port)",
-   "qty": 2,
+   "qty": 1,
    "usd": 40,
-   "line_usd": 80,
+   "line_usd": 40,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -726,6 +829,45 @@
    "verified": false
   },
   {
+   "key": "gas_pressure_switch",
+   "category": "safety",
+   "description": "Gas pressure switch for propane and natural gas, manual reset (one low, one high) [5lb-low: merged safety chain; price [assumed] (0085)]",
+   "maker": "Honeywell",
+   "model": "C6097A3012 low; C6097B series high, TBC",
+   "qty": 2,
+   "usd": 390,
+   "line_usd": 780,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "exhaust_limit",
+   "category": "safety",
+   "description": "Exhaust high limit, manual reset, own sensor, about 270 C [5lb-low: merged safety chain; price [assumed] (0085)]",
+   "maker": "TBD",
+   "model": "TBD, listed",
+   "qty": 1,
+   "usd": 510,
+   "line_usd": 510,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "safety_relays",
+   "category": "safety",
+   "description": "Monitored e-stop relay, latching lockout relay, 30 s timer, 2 control relays, 2 reset buttons [5lb-low: merged safety chain; price [assumed] (0085)]",
+   "maker": "TBD",
+   "model": "TBD, listed (Dold LG5925 + Releco C9-R21 class)",
+   "qty": 1,
+   "usd": 450,
+   "line_usd": 450,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "flame_safeguard",
    "category": "safety",
    "description": "DSI flame safeguard, 24 V, prepurge + listed latch relay",
@@ -747,6 +889,19 @@
    "qty": 1,
    "usd": 240,
    "line_usd": 240,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "door_switch",
+   "category": "safety",
+   "description": "Safety door switch (firebrick door) [5lb-low: brick door + faceplate (0085)]",
+   "maker": "Omron",
+   "model": "D4NS-3BF + D4DS-K1 key",
+   "qty": 2,
+   "usd": 80,
+   "line_usd": 160,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -778,19 +933,6 @@
    "verified": false
   },
   {
-   "key": "door_switch",
-   "category": "safety",
-   "description": "Safety door switch (firebrick door)",
-   "maker": "Omron",
-   "model": "D4NS-3BF + D4DS-K1 key",
-   "qty": 1,
-   "usd": 80,
-   "line_usd": 80,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
    "key": "estop",
    "category": "safety",
    "description": "E-stop, 3 NC contact blocks: gas string, hardwired drum + agitator stop, controller status (0039)",
@@ -812,6 +954,19 @@
    "qty": 1,
    "usd": 40,
    "line_usd": 40,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "operator_station",
+   "category": "safety",
+   "description": "3-hole 22 mm pushbutton enclosure for the e-stop and two resets [5lb-low: price [assumed] (0086)]",
+   "maker": "TBD",
+   "model": "TBD, listed",
+   "qty": 1,
+   "usd": 35,
+   "line_usd": 35,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -882,19 +1037,6 @@
    "verified": false
   },
   {
-   "key": "frame_gusset",
-   "category": "structure",
-   "description": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
-   "maker": "SendCutSend / OSH Cut",
-   "model": "custom DXF",
-   "qty": 44,
-   "usd": 3.0,
-   "line_usd": 132.0,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
    "key": "frame_tube",
    "category": "structure",
    "description": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
@@ -903,6 +1045,19 @@
    "qty": 1,
    "usd": 90,
    "line_usd": 90,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "frame_gusset",
+   "category": "structure",
+   "description": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "maker": "SendCutSend / OSH Cut",
+   "model": "custom DXF",
+   "qty": 25,
+   "usd": 3.0,
+   "line_usd": 75.0,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1248,34 +1403,39 @@
  ],
  "made": [
   {
+   "process": "laser",
+   "material": "stainless",
+   "parts": 52
+  },
+  {
    "process": "make",
    "material": "painted",
-   "parts": 59
+   "parts": 50
   },
   {
    "process": "laser",
    "material": "painted",
-   "parts": 53
-  },
-  {
-   "process": "laser",
-   "material": "stainless",
-   "parts": 34
+   "parts": 36
   },
   {
    "process": "make",
    "material": "stainless",
-   "parts": 14
-  },
-  {
-   "process": "make",
-   "material": "steel",
-   "parts": 5
+   "parts": 33
   },
   {
    "process": "fab-shop",
    "material": "stainless",
    "parts": 3
+  },
+  {
+   "process": "make",
+   "material": "steel",
+   "parts": 2
+  },
+  {
+   "process": "make",
+   "material": "ceramic",
+   "parts": 1
   },
   {
    "process": "make",
@@ -1301,6 +1461,14 @@
    }
   ],
   [
+   "air_switch_plate",
+   {
+    "process": "laser",
+    "material": "painted",
+    "note": "3/16 in flat plate: airflow switch to the front post (0086)"
+   }
+  ],
+  [
    "air_switch_tap",
    {
     "process": "make",
@@ -1313,7 +1481,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 25.00 in (painted)"
+    "note": "cut 24.00 in (painted)"
    }
   ],
   [
@@ -1321,7 +1489,15 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 25.00 in (painted)"
+    "note": "cut 24.00 in (painted)"
+   }
+  ],
+  [
+   "base_cross_3",
+   {
+    "process": "make",
+    "material": "painted",
+    "note": "cut 24.00 in (painted)"
    }
   ],
   [
@@ -1329,7 +1505,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 28.00 in; open ends = outrigger sockets (painted)"
+    "note": "cut 27.00 in; open ends = outrigger sockets (painted)"
    }
   ],
   [
@@ -1337,7 +1513,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 28.00 in; open ends = outrigger sockets (painted)"
+    "note": "cut 27.00 in; open ends = outrigger sockets (painted)"
    }
   ],
   [
@@ -1361,7 +1537,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 28.00 in; front of the base extension (0023) (painted)"
+    "note": "cut 17.48 in; front of the base extension (0023) (painted)"
    }
   ],
   [
@@ -1369,7 +1545,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 20.90 in; extension under the cooling tray (0023) (painted)"
+    "note": "cut 12.67 in; extension under the cooling tray (0023) (painted)"
    }
   ],
   [
@@ -1377,7 +1553,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 20.90 in; extension under the cooling tray (0023) (painted)"
+    "note": "cut 12.67 in; extension under the cooling tray (0023) (painted)"
    }
   ],
   [
@@ -1385,7 +1561,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 64.00 in (painted)"
+    "note": "cut 40.44 in (painted)"
    }
   ],
   [
@@ -1393,7 +1569,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 64.00 in (painted)"
+    "note": "cut 40.44 in (painted)"
    }
   ],
   [
@@ -1422,6 +1598,22 @@
   ],
   [
    "base_tee_2_1",
+   {
+    "process": "laser",
+    "material": "painted",
+    "note": "3/16 in mild steel T-gusset under a cross-member end (stem clears the controls pan, LAY-7) (painted)"
+   }
+  ],
+  [
+   "base_tee_3_0",
+   {
+    "process": "laser",
+    "material": "painted",
+    "note": "3/16 in mild steel T-gusset under a cross-member end (stem clears the controls pan, LAY-7) (painted)"
+   }
+  ],
+  [
+   "base_tee_3_1",
    {
     "process": "laser",
     "material": "painted",
@@ -1477,51 +1669,35 @@
    }
   ],
   [
+   "chaff_can_shield",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "16 ga 304 heat shield between the oven and the chaff can, one bend, 2 x M5 to the sub-plate (0081)"
+   }
+  ],
+  [
    "chaff_drawer",
    {
     "process": "laser",
     "material": "stainless",
-    "note": "pull-out chaff drawer, front of the plenum"
+    "note": "pull-out chaff drawer, front of the plenum: 16 ga 304, one blank with four sides bent up, a finger hole in the front, a 90 mm hole round the agitator drive"
    }
   ],
   [
-   "controls_strut_0",
-   {
-    "process": "make",
-    "material": "steel",
-    "note": "stock strut channel 1-5/8 x 13/16 in 12 ga (pre-galvanised), open side up, enclosure feet on channel nuts (0053)"
-   }
-  ],
-  [
-   "controls_strut_1",
-   {
-    "process": "make",
-    "material": "steel",
-    "note": "stock strut channel 1-5/8 x 13/16 in 12 ga (pre-galvanised), open side up, enclosure feet on channel nuts (0053)"
-   }
-  ],
-  [
-   "controls_strut_spacers",
-   {
-    "process": "make",
-    "material": "steel",
-    "note": "4 spacer tubes, 1 in OD steel tube (bridges the channel slot onto its lips), saw-cut: the strut channels clamp up solid against the long rails (0053)"
-   }
-  ],
-  [
-   "cooling_fan_inlet_box",
+   "controls_bracket_0",
    {
     "process": "laser",
-    "material": "stainless",
-    "note": "16 ga 304 inlet box: shelf-plate slot down to the cooling fan's 4 in inlet collar, V-band / gasket at the collar (0035)"
+    "material": "painted",
+    "note": "3/16 in bent bracket across the -Y base rail and under the control box, flange down, 2 x M8 into the rail (0068)"
    }
   ],
   [
-   "cooling_fan_outlet_guard",
+   "controls_bracket_1",
    {
-    "process": "make",
-    "material": "stainless",
-    "note": "304 mesh guard (cut disc + rolled band) on the cooling blower's 4 in side outlet (0041)"
+    "process": "laser",
+    "material": "painted",
+    "note": "3/16 in bent bracket across the -Y base rail and under the control box, flange down, 2 x M8 into the rail (0068)"
    }
   ],
   [
@@ -1537,7 +1713,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "16 ga 304 plenum the tray seats on; outlet slot to the fan; drawer opening at the front"
+    "note": "16 ga 304 round plenum (rolled band + bottom disc, riveted lip) the tray seats on, cut flat at the oven's front; outlet slot with a mesh basket; chaff-drawer sl"
    }
   ],
   [
@@ -1545,7 +1721,23 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "18 in 304 tray, 16 ga floor perforated 0.125 in (40 % open), 3 in wall; lifts off"
+    "note": "20 in 304 tray, 16 ga floor perforated 0.125 in (40 % open), 3 in wall; lifts off"
+   }
+  ],
+  [
+   "cooling_vent",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "5 in 304 pipe and stock elbows: back under the oven, a 45 deg jog behind it, up through the rear deck plate on the cyclone side to the main stack's foot (0089)"
+   }
+  ],
+  [
+   "cooling_vent_riser",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "5 in 304 pipe beside the main stack to 78 in, band-clamped onto the vent; lifts off for travel with the main stack (0089, 0091)"
    }
   ],
   [
@@ -1586,6 +1778,14 @@
     "process": "fab-shop",
     "material": "stainless",
     "note": "6.7 in Lapple cyclone, 16 ga 304: tangential 4.02 x 1.23 in inlet, 4.50 in vortex finder, 13.4 + 13.4 in body + cone (0011, 0019)"
+   }
+  ],
+  [
+   "cyclone_bracket",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "band round the cyclone's body and two 3/16 in legs with bent feet, one on the drum deck plate, one on the +Y deck rail, 2 x M6 each; carries the cyclone and its"
    }
   ],
   [
@@ -1665,39 +1865,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 25.00 in (painted)"
-   }
-  ],
-  [
-   "deck_cross_2",
-   {
-    "process": "make",
-    "material": "painted",
-    "note": "cut 25.00 in (painted)"
-   }
-  ],
-  [
-   "deck_cross_3",
-   {
-    "process": "make",
-    "material": "painted",
-    "note": "cut 25.00 in (painted)"
-   }
-  ],
-  [
-   "deck_cross_4",
-   {
-    "process": "make",
-    "material": "painted",
-    "note": "cut 25.00 in (painted)"
-   }
-  ],
-  [
-   "deck_cross_5",
-   {
-    "process": "make",
-    "material": "painted",
-    "note": "cut 25.00 in (painted)"
+    "note": "cut 24.00 in, 120 thou wall (painted)"
    }
   ],
   [
@@ -1705,7 +1873,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 24.88 in (painted)"
+    "note": "cut 23.59 in; at the tray shelf's height, between the front posts (the tray tucks in above it, 0071) (painted)"
    }
   ],
   [
@@ -1713,7 +1881,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 24.88 in (painted)"
+    "note": "cut 23.88 in (painted)"
    }
   ],
   [
@@ -1721,7 +1889,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 67.00 in (painted)"
+    "note": "cut 43.44 in (painted)"
    }
   ],
   [
@@ -1729,7 +1897,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 67.00 in (painted)"
+    "note": "cut 43.44 in (painted)"
    }
   ],
   [
@@ -1749,67 +1917,11 @@
    }
   ],
   [
-   "deck_tee_2_0",
+   "discharge_spout",
    {
     "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel T-gusset under a deck cross-member end (painted)"
-   }
-  ],
-  [
-   "deck_tee_2_1",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel T-gusset under a deck cross-member end (painted)"
-   }
-  ],
-  [
-   "deck_tee_3_0",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel T-gusset under a deck cross-member end (painted)"
-   }
-  ],
-  [
-   "deck_tee_3_1",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel T-gusset under a deck cross-member end (painted)"
-   }
-  ],
-  [
-   "deck_tee_4_0",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel T-gusset under a deck cross-member end (painted)"
-   }
-  ],
-  [
-   "deck_tee_4_1",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel T-gusset under a deck cross-member end (painted)"
-   }
-  ],
-  [
-   "deck_tee_5_0",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel T-gusset under a deck cross-member end (painted)"
-   }
-  ],
-  [
-   "deck_tee_5_1",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel T-gusset under a deck cross-member end (painted)"
+    "material": "stainless",
+    "note": "16 ga 304 discharge chute, one bent blank: a level lip at floor height over the plenum's rim, a 35 deg floor with 40 mm side walls, riveted to the gate guides' "
    }
   ],
   [
@@ -1825,15 +1937,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "HSS 6 x 6 x 1/4 in, cut 8.56 in, + 1/2 x 6 in flat-bar spacer (+ 0.7 mm shims) under both pillow blocks; 4 x M8 to the base plate (0047) (painted)"
-   }
-  ],
-  [
-   "drive_pedestal_gearbox",
-   {
-    "process": "make",
-    "material": "painted",
-    "note": "HSS 5 x 5 x 1/4 in, cut 3.94 in, + 1/4 x 5 in flat-bar spacer (+ 0.3 mm shims) under the gearbox; 4 x M8 to the base plate (0047) (painted)"
+    "note": "HSS 6 x 6 x 1/4 in, cut 6.47 in, + 1/2 x 6 in flat-bar spacer (+ 0.7 mm shims) under both pillow blocks; 4 x M8 to the base plate (0047) (painted)"
    }
   ],
   [
@@ -1842,6 +1946,14 @@
     "process": "laser",
     "material": "painted",
     "note": "3/8 in mild steel base plate; two formed pedestals bolt on (0028, no welds); bolted to the drum deck (painted)"
+   }
+  ],
+  [
+   "drive_torque_arm",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "3/16 in torque arm bent into a C: bottom flange 2 x M8 into the stand plate, top flange 1 x M6 up into the gearbox foot through a rubber bush (0065, VET-1)"
    }
   ],
   [
@@ -1861,27 +1973,19 @@
    }
   ],
   [
-   "drum_deck_leg_clip_0",
+   "drop_door_actuator_bracket",
    {
-    "process": "make",
-    "material": "painted",
-    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 44 mm long: deck leg to the drum deck plate (0028, 0046) (painted)"
+    "process": "laser",
+    "material": "stainless",
+    "note": "3/16 in 304 L bracket (1 bend): its foot on the faceplate's front (2 x M5 into tapped holes), the arm beside the actuator's top lug (0088)"
    }
   ],
   [
-   "drum_deck_leg_clip_1",
+   "drop_door_lever",
    {
-    "process": "make",
-    "material": "painted",
-    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 44 mm long: deck leg to the drum deck plate (0028, 0046) (painted)"
-   }
-  ],
-  [
-   "drum_deck_legs",
-   {
-    "process": "make",
-    "material": "painted",
-    "note": "1.5 in mild steel tube legs under the deck plate's rear edge, bolted to the hot sub-plate; bent clips to the plate (0028, no welds) (painted)"
+    "process": "laser",
+    "material": "stainless",
+    "note": "3/16 in 304 lever, one bend: a strap screwed to the drop door's front (2 x M5), bent forward past its right edge to the rod eye 25 mm ahead of the hinge line; a"
    }
   ],
   [
@@ -1901,27 +2005,211 @@
    }
   ],
   [
-   "drum_flight_0",
+   "drum_paddle_centre_0",
    {
-    "process": "laser",
+    "process": "make",
     "material": "stainless",
-    "note": "10 ga 304 flight, 30 deg +/- 4; 3 bent tabs with press-in M5 studs (centre = pivot, ends in slots), nuts outside"
+    "note": "stock 1 x 1/8 in 304 flat bar, twisted 85 deg in a vice, 2 x M5: scatters the falling beans lengthwise (0080)"
    }
   ],
   [
-   "drum_flight_1",
+   "drum_paddle_centre_1",
    {
-    "process": "laser",
+    "process": "make",
     "material": "stainless",
-    "note": "10 ga 304 flight, 30 deg +/- 4; 3 bent tabs with press-in M5 studs (centre = pivot, ends in slots), nuts outside"
+    "note": "stock 1 x 1/8 in 304 flat bar, twisted 85 deg in a vice, 2 x M5: scatters the falling beans lengthwise (0080)"
    }
   ],
   [
-   "drum_flight_2",
+   "drum_paddle_centre_2",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "stock 1 x 1/8 in 304 flat bar, twisted 85 deg in a vice, 2 x M5: scatters the falling beans lengthwise (0080)"
+   }
+  ],
+  [
+   "drum_paddle_outer_0",
    {
     "process": "laser",
     "material": "stainless",
-    "note": "10 ga 304 flight, 30 deg +/- 4; 3 bent tabs with press-in M5 studs (centre = pivot, ends in slots), nuts outside"
+    "note": "12 ga 304 curved blade, 40 deg, 35 mm tall: pushes the bottom layer to the front; 3 bent tabs, press-in M5 studs, nuts outside the shell (0080)"
+   }
+  ],
+  [
+   "drum_paddle_outer_1",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "12 ga 304 curved blade, 40 deg, 35 mm tall: pushes the bottom layer to the front; 3 bent tabs, press-in M5 studs, nuts outside the shell (0080)"
+   }
+  ],
+  [
+   "drum_paddle_outer_2",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "12 ga 304 curved blade, 40 deg, 35 mm tall: pushes the bottom layer to the front; 3 bent tabs, press-in M5 studs, nuts outside the shell (0080)"
+   }
+  ],
+  [
+   "drum_paddle_outer_3",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "12 ga 304 curved blade, 40 deg, 35 mm tall: pushes the bottom layer to the front; 3 bent tabs, press-in M5 studs, nuts outside the shell (0080)"
+   }
+  ],
+  [
+   "drum_paddle_post_0",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)"
+   }
+  ],
+  [
+   "drum_paddle_post_1",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)"
+   }
+  ],
+  [
+   "drum_paddle_post_2",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)"
+   }
+  ],
+  [
+   "drum_paddle_post_3",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)"
+   }
+  ],
+  [
+   "drum_paddle_post_4",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)"
+   }
+  ],
+  [
+   "drum_paddle_post_5",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)"
+   }
+  ],
+  [
+   "drum_paddle_post_6",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)"
+   }
+  ],
+  [
+   "drum_paddle_post_7",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)"
+   }
+  ],
+  [
+   "drum_paddle_ribbon_0",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "12 ga 304 curved ribbon, 44 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080)"
+   }
+  ],
+  [
+   "drum_paddle_ribbon_1",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "12 ga 304 curved ribbon, 44 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080)"
+   }
+  ],
+  [
+   "drum_paddle_ribbon_2",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "12 ga 304 curved ribbon, 44 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080)"
+   }
+  ],
+  [
+   "drum_paddle_ribbon_3",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "12 ga 304 curved ribbon, 44 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080)"
+   }
+  ],
+  [
+   "drum_paddle_shovel_0",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "12 ga 304 end shovel, one bend, 2 x M6 through the perforated disc and a rear-plate spoke: keeps the back corner moving (0080)"
+   }
+  ],
+  [
+   "drum_paddle_shovel_1",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "12 ga 304 end shovel, one bend, 2 x M6 through the perforated disc and a rear-plate spoke: keeps the back corner moving (0080)"
+   }
+  ],
+  [
+   "drum_paddle_shovel_2",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "12 ga 304 end shovel, one bend, 2 x M6 through the perforated disc and a rear-plate spoke: keeps the back corner moving (0080)"
+   }
+  ],
+  [
+   "drum_paddle_shovel_3",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "12 ga 304 end shovel, one bend, 2 x M6 through the perforated disc and a rear-plate spoke: keeps the back corner moving (0080)"
+   }
+  ],
+  [
+   "drum_paddle_spider_0",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "11 ga 304 spider: plasma-cut disc with an arm to each centre blade, arm ends bent to the blade; 4 screws into its clamp collar (0080)"
+   }
+  ],
+  [
+   "drum_paddle_spider_1",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "11 ga 304 spider: plasma-cut disc with an arm to each centre blade, arm ends bent to the blade; 4 screws into its clamp collar (0080)"
+   }
+  ],
+  [
+   "drum_perf_disc",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "disc plasma-cut from stock perforated 304 sheet (18 ga, 1/8 in holes on 3/16 in centres, 40% open) on the rear plate's drum side: keeps the beans in, lets the h"
    }
   ],
   [
@@ -1929,7 +2217,7 @@
    {
     "process": "fab-shop",
     "material": "stainless",
-    "note": "14 in Sch 5S 304 pipe, faced square; drilled: flight stud slots, rear-tab stud holes (0053)"
+    "note": "14 in Sch 5S 304 pipe, faced square; drilled: paddle and post stud holes, rear-tab stud holes (0053)"
    }
   ],
   [
@@ -1937,15 +2225,31 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "3/16 in 304, 2142 x 1/8 in holes (~25% open annulus), 8 bent stud tabs (0053); holes omitted in viewer mesh"
+    "note": "3/16 in 304 plasma-cut, 4 spokes, 8 bent stud tabs (0053); carries the perforated disc (0080)"
    }
   ],
   [
-   "drum_rear_seal_ring",
+   "drum_rear_seal_ring_0",
    {
     "process": "laser",
     "material": "stainless",
-    "note": "11 ga 304 angle ring, rolled, 6 x M5 screws through the shell; retains the rear rope seal (0026, AIR-6)"
+    "note": "3/8 in 304 plate, a third of the ring that backs the rear rope seal; 2 x M5 tapped into its outer edge (0083)"
+   }
+  ],
+  [
+   "drum_rear_seal_ring_1",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "3/8 in 304 plate, a third of the ring that backs the rear rope seal; 2 x M5 tapped into its outer edge (0083)"
+   }
+  ],
+  [
+   "drum_rear_seal_ring_2",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "3/8 in 304 plate, a third of the ring that backs the rear rope seal; 2 x M5 tapped into its outer edge (0083)"
    }
   ],
   [
@@ -1953,15 +2257,7 @@
    {
     "process": "make",
     "material": "stainless",
-    "note": "1.000 in 304 precision-ground stock shafting (h6), saw-cut to 14.37 in, chamfered both ends, one 0.8 mm set-screw flat for the coupling; no keyways (0046)"
-   }
-  ],
-  [
-   "exhaust_duct",
-   {
-    "process": "make",
-    "material": "stainless",
-    "note": "one straight 4 in 304 pipe, V-band flange at each end (hood collar, cyclone inlet collar); a band clamp at each joint (0021)"
+    "note": "304 shaft machined from 1.000 in precision-ground stock (h6), 21.05 in long: the gearbox end turned to 18 mm g6 for 77 mm with a 0.4 mm shoulder fillet, DIN 688"
    }
   ],
   [
@@ -1969,23 +2265,15 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "16 ga 304 hood, 50 in^2 opening: one blank, top and four walls bent down, corners closed with riveted 16 ga corner angles (0021)"
+    "note": "16 ga 304 square stem on the faceplate's front (0090): beans down, exhaust up; the trough is its floor, the hopper stands on its top, the pipe leaves its back w"
    }
   ],
   [
-   "exhaust_hood_tabs",
+   "exhaust_stem_pipe",
    {
-    "process": "laser",
+    "process": "make",
     "material": "stainless",
-    "note": "4 x 16 ga 304 latch clips, one bend: a leg riveted to the hood's side wall (2 rivets), the tab carrying a quarter-turn stud (VET-1)"
-   }
-  ],
-  [
-   "exhaust_screen",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "slide-out 16 ga 304 screen perforated 1/8 in (the perforation by the cutter's pattern, not drawn); pull tab bent up at the front"
+    "note": "stock 4 in 304 tube with one mandrel bend (cut from a stock 45 deg bend): flared and riveted into the stem's back wall, over the skin, one 6 in-radius bend onto"
    }
   ],
   [
@@ -2009,15 +2297,15 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "3/16 in 304 upper faceplate, removable on 4 hand knobs: sight glass and hopper chute (0049)"
+    "note": "3/16 in 304 flat faceplate, removable on 4 hand knobs, 3 mm from the drum's front edge (the wall the bed rubs against): exhaust opening into the hood's front ch"
    }
   ],
   [
-   "faceplate_lower",
+   "faceplate_switch_strap",
    {
     "process": "laser",
-    "material": "stainless",
-    "note": "3/16 in 304 stepped lower face (2 bends): the stationary front wall the bed rubs against, 3 mm from the drum's front edge; drop door, trier, probe ports, quench"
+    "material": "painted",
+    "note": "3/16 in flat strap: faceplate switch to the station post (0086)"
    }
   ],
   [
@@ -2025,7 +2313,7 @@
    {
     "process": "make",
     "material": "stainless",
-    "note": "reducer + three stock 4 in elbows: up from the vortex finder, across, down into the blower inlet; lifts off for travel (0024)"
+    "note": "reducer, a stock 4 in U-bend that lifts off on two clamps, a straight and a stock elbow into the blower's inlet (0081)"
    }
   ],
   [
@@ -2033,7 +2321,7 @@
    {
     "process": "make",
     "material": "blanket",
-    "note": "1 in ceramic-fibre blanket with a 304 foil jacket and bands on the fan-inlet down-leg (0024)"
+    "note": "0.5 in ceramic-fibre blanket with a 304 foil jacket and bands on the fan-inlet down-leg (0024)"
    }
   ],
   [
@@ -2053,11 +2341,19 @@
    }
   ],
   [
-   "front_shelf_arms",
+   "front_rail_clip_0",
    {
     "process": "make",
     "material": "painted",
-    "note": "two 1.5 in mild steel tube arms on four posts from the base extension (0023); free of the deck, which drops past them for travel (painted)"
+    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle clip: lowered front rail to the post (0071) (painted)"
+   }
+  ],
+  [
+   "front_rail_clip_1",
+   {
+    "process": "make",
+    "material": "painted",
+    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle clip: lowered front rail to the post (0071) (painted)"
    }
   ],
   [
@@ -2081,23 +2377,7 @@
    {
     "process": "laser",
     "material": "painted",
-    "note": "3/16 in mild steel Z bracket (laser + 2 bends), 2 x M6 to the sub-plate, 1/2 in pipe U-bolt; 1/2 in pipe U-bolt, 1/4-20, two nuts under the shelf (painted)"
-   }
-  ],
-  [
-   "handle_bracket_0",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel handle bracket on the upright, 2 x M8, 1 in grip hole (0024) (painted)"
-   }
-  ],
-  [
-   "handle_bracket_1",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel handle bracket on the upright, 2 x M8, 1 in grip hole (0024) (painted)"
+    "note": "3/16 in plate bent into an L (laser + 1 bend): foot 2 x M8 through the -Y base rail and its tee gusset, leg up beside the QD nipple; 1/2 in pipe U-bolt (1/4-20,"
    }
   ],
   [
@@ -2105,7 +2385,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "1.5 in mild steel tube upright for the push handle, cut 16.24 in (0024) (painted)"
+    "note": "1.5 in mild steel tube upright for the push handle, cut 8.76 in (0024) (painted)"
    }
   ],
   [
@@ -2113,7 +2393,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "1.5 in mild steel tube upright for the push handle, cut 16.24 in (0024) (painted)"
+    "note": "1.5 in mild steel tube upright for the push handle, cut 8.76 in (0024) (painted)"
    }
   ],
   [
@@ -2137,23 +2417,15 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "16 ga 304 cone hopper (~5.7 L): cone rolled from one blank (riveted seam), flat rim ring, rolled neck on a flat top plate riveted to the slide-gate guide (VET-1"
-   }
-  ],
-  [
-   "hopper_bracket",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "3/16 in 304 L bracket (1 bend): 2 x M5 into the faceplate's front, the hopper's bayonet collar on its top arm (VET-1)"
+    "note": "16 ga 304 square hopper (~6 L): 4 flat panels riveted at the corners, on a flat top plate riveted to the slide-gate guide (0090)"
    }
   ],
   [
    "hopper_chute",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
-    "note": "chute into the faceplate, away from the hood"
+    "note": "16 ga 304 trough, one blank with two 25 mm side walls: the stem's sloped floor, 40 deg from its front wall through the faceplate's opening into the drum mouth, "
    }
   ],
   [
@@ -2189,19 +2461,43 @@
    }
   ],
   [
+   "housing_foot_0",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "1-1/4 x 1-1/4 x 3/16 in stock 304 angle: housing to the drum deck plate, 2 x M6 tapped, 1 x M8 slot: nut snug, not tight, so it slides as the shell grows (0083)"
+   }
+  ],
+  [
+   "housing_foot_1",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "1-1/4 x 1-1/4 x 3/16 in stock 304 angle: housing to the drum deck plate, 2 x M6 tapped, 1 x M8 slot: nut snug, not tight, so it slides as the shell grows (0083)"
+   }
+  ],
+  [
+   "housing_foot_2",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "1-1/4 x 1-1/4 x 3/16 in stock 304 angle: housing to the drum deck plate, 2 x M6 tapped, 1 x M8 (0083)"
+   }
+  ],
+  [
+   "housing_foot_3",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "1-1/4 x 1-1/4 x 3/16 in stock 304 angle: housing to the drum deck plate, 2 x M6 tapped, 1 x M8 (0083)"
+   }
+  ],
+  [
    "housing_front_flange",
    {
     "process": "laser",
     "material": "stainless",
-    "note": "3/16 in 304 ring, 8 x M6 to the front angle ring (0028, no weld); carries 4 M8 faceplate studs"
-   }
-  ],
-  [
-   "housing_front_ring",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "11 ga 304 rolled angle ring around the shell's front end: 8 x M5 into rivnuts in the shell, the flange bolts to its face (0028, replaces the weld)"
+    "note": "3/16 in 304 ring, all countersunk from the front: 5 x M6 to the rods, 4 x M6 to the feet, 4 x M5 to the skin clips; 4 x M8 faceplate studs (0083, no weld)"
    }
   ],
   [
@@ -2209,7 +2505,7 @@
    {
     "process": "fab-shop",
     "material": "stainless",
-    "note": "12 ga 304 rolled to 14.75 in ID x 14.73 in; plenum inlet, hood and IR port cut-outs"
+    "note": "16 ga 304 rolled to 14.75 in ID x 11.31 in; plenum inlet, hood and IR port cut-outs"
    }
   ],
   [
@@ -2217,7 +2513,47 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "18 ga brushed 304 bent panels, chamfered corners"
+    "note": "18 ga brushed 304 upper cover, 4 bends: 4 x M5 off and it lifts away from the insulation (0083)"
+   }
+  ],
+  [
+   "housing_skin_clip_0",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the front ring (0083)"
+   }
+  ],
+  [
+   "housing_skin_clip_1",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the front ring (0083)"
+   }
+  ],
+  [
+   "housing_skin_clip_2",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the rear plate (0083)"
+   }
+  ],
+  [
+   "housing_skin_clip_3",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the rear plate (0083)"
+   }
+  ],
+  [
+   "housing_skin_lower",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "18 ga brushed 304 lower trough, 2 bends: stays under the housing, notched round the front feet (0083)"
    }
   ],
   [
@@ -2225,7 +2561,23 @@
    {
     "process": "laser",
     "material": "painted",
-    "note": "ignition box (16 ga mild steel, gasketed lid) holding the DSI flame safeguard by the burner; hung from deck cross member 1 (0036) (painted)"
+    "note": "ignition box body, 16 ga, 4 sides bent up, holding the DSI flame safeguard by the burner (0036, VET-1) (painted)"
+   }
+  ],
+  [
+   "ignition_box_hanger",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "16 ga hanger strap: 2 rivets to the box's +Y side, foot under the drum deck plate, 2 x M6 into tapped holes (VET-1)"
+   }
+  ],
+  [
+   "ignition_box_lid",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "ignition box lid, 16 ga, edges turned down 15 mm over the body, gasketed, 4 x M4 (VET-1)"
    }
   ],
   [
@@ -2237,99 +2589,11 @@
    }
   ],
   [
-   "mid_post_0",
-   {
-    "process": "make",
-    "material": "painted",
-    "note": "1.5 in 11 ga mild steel tube mid post, cut 14.62 in, base to deck long rail (0028, STR-3) (painted)"
-   }
-  ],
-  [
-   "mid_post_1",
-   {
-    "process": "make",
-    "material": "painted",
-    "note": "1.5 in 11 ga mild steel tube mid post, cut 14.62 in, base to deck long rail (0028, STR-3) (painted)"
-   }
-  ],
-  [
-   "mid_post_2",
-   {
-    "process": "make",
-    "material": "painted",
-    "note": "1.5 in 11 ga mild steel tube mid post, cut 14.62 in, base to deck long rail (0028, STR-3) (painted)"
-   }
-  ],
-  [
-   "mid_post_3",
-   {
-    "process": "make",
-    "material": "painted",
-    "note": "1.5 in 11 ga mild steel tube mid post, cut 14.62 in, base to deck long rail (0028, STR-3) (painted)"
-   }
-  ],
-  [
-   "mid_post_foot_0",
+   "limit_box_strap",
    {
     "process": "laser",
     "material": "painted",
-    "note": "3/16 in mild steel splice plate: mid post to the base / deck long rail (0028) (painted)"
-   }
-  ],
-  [
-   "mid_post_foot_1",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel splice plate: mid post to the base / deck long rail (0028) (painted)"
-   }
-  ],
-  [
-   "mid_post_foot_2",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel splice plate: mid post to the base / deck long rail (0028) (painted)"
-   }
-  ],
-  [
-   "mid_post_foot_3",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel splice plate: mid post to the base / deck long rail (0028) (painted)"
-   }
-  ],
-  [
-   "mid_post_head_0",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel splice plate: mid post to the base / deck long rail (0028) (painted)"
-   }
-  ],
-  [
-   "mid_post_head_1",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel splice plate: mid post to the base / deck long rail (0028) (painted)"
-   }
-  ],
-  [
-   "mid_post_head_2",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel splice plate: mid post to the base / deck long rail (0028) (painted)"
-   }
-  ],
-  [
-   "mid_post_head_3",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel splice plate: mid post to the base / deck long rail (0028) (painted)"
+    "note": "3/16 in flat strap: fan-inlet limit's box to the deck rail (0086)"
    }
   ],
   [
@@ -2346,6 +2610,38 @@
     "process": "laser",
     "material": "stainless",
     "note": "16 ga liner on floating clips: 310S in the flame zone, 304 in the plenum; keeps board fibre out of the air path"
+   }
+  ],
+  [
+   "oven_post_0",
+   {
+    "process": "make",
+    "material": "painted",
+    "note": "1.5 in tube post under a ceramic standoff, cut 6.75 in, 3/16 in cap plate; clamped to the cross by an M8 rod up its middle (0068, 0069)"
+   }
+  ],
+  [
+   "oven_post_1",
+   {
+    "process": "make",
+    "material": "painted",
+    "note": "1.5 in tube post under a ceramic standoff, cut 6.75 in, 3/16 in cap plate; clamped to the cross by an M8 rod up its middle (0068, 0069)"
+   }
+  ],
+  [
+   "oven_post_2",
+   {
+    "process": "make",
+    "material": "painted",
+    "note": "1.5 in tube post under a ceramic standoff, cut 6.75 in, 3/16 in cap plate; clamped to the cross by an M8 rod up its middle (0068, 0069)"
+   }
+  ],
+  [
+   "oven_post_3",
+   {
+    "process": "make",
+    "material": "painted",
+    "note": "1.5 in tube post under a ceramic standoff, cut 6.75 in, 3/16 in cap plate; clamped to the cross by an M8 rod up its middle (0068, 0069)"
    }
   ],
   [
@@ -2369,7 +2665,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 14.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
+    "note": "cut 20.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
    }
   ],
   [
@@ -2377,7 +2673,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 14.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
+    "note": "cut 20.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
    }
   ],
   [
@@ -2385,7 +2681,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 14.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
+    "note": "cut 20.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
    }
   ],
   [
@@ -2393,7 +2689,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "cut 14.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
+    "note": "cut 20.44 in, 11 ga wall (0028); deck rail on top (0031) (painted)"
    }
   ],
   [
@@ -2465,7 +2761,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "1 in OD mild steel grip tube, cut to length, end plugs; through the two handle brackets (0024) (painted)"
+    "note": "1 in OD grip tube, cut to length, end plugs; through holes in the two uprights (0069) (painted)"
    }
   ],
   [
@@ -2473,7 +2769,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "3/16 in 304 rear plate, plain shaft clearance hole; floating face seal outside (0054)"
+    "note": "3/16 in 304 rear plate, plain shaft clearance hole; floating face seal outside (0054); 5 x M6 rods, 4 x M6 feet, 4 x M5 skin clips (0083)"
    }
   ],
   [
@@ -2481,7 +2777,7 @@
    {
     "process": "laser",
     "material": "painted",
-    "note": "3.0 mm rear deck plate between the deck long rails, on the rear cross member and the end rail, 4 x M6 through-bolts; carries the exhaust tower (0019) (painted)"
+    "note": "2.7 mm rear deck plate between the deck long rails, on the rear cross member and the end rail, 4 x M6 through-bolts; carries the exhaust tower (0019) (painted)"
    }
   ],
   [
@@ -2501,107 +2797,59 @@
    }
   ],
   [
-   "sight_glass_bezel",
+   "station_post",
+   {
+    "process": "make",
+    "material": "painted",
+    "note": "2 x 2 x 3/16 in stock angle on the deck rail: operator station, faceplate switch and their cables (0086)"
+   }
+  ],
+  [
+   "stem_gasket",
+   {
+    "process": "make",
+    "material": "ceramic",
+    "note": "1/16 in ceramic-fibre paper gasket, cut to the stem's U of flange: seals it on the faceplate and breaks the heat path into the plate (0090)"
+   }
+  ],
+  [
+   "tray_gate",
    {
     "process": "laser",
     "material": "stainless",
-    "note": "1/4 in 304 bezel ring on 4 screws, high-temp gasket"
+    "note": "16 ga 304 curved sliding discharge gate over a 3.5 in opening at the tray floor, in two guides riveted to the wall; bent-out handle tab with an 18 mm finger hol"
    }
   ],
   [
-   "tray_post_foot_front_0",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel splice plate: tray post to the base extension / shelf arm (0023) (painted)"
-   }
-  ],
-  [
-   "tray_post_foot_front_1",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel splice plate: tray post to the base extension / shelf arm (0023) (painted)"
-   }
-  ],
-  [
-   "tray_post_foot_rear_0",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel splice plate: tray post to the base extension / shelf arm (0023) (painted)"
-   }
-  ],
-  [
-   "tray_post_foot_rear_1",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel splice plate: tray post to the base extension / shelf arm (0023) (painted)"
-   }
-  ],
-  [
-   "tray_post_front_0",
+   "tray_post_0",
    {
     "process": "make",
     "material": "painted",
-    "note": "1.5 in mild steel tube post, cut 14.62 in: base extension up to the shelf arm (0023) (painted)"
+    "note": "1.5 in tube post, cut 17.05 in, 3/16 in cap: the tray frame's front leg on the extension's front rail (0071)"
    }
   ],
   [
-   "tray_post_front_1",
+   "tray_post_1",
    {
     "process": "make",
     "material": "painted",
-    "note": "1.5 in mild steel tube post, cut 14.62 in: base extension up to the shelf arm (0023) (painted)"
+    "note": "1.5 in tube post, cut 17.05 in, 3/16 in cap: the tray frame's front leg on the extension's front rail (0071)"
    }
   ],
   [
-   "tray_post_head_front_0",
+   "tray_post_clip_0",
    {
     "process": "laser",
     "material": "painted",
-    "note": "3/16 in mild steel splice plate: tray post to the base extension / shelf arm (0023) (painted)"
+    "note": "3/16 in bent clip: tray post to the extension rail, 1 + 1 x M8 (0071)"
    }
   ],
   [
-   "tray_post_head_front_1",
+   "tray_post_clip_1",
    {
     "process": "laser",
     "material": "painted",
-    "note": "3/16 in mild steel splice plate: tray post to the base extension / shelf arm (0023) (painted)"
-   }
-  ],
-  [
-   "tray_post_head_rear_0",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel splice plate: tray post to the base extension / shelf arm (0023) (painted)"
-   }
-  ],
-  [
-   "tray_post_head_rear_1",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in mild steel splice plate: tray post to the base extension / shelf arm (0023) (painted)"
-   }
-  ],
-  [
-   "tray_post_rear_0",
-   {
-    "process": "make",
-    "material": "painted",
-    "note": "1.5 in mild steel tube post, cut 14.62 in: base extension up to the shelf arm (0023) (painted)"
-   }
-  ],
-  [
-   "tray_post_rear_1",
-   {
-    "process": "make",
-    "material": "painted",
-    "note": "1.5 in mild steel tube post, cut 14.62 in: base extension up to the shelf arm (0023) (painted)"
+    "note": "3/16 in bent clip: tray post to the extension rail, 1 + 1 x M8 (0071)"
    }
   ],
   [
@@ -2618,22 +2866,6 @@
     "process": "make",
     "material": "stainless",
     "note": "1 in 304 tube sleeve with spring-loaded cap"
-   }
-  ],
-  [
-   "wireway_burner_side",
-   {
-    "process": "make",
-    "material": "painted",
-    "note": "2 x 2 x 1/8 in stock steel angle cable ledge (floor + outer wall, 0047) along the oven's -Y side for the gas valve, igniter and rollout leads; hung from the dru"
-   }
-  ],
-  [
-   "wireway_sensor_side",
-   {
-    "process": "make",
-    "material": "painted",
-    "note": "2 x 2 x 1/8 in stock steel angle cable ledge (floor + outer wall, 0047) along the oven's +Y side for the oven / brick / inlet TCs, door and air switches and the"
    }
   ]
  ],

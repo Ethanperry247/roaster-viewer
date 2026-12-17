@@ -9919,6 +9919,35 @@
    "cat_usd": 120,
    "cat_verified": false
   },
+  "asm_bolts_encl_box0": {
+   "name": "asm_bolts_encl_box0",
+   "subsystem": "controls",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M6 A2-70 ISO 4017 screw, tapped x 12 mm",
+   "design_temp_c": null,
+   "bbox_mm": [
+    829.2,
+    157.0,
+    196.0,
+    840.8,
+    320.2,
+    212.0
+   ],
+   "mass_kg": 0.01,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
   "asm_bolts_encl_brk1": {
    "name": "asm_bolts_encl_brk1",
    "subsystem": "cart",
@@ -9941,6 +9970,35 @@
     210.1
    ],
    "mass_kg": 0.04,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_encl_box1": {
+   "name": "asm_bolts_encl_box1",
+   "subsystem": "controls",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M6 A2-70 ISO 4017 screw, tapped x 12 mm",
+   "design_temp_c": null,
+   "bbox_mm": [
+    876.2,
+    157.0,
+    196.0,
+    887.8,
+    320.2,
+    212.0
+   ],
+   "mass_kg": 0.01,
    "mass_items": [],
    "catalog": "fasteners",
    "cat_maker": "any",
@@ -11985,7 +12043,7 @@
   "by_level": {
    "L0": 0,
    "L1": 222,
-   "L2": 125,
+   "L2": 127,
    "L3": 1
   },
   "mass_by_level": {
@@ -12195,8 +12253,8 @@
    "joints_unmodelled": 16,
    "fasteners_unsized": 25,
    "welds": 0,
-   "mass_estimate_parts": 41,
-   "mass_real_frac": 0.92
+   "mass_estimate_parts": 61,
+   "mass_real_frac": 0.895
   }
  },
  "vendor_cad": [],
@@ -12539,7 +12597,7 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 109.84536014427307,
+   "value": 109.84813186968711,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -12547,7 +12605,7 @@
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 105.7005772573878,
+   "value": 105.70334898280177,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -12563,7 +12621,7 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 13.560303454564886,
+   "value": 13.560551089275766,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -12571,7 +12629,7 @@
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 13.560303454564886,
+   "value": 13.560551089275766,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -12579,7 +12637,7 @@
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 13.574702279491222,
+   "value": 13.574968708175756,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
@@ -12755,7 +12813,7 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.616997947696288,
+   "value": 3.616184131106023,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -12763,7 +12821,7 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 11.665079019421698,
+   "value": 11.66322181257212,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -12771,7 +12829,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.7834513848726493,
+   "value": 0.7857115579421041,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,

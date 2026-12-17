@@ -11521,8 +11521,8 @@
    "joints_unmodelled": 16,
    "fasteners_unsized": 25,
    "welds": 0,
-   "mass_estimate_parts": 41,
-   "mass_real_frac": 0.92
+   "mass_estimate_parts": 61,
+   "mass_real_frac": 0.895
   }
  },
  "vendor_cad": [],

@@ -110,19 +110,20 @@ function resize() {
 new ResizeObserver(resize).observe(vp);
 
 // ---------------------------------------------------------------- load
-// 0064: two designs. ?variant=1kg loads build/variants/1kg/; the 5 lb is the main build (and has the CFD and live roast).
-const VARIANT = new URLSearchParams(location.search).get("variant") || "5lb";
-const BASE = VARIANT === "5lb" ? "build/" : `build/variants/${VARIANT}/`;
+// 0091: the 5 lb low is the main design (build/); the alternatives load from build/variants/<name>/ (?variant=1kg).
+const MAIN = "5lb-low";
+const VARIANT = new URLSearchParams(location.search).get("variant") || MAIN;
+const BASE = VARIANT === MAIN ? "build/" : `build/variants/${VARIANT}/`;
 { const pl = document.getElementById("btn-parts"); if (pl) pl.href = "parts.html?variant=" + VARIANT; }   // 0075
 for (const b of document.querySelectorAll("#variant button")) {
   b.classList.toggle("on", b.dataset.variant === VARIANT);
   b.onclick = () => { const u = new URL(location.href); u.searchParams.set("variant", b.dataset.variant); location.href = u; };
 }
 if (VARIANT.startsWith("1kg")) document.getElementById("brand-sub").textContent = {
-  "1kg-e": "0.3–1 kg gas hot-air drum roaster (variant, Elektror compact blowers)",
-  "1kg-low": "0.3–1 kg gas hot-air drum roaster (variant, oven in the lower frame)",
-}[VARIANT] ?? "0.3–1 kg gas hot-air drum roaster (variant)";
-if (VARIANT === "5lb-low") document.getElementById("brand-sub").textContent = "1–5 lb gas hot-air drum roaster (new low layout, design in progress)";
+  "1kg-e": "0.3–1 kg gas hot-air drum roaster (alternative, Elektror compact blowers)",
+  "1kg-low": "0.3–1 kg gas hot-air drum roaster (alternative, oven in the lower frame)",
+}[VARIANT] ?? "0.3–1 kg gas hot-air drum roaster (alternative)";
+if (VARIANT === "5lb") document.getElementById("brand-sub").textContent = "1–5 lb gas hot-air drum roaster (alternative: the original tall layout)";
 let meta, gltf, cfd = null;
 try {
   [gltf, meta] = await Promise.all([
@@ -132,10 +133,10 @@ try {
     fetch(BASE + "roaster.meta.json").then(r => r.json()),
   ]);
 } catch (e) {
-  status.textContent = `Could not load the model (${BASE}roaster.glb). Run \`roaster-twin build${VARIANT === "5lb" ? "" : " --variant " + VARIANT}\` first.`;
+  status.textContent = `Could not load the model (${BASE}roaster.glb). Run \`roaster-twin build${VARIANT === MAIN ? "" : " --variant " + VARIANT}\` first.`;
   throw e;
 }
-if (VARIANT === "5lb") { try { const r = await fetch("build/cfd.json"); if (r.ok) cfd = await r.json(); } catch { /* no CFD in this build */ } }
+if (VARIANT === "5lb") { try { const r = await fetch(BASE + "cfd.json"); if (r.ok) cfd = await r.json(); } catch { /* no CFD in this build */ } }
 scene.add(gltf.scene);
 gltf.scene.updateMatrixWorld(true);
 
