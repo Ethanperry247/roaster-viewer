@@ -1,8 +1,8 @@
 {
  "design": "5lb-low",
  "totals": {
-  "stage1": 12742.55,
-  "stage2": 13202.55
+  "stage1": 12807.55,
+  "stage2": 13877.55
  },
  "unverified_frac": 0.899,
  "by_category": {
@@ -13,10 +13,10 @@
   "wiring": 909.9,
   "controls": 769.0,
   "heat": 760.0,
-  "hardware": 652.16,
+  "hardware": 692.16,
   "gas": 555.0,
   "drum": 444.74,
-  "sensors": 345.0,
+  "sensors": 370.0,
   "mobility": 335.34,
   "structure": 300.0,
   "commissioning": 100.0
@@ -701,12 +701,12 @@
   {
    "key": "sight_glass",
    "category": "hardware",
-   "description": "Roaster sight-glass disc (in our 304 bezel) [5lb-low: the oven's flame port only: the faceplate has none (0090)]",
+   "description": "Roaster sight-glass disc (in our 304 bezel)",
    "maker": "McMaster-Carr",
    "model": "8477K78 borosilicate 2-1/2 in (faceplate) + 84815K41 glass-ceramic (oven port)",
-   "qty": 1,
+   "qty": 2,
    "usd": 40,
-   "line_usd": 40,
+   "line_usd": 80,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1037,6 +1037,19 @@
    "verified": false
   },
   {
+   "key": "sensor_port",
+   "category": "sensors",
+   "description": "1/2 in NPT 304 weldless bulkhead + cap, PTFE gasket: the exhaust humidity port",
+   "maker": "any",
+   "model": "TBD",
+   "qty": 1,
+   "usd": 25,
+   "line_usd": 25,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "frame_tube",
    "category": "structure",
    "description": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
@@ -1336,6 +1349,32 @@
    "verified": false
   },
   {
+   "key": "crack_pickup",
+   "category": "sensors",
+   "description": "Industrial accelerometer, 100 mV/g, 1/4-28 stud, to 121 C, + a 1-channel USB IEPE interface at the controller: first / second crack",
+   "maker": "CTC (class)",
+   "model": "AC102-1A + USB IEPE interface (TBD)",
+   "qty": 1,
+   "usd": 300,
+   "line_usd": 300,
+   "stage": 2,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "batch_scale",
+   "category": "sensors",
+   "description": "Bench scale ~15 kg x 1 g with an RS-232 / USB output: green in, roasted out, logged by the controller",
+   "maker": "any",
+   "model": "TBD",
+   "qty": 1,
+   "usd": 250,
+   "line_usd": 250,
+   "stage": 2,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "dp_transmitter",
    "category": "sensors",
    "description": "Differential pressure transmitter 0-2 in WC, 4-20 mA",
@@ -1344,6 +1383,19 @@
    "qty": 1,
    "usd": 120,
    "line_usd": 120,
+   "stage": 2,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "room_sensor",
+   "category": "sensors",
+   "description": "RS-485 Modbus RTU room temperature / humidity / barometric pressure probe",
+   "maker": "any",
+   "model": "TBD",
+   "qty": 1,
+   "usd": 60,
+   "line_usd": 60,
    "stage": 2,
    "status": "base",
    "verified": false
@@ -1405,7 +1457,7 @@
   {
    "process": "laser",
    "material": "stainless",
-   "parts": 52
+   "parts": 55
   },
   {
    "process": "make",
@@ -2794,6 +2846,30 @@
     "process": "make",
     "material": "stainless",
     "note": "6.5 x 0.55 in secondary-air slot, 16 ga 304 liner frame so no board edge faces the air (0010)"
+   }
+  ],
+  [
+   "sight_glass_bezel",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "3/16 in 304 clamp ring, 4 x M5: off from the front to clean or change the glass (0083)"
+   }
+  ],
+  [
+   "sight_glass_purge_ring",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "11 ga 304 ring under the sight glass with one slot from its rim to its bore at the top: drum suction draws room air in and sweeps it down across the glass, so a"
+   }
+  ],
+  [
+   "sight_glass_spacer",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "1/4 in 304 spacer ring round the glass: sets how far its two gaskets are squeezed (0083)"
    }
   ],
   [

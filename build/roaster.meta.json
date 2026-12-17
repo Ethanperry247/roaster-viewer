@@ -27,7 +27,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 14.49,
+   "frame_sf": 14.45,
    "frame_stress_mpa": 21.9,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
@@ -62,8 +62,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.56,
-   "frame_stress_mpa": 37.0,
+   "frame_sf": 8.52,
+   "frame_stress_mpa": 37.2,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -97,8 +97,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.26,
-   "frame_stress_mpa": 43.7,
+   "frame_sf": 7.23,
+   "frame_stress_mpa": 43.8,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -132,8 +132,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.71,
-   "frame_stress_mpa": 36.4,
+   "frame_sf": 8.68,
+   "frame_stress_mpa": 36.5,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -167,7 +167,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 26.39,
+   "frame_sf": 26.33,
    "frame_stress_mpa": 12.0,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
@@ -202,8 +202,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 27.69,
-   "frame_stress_mpa": 11.4,
+   "frame_sf": 27.61,
+   "frame_stress_mpa": 11.5,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -237,8 +237,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 26.32,
-   "frame_stress_mpa": 12.0,
+   "frame_sf": 26.23,
+   "frame_stress_mpa": 12.1,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -272,8 +272,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.4,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.85,
-   "frame_stress_mpa": 35.8,
+   "frame_sf": 8.8,
+   "frame_stress_mpa": 36.0,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -307,8 +307,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 6.21,
-   "frame_stress_mpa": 51.0,
+   "frame_sf": 6.18,
+   "frame_stress_mpa": 51.3,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -342,8 +342,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.7,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.34,
-   "frame_stress_mpa": 38.0,
+   "frame_sf": 8.3,
+   "frame_stress_mpa": 38.2,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -377,8 +377,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.4,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 5.75,
-   "frame_stress_mpa": 55.1,
+   "frame_sf": 5.73,
+   "frame_stress_mpa": 55.4,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -988,7 +988,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 16.45,
+   "frame_sf": 16.4,
    "frame_stress_mpa": 19.3,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
@@ -1023,8 +1023,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 19.16,
-   "frame_stress_mpa": 16.5,
+   "frame_sf": 19.06,
+   "frame_stress_mpa": 16.6,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1058,7 +1058,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 28.79,
+   "frame_sf": 28.72,
    "frame_stress_mpa": 11.0,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -1665,8 +1665,8 @@
    "group": "cart_deck",
    "surface_temp_c": 20.9,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 4.78,
-   "frame_stress_mpa": 66.3,
+   "frame_sf": 4.76,
+   "frame_stress_mpa": 66.6,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1700,8 +1700,8 @@
    "group": "cart_deck",
    "surface_temp_c": 26.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 4.49,
-   "frame_stress_mpa": 70.7,
+   "frame_sf": 4.46,
+   "frame_stress_mpa": 71.0,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1735,8 +1735,8 @@
    "group": "cart_deck",
    "surface_temp_c": 22.7,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 10.67,
-   "frame_stress_mpa": 29.7,
+   "frame_sf": 10.63,
+   "frame_stress_mpa": 29.8,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1834,8 +1834,8 @@
    "group": "cart_deck",
    "surface_temp_c": 21.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.64,
-   "frame_stress_mpa": 36.7,
+   "frame_sf": 8.6,
+   "frame_stress_mpa": 36.9,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1869,8 +1869,8 @@
    "group": "cart_deck",
    "surface_temp_c": 31.5,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 3.44,
-   "frame_stress_mpa": 92.2,
+   "frame_sf": 3.42,
+   "frame_stress_mpa": 92.7,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -5450,7 +5450,7 @@
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air",
-   "surface_temp_c": 50.2,
+   "surface_temp_c": 49.6,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "rear_bulkhead": {
@@ -5478,7 +5478,7 @@
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air",
-   "surface_temp_c": 42.3,
+   "surface_temp_c": 42.1,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "shaft_face_seal": {
@@ -5505,7 +5505,7 @@
    "mass_kg": 0.04,
    "mass_items": [],
    "catalog": "shaft_seal_kit",
-   "surface_temp_c": 92.9,
+   "surface_temp_c": 92.8,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "McMaster / Ruland",
    "cat_model": "stock items",
@@ -5597,7 +5597,7 @@
    "mass_kg": 0.13,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 39.7,
+   "surface_temp_c": 39.5,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "plenum_spreader_screws": {
@@ -5649,10 +5649,10 @@
     566.0,
     1209.6
    ],
-   "mass_kg": 6.4,
+   "mass_kg": 6.32,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 68.1,
+   "surface_temp_c": 66.4,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drop_door": {
@@ -5678,7 +5678,7 @@
    "mass_kg": 0.58,
    "mass_items": [],
    "catalog": "hinge",
-   "surface_temp_c": 45.4,
+   "surface_temp_c": 44.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Sugatsune (Lamp)",
    "cat_model": "S-6173-2",
@@ -5741,7 +5741,7 @@
    "mass_kg": 0.23,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 43.7,
+   "surface_temp_c": 42.9,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drop_door_actuator": {
@@ -5767,7 +5767,7 @@
    "mass_kg": 0.23,
    "mass_items": [],
    "catalog": "door_actuator",
-   "surface_temp_c": 44.6,
+   "surface_temp_c": 43.8,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Progressive Automations",
    "cat_model": "PA-14-1-35, 24 V [datasheet, verify]",
@@ -5827,7 +5827,7 @@
    "mass_kg": 0.19,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 60.5,
+   "surface_temp_c": 59.1,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drop_door_switch": {
@@ -5853,12 +5853,75 @@
    "mass_kg": 0.01,
    "mass_items": [],
    "catalog": "door_reed_switch",
-   "surface_temp_c": 67.2,
+   "surface_temp_c": 65.6,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any",
    "cat_model": "stainless reed switch, N.O. [verify]",
    "cat_desc": "Stainless reed switch + magnet: drop door closed (0088)",
    "cat_usd": 25,
+   "cat_verified": false
+  },
+  "sight_glass_bezel": {
+   "name": "sight_glass_bezel",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "3/16 in 304 clamp ring, 4 x M5: off from the front to clean or change the glass (0083)",
+   "design_temp_c": 150,
+   "bbox_mm": [
+    178.1,
+    242.3,
+    950.9,
+    182.8,
+    343.5,
+    1052.1
+   ],
+   "mass_kg": 0.22,
+   "mass_items": [],
+   "catalog": null,
+   "surface_temp_c": 36.9,
+   "surface_temp_source": "heat network (PHY-63)"
+  },
+  "sight_glass": {
+   "name": "sight_glass",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "glass",
+   "source": "buy",
+   "note": "borosilicate sight-glass disc (Loring 1009080)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    184.0,
+    262.3,
+    970.9,
+    188.0,
+    323.5,
+    1032.1
+   ],
+   "mass_kg": 0.14,
+   "mass_items": [
+    {
+     "label": "Loring 1009080 (S70 sight glass for discharge door, 3.950 in)",
+     "kg": 0.136,
+     "source": "shipping"
+    }
+   ],
+   "catalog": "sight_glass",
+   "surface_temp_c": 34.9,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "McMaster-Carr",
+   "cat_model": "8477K78 borosilicate 2-1/2 in (faceplate) + 84815K41 glass-ceramic (oven port)",
+   "cat_desc": "Roaster sight-glass disc (in our 304 bezel)",
+   "cat_usd": 40,
    "cat_verified": false
   },
   "quench_port": {
@@ -5884,7 +5947,7 @@
    "mass_kg": 0.23,
    "mass_items": [],
    "catalog": "quench_port",
-   "surface_temp_c": 61.0,
+   "surface_temp_c": 59.6,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any",
    "cat_model": "1/4 NPT 304",
@@ -5915,7 +5978,7 @@
    "mass_kg": 0.07,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 53.3,
+   "surface_temp_c": 52.2,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "trier": {
@@ -5941,7 +6004,7 @@
    "mass_kg": 0.2,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 44.9,
+   "surface_temp_c": 44.0,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "bean_probe_port_0": {
@@ -5968,7 +6031,7 @@
    "mass_kg": 0.04,
    "mass_items": [],
    "catalog": "probes",
-   "surface_temp_c": 66.1,
+   "surface_temp_c": 64.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Omega",
    "cat_model": "KMQXL-125U-6 (bean) + 2 x KMQXL-062E-6 (air)",
@@ -6000,7 +6063,7 @@
    "mass_kg": 0.04,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 66.7,
+   "surface_temp_c": 65.0,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "faceplate_knobs": {
@@ -6081,7 +6144,7 @@
    "mass_kg": 0.01,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 141.6,
+   "surface_temp_c": 140.8,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "exhaust_stem_pipe": {
@@ -6174,7 +6237,7 @@
    "mass_kg": 0.2,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 38.7,
+   "surface_temp_c": 38.6,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "housing_gaskets": {
@@ -6233,7 +6296,7 @@
    "mass_kg": 0.47,
    "mass_items": [],
    "catalog": "housing_rod_kit",
-   "surface_temp_c": 44.8,
+   "surface_temp_c": 44.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any",
    "cat_model": "M6 DIN 976 / DIN 6334 / DIN 2093 12.5 x 6.2 x 0.7",
@@ -6264,7 +6327,7 @@
    "mass_kg": 0.14,
    "mass_items": [],
    "catalog": "housing_rod_kit",
-   "surface_temp_c": 39.7,
+   "surface_temp_c": 39.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any",
    "cat_model": "M6 DIN 976 / DIN 6334 / DIN 2093 12.5 x 6.2 x 0.7",
@@ -6296,7 +6359,7 @@
    "mass_kg": 0.09,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 35.7,
+   "surface_temp_c": 35.4,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "housing_foot_1": {
@@ -6323,7 +6386,7 @@
    "mass_kg": 0.09,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 49.1,
+   "surface_temp_c": 48.5,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "housing_foot_2": {
@@ -6350,7 +6413,7 @@
    "mass_kg": 0.09,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 41.5,
+   "surface_temp_c": 41.3,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "housing_foot_3": {
@@ -6377,7 +6440,7 @@
    "mass_kg": 0.09,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 41.5,
+   "surface_temp_c": 41.3,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "housing_foot_screws": {
@@ -6432,7 +6495,7 @@
    "mass_kg": 0.06,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 42.4,
+   "surface_temp_c": 42.1,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "housing_skin_clip_1": {
@@ -6458,7 +6521,7 @@
    "mass_kg": 0.06,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 42.4,
+   "surface_temp_c": 42.1,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "housing_skin_clip_2": {
@@ -6484,7 +6547,7 @@
    "mass_kg": 0.06,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 38.6,
+   "surface_temp_c": 38.4,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "housing_skin_clip_3": {
@@ -6510,7 +6573,7 @@
    "mass_kg": 0.06,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 38.6,
+   "surface_temp_c": 38.4,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "housing_clip_screws": {
@@ -6594,7 +6657,7 @@
    "mass_kg": 1.4,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 31.0,
+   "surface_temp_c": 30.9,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drum_rear_seal_ring_0": {
@@ -6691,6 +6754,118 @@
     368.7,
     529.2,
     1172.8
+   ],
+   "mass_kg": 0.02,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "sight_glass_spacer": {
+   "name": "sight_glass_spacer",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "1/4 in 304 spacer ring round the glass: sets how far its two gaskets are squeezed (0083)",
+   "design_temp_c": 150,
+   "bbox_mm": [
+    182.8,
+    242.3,
+    950.9,
+    189.2,
+    343.5,
+    1052.1
+   ],
+   "mass_kg": 0.24,
+   "mass_items": [],
+   "catalog": null,
+   "surface_temp_c": 46.1,
+   "surface_temp_source": "heat network (PHY-63)"
+  },
+  "sight_glass_gaskets": {
+   "name": "sight_glass_gaskets",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "black",
+   "source": "buy",
+   "note": "2 x 1/16 in graphite washers, one each side of the glass (0083)",
+   "design_temp_c": 150,
+   "bbox_mm": [
+    182.8,
+    262.3,
+    970.9,
+    189.2,
+    323.5,
+    1032.1
+   ],
+   "mass_kg": 0.0,
+   "mass_items": [],
+   "catalog": "housing_rod_kit",
+   "surface_temp_c": 35.1,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "any",
+   "cat_model": "M6 DIN 976 / DIN 6334 / DIN 2093 12.5 x 6.2 x 0.7",
+   "cat_desc": "Housing rods: M6 A2 rod, coupling nuts, 70 stainless disc springs, spacers, graphite sheet",
+   "cat_usd": 110,
+   "cat_verified": false
+  },
+  "sight_glass_purge_ring": {
+   "name": "sight_glass_purge_ring",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "11 ga 304 ring under the sight glass with one slot from its rim to its bore at the top: drum suction draws room air in and sweeps it down across the glass, so a camera or colour sensor can look through it (0092)",
+   "design_temp_c": 150,
+   "bbox_mm": [
+    189.2,
+    242.3,
+    950.9,
+    192.2,
+    343.5,
+    1052.0
+   ],
+   "mass_kg": 0.14,
+   "mass_items": [],
+   "catalog": null,
+   "surface_temp_c": 62.3,
+   "surface_temp_source": "heat network (PHY-63)"
+  },
+  "sight_glass_screws": {
+   "name": "sight_glass_screws",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "4 x M5 x 20 button head into tapped holes in the faceplate, anti-seize (0083)",
+   "design_temp_c": 150,
+   "bbox_mm": [
+    175.3,
+    259.0,
+    967.5,
+    197.0,
+    326.8,
+    1035.4
    ],
    "mass_kg": 0.02,
    "mass_items": [],
@@ -7923,7 +8098,7 @@
    "mass_kg": 7.19,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 29.6,
+   "surface_temp_c": 29.5,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drive_torque_arm": {
@@ -8130,7 +8305,7 @@
    "mass_kg": 13.33,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 28.7,
+   "surface_temp_c": 28.6,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "exhaust_duct": {
@@ -10144,7 +10319,7 @@
    "mass_kg": 0.11,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 26.4,
+   "surface_temp_c": 26.3,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "cable_posts": {
@@ -10349,7 +10524,7 @@
    "mass_kg": 0.04,
    "mass_items": [],
    "catalog": "door_switch",
-   "surface_temp_c": 66.8,
+   "surface_temp_c": 65.2,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Omron",
    "cat_model": "D4NS-3BF + D4DS-K1 key",
@@ -10620,6 +10795,69 @@
    "cat_model": "TBC",
    "cat_desc": "Manual-reset capillary safety limit (STB), set 175-180 C, + thermowell",
    "cat_usd": 125,
+   "cat_verified": false
+  },
+  "crack_pickup": {
+   "name": "crack_pickup",
+   "subsystem": "controls",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "industrial accelerometer (CTC AC102-1A class, 100 mV/g, 121 C) on a 1/4-28 stud tapped through the faceplate: first and second crack, into a USB IEPE interface at the controller (0092)",
+   "design_temp_c": 70,
+   "bbox_mm": [
+    142.2,
+    192.9,
+    896.5,
+    196.5,
+    212.9,
+    928.5
+   ],
+   "mass_kg": 0.09,
+   "mass_items": [],
+   "catalog": "crack_pickup",
+   "surface_temp_c": 63.9,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "CTC (class)",
+   "cat_model": "AC102-1A + USB IEPE interface (TBD)",
+   "cat_desc": "Industrial accelerometer, 100 mV/g, 1/4-28 stud, to 121 C, + a 1-channel USB IEPE interface at the controller: first / second crack",
+   "cat_usd": 300,
+   "cat_verified": false
+  },
+  "exhaust_rh_port": {
+   "name": "exhaust_rh_port",
+   "subsystem": "air",
+   "layers": [
+    "air",
+    "controls"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "buy",
+   "note": "1/2 in NPT 304 weldless bulkhead through the stack's wall with a PTFE gasket and a cap: the port for an exhaust humidity probe (stage 3) after the blower (0092)",
+   "design_temp_c": 170,
+   "bbox_mm": [
+    927.8,
+    345.8,
+    1299.6,
+    975.8,
+    383.1,
+    1336.9
+   ],
+   "mass_kg": 0.15,
+   "mass_items": [],
+   "catalog": "sensor_port",
+   "surface_temp_c": 145.1,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "any",
+   "cat_model": "TBD",
+   "cat_desc": "1/2 in NPT 304 weldless bulkhead + cap, PTFE gasket: the exhaust humidity port",
+   "cat_usd": 25,
    "cat_verified": false
   },
   "asm_bolts_opost0_rod": {
@@ -14499,19 +14737,19 @@
  "fidelity": {
   "by_level": {
    "L0": 0,
-   "L1": 243,
-   "L2": 151,
+   "L1": 250,
+   "L2": 152,
    "L3": 1
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 254.1,
+   "L1": 255.0,
    "L2": 67.8,
    "L3": 1.9
   },
-  "typed_masses": 20,
+  "typed_masses": 22,
   "catalog_verified": 10,
-  "catalog_total": 130,
+  "catalog_total": 137,
   "params_assumed": 89,
   "physics": [
    {
@@ -14710,7 +14948,7 @@
    "joints_unmodelled": 16,
    "fasteners_unsized": 25,
    "welds": 0,
-   "mass_estimate_parts": 61,
+   "mass_estimate_parts": 64,
    "mass_real_frac": 0.895
   }
  },
@@ -15022,7 +15260,7 @@
   },
   {
    "name": "rear_deck_plate: bending at the transport factor (plate model)",
-   "value": 5.964381272603239,
+   "value": 5.964764048209211,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
@@ -15030,7 +15268,7 @@
   },
   {
    "name": "rear_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.4725510231152425,
+   "value": 0.4725206981932922,
    "unit": "mm",
    "limit": "<= 2.4 mm (span/250)",
    "passed": 1.0,
@@ -15054,15 +15292,15 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 99.03827693077406,
+   "value": 99.27443085407764,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
-   "note": "static 74 kg x 1.33; CoM 18.3 in from the front"
+   "note": "static 75 kg x 1.33; CoM 18.2 in from the front"
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 94.38341126173836,
+   "value": 94.53993196440256,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -15078,27 +15316,27 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 16.42040428084797,
+   "value": 16.38925457693614,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 27.3 in high, 326 kg; push-to-tip 704 N at the handle"
+   "note": "worst left (-Y); CoM 27.3 in high, 327 kg; push-to-tip 706 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 16.42040428084797,
+   "value": 16.38925457693614,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 27.3 in high, 326 kg; push-to-tip 704 N at the handle"
+   "note": "worst left (-Y); CoM 27.3 in high, 327 kg; push-to-tip 706 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 16.744996790399544,
+   "value": 16.714574750593247,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 25.8 in high, 303 kg; push-to-tip 632 N at the handle"
+   "note": "worst left (-Y); CoM 25.8 in high, 304 kg; push-to-tip 633 N at the handle"
   },
   {
    "name": "Overall width rolling (incl. caster swivel)",
@@ -15250,7 +15488,7 @@
    "unit": "parts outside",
    "limit": "0",
    "passed": false,
-   "note": "178 made parts; outside: oven_shell, drum_shaft, cyclone, cyclone_bracket, hopper, cooling_plenum, cooling_tray, tray_gate; accepted shop work: drum_pipe (0079)"
+   "note": "181 made parts; outside: oven_shell, drum_shaft, cyclone, cyclone_bracket, hopper, cooling_plenum, cooling_tray, tray_gate; accepted shop work: drum_pipe (0079)"
   },
   {
    "name": "Housing rods: spring travel vs the hot shell's growth",
@@ -15266,19 +15504,19 @@
    "unit": "parts",
    "limit": "0",
    "passed": true,
-   "note": "57 flat profiles; all clean (0082)"
+   "note": "60 flat profiles; all clean (0082)"
   },
   {
    "name": "Every part is drawn as it will be on the finished machine",
-   "value": 116,
+   "value": 120,
    "unit": "to do",
    "limit": "0",
    "passed": false,
-   "note": "293 parts final, 94 unfinished, 8 stand-ins, 14 things not in the model at all (roaster-twin vet, 0084)"
+   "note": "297 parts final, 98 unfinished, 8 stand-ins, 14 things not in the model at all (roaster-twin vet, 0084)"
   },
   {
    "name": "Housing skin: heat network agrees with the thermal model",
-   "value": 39.82298677409331,
+   "value": 39.769361459780534,
    "unit": "C",
    "limit": "51 +/- 20 C",
    "passed": true,
@@ -15294,7 +15532,7 @@
   },
   {
    "name": "Push handle below the grip limit",
-   "value": 20.27564741217929,
+   "value": 20.275447659040058,
    "unit": "C",
    "limit": "<= 43 C",
    "passed": true,
@@ -15302,7 +15540,7 @@
   },
   {
    "name": "Casters below their temperature limit",
-   "value": 20.079822583235742,
+   "value": 20.079821581495867,
    "unit": "C",
    "limit": "<= 70 C",
    "passed": true,
@@ -15310,7 +15548,7 @@
   },
   {
    "name": "Drum bearings below the grease limit (heat network)",
-   "value": 104.17582974787268,
+   "value": 104.17445974010919,
    "unit": "C",
    "limit": "<= 120 C",
    "passed": true,
@@ -15322,11 +15560,11 @@
    "unit": "parts",
    "limit": "0",
    "passed": false,
-   "note": "burner_tubes 500 C; cyclone 224 C; chaff_can 205 C; fan_inlet_duct 205 C; cooling_plenum 170 C; exhaust_fan 165 C; recirc_tee_capped 165 C; stack 165 C; fan_inlet_bleed 112 C; discharge_spout 111 C; faceplate_switch_key 67 C (>60 C within 120 mm of the outside, 500-1900 mm up)"
+   "note": "burner_tubes 500 C; cyclone 224 C; chaff_can 205 C; fan_inlet_duct 205 C; cooling_plenum 170 C; exhaust_fan 165 C; recirc_tee_capped 165 C; stack 165 C; fan_inlet_bleed 112 C; discharge_spout 111 C; faceplate_switch_key 65 C (>60 C within 120 mm of the outside, 500-1900 mm up)"
   },
   {
    "name": "Heat-sensitive bought parts below their makers' ratings",
-   "value": -6.260109304360576,
+   "value": -6.261207454917901,
    "unit": "C over",
    "limit": "<= 0 C over",
    "passed": true,
@@ -15486,15 +15724,15 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.437609524076289,
+   "value": 3.4179810822172065,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
-   "note": "worst deck_cross_1: 92 MPa (transport)"
+   "note": "worst deck_cross_1: 93 MPa (transport)"
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 11.941641959469372,
+   "value": 11.915275440887054,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -15502,7 +15740,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.9561508383040709,
+   "value": 0.961279895937112,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
