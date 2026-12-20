@@ -62,7 +62,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.58,
+   "frame_sf": 8.59,
    "frame_stress_mpa": 36.9,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -97,8 +97,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.25,
-   "frame_stress_mpa": 43.7,
+   "frame_sf": 7.24,
+   "frame_stress_mpa": 43.8,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -167,7 +167,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 26.6,
+   "frame_sf": 26.61,
    "frame_stress_mpa": 11.9,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
@@ -202,7 +202,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 27.88,
+   "frame_sf": 27.82,
    "frame_stress_mpa": 11.4,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
@@ -237,7 +237,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 26.38,
+   "frame_sf": 26.4,
    "frame_stress_mpa": 12.0,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
@@ -988,8 +988,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 16.57,
-   "frame_stress_mpa": 19.1,
+   "frame_sf": 16.54,
+   "frame_stress_mpa": 19.2,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1023,8 +1023,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 19.37,
-   "frame_stress_mpa": 16.4,
+   "frame_sf": 19.4,
+   "frame_stress_mpa": 16.3,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -5154,8 +5154,8 @@
    "cat_usd": 60,
    "cat_verified": false
   },
-  "gas_needle_valve": {
-   "name": "gas_needle_valve",
+  "gas_modulator": {
+   "name": "gas_modulator",
    "subsystem": "gas",
    "layers": [
     "heat",
@@ -5163,27 +5163,27 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "brass",
+   "material": "aluminum",
    "source": "buy",
-   "note": "1/2 in FNPT brass gas needle valve, Cv >= 0.6 open, fixed min-fire bypass screw (stage 1); 1/2 in spool reserved for the Maxitrol M511 (stage 2)",
+   "note": "Maxitrol Selectra M420-1/2 (NG) / M420H-1/2 (LP conversion kit) modulating valve, CSA, upright, last in the train; 0-20 VDC from the SC11S-B signal conditioner in the panel (0097)",
    "design_temp_c": null,
    "bbox_mm": [
     437.0,
-    15.8,
-    487.6,
+    10.3,
+    478.6,
     500.5,
-    52.0,
-    551.6
+    61.3,
+    577.6
    ],
-   "mass_kg": 0.4,
+   "mass_kg": 0.7,
    "mass_items": [],
-   "catalog": "needle_valve",
+   "catalog": "gas_modulator",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "McMaster-Carr",
-   "cat_model": "45065K48",
-   "cat_desc": "1/2 in FNPT gas needle valve, Cv >= 0.6 open, fixed min-fire bypass (0032 spec)",
-   "cat_usd": 60,
+   "cat_maker": "Maxitrol",
+   "cat_model": "M420-1/2 (NG; M420H-1/2 in the LP kit) + SC11S-B",
+   "cat_desc": "Modulating gas valve, CSA, 1/2 x 1/2, 0 V = low fire (bypass), driven by a signal conditioner (24 VAC; 0-10 V or 4-20 mA in, 0-20 VDC out, 5-30 s start timer at low fire)",
+   "cat_usd": 525,
    "cat_verified": false
   },
   "gas_combination_valve": {
@@ -15004,14 +15004,14 @@
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 253.2,
+   "L1": 253.5,
    "L2": 68.0,
    "L3": 1.9
   },
   "typed_masses": 22,
   "catalog_verified": 10,
-  "catalog_total": 137,
-  "params_assumed": 89,
+  "catalog_total": 139,
+  "params_assumed": 90,
   "physics": [
    {
     "key": "checks",
@@ -15204,7 +15204,7 @@
    "mass_L0_frac": 0.025,
    "typed_masses": 23,
    "catalog_verified": 7,
-   "params_assumed": 89,
+   "params_assumed": 90,
    "physics_cad_coupled": 6,
    "joints_unmodelled": 16,
    "fasteners_unsized": 25,
@@ -15449,35 +15449,27 @@
   },
   {
    "name": "Circuit A nameplate load",
-   "value": 15.4,
+   "value": 20.65,
    "unit": "A",
-   "limit": "<= 16 A (80 % of 20 A)",
+   "limit": "<= 24 A (80 % of 30 A)",
    "passed": true,
-   "note": "drum_vfd 6, exhaust_vfd 9.4"
-  },
-  {
-   "name": "Circuit B nameplate load",
-   "value": 11.3,
-   "unit": "A",
-   "limit": "<= 16 A (80 % of 20 A)",
-   "passed": true,
-   "note": "cooling_vfd 9.4, agitator 0.9, controls 1"
+   "note": "drum_vfd 5.1, exhaust_vfd 7.3, cooling_vfd 7.3, agitator 0.45, controls 0.5"
   },
   {
    "name": "Running power on an inverter generator",
    "value": 468.4229070274413,
    "unit": "W",
-   "limit": "<= 1440 W (80 % of 1800 W)",
+   "limit": "<= 4400 W (80 % of 5500 W)",
    "passed": true,
    "note": "all loads at once (roasting + cooling the last batch); VFDs soft-start the motors"
   },
   {
    "name": "Panel air at the design room temperature vs the drives' full-current limit",
-   "value": 42.15411993699855,
+   "value": 42.705553116726634,
    "unit": "C",
    "limit": "<= 50 C (GS10 IP20)",
    "passed": true,
-   "note": "99 W inside; sealed it would be 99 C; room 35 C"
+   "note": "106 W inside; sealed it would be 104 C; room 35 C"
   },
   {
    "name": "DIN rail space",
@@ -15553,7 +15545,7 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 98.72673411226243,
+   "value": 98.92266822985536,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -15561,7 +15553,7 @@
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 93.99287817763455,
+   "value": 94.18881229522746,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
@@ -15577,27 +15569,27 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 16.40003957218292,
+   "value": 16.382267463687032,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 27.3 in high, 325 kg; push-to-tip 703 N at the handle"
+   "note": "worst left (-Y); CoM 27.3 in high, 326 kg; push-to-tip 702 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 16.40003957218292,
+   "value": 16.382267463687032,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 27.3 in high, 325 kg; push-to-tip 703 N at the handle"
+   "note": "worst left (-Y); CoM 27.3 in high, 326 kg; push-to-tip 702 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 16.72890208065451,
+   "value": 16.70846650567812,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 25.8 in high, 302 kg; push-to-tip 630 N at the handle"
+   "note": "worst left (-Y); CoM 25.8 in high, 303 kg; push-to-tip 630 N at the handle"
   },
   {
    "name": "Overall width rolling (incl. caster swivel)",
@@ -15777,7 +15769,7 @@
   },
   {
    "name": "Housing skin: heat network agrees with the thermal model",
-   "value": 39.830909563122624,
+   "value": 39.83090956310571,
    "unit": "C",
    "limit": "51 +/- 20 C",
    "passed": true,
@@ -15793,7 +15785,7 @@
   },
   {
    "name": "Push handle below the grip limit",
-   "value": 20.88319838886617,
+   "value": 20.883198372506698,
    "unit": "C",
    "limit": "<= 43 C",
    "passed": true,
@@ -15801,7 +15793,7 @@
   },
   {
    "name": "Casters below their temperature limit",
-   "value": 20.094647823957974,
+   "value": 20.09464759946575,
    "unit": "C",
    "limit": "<= 70 C",
    "passed": true,
@@ -15809,7 +15801,7 @@
   },
   {
    "name": "Drum bearings below the grease limit (heat network)",
-   "value": 104.442540768671,
+   "value": 104.44254076864917,
    "unit": "C",
    "limit": "<= 120 C",
    "passed": true,
@@ -15825,7 +15817,7 @@
   },
   {
    "name": "Heat-sensitive bought parts below their makers' ratings",
-   "value": -6.041152907596484,
+   "value": -6.041152907614077,
    "unit": "C over",
    "limit": "<= 0 C over",
    "passed": true,
@@ -15929,11 +15921,11 @@
   },
   {
    "name": "AIO1 AO channels with spares",
-   "value": 1,
-   "unit": "of 2",
+   "value": 2,
+   "unit": "of 4",
    "limit": "spare >= 1",
    "passed": true,
-   "note": "1 spare (TBD)"
+   "note": "2 spare (TBD)"
   },
   {
    "name": "DIO1 DI channels with spares",
@@ -15985,7 +15977,7 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.3788137870251016,
+   "value": 3.378789128712597,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -15993,7 +15985,7 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 11.936975114456667,
+   "value": 11.937031706385346,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -16001,7 +15993,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.9616675222079633,
+   "value": 0.961534387726635,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,

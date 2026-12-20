@@ -1,0 +1,624 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Field Review Packet</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#16191d;--mut:#5c6670;--rule:#dde2e7;--fill:#f3f5f7;--accent:#b5562a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121518;--ink:#e9edf1;--mut:#9aa5b0;--rule:#2b3138;--fill:#1a1f25;--accent:#e08a5c}}
+:root[data-theme="dark"]{--bg:#121518;--ink:#e9edf1;--mut:#9aa5b0;--rule:#2b3138;--fill:#1a1f25;--accent:#e08a5c}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+main{max-width:1150px;margin:0 auto;padding:24px 16px 64px} a{color:var(--accent)}
+h1{font-size:clamp(24px,4vw,34px);margin:0 0 4px} h2{font-size:20px;margin:40px 0 10px;border-top:2px solid var(--ink);padding-top:10px}
+.no{font-family:ui-monospace,monospace;color:var(--accent);margin-right:6px}
+.lede,.src{color:var(--mut);max-width:80ch} .src{font-size:12px}
+.dwg{background:#fff;border:1px solid var(--rule);border-radius:6px;padding:8px;overflow-x:auto}
+.dwg svg{max-width:100%;height:auto}
+table{width:100%;border-collapse:collapse;font-size:13px} th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut)} .wrap{overflow-x:auto}
+pre{background:var(--fill);padding:12px;border-radius:6px;overflow-x:auto;font-size:12px;white-space:pre-wrap}
+.status{background:var(--fill);border-radius:8px;padding:12px 14px;margin:12px 0}
+@media print{a{color:inherit} h2{break-before:page} .dwg{border:0} nav{display:none}}
+</style></head><body><main>
+<p><a href="../index.html" id="back">&larr; Back to the 3D viewer</a></p>
+<h1>Field review packet: electrical and gas</h1>
+<p class="lede">Gas-fired 5 lb batch coffee roaster (5lb-low), built as one unlisted appliance for a field evaluation.
+Generated from the design model on 2026-12-20; every sheet names the code it comes from, so the drawings and the model
+can't disagree. <b>Draft: the machine is not built, no gas has been connected, and the open items below are not closed.</b>
+Print this page to PDF for a reviewer.</p>
+<div class="status">Requirement status: 8 met, 9 drafted, 21 gap, 3 conflict, 6 test, 9 paper, 2 unread.</div>
+<nav><ol><li><a href='#R-01'>Ratings (draft rating plate)</a></li><li><a href='#E-01'>Power one-line</a></li><li><a href='#E-02'>Safety ladder and sequence of operation</a></li><li><a href='#E-03'>Control panel: devices, heat and checks</a></li><li><a href='#E-04'>I/O list and terminals</a></li><li><a href='#G-01'>Gas train P&amp;ID</a></li><li><a href='#G-02'>Gas train calculations</a></li><li><a href='#D-01'>Device schedule (electrical, gas and safety parts)</a></li><li><a href='#D-02'>Hazard analysis</a></li><li><a href='#D-03'>Commissioning tests (record on the built machine)</a></li><li><a href='#D-04'>Requirement status and open items</a></li></ol></nav>
+<section id='R-01'><h2><span class='no'>R-01</span> Ratings (draft rating plate)</h2><div class='wrap'><table><tr><th>Item</th><th>Value</th></tr>
+<tr><td>Appliance</td><td>Commercial coffee roaster, gas fired, batch drum (5lb-low), up to 5 lb green per batch</td></tr>
+<tr><td>Fuels</td><td>propane (LP) or natural gas, converted by orifices and the valve&#x27;s regulator spring</td></tr>
+<tr><td>Input</td><td>39,000 BTU/h maximum</td></tr>
+<tr><td>Manifold pressure</td><td>LP 9.5 in WC, NG 3.5 in WC (high fire)</td></tr>
+<tr><td>Supply pressure</td><td>LP 11 in WC, NG 5-7 in WC; 1/2 psi maximum</td></tr>
+<tr><td>Electrical</td><td>240 V, 1 phase, 60 Hz; 2 wires + ground (no neutral needed)</td></tr>
+<tr><td>Full-load current</td><td>20.6 A (sum of nameplate input currents)</td></tr>
+<tr><td>Maximum overcurrent protection</td><td>30 A</td></tr>
+<tr><td>Short-circuit current rating</td><td>to be set by the panel&#x27;s lowest-rated component (UL 508A SB): open</td></tr>
+<tr><td>Clearances to combustibles</td><td>to be set by test (CMP-7): open</td></tr></table></div><p class='src'>Source in the model: params.ElectricalSpec, GasSpec, BurnerSpec; physics/electrical.py</p></section><section id='E-01'><h2><span class='no'>E-01</span> Power one-line</h2><div class='dwg'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 500" width="1180" height="500" font-family="sans-serif"><rect width="100%" height="100%" fill="#fff"/>
+<text x="590.0" y="28" font-size="15" font-weight="bold" text-anchor="middle">Power one-line: one 240 V 1-ph 30 A circuit, L1 + L2 + ground (decision 0096)</text>
+<rect x="16" y="170.0" width="190" height="80" fill="#eef" stroke="#222"/>
+<text x="111" y="190.0" font-size="11" text-anchor="middle" font-weight="bold">Outlet: 30 A 2-pole breaker</text>
+<text x="111" y="205.0" font-size="11" text-anchor="middle">NEMA 6-30P (or 14-30P)</text>
+<text x="111" y="220.0" font-size="11" text-anchor="middle">10/3 SOOW cord + strain relief</text>
+<text x="111" y="235.0" font-size="11" text-anchor="middle">nameplate 20.6 A</text>
+<line x1="206" y1="210.0" x2="250" y2="210.0" stroke="#222" stroke-width="2"/>
+<line x1="250" y1="210.0" x2="282" y2="194.0" stroke="#222" stroke-width="2"/>
+<circle cx="250" cy="210.0" r="3"/><circle cx="286" cy="210.0" r="3"/>
+<text x="268" y="232.0" font-size="10" text-anchor="middle">Q1 UL 98 30 A</text>
+<text x="268" y="245.0" font-size="10" text-anchor="middle">lockable, door</text>
+<line x1="286" y1="210.0" x2="330" y2="210.0" stroke="#222" stroke-width="2"/>
+<line x1="330" y1="70" x2="330" y2="350" stroke="#222" stroke-width="3"/>
+<line x1="330" y1="70" x2="380" y2="70" stroke="#222" stroke-width="2"/>
+<rect x="380" y="58" width="150" height="24" fill="#fff" stroke="#222"/>
+<text x="455" y="74" font-size="10" text-anchor="middle">2 x TJN10 Class T</text>
+<line x1="530" y1="70" x2="570" y2="70" stroke="#222" stroke-width="2"/>
+<rect x="570" y="54" width="250" height="32" fill="#fff" stroke="#222"/>
+<text x="695" y="74" font-size="11" text-anchor="middle">GS11N-20P2 VFD, 5.1 A</text>
+<line x1="820" y1="70" x2="860" y2="70" stroke="#222" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="866" y="74" font-size="11">drum gearmotor, 1/4 hp 3-ph 230 V</text>
+<line x1="330" y1="140" x2="380" y2="140" stroke="#222" stroke-width="2"/>
+<rect x="380" y="128" width="150" height="24" fill="#fff" stroke="#222"/>
+<text x="455" y="144" font-size="10" text-anchor="middle">2 x TJN15 Class T</text>
+<line x1="530" y1="140" x2="570" y2="140" stroke="#222" stroke-width="2"/>
+<rect x="570" y="124" width="250" height="32" fill="#fff" stroke="#222"/>
+<text x="695" y="144" font-size="11" text-anchor="middle">GS11N-20P5 VFD, 7.3 A</text>
+<line x1="820" y1="140" x2="860" y2="140" stroke="#222" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="866" y="144" font-size="11">exhaust blower, 1/2 hp 3-ph 230 V</text>
+<line x1="330" y1="210" x2="380" y2="210" stroke="#222" stroke-width="2"/>
+<rect x="380" y="198" width="150" height="24" fill="#fff" stroke="#222"/>
+<text x="455" y="214" font-size="10" text-anchor="middle">2 x TJN15 Class T</text>
+<line x1="530" y1="210" x2="570" y2="210" stroke="#222" stroke-width="2"/>
+<rect x="570" y="194" width="250" height="32" fill="#fff" stroke="#222"/>
+<text x="695" y="214" font-size="11" text-anchor="middle">GS11N-20P5 VFD, 7.3 A</text>
+<line x1="820" y1="210" x2="860" y2="210" stroke="#222" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="866" y="214" font-size="11">cooling blower, 1/2 hp 3-ph 230 V</text>
+<line x1="330" y1="280" x2="380" y2="280" stroke="#222" stroke-width="2"/>
+<rect x="380" y="268" width="150" height="24" fill="#fff" stroke="#222"/>
+<text x="455" y="284" font-size="10" text-anchor="middle">2-pole Class CC</text>
+<line x1="530" y1="280" x2="570" y2="280" stroke="#222" stroke-width="2"/>
+<rect x="570" y="264" width="250" height="32" fill="#fff" stroke="#222"/>
+<text x="695" y="284" font-size="11" text-anchor="middle">relay (e-stop rung 8)</text>
+<line x1="820" y1="280" x2="860" y2="280" stroke="#222" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="866" y="284" font-size="11">agitator gearmotor 5IK40 230 V, 0.45 A</text>
+<line x1="330" y1="350" x2="380" y2="350" stroke="#222" stroke-width="2"/>
+<rect x="380" y="338" width="150" height="24" fill="#fff" stroke="#222"/>
+<text x="455" y="354" font-size="10" text-anchor="middle">2-pole Class CC</text>
+<line x1="530" y1="350" x2="570" y2="350" stroke="#222" stroke-width="2"/>
+<rect x="570" y="334" width="250" height="32" fill="#fff" stroke="#222"/>
+<text x="695" y="354" font-size="11" text-anchor="middle">24 VAC 75 VA Class 2 + 24 VDC 60 W</text>
+<line x1="820" y1="350" x2="860" y2="350" stroke="#222" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="866" y="354" font-size="11">gas string, DSI, modulator; controller, I/O</text>
+<text x="590.0" y="470" font-size="10" text-anchor="middle">Nothing runs on 120 V: no neutral is needed. Class T fuses on both lines of each drive (GS10 fuse chart; drives 100 kA SCCR with them). Dashed: field wiring.</text>
+<text x="590.0" y="486" font-size="10" text-anchor="middle">PE bar: the cord's ground bonds the frame, deck, housing, oven, burner, gas piping, panel and every motor (NEC 250.4, 250.104(B)).</text>
+</svg>
+</div><div class='wrap'><table><tr><th>Topic</th><th>Design</th><th>Status</th></tr>
+<tr><td>Supply</td><td>one cord and plug to a 240 V 30 A single-phase circuit: NEMA 6-30P on a 3-wire outlet or 14-30P on a 4-wire one (the neutral is not used); 10 AWG 3-conductor SOOW cord (NEC 400.5: 30 A); the plug is the disconnect (NEC 422.33); a lockable door-interlocked rotary disconnect in the panel is the field reviewer&#x27;s likely ask (NEC 430.102 sight of the motors)</td><td>open</td></tr>
+<tr><td>Branch protection</td><td>the outlet&#x27;s 30 A breaker protects the cord; inside, each drive on its own Class T fuses in UL Class T holders, both lines (240 V has two ungrounded conductors): GS11N-20P2 TJN10, GS11N-20P5 TJN15 (GS10 fuse chart; its maximum breakers are 15 / 20 A, under the 30 A branch, so the fuses are required); 2-pole supplementary fuses on the 24 VDC supply, the 240:24 VAC transformer and the agitator motor</td><td>drafted</td></tr>
+<tr><td>Short-circuit rating (SCCR)</td><td>GS10 drives are rated 100 kA with Class T fuses; the panel&#x27;s SCCR is its lowest component&#x27;s (UL 508A SB): terminals, fuse holders, transformer and supply must be picked with ratings and the panel marked (NEC 409.110)</td><td>open</td></tr>
+<tr><td>Control circuits</td><td>24 VAC Class 2 transformer, 240 V primary, for the gas string and DSI (0039); 24 VDC supply (universal input) for the controller and I/O; keep Class 2 wiring apart from power wiring (NEC 725.136)</td><td>done</td></tr>
+<tr><td>Grounding and bonding</td><td>the cord&#x27;s ground to one PE bar; bond the painted frame (star washers through the paint at each bonding point), deck, housing, oven, burner and gas piping (NEC 250.4, 250.104(B))</td><td>open</td></tr>
+<tr><td>VFD motor cables</td><td>shielded, shield bonded 360 deg at drive and motor; routed on the power side, separated from thermocouples (cabling checks, 0013)</td><td>done</td></tr>
+<tr><td>GFCI</td><td>NEC 2023 210.8(B) needs GFCI on 240 V receptacles up to 50 A in commercial kitchens and similar: three drives&#x27; filter leakage can trip a 5 mA device; measure it, open the drives&#x27; RFI jumper only if the manual allows it on a grounded supply, or ask the reviewer about a special-purpose GFCI (UL 943C)</td><td>open</td></tr>
+<tr><td>Enclosure rating</td><td>NEMA 12 with a filtered inlet fan and an exhaust grille on the cool side, away from chaff (0052)</td><td>done</td></tr>
+<tr><td>Access</td><td>quarter-turn lift-off cover; drive keypads visible with the cover off; de-energised by unplugging</td><td>done</td></tr>
+<tr><td>Marking</td><td>nameplate: 240 V 1-ph 60 Hz, full-load current and minimum circuit ampacity, 30 A maximum overcurrent device, SCCR, gas input and fuel; voltage warning on the cover</td><td>open</td></tr>
+<tr><td>Practice</td><td>built to UL 508A wiring, spacing and marking practice so a field evaluator can accept it</td><td>drafted</td></tr></table></div><p class='src'>Source in the model: controls/panel.py (oneline_svg, code), decisions 0037, 0052, 0096</p></section><section id='E-02'><h2><span class='no'>E-02</span> Safety ladder and sequence of operation</h2><div class='dwg'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 1182" width="1560" height="1182" font-family="sans-serif"><rect width="100%" height="100%" fill="#fff"/>
+<text x="780.0" y="28" font-size="15" font-weight="bold" text-anchor="middle">Hardwired interlocks, 24 VDC limits loop, 24 VAC gas string (decisions 0039, 0085, 0096): draft, for a burner technician to check</text>
+<line x1="40" y1="50" x2="40" y2="1142" stroke="#222" stroke-width="3"/>
+<line x1="1520" y1="50" x2="1520" y2="1142" stroke="#222" stroke-width="3"/>
+<text x="40" y="46" font-size="11" text-anchor="middle">R</text>
+<text x="1520" y="46" font-size="11" text-anchor="middle">C</text>
+<text x="46" y="60" font-size="11" font-weight="bold">1  e-stop</text>
+<line x1="40" y1="90" x2="1520" y2="90" stroke="#222" stroke-width="1.6"/>
+<rect x="396.0" y="76" width="28" height="28" fill="#fff"/>
+<line x1="402.0" y1="76" x2="402.0" y2="104" stroke="#222" stroke-width="2"/>
+<line x1="418.0" y1="76" x2="418.0" y2="104" stroke="#222" stroke-width="2"/>
+<line x1="397.0" y1="102" x2="423.0" y2="78" stroke="#222" stroke-width="1.6"/>
+<text x="410.0" y="122" font-size="10" font-weight="bold" text-anchor="middle">HS-406</text>
+<text x="410.0" y="135" font-size="9" text-anchor="middle">E-stop, 2 channels</text>
+<rect x="766.0" y="76" width="28" height="28" fill="#fff"/>
+<line x1="772.0" y1="76" x2="772.0" y2="104" stroke="#222" stroke-width="2"/>
+<line x1="788.0" y1="76" x2="788.0" y2="104" stroke="#222" stroke-width="2"/>
+<text x="780.0" y="122" font-size="10" font-weight="bold" text-anchor="middle">HS-411</text>
+<text x="780.0" y="135" font-size="9" text-anchor="middle">E-stop reset</text>
+<circle cx="1150.0" cy="90" r="14" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="1150.0" y="122" font-size="10" font-weight="bold" text-anchor="middle">SR1</text>
+<text x="1150.0" y="135" font-size="9" text-anchor="middle">Safety relay</text>
+<text x="46" y="178" font-size="11" font-weight="bold">2  limits</text>
+<line x1="40" y1="208" x2="1520" y2="208" stroke="#222" stroke-width="1.6"/>
+<rect x="139.84615384615384" y="194" width="28" height="28" fill="#fff"/>
+<line x1="145.84615384615384" y1="194" x2="145.84615384615384" y2="222" stroke="#222" stroke-width="2"/>
+<line x1="161.84615384615384" y1="194" x2="161.84615384615384" y2="222" stroke="#222" stroke-width="2"/>
+<text x="153.84615384615384" y="240" font-size="10" font-weight="bold" text-anchor="middle">SR1</text>
+<text x="153.84615384615384" y="253" font-size="9" text-anchor="middle">E-stop relay</text>
+<rect x="253.69230769230768" y="194" width="28" height="28" fill="#fff"/>
+<line x1="259.6923076923077" y1="194" x2="259.6923076923077" y2="222" stroke="#222" stroke-width="2"/>
+<line x1="275.6923076923077" y1="194" x2="275.6923076923077" y2="222" stroke="#222" stroke-width="2"/>
+<text x="267.6923076923077" y="240" font-size="10" font-weight="bold" text-anchor="middle">TSH-401 (MR)</text>
+<text x="267.6923076923077" y="253" font-size="9" text-anchor="middle">Oven high limit</text>
+<rect x="367.53846153846155" y="194" width="28" height="28" fill="#fff"/>
+<line x1="373.53846153846155" y1="194" x2="373.53846153846155" y2="222" stroke="#222" stroke-width="2"/>
+<line x1="389.53846153846155" y1="194" x2="389.53846153846155" y2="222" stroke="#222" stroke-width="2"/>
+<line x1="368.53846153846155" y1="220" x2="394.53846153846155" y2="196" stroke="#222" stroke-width="1.6"/>
+<text x="381.53846153846155" y="240" font-size="10" font-weight="bold" text-anchor="middle">TSH-404 (MR)</text>
+<text x="381.53846153846155" y="253" font-size="9" text-anchor="middle">Fan-inlet limit</text>
+<rect x="481.38461538461536" y="194" width="28" height="28" fill="#fff"/>
+<line x1="487.38461538461536" y1="194" x2="487.38461538461536" y2="222" stroke="#222" stroke-width="2"/>
+<line x1="503.38461538461536" y1="194" x2="503.38461538461536" y2="222" stroke="#222" stroke-width="2"/>
+<line x1="482.38461538461536" y1="220" x2="508.38461538461536" y2="196" stroke="#222" stroke-width="1.6"/>
+<text x="495.38461538461536" y="240" font-size="10" font-weight="bold" text-anchor="middle">TSH-407 (MR)</text>
+<text x="495.38461538461536" y="253" font-size="9" text-anchor="middle">Exhaust limit</text>
+<rect x="595.2307692307692" y="194" width="28" height="28" fill="#fff"/>
+<line x1="601.2307692307692" y1="194" x2="601.2307692307692" y2="222" stroke="#222" stroke-width="2"/>
+<line x1="617.2307692307692" y1="194" x2="617.2307692307692" y2="222" stroke="#222" stroke-width="2"/>
+<line x1="596.2307692307692" y1="220" x2="622.2307692307692" y2="196" stroke="#222" stroke-width="1.6"/>
+<text x="609.2307692307692" y="240" font-size="10" font-weight="bold" text-anchor="middle">TSH-403 (MR)</text>
+<text x="609.2307692307692" y="253" font-size="9" text-anchor="middle">Flame rollout</text>
+<rect x="709.0769230769231" y="194" width="28" height="28" fill="#fff"/>
+<line x1="715.0769230769231" y1="194" x2="715.0769230769231" y2="222" stroke="#222" stroke-width="2"/>
+<line x1="731.0769230769231" y1="194" x2="731.0769230769231" y2="222" stroke="#222" stroke-width="2"/>
+<text x="723.0769230769231" y="240" font-size="10" font-weight="bold" text-anchor="middle">PSL-408 (MR)</text>
+<text x="723.0769230769231" y="253" font-size="9" text-anchor="middle">Gas low</text>
+<rect x="822.9230769230769" y="194" width="28" height="28" fill="#fff"/>
+<line x1="828.9230769230769" y1="194" x2="828.9230769230769" y2="222" stroke="#222" stroke-width="2"/>
+<line x1="844.9230769230769" y1="194" x2="844.9230769230769" y2="222" stroke="#222" stroke-width="2"/>
+<line x1="823.9230769230769" y1="220" x2="849.9230769230769" y2="196" stroke="#222" stroke-width="1.6"/>
+<text x="836.9230769230769" y="240" font-size="10" font-weight="bold" text-anchor="middle">PSH-409 (MR)</text>
+<text x="836.9230769230769" y="253" font-size="9" text-anchor="middle">Gas high</text>
+<rect x="936.7692307692307" y="194" width="28" height="28" fill="#fff"/>
+<line x1="942.7692307692307" y1="194" x2="942.7692307692307" y2="222" stroke="#222" stroke-width="2"/>
+<line x1="958.7692307692307" y1="194" x2="958.7692307692307" y2="222" stroke="#222" stroke-width="2"/>
+<text x="950.7692307692307" y="240" font-size="10" font-weight="bold" text-anchor="middle">ZSC-405</text>
+<text x="950.7692307692307" y="253" font-size="9" text-anchor="middle">Brick door shut</text>
+<rect x="1050.6153846153845" y="194" width="28" height="28" fill="#fff"/>
+<line x1="1056.6153846153845" y1="194" x2="1056.6153846153845" y2="222" stroke="#222" stroke-width="2"/>
+<line x1="1072.6153846153845" y1="194" x2="1072.6153846153845" y2="222" stroke="#222" stroke-width="2"/>
+<text x="1064.6153846153845" y="240" font-size="10" font-weight="bold" text-anchor="middle">ZSC-410</text>
+<text x="1064.6153846153845" y="253" font-size="9" text-anchor="middle">Faceplate on</text>
+<rect x="1164.4615384615383" y="194" width="28" height="28" fill="#fff"/>
+<line x1="1170.4615384615383" y1="194" x2="1170.4615384615383" y2="222" stroke="#222" stroke-width="2"/>
+<line x1="1186.4615384615383" y1="194" x2="1186.4615384615383" y2="222" stroke="#222" stroke-width="2"/>
+<line x1="1165.4615384615383" y1="220" x2="1191.4615384615383" y2="196" stroke="#222" stroke-width="1.6"/>
+<text x="1178.4615384615383" y="240" font-size="10" font-weight="bold" text-anchor="middle">LR</text>
+<text x="1178.4615384615383" y="253" font-size="9" text-anchor="middle">Not locked out</text>
+<rect x="1278.3076923076922" y="194" width="28" height="28" fill="#fff"/>
+<line x1="1284.3076923076922" y1="194" x2="1284.3076923076922" y2="222" stroke="#222" stroke-width="2"/>
+<line x1="1300.3076923076922" y1="194" x2="1300.3076923076922" y2="222" stroke="#222" stroke-width="2"/>
+<line x1="1279.3076923076922" y1="220" x2="1305.3076923076922" y2="196" stroke="#222" stroke-width="1.6"/>
+<text x="1292.3076923076922" y="240" font-size="10" font-weight="bold" text-anchor="middle">HS-412</text>
+<text x="1292.3076923076922" y="253" font-size="9" text-anchor="middle">Lockout button</text>
+<circle cx="1406.1538461538462" cy="208" r="14" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="1406.1538461538462" y="240" font-size="10" font-weight="bold" text-anchor="middle">CR1</text>
+<text x="1406.1538461538462" y="253" font-size="9" text-anchor="middle">Limits relay</text>
+<text x="46" y="296" font-size="11" font-weight="bold">3  air check</text>
+<line x1="40" y1="326" x2="1520" y2="326" stroke="#222" stroke-width="1.6"/>
+<rect x="322.0" y="312" width="28" height="28" fill="#fff"/>
+<line x1="328.0" y1="312" x2="328.0" y2="340" stroke="#222" stroke-width="2"/>
+<line x1="344.0" y1="312" x2="344.0" y2="340" stroke="#222" stroke-width="2"/>
+<text x="336.0" y="358" font-size="10" font-weight="bold" text-anchor="middle">CR1</text>
+<text x="336.0" y="371" font-size="9" text-anchor="middle">Limits made</text>
+<rect x="618.0" y="312" width="28" height="28" fill="#fff"/>
+<line x1="624.0" y1="312" x2="624.0" y2="340" stroke="#222" stroke-width="2"/>
+<line x1="640.0" y1="312" x2="640.0" y2="340" stroke="#222" stroke-width="2"/>
+<text x="632.0" y="358" font-size="10" font-weight="bold" text-anchor="middle">YC-701</text>
+<text x="632.0" y="371" font-size="9" text-anchor="middle">Permit (software)</text>
+<rect x="914.0" y="312" width="28" height="28" fill="#fff"/>
+<line x1="920.0" y1="312" x2="920.0" y2="340" stroke="#222" stroke-width="2"/>
+<line x1="936.0" y1="312" x2="936.0" y2="340" stroke="#222" stroke-width="2"/>
+<line x1="915.0" y1="338" x2="941.0" y2="314" stroke="#222" stroke-width="1.6"/>
+<text x="928.0" y="358" font-size="10" font-weight="bold" text-anchor="middle">PDSL-402</text>
+<text x="928.0" y="371" font-size="9" text-anchor="middle">Air switch open, or CRA holding</text>
+<circle cx="1224.0" cy="326" r="14" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="1224.0" y="358" font-size="10" font-weight="bold" text-anchor="middle">CRA</text>
+<text x="1224.0" y="371" font-size="9" text-anchor="middle">Air-check relay</text>
+<text x="46" y="414" font-size="11" font-weight="bold">4  purge</text>
+<line x1="40" y1="444" x2="1520" y2="444" stroke="#222" stroke-width="1.6"/>
+<rect x="396.0" y="430" width="28" height="28" fill="#fff"/>
+<line x1="402.0" y1="430" x2="402.0" y2="458" stroke="#222" stroke-width="2"/>
+<line x1="418.0" y1="430" x2="418.0" y2="458" stroke="#222" stroke-width="2"/>
+<text x="410.0" y="476" font-size="10" font-weight="bold" text-anchor="middle">CRA</text>
+<text x="410.0" y="489" font-size="9" text-anchor="middle">Air switch checked</text>
+<rect x="766.0" y="430" width="28" height="28" fill="#fff"/>
+<line x1="772.0" y1="430" x2="772.0" y2="458" stroke="#222" stroke-width="2"/>
+<line x1="788.0" y1="430" x2="788.0" y2="458" stroke="#222" stroke-width="2"/>
+<text x="780.0" y="476" font-size="10" font-weight="bold" text-anchor="middle">PDSL-402</text>
+<text x="780.0" y="489" font-size="9" text-anchor="middle">Air proven</text>
+<circle cx="1150.0" cy="444" r="14" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="1150.0" y="476" font-size="10" font-weight="bold" text-anchor="middle">TDR1</text>
+<text x="1150.0" y="489" font-size="9" text-anchor="middle">Purge timer, 30 s</text>
+<text x="46" y="532" font-size="11" font-weight="bold">5  gas string</text>
+<line x1="40" y1="562" x2="1520" y2="562" stroke="#222" stroke-width="1.6"/>
+<rect x="237.42857142857142" y="548" width="28" height="28" fill="#fff"/>
+<line x1="243.42857142857142" y1="548" x2="243.42857142857142" y2="576" stroke="#222" stroke-width="2"/>
+<line x1="259.42857142857144" y1="548" x2="259.42857142857144" y2="576" stroke="#222" stroke-width="2"/>
+<text x="251.42857142857142" y="594" font-size="10" font-weight="bold" text-anchor="middle">CR1</text>
+<text x="251.42857142857142" y="607" font-size="9" text-anchor="middle">Limits made</text>
+<rect x="448.85714285714283" y="548" width="28" height="28" fill="#fff"/>
+<line x1="454.85714285714283" y1="548" x2="454.85714285714283" y2="576" stroke="#222" stroke-width="2"/>
+<line x1="470.85714285714283" y1="548" x2="470.85714285714283" y2="576" stroke="#222" stroke-width="2"/>
+<text x="462.85714285714283" y="594" font-size="10" font-weight="bold" text-anchor="middle">CRA</text>
+<text x="462.85714285714283" y="607" font-size="9" text-anchor="middle">Air switch checked</text>
+<rect x="660.2857142857142" y="548" width="28" height="28" fill="#fff"/>
+<line x1="666.2857142857142" y1="548" x2="666.2857142857142" y2="576" stroke="#222" stroke-width="2"/>
+<line x1="682.2857142857142" y1="548" x2="682.2857142857142" y2="576" stroke="#222" stroke-width="2"/>
+<text x="674.2857142857142" y="594" font-size="10" font-weight="bold" text-anchor="middle">PDSL-402</text>
+<text x="674.2857142857142" y="607" font-size="9" text-anchor="middle">Air proven (1910-00)</text>
+<rect x="871.7142857142857" y="548" width="28" height="28" fill="#fff"/>
+<line x1="877.7142857142857" y1="548" x2="877.7142857142857" y2="576" stroke="#222" stroke-width="2"/>
+<line x1="893.7142857142857" y1="548" x2="893.7142857142857" y2="576" stroke="#222" stroke-width="2"/>
+<text x="885.7142857142857" y="594" font-size="10" font-weight="bold" text-anchor="middle">TDR1</text>
+<text x="885.7142857142857" y="607" font-size="9" text-anchor="middle">Purged 30 s</text>
+<rect x="1083.142857142857" y="548" width="28" height="28" fill="#fff"/>
+<line x1="1089.142857142857" y1="548" x2="1089.142857142857" y2="576" stroke="#222" stroke-width="2"/>
+<line x1="1105.142857142857" y1="548" x2="1105.142857142857" y2="576" stroke="#222" stroke-width="2"/>
+<text x="1097.142857142857" y="594" font-size="10" font-weight="bold" text-anchor="middle">YC-705</text>
+<text x="1097.142857142857" y="607" font-size="9" text-anchor="middle">Call for heat (software)</text>
+<rect x="1274.5714285714284" y="546" width="68" height="32" fill="#eef" stroke="#222"/>
+<text x="1308.5714285714284" y="594" font-size="10" font-weight="bold" text-anchor="middle">FSG</text>
+<text x="1308.5714285714284" y="607" font-size="9" text-anchor="middle">Burner control 35-60</text>
+<text x="46" y="650" font-size="11" font-weight="bold">6  high fire</text>
+<line x1="40" y1="680" x2="1520" y2="680" stroke="#222" stroke-width="1.6"/>
+<rect x="376.0" y="664" width="68" height="32" fill="#eef" stroke="#222"/>
+<text x="410.0" y="712" font-size="10" font-weight="bold" text-anchor="middle">FSG</text>
+<text x="410.0" y="725" font-size="9" text-anchor="middle">Valve power (V1)</text>
+<rect x="766.0" y="666" width="28" height="28" fill="#fff"/>
+<line x1="772.0" y1="666" x2="772.0" y2="694" stroke="#222" stroke-width="2"/>
+<line x1="788.0" y1="666" x2="788.0" y2="694" stroke="#222" stroke-width="2"/>
+<text x="780.0" y="712" font-size="10" font-weight="bold" text-anchor="middle">YC-702</text>
+<text x="780.0" y="725" font-size="9" text-anchor="middle">High fire (software)</text>
+<circle cx="1150.0" cy="680" r="14" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="1150.0" y="712" font-size="10" font-weight="bold" text-anchor="middle">XV-503</text>
+<text x="1150.0" y="725" font-size="9" text-anchor="middle">VR8305 HI terminal</text>
+<text x="46" y="768" font-size="11" font-weight="bold">7  lockout</text>
+<line x1="40" y1="798" x2="1520" y2="798" stroke="#222" stroke-width="1.6"/>
+<rect x="499.33333333333326" y="782" width="68" height="32" fill="#eef" stroke="#222"/>
+<text x="533.3333333333333" y="830" font-size="10" font-weight="bold" text-anchor="middle">FSG</text>
+<text x="533.3333333333333" y="843" font-size="9" text-anchor="middle">Alarm output</text>
+<circle cx="1026.6666666666665" cy="798" r="14" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="1026.6666666666665" y="830" font-size="10" font-weight="bold" text-anchor="middle">LR</text>
+<text x="1026.6666666666665" y="843" font-size="9" text-anchor="middle">Latching relay: holds through a power cut</text>
+<text x="46" y="886" font-size="11" font-weight="bold">8  motion stop</text>
+<line x1="40" y1="916" x2="1520" y2="916" stroke="#222" stroke-width="1.6"/>
+<line x1="1090.0" y1="916" x2="1090.0" y2="966" stroke="#222" stroke-width="1.6"/>
+<line x1="1210.0" y1="916" x2="1210.0" y2="966" stroke="#222" stroke-width="1.6"/>
+<circle cx="1150.0" cy="916" r="12" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="1220.0" y="908" font-size="10" font-weight="bold">M-801</text>
+<text x="1220.0" y="934" font-size="9">Drum VFD run-enable (DI)</text>
+<line x1="1090.0" y1="966" x2="1210.0" y2="966" stroke="#222" stroke-width="1.6"/>
+<circle cx="1150.0" cy="966" r="12" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="1220.0" y="958" font-size="10" font-weight="bold">M-804</text>
+<text x="1220.0" y="984" font-size="9">Agitator relay coil</text>
+<rect x="396.0" y="902" width="28" height="28" fill="#fff"/>
+<line x1="402.0" y1="902" x2="402.0" y2="930" stroke="#222" stroke-width="2"/>
+<line x1="418.0" y1="902" x2="418.0" y2="930" stroke="#222" stroke-width="2"/>
+<text x="410.0" y="948" font-size="10" font-weight="bold" text-anchor="middle">SR1</text>
+<text x="410.0" y="961" font-size="9" text-anchor="middle">E-stop relay</text>
+<rect x="766.0" y="902" width="28" height="28" fill="#fff"/>
+<line x1="772.0" y1="902" x2="772.0" y2="930" stroke="#222" stroke-width="2"/>
+<line x1="788.0" y1="902" x2="788.0" y2="930" stroke="#222" stroke-width="2"/>
+<text x="780.0" y="948" font-size="10" font-weight="bold" text-anchor="middle">ZSC-410</text>
+<text x="780.0" y="961" font-size="9" text-anchor="middle">Faceplate on</text>
+<text x="46" y="1004" font-size="11" font-weight="bold">9  status</text>
+<line x1="40" y1="1034" x2="1520" y2="1034" stroke="#222" stroke-width="1.6"/>
+<rect x="519.3333333333333" y="1020" width="28" height="28" fill="#fff"/>
+<line x1="525.3333333333333" y1="1020" x2="525.3333333333333" y2="1048" stroke="#222" stroke-width="2"/>
+<line x1="541.3333333333333" y1="1020" x2="541.3333333333333" y2="1048" stroke="#222" stroke-width="2"/>
+<text x="533.3333333333333" y="1066" font-size="10" font-weight="bold" text-anchor="middle">SR1</text>
+<text x="533.3333333333333" y="1079" font-size="9" text-anchor="middle">Spare contact</text>
+<circle cx="1026.6666666666665" cy="1034" r="14" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="1026.6666666666665" y="1066" font-size="10" font-weight="bold" text-anchor="middle">CTRL-DI</text>
+<text x="1026.6666666666665" y="1079" font-size="9" text-anchor="middle">Controller input: e-stop status</text>
+<text x="780.0" y="1170" font-size="10" text-anchor="middle">MR = manual reset. Blowers (M-802, M-803) are not on the e-stop: they keep clearing and cooling the box.</text>
+</svg>
+</div><pre>Hardwired interlock ladder (TODO CTL-7, CTL-17, decisions 0039 and 0085): the safety chain as data, not controller code.
+
+0085 merged the owner&#x27;s dad&#x27;s ladder into 0039&#x27;s. controls/safety_chain.py runs the same chain as relay logic for the tests.
+Nothing here depends on the controller: every device that can stop the gas is in series ahead of the burner control, whose
+input also feeds the gas valve, so any open contact removes valve power directly.
+
+Rungs (0096: the e-stop, limits and air-check rungs run on 24 VDC through SR1&#x27;s safety outputs, so CR1 and CRA can be
+force-guided relays (none is made with a 24 VAC coil); their contacts switch the 24 VAC gas string from the Class 2
+transformer, R = hot, C = common, which feeds the burner control and the gas valve):
+  1  e-stop       both channels into the monitored safety relay SR1, reset by its own button
+  2  limits       SR1 - every limit - lockout latch - lockout button (NC) -&gt; limits relay CR1
+  3  air check    CR1 - permit (software) - air switch open, or CRA itself -&gt; CRA: a stuck air switch can&#x27;t start
+  4  purge        CRA - air proven -&gt; 30 s timer TDR1
+  5  gas string   CR1 - CRA - air proven - TDR1 - call for heat (software) - burner control, which powers the gas valve
+  6  high fire    valve power - high-fire relay (software) - valve&#x27;s second stage
+  7  lockout      burner control&#x27;s alarm -&gt; latching relay LR, cleared only by its button
+  8  motion       SR1 - faceplate switch -&gt; drum drive run-enable and agitator relay
+  9  status       SR1&#x27;s spare contact -&gt; controller input
+The blowers are not on the e-stop: they keep running to clear and cool the box (spec, 0010).</pre><p class='src'>Source in the model: controls/interlocks.py, controls/safety_chain.py (relay logic under test), decisions 0039, 0085, 0096</p></section><section id='E-03'><h2><span class='no'>E-03</span> Control panel: devices, heat and checks</h2><div class='wrap'><table><tr><th>Device</th><th>Heat</th><th>Rail</th><th>Source</th></tr>
+<tr><td>GS11N-20P2 drum VFD</td><td>18.6 W</td><td>back plate</td><td>GS10 power dissipation table: 8.6 + 10 W</td></tr>
+<tr><td>GS11N-20P5 exhaust VFD</td><td>30.8 W</td><td>back plate</td><td>GS10 power dissipation table: 16.3 + 14.5 W</td></tr>
+<tr><td>GS11N-20P5 cooling VFD</td><td>30.8 W</td><td>back plate</td><td>GS10 power dissipation table: 16.3 + 14.5 W</td></tr>
+<tr><td>reComputer R1100 controller</td><td>10.0 W</td><td>130 mm</td><td>CM4 + I/O, typical [assumed]</td></tr>
+<tr><td>24 VDC supply + 24 VAC 40 VA Class 2 transformer</td><td>8.0 W</td><td>90 mm</td><td>~88 % supply at half load + transformer copper/iron loss [assumed]</td></tr>
+<tr><td>8-ch Type K modules x2</td><td>3.0 W</td><td>72 mm</td><td>Modbus RTU modules [assumed]</td></tr>
+<tr><td>interposing relays x4</td><td>2.0 W</td><td>64 mm</td><td>0.5 W coils [assumed]</td></tr>
+<tr><td>fuse holders, terminals, PE bar</td><td>3.0 W</td><td>300 mm</td><td>fuse I^2R + terminals [assumed]</td></tr></table></div><pre>Panel heat 106 W: GS11N-20P2 drum VFD 18.6 W, GS11N-20P5 exhaust VFD 30.8 W, GS11N-20P5 cooling VFD 30.8 W, reComputer R1100 controller 10.0 W, 24 VDC supply + 24 VAC 40 VA Class 2 transformer 8.0 W, 8-ch Type K modules x2 3.0 W, interposing relays x4 2.0 W, fuse holders, terminals, PE bar 3.0 W
+Inside the panel at a 35 C room: sealed 104 C, with the filter fan 43 C (drives full current to 50 C)
+Protection and code:
+  [open] Supply: one cord and plug to a 240 V 30 A single-phase circuit: NEMA 6-30P on a 3-wire outlet or 14-30P on a 4-wire one (the neutral is not used); 10 AWG 3-conductor SOOW cord (NEC 400.5: 30 A); the plug is the disconnect (NEC 422.33); a lockable door-interlocked rotary disconnect in the panel is the field reviewer&#x27;s likely ask (NEC 430.102 sight of the motors)
+  [drafted] Branch protection: the outlet&#x27;s 30 A breaker protects the cord; inside, each drive on its own Class T fuses in UL Class T holders, both lines (240 V has two ungrounded conductors): GS11N-20P2 TJN10, GS11N-20P5 TJN15 (GS10 fuse chart; its maximum breakers are 15 / 20 A, under the 30 A branch, so the fuses are required); 2-pole supplementary fuses on the 24 VDC supply, the 240:24 VAC transformer and the agitator motor
+  [open] Short-circuit rating (SCCR): GS10 drives are rated 100 kA with Class T fuses; the panel&#x27;s SCCR is its lowest component&#x27;s (UL 508A SB): terminals, fuse holders, transformer and supply must be picked with ratings and the panel marked (NEC 409.110)
+  [done] Control circuits: 24 VAC Class 2 transformer, 240 V primary, for the gas string and DSI (0039); 24 VDC supply (universal input) for the controller and I/O; keep Class 2 wiring apart from power wiring (NEC 725.136)
+  [open] Grounding and bonding: the cord&#x27;s ground to one PE bar; bond the painted frame (star washers through the paint at each bonding point), deck, housing, oven, burner and gas piping (NEC 250.4, 250.104(B))
+  [done] VFD motor cables: shielded, shield bonded 360 deg at drive and motor; routed on the power side, separated from thermocouples (cabling checks, 0013)
+  [open] GFCI: NEC 2023 210.8(B) needs GFCI on 240 V receptacles up to 50 A in commercial kitchens and similar: three drives&#x27; filter leakage can trip a 5 mA device; measure it, open the drives&#x27; RFI jumper only if the manual allows it on a grounded supply, or ask the reviewer about a special-purpose GFCI (UL 943C)
+  [done] Enclosure rating: NEMA 12 with a filtered inlet fan and an exhaust grille on the cool side, away from chaff (0052)
+  [done] Access: quarter-turn lift-off cover; drive keypads visible with the cover off; de-energised by unplugging
+  [open] Marking: nameplate: 240 V 1-ph 60 Hz, full-load current and minimum circuit ampacity, 30 A maximum overcurrent device, SCCR, gas input and fuel; voltage warning on the cover
+  [drafted] Practice: built to UL 508A wiring, spacing and marking practice so a field evaluator can accept it
+[PASS] Panel air at the design room temperature vs the drives&#x27; full-current limit: 42.7 C (limit &lt;= 50 C (GS10 IP20))
+        106 W inside; sealed it would be 104 C; room 35 C
+[PASS] DIN rail space: 656 mm (limit &lt;= 705 mm (2 rails))
+        drives back-plate mounted beside the rails</pre><p class='src'>Source in the model: controls/panel.py, decisions 0052, 0053, 0096</p></section><section id='E-04'><h2><span class='no'>E-04</span> I/O list and terminals</h2><div class='wrap'><table><tr><th>Tag</th><th>Description</th><th>Kind</th><th>Signal</th><th>Range</th><th>Terminal</th><th>Cable</th></tr>
+<tr><td>TE-101</td><td>Bean probe, 1/8 in Type K</td><td>TC</td><td>Type K</td><td>0-300 C</td><td>TC1.TC1</td><td>cable_tc</td></tr>
+<tr><td>TE-102</td><td>Inlet air, fast 1/16 in exposed junction</td><td>TC</td><td>Type K</td><td>0-500 C</td><td>TC1.TC2</td><td>cable_tc</td></tr>
+<tr><td>TE-103</td><td>Exhaust air above the hood</td><td>TC</td><td>Type K</td><td>0-400 C</td><td>TC1.TC3</td><td>cable_tc</td></tr>
+<tr><td>TE-104</td><td>Oven box (thermowell)</td><td>TC</td><td>Type K</td><td>0-1100 C</td><td>TC1.TC4</td><td>cable_tc</td></tr>
+<tr><td>TE-105</td><td>Firebrick core (through the brick door)</td><td>TC</td><td>Type K</td><td>0-1000 C</td><td>TC1.TC5</td><td>cable_tc</td></tr>
+<tr><td>TT-106</td><td>Drum surface IR pyrometer</td><td>AI</td><td>4-20 mA</td><td>0-350 C</td><td>AIO1.AI1</td><td>cable_sihf</td></tr>
+<tr><td>PDT-201</td><td>Drum pressure drop</td><td>AI</td><td>4-20 mA</td><td>0-2 in WC</td><td>AIO1.AI2</td><td>cable_sihf</td></tr>
+<tr><td>PT-202</td><td>Drum suction (reserved channel, no device yet)</td><td>AI</td><td>4-20 mA</td><td>0-1 in WC</td><td>AIO1.AI3</td><td></td></tr>
+<tr><td>VT-150</td><td>Crack pickup: accelerometer on the faceplate</td><td>PC</td><td>IEPE 100 mV/g</td><td>0.5-10 kHz</td><td>PC.VT-150</td><td></td></tr>
+<tr><td>MT-181</td><td>Room air: temperature, humidity, barometric pressure</td><td>BUS</td><td>RS-485 Modbus RTU</td><td>-20-60 C, 0-100 % RH</td><td>RS485.MT-181</td><td></td></tr>
+<tr><td>WT-170</td><td>Batch scale: green in, roasted out</td><td>PC</td><td>RS-232 / USB</td><td>0-15 kg</td><td>PC.WT-170</td><td></td></tr>
+<tr><td>MT-182</td><td>Exhaust humidity (port on the stack, capped)</td><td>PC</td><td>probe TBD</td><td>0-100 % RH</td><td>PC.MT-182</td><td></td></tr>
+<tr><td>AE-160</td><td>Bean colour at the faceplate window</td><td>PC</td><td>spectral sensor (I2C / USB)</td><td>-</td><td>PC.AE-160</td><td></td></tr>
+<tr><td>XE-161</td><td>Bean camera at the faceplate window</td><td>PC</td><td>USB video</td><td>-</td><td>PC.XE-161</td><td></td></tr>
+<tr><td>ZS-301</td><td>Hopper slide gate closed</td><td>DI</td><td>24 VDC dry contact</td><td>open/closed</td><td>DIO1.DI1</td><td>cable_mgt</td></tr>
+<tr><td>ZS-302</td><td>Cyclone chaff can in place</td><td>DI</td><td>24 VDC dry contact</td><td>in/out</td><td>DIO1.DI2</td><td>cable_mgt</td></tr>
+<tr><td>ZY-303</td><td>Drop door open / close (two interposing relays reverse the actuator)</td><td>DO</td><td>24 VDC</td><td>open/closed</td><td>DIO1.DO1</td><td>cable_mgt</td></tr>
+<tr><td>ZS-303</td><td>Drop door closed</td><td>DI</td><td>24 VDC dry contact</td><td>open/closed</td><td>DIO1.DI3</td><td>cable_mgt</td></tr>
+<tr><td>TSH-401</td><td>Oven high limit, own Type K into the FM limit</td><td>HL</td><td>Type K</td><td>0-1100 C</td><td>HL.TC.TSH-401</td><td>cable_tc</td></tr>
+<tr><td>PDSL-402</td><td>Air proving on box depression (Dwyer 1910-00)</td><td>SAFETY</td><td>24 VAC contact</td><td>set 0.075 in WC</td><td>SAFETY.1</td><td>cable_sihf</td></tr>
+<tr><td>TSH-403</td><td>Flame rollout, manual reset</td><td>SAFETY</td><td>24 VAC contact</td><td>fixed</td><td>SAFETY.2</td><td>cable_mgt</td></tr>
+<tr><td>TSH-404</td><td>Fan-inlet trip (capillary STB), manual reset</td><td>SAFETY</td><td>24 VAC contact</td><td>set 177 C</td><td>SAFETY.3</td><td>cable_mgt</td></tr>
+<tr><td>ZSC-405</td><td>Firebrick door closed</td><td>SAFETY</td><td>24 VAC contact</td><td>closed</td><td>SAFETY.4</td><td>cable_sihf</td></tr>
+<tr><td>HS-406</td><td>E-stop, 2 NC channels into the monitored safety relay (0039, 0085)</td><td>SAFETY</td><td>24 VDC safety loop</td><td>-</td><td>SAFETY.5</td><td>cable_sihf</td></tr>
+<tr><td>TSH-407</td><td>Exhaust high limit, manual reset: drum or chaff fire</td><td>SAFETY</td><td>24 VAC contact</td><td>set TBC</td><td>SAFETY.6</td><td></td></tr>
+<tr><td>PSL-408</td><td>Gas pressure low, manual reset</td><td>SAFETY</td><td>24 VAC contact</td><td>set TBC</td><td>SAFETY.7</td><td></td></tr>
+<tr><td>PSH-409</td><td>Gas pressure high, manual reset</td><td>SAFETY</td><td>24 VAC contact</td><td>set TBC</td><td>SAFETY.8</td><td></td></tr>
+<tr><td>ZSC-410</td><td>Faceplate on: gas, drum and agitator stop without it</td><td>SAFETY</td><td>24 VAC contact</td><td>closed</td><td>SAFETY.9</td><td></td></tr>
+<tr><td>HS-411</td><td>E-stop reset button (on the safety relay)</td><td>SAFETY</td><td>24 VDC safety loop</td><td>-</td><td>SAFETY.10</td><td></td></tr>
+<tr><td>HS-412</td><td>Burner lockout reset button</td><td>SAFETY</td><td>24 VAC contact</td><td>-</td><td>SAFETY.11</td><td></td></tr>
+<tr><td>BZ-501</td><td>Spark igniter high-voltage lead</td><td>FSG</td><td>HV spark</td><td>-</td><td>FSG.BZ-501</td><td>cable_ignition</td></tr>
+<tr><td>BE-502</td><td>Flame rod sense lead</td><td>FSG</td><td>flame rectification</td><td>-</td><td>FSG.BE-502</td><td>cable_mgt</td></tr>
+<tr><td>XV-503</td><td>Combination gas valve (two-stage)</td><td>FSG</td><td>24 VAC</td><td>lo/hi</td><td>FSG.XV-503</td><td>cable_mgt</td></tr>
+<tr><td>BS-504</td><td>Flame proven / lockout (safeguard alarm contact)</td><td>DI</td><td>24 VDC dry contact</td><td>-</td><td>DIO1.DI4</td><td></td></tr>
+<tr><td>JB-505</td><td>Feeder to the ignition box: 24 VAC, call for heat, high fire, lockout</td><td>FSG</td><td>24 VAC</td><td>-</td><td>FSG.JB-505</td><td>cable_ctrl7</td></tr>
+<tr><td>ZC-601</td><td>Dilution damper command</td><td>AO</td><td>2-10 V</td><td>0-90 deg</td><td>AIO1.AO1</td><td>cable_sihf</td></tr>
+<tr><td>ZT-602</td><td>Dilution damper feedback</td><td>AI</td><td>2-10 V</td><td>0-90 deg</td><td>AIO1.AI4</td><td></td></tr>
+<tr><td>YC-701</td><td>Start permit to the hardwired air check (0085)</td><td>DO</td><td>relay</td><td>-</td><td>DIO1.DO2</td><td></td></tr>
+<tr><td>YC-702</td><td>High fire (VR8305 second stage): held on while firing, the modulator trims (0097)</td><td>DO</td><td>relay</td><td>-</td><td>DIO1.DO3</td><td></td></tr>
+<tr><td>XCV-506</td><td>Gas modulation command to the SC11S-B signal conditioner (0097)</td><td>AO</td><td>0-10 V</td><td>low-high fire</td><td>AIO1.AO2</td><td></td></tr>
+<tr><td>YC-705</td><td>Call for heat (in series ahead of the burner control, 0085)</td><td>DO</td><td>relay</td><td>-</td><td>DIO1.DO4</td><td></td></tr>
+<tr><td>YC-703</td><td>Agitator run</td><td>DO</td><td>relay</td><td>-</td><td>DIO1.DO5</td><td></td></tr>
+<tr><td>YC-704</td><td>Cooling blower run (VFD run input, 0037)</td><td>DO</td><td>relay</td><td>-</td><td>DIO1.DO6</td><td></td></tr>
+<tr><td>M-801</td><td>Drum gearmotor (VFD output)</td><td>MOTOR</td><td>VFD 3-ph 230 V</td><td>0-60 Hz</td><td>MCC.M-801</td><td>cable_vfd</td></tr>
+<tr><td>M-802</td><td>Exhaust blower (VFD output)</td><td>MOTOR</td><td>VFD 3-ph 230 V</td><td>0-60 Hz</td><td>MCC.M-802</td><td>cable_vfd90</td></tr>
+<tr><td>M-803</td><td>Cooling blower (VFD output)</td><td>MOTOR</td><td>VFD 3-ph 230 V</td><td>0-60 Hz</td><td>MCC.M-803</td><td>cable_vfd</td></tr>
+<tr><td>M-804</td><td>Agitator gearmotor</td><td>MOTOR</td><td>230 VAC</td><td>on/off</td><td>MCC.M-804</td><td>cable_power</td></tr></table></div><p class='src'>Source in the model: controls/io_list.py</p></section><section id='G-01'><h2><span class='no'>G-01</span> Gas train P&amp;ID</h2><div class='dwg'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 420" width="1180" height="420" font-family="sans-serif"><rect width="1180" height="420" fill="#fff"/>
+<rect x="20" y="130" width="110" height="80" rx="8" fill="#f3f3f3" stroke="#888"/>
+<text x="75" y="152" font-size="11" text-anchor="middle" font-weight="bold">40 lb LP x2</text>
+<text x="75" y="166" font-size="10" text-anchor="middle" font-weight="normal">MEGR-253HP</text>
+<text x="75" y="180" font-size="10" text-anchor="middle" font-weight="normal">auto-changeover</text>
+<text x="75" y="194" font-size="10" text-anchor="middle" font-weight="normal">or NG 7 in WC</text>
+<line x1="130" y1="170" x2="200" y2="170" stroke="#222" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="165" y="160" font-size="9" text-anchor="middle" font-weight="normal">Dormont 1650</text>
+<text x="165" y="188" font-size="9" text-anchor="middle" font-weight="normal">48 in hose</text>
+<line x1="210" y1="40" x2="210" y2="380" stroke="#b00" stroke-width="1.5" stroke-dasharray="8 5"/>
+<text x="214" y="52" font-size="10" text-anchor="start" font-weight="bold">CART</text>
+<line x1="200" y1="170" x2="1080" y2="170" stroke="#222" stroke-width="2" />
+<path d="M222,161 L236,170 L222,179" fill="none" stroke="#222" stroke-width="2"/>
+<text x="230" y="202" font-size="11" text-anchor="middle" font-weight="bold">QD</text>
+<text x="230" y="216" font-size="10" text-anchor="middle" font-weight="normal">Safety-Quik</text>
+<path d="M306,160 L334,180 L334,160 L306,180 Z" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="320" y1="170" x2="320" y2="150" stroke="#222" stroke-width="2" />
+<line x1="310" y1="150" x2="330" y2="150" stroke="#222" stroke-width="2" />
+<text x="320" y="202" font-size="11" text-anchor="middle" font-weight="bold">HV-1</text>
+<text x="320" y="216" font-size="10" text-anchor="middle" font-weight="normal">Jomar T-203</text>
+<line x1="346" y1="170" x2="346" y2="118" stroke="#222" stroke-width="2" />
+<circle cx="346" cy="106" r="12" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="346" y="110" font-size="9" text-anchor="middle" font-weight="bold">PT-1</text>
+<text x="346" y="86" font-size="9" text-anchor="middle" font-weight="normal">LP 11.0 / NG 7.0</text>
+<line x1="420" y1="170" x2="420" y2="230" stroke="#222" stroke-width="2" />
+<line x1="411" y1="230" x2="429" y2="230" stroke="#222" stroke-width="5" />
+<text x="434" y="228" font-size="10" text-anchor="start" font-weight="normal">drip leg</text>
+<line x1="486" y1="158" x2="486" y2="182" stroke="#222" stroke-width="3" />
+<line x1="494" y1="158" x2="494" y2="182" stroke="#222" stroke-width="3" />
+<text x="490" y="202" font-size="11" text-anchor="middle" font-weight="bold">union</text>
+<text x="490" y="216" font-size="10" text-anchor="middle" font-weight="normal">knockdown</text>
+<line x1="550" y1="170" x2="550" y2="118" stroke="#222" stroke-width="2" />
+<circle cx="550" cy="106" r="12" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="550" y="110" font-size="9" text-anchor="middle" font-weight="bold">PT-2</text>
+<text x="550" y="86" font-size="9" text-anchor="middle" font-weight="normal">LP 11.0 / NG 7.0</text>
+<rect x="565" y="148" width="150" height="44" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="640" y="167" font-size="11" text-anchor="middle" font-weight="bold">XV-503 VR8305Q4500</text>
+<text x="640" y="182" font-size="9" text-anchor="middle" font-weight="normal">2-stage 24 V, LP 9.5 / NG 3.5 set</text>
+<line x1="730" y1="170" x2="730" y2="118" stroke="#222" stroke-width="2" />
+<circle cx="730" cy="106" r="12" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="730" y="110" font-size="9" text-anchor="middle" font-weight="bold">PT-3</text>
+<text x="730" y="86" font-size="9" text-anchor="middle" font-weight="normal">LP 9.5 / NG 3.5</text>
+<text x="640" y="210" font-size="9" text-anchor="middle" font-weight="normal">opened only by the flame safeguard</text>
+<line x1="535" y1="170" x2="535" y2="240" stroke="#222" stroke-width="2" />
+<circle cx="535" cy="254" r="14" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="535" y="258" font-size="9" text-anchor="middle" font-weight="bold">PSL</text>
+<text x="535" y="282" font-size="10" text-anchor="middle" font-weight="bold">PSL-408</text>
+<text x="535" y="295" font-size="9" text-anchor="middle" font-weight="normal">low gas, MR</text>
+<line x1="745" y1="170" x2="745" y2="240" stroke="#222" stroke-width="2" />
+<circle cx="745" cy="254" r="14" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="745" y="258" font-size="9" text-anchor="middle" font-weight="bold">PSH</text>
+<text x="745" y="282" font-size="10" text-anchor="middle" font-weight="bold">PSH-409</text>
+<text x="745" y="295" font-size="9" text-anchor="middle" font-weight="normal">high gas, MR</text>
+<text x="640" y="320" font-size="9" text-anchor="middle" font-weight="normal">pressure switches: Dungs GML / GMH-A4-4-4 gold, 1-20 in WC, manual reset, in the safety string</text>
+<rect x="747" y="148" width="150" height="44" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="822" y="167" font-size="11" text-anchor="middle" font-weight="bold">XCV-506 M420 / M420H</text>
+<text x="822" y="182" font-size="9" text-anchor="middle" font-weight="normal">Maxitrol modulator, SC11S-B 0-10 V</text>
+<line x1="930" y1="170" x2="930" y2="118" stroke="#222" stroke-width="2" />
+<circle cx="930" cy="106" r="12" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="930" y="110" font-size="9" text-anchor="middle" font-weight="bold">PT-4</text>
+<text x="930" y="86" font-size="9" text-anchor="middle" font-weight="normal">LP 9.5 / NG 3.5</text>
+<rect x="980" y="162" width="100" height="16" fill="#ddd" stroke="#222"/>
+<line x1="992" y1="178" x2="992" y2="210" stroke="#222" stroke-width="2" />
+<path d="M986,210 Q992,232 998,210" fill="#f80" stroke="#c50"/>
+<line x1="1017" y1="178" x2="1017" y2="210" stroke="#222" stroke-width="2" />
+<path d="M1011,210 Q1017,232 1023,210" fill="#f80" stroke="#c50"/>
+<line x1="1042" y1="178" x2="1042" y2="210" stroke="#222" stroke-width="2" />
+<path d="M1036,210 Q1042,232 1048,210" fill="#f80" stroke="#c50"/>
+<line x1="1067" y1="178" x2="1067" y2="210" stroke="#222" stroke-width="2" stroke-dasharray="3 3"/>
+<text x="1030" y="154" font-size="11" text-anchor="middle" font-weight="bold">manifold</text>
+<text x="1030" y="248" font-size="10" text-anchor="middle" font-weight="normal">3 inshot tubes, 4th blanked</text>
+<text x="1030" y="262" font-size="10" text-anchor="middle" font-weight="bold">orifices LP #56 / NG #49</text>
+<text x="590" y="28" font-size="14" text-anchor="middle" font-weight="bold">Gas train P&amp;ID — 39,000 BTU/h full fire (decisions 0032, 0096, 0097; roaster-twin gas)</text>
+<text x="590" y="404" font-size="10" text-anchor="middle" font-weight="normal">Pressures in in WC at full fire. PT = test point (1/8 NPT). Generated from parts/pipe.py and physics/gas_train.py.</text>
+</svg>
+</div><p class='src'>Source in the model: physics/gas_train.py (pid_svg), parts/pipe.py, decisions 0009, 0032</p></section><section id='G-02'><h2><span class='no'>G-02</span> Gas train calculations</h2><pre>Gas train at full fire 39,000 BTU/h on 3 tubes (in WC unless noted)
+  LP: 15.5 cfh; supply 11.0 - hose 0.01 - line 0.004 -&gt; VR8305 in 10.98 (regulator margin +0.48), out 9.50; modulator 0.02 -&gt; manifold 9.48; orifice 0.0461 in -&gt; #56 (0.0465) = 13,241/tube, 39,722 total
+  NG: 38.2 cfh; supply 7.0 - hose 0.04 - line 0.011 -&gt; VR8305 in 6.95 (regulator margin +2.45), out 3.50; modulator 0.04 -&gt; manifold 3.46; orifice 0.0738 in -&gt; #49 (0.0730) = 12,723/tube, 38,170 total
+  NG at a 5 in WC supply: regulator margin +0.45, input 38,170 BTU/h
+  Modulator (Maxitrol M420 NG / M420H LP, 0097): 0.04 in WC wide open (&lt;= 0.5); outlet maximum NG 7, LP 11 in WC
+Cylinder vaporisation (one cylinder at a time through the changeover), coldest ambient for full fire:
+  20lb: 60 % full 33 F, 40 % full 46 F, 20 % full 68 F
+  30lb: 60 % full 16 F, 40 % full 25 F, 20 % full 41 F
+  40lb: 60 % full 8 F, 40 % full 15 F, 20 % full 26 F
+  100lb: 60 % full -5 F, 40 % full -2 F, 20 % full 4 F
+Cut list (stock parts, no field threading):
+  1 x 1/2 in black-iron nipple, 2.5 in
+  1 x 1/2 in black-iron nipple, 3 in (drip leg)
+  4 x 1/2 in black-iron nipple, close
+  1 x 1/2 in ground-joint union (B16.39)
+  1 x 1/2 in malleable cap (drip leg)
+  1 x 1/2 in malleable cap, tapped 1/8 NPT + plug (manifold-pressure test point)
+  1 x 1/2 in malleable tee (B16.3 class 150)
+  2 x 3/4 x 1/2 in hex bushing (ships with the VR8305Q4500)
+Checks: lp_regulates ok, ng_regulates ok, ng_low_supply_within_5pct ok, supply_under_valve_max ok, orifice_input_within_5pct ok, modulator_drop_small ok, manifold_within_modulator_range ok, cylinder_vaporises_full_fire ok</pre><p class='src'>Source in the model: physics/gas_train.py: IFGC Eq. 4-1, orifice flow, regulator margin, cylinder vaporisation</p></section><section id='D-01'><h2><span class='no'>D-01</span> Device schedule (electrical, gas and safety parts)</h2><div class='wrap'><table><tr><th>Key</th><th>Qty</th><th>Description</th><th>Maker</th><th>Part number</th><th>Decision</th></tr>
+<tr><td>airflow_switch</td><td>1</td><td>Air-proving switch on the oven-box tap (box depression vs. room), 0.07-0.15 in WC, set 0.075 in WC falling (0010) [5lb-low: UL/CSA/FM; 180 F limit: mounted cool on a 1-2 ft stainless sensing coil with a drip leg (0096)]</td><td>Dwyer</td><td>Dwyer 1910-00</td><td>06 §3, 0010</td></tr>
+<tr><td>door_switch</td><td>2</td><td>Safety door switch (firebrick door) [5lb-low: brick door + faceplate (0085)]</td><td>Omron</td><td>D4NS-3BF + D4DS-K1 key</td><td>08 §9</td></tr>
+<tr><td>estop</td><td>1</td><td>E-stop, 3 NC contact blocks: gas string, hardwired drum + agitator stop, controller status (0039)</td><td>IDEC</td><td>XW1E-BV403M-R</td><td>08 §9, 0039</td></tr>
+<tr><td>exhaust_limit</td><td>1</td><td>Exhaust high limit, manual reset, own sensor, about 270 C [5lb-low: FM 3545 limit, own Type K, set 520 F (0096)]</td><td>TBD</td><td>Dwyer/Love 16L2030 + Type K</td><td>0085</td></tr>
+<tr><td>fan_inlet_trip</td><td>1</td><td>Manual-reset capillary safety limit (STB), set 175-180 C, + thermowell [5lb-low: a third FM limit with its own Type K instead of a capillary STB (no UL 350 F STB on a US shelf) (0096)]</td><td>Jumo / E.G.O. / IMIT</td><td>Dwyer/Love 16L2030 + Type K</td><td>08 §5b</td></tr>
+<tr><td>flame_safeguard</td><td>1</td><td>DSI flame safeguard, 24 V, prepurge + listed latch relay</td><td>Fenwal</td><td>35-605601-101 + relay</td><td>08 §8</td></tr>
+<tr><td>gas_pressure_switch</td><td>2</td><td>Gas pressure switch for propane and natural gas, manual reset (one low, one high) [5lb-low: UL 353, FM, CSA, manual reset, 1-20 in WC (NG and LP); gold contacts for the ~50 mA 24 VAC string (0096)]</td><td>Honeywell</td><td>Dungs GML-A4-4-4 gold #266963 (low) + GMH-A4-4-4 gold #266961 (high)</td><td>0085</td></tr>
+<tr><td>high_limit</td><td>1</td><td>FM 3545 thermocouple limit + dedicated Type K (oven/inlet) [5lb-low: FM 3545, cULus, 100-240 VAC from L1-L2, Type K to 2372 F, latching (0096)]</td><td>Watlow / Love / West</td><td>Dwyer/Love 16L2030 + Type K</td><td>08 §5</td></tr>
+<tr><td>ignition_box</td><td>1</td><td>Ignition box by the burner for the DSI flame safeguard: 16 ga 304, folded, gasketed lid, 7 x 5 x 3 in (the 35-60 is 5.69 x 3.94 x 1.87 in), under the deck (keeps the spark lead under 3 ft)</td><td>make</td><td>laser + brake</td><td>0036</td></tr>
+<tr><td>operator_station</td><td>1</td><td>3-hole 22 mm pushbutton enclosure for the e-stop and two resets [5lb-low: e-stop below + two blue resets (0086, 0096)]</td><td>TBD</td><td>Eaton M22-I3 + 2 x M22-D-B/M22-A/M22-K10</td><td>0086</td></tr>
+<tr><td>quench_port</td><td>1</td><td>Water quench port: 1/4 in NPT 304 bulkhead + ball valve + sprayer quick-connect (0040)</td><td>any</td><td>1/4 NPT 304</td><td>0040</td></tr>
+<tr><td>quench_sprayer</td><td>1</td><td>1 gal hand-pump sprayer with a quick-connect wand, kept filled by the roaster (0040)</td><td>any</td><td>pump sprayer</td><td>0040</td></tr>
+<tr><td>rollout_switch</td><td>1</td><td>Manual-reset flame rollout switch (furnace type), over the secondary-air slot [5lb-low: 300 F manual reset, UL (0096)]</td><td>White-Rodgers</td><td>Therm-O-Disc 36TX16 #611870 (alt. Supco SRL300)</td><td>0010</td></tr>
+<tr><td>safety_relays</td><td>1</td><td>Monitored e-stop relay, latching lockout relay, 30 s timer, 2 control relays, 2 reset buttons [5lb-low: SR1 cULus/TUV PLe; CR1/CRA force-guided on the 24 VDC limits loop; LR holds through a power cut (0085, 0096)]</td><td>TBD</td><td>Dold LG5925-48-61-24 (SR1) + 2 x Finder 7S.12.9.024.5110 (CR1, CRA) + IDEC RR2KP-UAC24V/SR3P-05 (LR) + AutomationDirect T2R-ND-30-24AD (TDR1)</td><td>0085</td></tr>
+<tr><td>cylinder_changeover</td><td>1</td><td>Auto-changeover two-stage regulator (off-cart)</td><td>Marshall Excelsior</td><td>MEGR-253HP</td><td>06 §2</td></tr>
+<tr><td>gas_fittings</td><td>1</td><td>1/2 in black-iron stock nipples, B16.3 tee + caps, B16.39 union, 3/4 x 1/2 bushings, pipe U-bolt (cut list: `roaster-twin gas`)</td><td>Anvil</td><td>B16.3 malleable black iron + union 8700162954</td><td>08 §9, 0032</td></tr>
+<tr><td>gas_modulator</td><td>1</td><td>Modulating gas valve, CSA, 1/2 x 1/2, 0 V = low fire (bypass), driven by a signal conditioner (24 VAC; 0-10 V or 4-20 mA in, 0-20 VDC out, 5-30 s start timer at low fire)</td><td>Maxitrol</td><td>M420-1/2 (NG; M420H-1/2 in the LP kit) + SC11S-B</td><td>0097</td></tr>
+<tr><td>gas_qd_hose</td><td>1</td><td>Quick-disconnect gas hose, 48 in</td><td>Dormont</td><td>1650KITCF48</td><td>06 §2</td></tr>
+<tr><td>gas_shutoff</td><td>1</td><td>1/2 in FIP gas ball valve with 1/8 in side test tap (UL YRPV / YSDT, CSA Z21.15)</td><td>Jomar</td><td>T-203 102-303</td><td>0032</td></tr>
+<tr><td>gas_valve</td><td>1</td><td>Two-stage 24 V combination gas valve + LP kit</td><td>Resideo / Honeywell</td><td>VR8305 + 396021</td><td>08 §3</td></tr>
+<tr><td>controller</td><td>1</td><td>Industrial CM4 controller, eMMC, 2x isolated RS-485, HW watchdog</td><td>Seeed</td><td>reComputer R1113-10 / R1124-10</td><td>08 §1</td></tr>
+<tr><td>damper_actuator</td><td>1</td><td>Non-spring-return actuator 2-10 V in / feedback</td><td>Belimo</td><td>LM24-SR</td><td>08 §4</td></tr>
+<tr><td>dio_module</td><td>1</td><td>8 DI / 8 DO Modbus RTU module, 24 V</td><td>Ebyte / Waveshare</td><td>ME31-series 8DI/8DO (TBC)</td><td>0013</td></tr>
+<tr><td>door_actuator</td><td>1</td><td>24 VDC linear actuator, 1 in stroke, ~35 lb, built-in end stops: opens the drop door (0088) [5lb-low: the drop door under the controller (0088)]</td><td>Progressive Automations</td><td>PA-14-1-35, 24 V [datasheet, verify]</td><td>0088</td></tr>
+<tr><td>door_reed_switch</td><td>1</td><td>Stainless reed switch + magnet: drop door closed (0088) [5lb-low: drop door closed (0088)]</td><td>any</td><td>stainless reed switch, N.O. [verify]</td><td>0088</td></tr>
+<tr><td>enclosure</td><td>1</td><td>Polycarbonate enclosure, NEMA 12 with a filtered 120 mm inlet fan and exhaust grille (0052: sealed 4X would put the drives at ~60 C)</td><td>TBD</td><td>NEMA 12 PC</td><td>08 §9</td></tr>
+<tr><td>interposing_relays</td><td>1</td><td>DIN relays: call-for-heat, Hi/Lo fire</td><td>any</td><td>DIN relay</td><td>08 §9</td></tr>
+<tr><td>main_disconnect</td><td>1</td><td>Main disconnect, UL 98 non-fusible, 30 A, 2 of 3 poles, door-interlocked lockable red/yellow handle + shaft (100 kA SCCR with Class J fuses ahead, max 30 A) [5lb-low: 0096]</td><td>Socomec</td><td>SIRCO M UL 98 22013003 + 147E1111 handle + 14070515 shaft</td><td>0096</td></tr>
+<tr><td>modbus_aio</td><td>1</td><td>Modbus analog in/out modules: 8 AI + 4 AO (0097: stage 1, the gas modulator&#x27;s 0-10 V)</td><td>Waveshare / Ebyte</td><td>TBD</td><td>08 §1b</td></tr>
+<tr><td>panel_fan</td><td>1</td><td>150 mm 24 VDC filter fan (&gt;= 25 CFM through the filter) + exhaust grille and filter mats (enclosure ventilation, 0052/0053)</td><td>Pfannenberg / nVent / generic</td><td>filter fan kit 150 mm</td><td>0053</td></tr>
+<tr><td>panel_misc</td><td>1</td><td>DIN rail, terminals, fuses, wire</td><td>any</td><td>TS35 etc.</td><td>08 §9</td></tr>
+<tr><td>pe_bar</td><td>1</td><td>Ground bar, bonding jumpers and star washers through the paint at each bonding point [5lb-low: 0096]</td><td>any</td><td>PE bar 10 terminal</td><td>0096</td></tr>
+<tr><td>power_supplies</td><td>1</td><td>24 VDC DIN PSU + 24 VAC 40 VA Class 2 transformer [5lb-low: 240 V primary, Class 2 both; 2-pole Class CC primary fuses (0096)]</td><td>Mean Well-class</td><td>AutomationDirect PSB24-060S-P (24 VDC 60 W) + Functional Devices TR75VA004 (75 VA) + 2 x Mersen USCC2</td><td>08 §9</td></tr>
+<tr><td>supply_cord</td><td>1</td><td>Supply cord: 10 AWG 3-conductor SOOW, 6 ft, NEMA 6-30P (3-wire outlet) or 14-30P (4-wire, neutral unused), strain-relief cord grip into the panel [5lb-low: 0096]</td><td>any (UL listed cord set)</td><td>10/3 SOOW + 6-30P</td><td>0096</td></tr>
+<tr><td>tc_module</td><td>2</td><td>8-ch Type K input, Modbus RTU (1 used + 1 spare)</td><td>Ebyte</td><td>ME31-XEXX0800-485</td><td>08 §2</td></tr>
+<tr><td>vfd_fuses</td><td>6</td><td>Class J 10 A time-delay fuses (JHL10 / AJT10) + DIN fuse holders, one per GS10 input (GS10 fuse chart) [5lb-low: Class T, both lines of each drive (UL use needs Class T); 3 x Mersen 60307T 2-pole DIN holders (200 kA) (0096)]</td><td>Mersen / Littelfuse / Edison</td><td>2 x TJN10 (drum) + 4 x TJN15 (blowers) + 3 x Mersen 60307T</td><td>0053</td></tr>
+<tr><td>bearing_grease</td><td>1</td><td>NSF H1 high-temp bearing grease</td><td>Klüber</td><td>Klüberfood NH1 74-401</td><td>05 §3, 04 §5</td></tr>
+<tr><td>drum_gearmotor</td><td>1</td><td>Worm gearbox NMRV040 30:1 + 0.25 kW IEC 71 3-ph motor</td><td>Motovario + NORD</td><td>NMRV040 i=30 PAM 71B14 18 mm hollow + NORD 71 S/4 IEC B14 C105 (32010053)</td><td>07 §4</td></tr>
+<tr><td>drum_vfd</td><td>1</td><td>VFD, 120 V 1-ph in, 1/4 hp (CT input 6.0 A, output 1.6 A) [5lb-low: 230 V 1-ph input, CT 5.1 A in (0096)]</td><td>AutomationDirect</td><td>GS11N-20P2</td><td>05 §5, 0037</td></tr>
+<tr><td>glass_mica_pad</td><td>1</td><td>1/4 in glass-mica insulating sheet (bearing heat break)</td><td>any</td><td>glass-mica 1/4 in</td><td>0009</td></tr>
+<tr><td>pedestal_stock</td><td>1</td><td>Stock HSS 6 x 6 x 1/4 in (9 in) + 5 x 5 x 1/4 in (4 in) + 1/2 x 6 and 1/4 x 5 in flat bar + pillow-block shims: the drive pedestals (0047: were formed 3/8 in plate hat channels)</td><td>local metal supplier</td><td>A500 HSS + A36 flat bar</td><td>0047</td></tr>
+<tr><td>pillow_block</td><td>2</td><td>High-temp pillow block 1 in (392 F), behind heat break</td><td>AMI</td><td>UCP205-16C4HR5</td><td>07 §7</td></tr></table></div><p class='src'>Source in the model: parts/catalog.py via bom.catalog_for; listings recorded in decision 0096</p></section><section id='D-02'><h2><span class='no'>D-02</span> Hazard analysis</h2><pre>Hardwired ladder (24 VAC):
+  1 e-stop      HS-406 - HS-411 - SR1
+  2 limits      SR1 - TSH-401 (MR) - TSH-404 (MR) - TSH-407 (MR) - TSH-403 (MR) - PSL-408 (MR) - PSH-409 (MR) - ZSC-405 - ZSC-410 - LR - HS-412 - CR1
+  3 air check   CR1 - YC-701 - PDSL-402 - CRA
+  4 purge       CRA - PDSL-402 - TDR1
+  5 gas string  CR1 - CRA - PDSL-402 - TDR1 - YC-705 - FSG
+  6 high fire   FSG - YC-702 - XV-503
+  7 lockout     FSG - LR
+  8 motion stop SR1 - ZSC-410 - M-801 - M-804
+  9 status      SR1 - CTRL-DI
+Hazards (S x O before safeguards):
+  H9   4x3=12  Bean or chaff fire in the drum or cyclone: ladder:TSH-407, alarm:bean over limit, alarm:fire: exhaust above the inlet, doc:docs/decisions/0040-fire-response.md
+  H1   5x2=10  Gas leak at the train: doc:docs/procedures/gas-train.md, doc:docs/decisions/0004-cart-stability-and-fuel-off-cart.md, ladder:FSG
+  H2   5x2=10  Delayed ignition of accumulated gas: ladder:FSG, ladder:LR, ladder:TDR1, ladder:PDSL-402, ladder:PSH-409, alarm:ignition failed, check:gas_train
+  H3   5x2=10  Unburnt gas after flame loss: ladder:FSG, ladder:LR, ladder:PSL-408, alarm:flame lost, check:gas_train
+  H4   5x2=10  Combustion products into the room: ladder:PDSL-402, alarm:air flow lost, ladder:TSH-403, check:combustion_air
+  H11  3x3= 9  Burns from hot surfaces: check:heat_network, todo:PHY-13
+  H15  3x3= 9  Low propane supply in the cold: check:gas_train, alarm:flame lost
+  H5   4x2= 8  Oven or inlet overheating: ladder:TSH-401, alarm:inlet over limit, alarm:oven over limit
+  H8   4x2= 8  Firebrick door opened while firing: ladder:ZSC-405
+  H10  4x2= 8  Caught by the rotating drum, coupling or agitator: ladder:M-801, ladder:M-804, ladder:HS-406, ladder:ZSC-410, doc:docs/decisions/0041-guards.md, todo:CMP-5
+  H12  4x2= 8  Overloaded circuit or shock: check:electrical, doc:docs/decisions/0037-power-budget-two-circuits.md
+  H13  4x2= 8  Control on a failed thermocouple: alarm:open thermocouple, ladder:TSH-401
+  H14  4x2= 8  Cart tips in transport or on a slope: check:stability
+  H7   3x2= 6  Exhaust blower overheated: ladder:TSH-404, check:airflow
+  H6   4x1= 4  Flame rollout out of the box: ladder:TSH-403</pre><p class='src'>Source in the model: controls/hazards.py (tests resolve every reference)</p></section><section id='D-03'><h2><span class='no'>D-03</span> Commissioning tests (record on the built machine)</h2><div class='wrap'><table><tr><th>#</th><th>Test</th><th>Must happen</th><th>Result</th><th>Date / by</th></tr>
+<tr><td>1</td><td>E-stop, each channel opened in turn while firing</td><td>gas valve closes; drum and agitator stop; blowers keep running; a single failed channel blocks the next reset</td><td></td><td></td></tr>
+<tr><td>2</td><td>E-stop reset held down</td><td>no restart until released (reset acts on release)</td><td></td><td></td></tr>
+<tr><td>3</td><td>Each limit opened while firing: oven, exhaust, fan inlet, rollout, low gas, high gas</td><td>valve closes at once; manual reset needed at the device; the lockout latch holds</td><td></td><td></td></tr>
+<tr><td>4</td><td>Firebrick door opened, faceplate removed while firing</td><td>valve closes; drum stops on the faceplate switch</td><td></td><td></td></tr>
+<tr><td>5</td><td>Air switch jumpered closed before a start</td><td>no purge, no ignition (air check)</td><td></td><td></td></tr>
+<tr><td>6</td><td>Exhaust blower stopped while firing</td><td>air switch opens, valve closes within its response time</td><td></td><td></td></tr>
+<tr><td>7</td><td>Flame failed (gas off at the manual valve) while firing</td><td>burner control locks out after its trial; latch holds</td><td></td><td></td></tr>
+<tr><td>8</td><td>Power cut while locked out, then restored</td><td>still locked out until the lockout button</td><td></td><td></td></tr>
+<tr><td>9</td><td>Power cut while firing, then restored</td><td>no relight without a full 30 s purge and a new call for heat</td><td></td><td></td></tr>
+<tr><td>10</td><td>Software asks for heat with any limit open</td><td>no gas</td><td></td><td></td></tr>
+<tr><td>11</td><td>Purge timing measured</td><td>&gt;= 30 s of proven air before the burner control is powered, then its own 15 s purge</td><td></td><td></td></tr>
+<tr><td>12</td><td>Gas tightness at 1.5 x supply pressure; leak test every joint</td><td>no bubbles; gauge holds 10 min</td><td></td><td></td></tr>
+<tr><td>13</td><td>Manifold pressure, high and low fire, both fuels</td><td>as rated on the plate</td><td></td><td></td></tr>
+<tr><td>14</td><td>Combustion: CO air-free in the flue at high and low fire</td><td>under 400 ppm air-free (ANSI Z83.11 practice) [verify]</td><td></td><td></td></tr>
+<tr><td>15</td><td>Ground continuity from the plug&#x27;s ground to every bonded part</td><td>under 0.1 ohm</td><td></td><td></td></tr>
+<tr><td>16</td><td>Leakage current, line to ground, all drives running</td><td>record; under the GFCI&#x27;s trip level if one is required</td><td></td><td></td></tr>
+<tr><td>17</td><td>Dielectric withstand (by the evaluator)</td><td>per the evaluator&#x27;s procedure</td><td></td><td></td></tr></table></div><p class='src'>Source in the model: decision 0085&#x27;s logic tests; TODO DOC-3</p></section><section id='D-04'><h2><span class='no'>D-04</span> Requirement status and open items</h2><div class='wrap'><table><tr><th>Standard</th><th>Clause</th><th>Need</th><th>Status</th><th>Finding</th><th>TODO</th></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.2</td><td>Fasteners suit their job and can&#x27;t work loose</td><td>drafted</td><td>fasteners chosen on every joint, 0 joints and 1 mounts not drawn (0087; 0090: the drop chute&#x27;s hooks, CAD-51); locking method (lock nuts, thread locker) for the parts that vibrate still to choose</td><td>FAB-9</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.4, 5.21</td><td>Frame, casters, stability</td><td>test</td><td>tip and strength checks pass in the model; caster picked (Service Caster SCC-TTL20S514-SPUS, 0087), to verify</td><td>VAR-6</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.6, 4.7</td><td>Burners fixed in position</td><td>drafted</td><td>burner shelf drawn: burners screwed at their mounting holes, manifold U-bolted (0087); exact Robertshaw part number open</td><td>CAD-22</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.8, 4.9</td><td>Primary air and orifices</td><td>met</td><td>fixed-air inshot burners; drilled orifices sized for both fuels, input within 1 % of 39,000 BTU/h in the model</td><td></td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.10</td><td>Certified manual gas valve</td><td>met</td><td>Jomar T-203 (UL, CSA Z21.15)</td><td></td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.11</td><td>Gas piping: certified parts, supported</td><td>gap</td><td>0097: the unlisted needle valve is replaced by a CSA-listed Maxitrol M420 / M420H modulator; the pipe bracket is drawn 136 mm away from the plate it should bolt to</td><td>GAS-3</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.13, 5.7</td><td>Certified automatic ignition with flame proving</td><td>met</td><td>Fenwal 35-605601-101: 15 s purge, 4 s trial, one try, Z21.20 and UL 1998 (datasheet F-35-60). One digit matters: -001 has no purge</td><td></td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.13</td><td>Ignition wiring within the control&#x27;s limits</td><td>gap</td><td>spark lead 4.9 ft as routed; the maker recommends 3 ft or less. Igniter and flame rod not chosen</td><td>VAR-7</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.14</td><td>Certified pressure regulator</td><td>gap</td><td>built into the VR8305 gas valve; but the propane kit number differs between our parts list (396021) and procedure (393691): confirm with the maker&#x27;s sheet before buying</td><td>GAS-3</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.16</td><td>Temperature limit separate from the control</td><td>gap</td><td>designed in (own thermocouple, manual reset); 0096: Dwyer/Love 16L2030 (FM 3545, cULus) chosen for the oven, exhaust and fan-inlet limits; not yet placed</td><td>VET-2</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.17, 5.12</td><td>Automatic valves: two in series, certified</td><td>unread</td><td>the VR8305 has two valves in one body; record its certificate and what the clause asks for</td><td>GAS-3</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.19, 5.18, 5.19</td><td>Fan-drawn exhaust proven before and during firing</td><td>drafted</td><td>airflow switch with 1.7x margin in the model; a relay now refuses to start if the switch is stuck closed (0085)</td><td>VET-2</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.21</td><td>Motors and blowers</td><td>gap</td><td>the modelled exhaust blower isn&#x27;t the one owned, and the owned one is too slow; the agitator motor&#x27;s overheat protection isn&#x27;t confirmed</td><td>VAR-6</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.22</td><td>Insulation stays put and out of the air</td><td>gap</td><td>clad in the oven and housing; no clips hold the oven liner yet. Consider low-biopersistence wool instead of ceramic fibre</td><td>CAD-21</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.23</td><td>Doors</td><td>gap</td><td>the firebrick door has its safety switch (0086); the drop door&#x27;s latch isn&#x27;t drawn</td><td>VET-2</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.43</td><td>Quick-disconnect gas hose</td><td>gap</td><td>Dormont kit chosen; its certificate isn&#x27;t recorded and there&#x27;s no restraint cable</td><td>GAS-3</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.45</td><td>Conversion kit for the other fuel</td><td>paper</td><td>procedure written; a kit with its labels isn&#x27;t defined</td><td>GAS-3</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.47, 5.1.3</td><td>Installation, operating and service manuals</td><td>paper</td><td>operating and gas procedures exist; installation, cleaning, service and parts manuals don&#x27;t</td><td>CMP-7</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.48</td><td>Rating plate</td><td>paper</td><td>maker, model, serial, fuel, BTU/h, manifold pressure, volts and amps: not drawn</td><td>CMP-7</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.48.18</td><td>Clearances to walls and floor type marked</td><td>paper</td><td>no clearance worked out yet; other roasters ask for 3 to 18 in</td><td>CMP-7</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.48.20</td><td>Wiring diagram fixed to the machine, wires coded to match</td><td>paper</td><td>a one-line and a ladder exist; no connection diagram</td><td>ELEC-3</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.48.21</td><td>Warning where there is more than one power supply</td><td>met</td><td>one 240 V cord and plug (0096): no second supply</td><td></td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>4.48.22</td><td>Plug at least 125 % of the load above 15 A, or a marking</td><td>met</td><td>circuit A 15.4 A x 1.25 = 19.3 A on a 20 A plug</td><td></td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>5.3.1</td><td>Works at low, normal and high gas pressure (propane 8 / 11 / 13, natural gas 3.5 / 7 / 10.5 in WC)</td><td>test</td><td>no pressure is over the gas valve&#x27;s rating; at 8 in WC propane the burner runs at about 91 % in a hand calculation</td><td>DOC-3</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>5.3.3</td><td>Input within 5 % of the rating after 15 min</td><td>test</td><td>39,400 BTU/h propane, 38,800 natural gas against 39,000 in the model</td><td>DOC-3</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>5.4.1</td><td>Carbon monoxide at most 0.08 % air-free, also at 85 % voltage</td><td>test</td><td>3.4x the air needed at the flames in the model; needs a combustion analyser</td><td>DOC-3</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>5.1.13, 5.3.4</td><td>Same tests at low fire</td><td>test</td><td>two-stage valve; low-fire setting not fixed</td><td>DOC-3</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>5.14</td><td>Wall, floor and touchable temperatures</td><td>gap</td><td>11 reachable parts over 60 C, up to 228 C (cyclone), with no guard or label; walls and floor never modelled</td><td>CMP-5</td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>5.20</td><td>Electrical tests</td><td>test</td><td>leakage, dielectric and abnormal operation at a lab</td><td></td></tr>
+<tr><td>ANSI Z83.11 / CSA 1.8</td><td>5.32</td><td>Wind test if used outdoors</td><td>unread</td><td>decide whether outdoor use is claimed at all</td><td>CMP-7</td></tr>
+<tr><td>Electrical (NEC, UL 508A, WA L&amp;I)</td><td>WAC 296-46B-903</td><td>Electrical approval in Washington</td><td>paper</td><td>listing or field evaluation of the whole machine; an accredited engineer&#x27;s review only covers industrial and food-processing plants, and the rule excludes restaurants</td><td>CMP-1</td></tr>
+<tr><td>Electrical (NEC, UL 508A, WA L&amp;I)</td><td>NEC 409, UL 508A</td><td>Control panel built and marked to standard</td><td>gap</td><td>0096: one 240 V 30 A supply, UL 98 disconnect, Class T fuses per drive (GS10 100 kA), listed safety devices chosen; no panel layout yet, SCCR not yet set by the remaining parts</td><td>VAR-6</td></tr>
+<tr><td>Electrical (NEC, UL 508A, WA L&amp;I)</td><td>NEC 250</td><td>All metal bonded to ground</td><td>gap</td><td>no ground bar or bonding points</td><td>ELEC-6</td></tr>
+<tr><td>Electrical (NEC, UL 508A, WA L&amp;I)</td><td>NEC 210.8, 422</td><td>Ground-fault protection</td><td>gap</td><td>motor drives may trip it; not settled</td><td>ELEC-6</td></tr>
+<tr><td>Electrical (NEC, UL 508A, WA L&amp;I)</td><td>wiring</td><td>Wires clear of heat and moving parts</td><td>gap</td><td>the cable routes are the old layout&#x27;s: 53 places too near hot parts and 35 where a wire passes through a part</td><td>VAR-7</td></tr>
+<tr><td>Electrical (NEC, UL 508A, WA L&amp;I)</td><td>components</td><td>Listed electrical parts</td><td>gap</td><td>the low-cost I/O modules and controller aren&#x27;t known to be listed: a field evaluator may refuse them</td><td>CTL-17</td></tr>
+<tr><td>Fuel and venting (IFGC, NFPA 54 / 58)</td><td>IFGC 301.3</td><td>Appliance listed, or approved by the official</td><td>paper</td><td>unlisted: needs an engineering or field evaluation</td><td>CMP-1</td></tr>
+<tr><td>Fuel and venting (IFGC, NFPA 54 / 58)</td><td>IFC 61, NFPA 58</td><td>No propane cylinder indoors or on the cart</td><td>met</td><td>cylinders stay off the cart and outdoors (0004)</td><td></td></tr>
+<tr><td>Fuel and venting (IFGC, NFPA 54 / 58)</td><td>NFPA 54 mechanical draft</td><td>Combustion gases taken outdoors</td><td>gap</td><td>the machine ends at an 80 in stack; the duct from there through the roof, its rating and clearances aren&#x27;t designed</td><td>CMP-6</td></tr>
+<tr><td>Fuel and venting (IFGC, NFPA 54 / 58)</td><td>indoor air</td><td>Make-up air and a CO alarm</td><td>gap</td><td>nothing specified</td><td>CMP-6</td></tr>
+<tr><td>Fuel and venting (IFGC, NFPA 54 / 58)</td><td>PSCAA Reg I 6.03</td><td>Air agency notice for roasters up to 10 lb</td><td>paper</td><td>form and $500 fee before installing (research 13)</td><td>CMP-1</td></tr></table></div><p class='src'>Source in the model: compliance.py (decision 0084)</p></section>
+</main></body></html>
