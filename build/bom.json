@@ -1,8 +1,8 @@
 {
  "design": "5lb-low",
  "totals": {
-  "stage1": 12807.55,
-  "stage2": 13877.55
+  "stage1": 12810.55,
+  "stage2": 13880.55
  },
  "unverified_frac": 0.899,
  "by_category": {
@@ -18,7 +18,7 @@
   "drum": 444.74,
   "sensors": 370.0,
   "mobility": 335.34,
-  "structure": 300.0,
+  "structure": 303.0,
   "commissioning": 100.0
  },
  "lines": [
@@ -1068,9 +1068,9 @@
    "description": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
    "maker": "SendCutSend / OSH Cut",
    "model": "custom DXF",
-   "qty": 25,
+   "qty": 26,
    "usd": 3.0,
-   "line_usd": 75.0,
+   "line_usd": 78.0,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1457,31 +1457,31 @@
   {
    "process": "laser",
    "material": "stainless",
-   "parts": 55
-  },
-  {
-   "process": "make",
-   "material": "painted",
-   "parts": 50
+   "parts": 79
   },
   {
    "process": "laser",
    "material": "painted",
-   "parts": 36
+   "parts": 54
+  },
+  {
+   "process": "make",
+   "material": "painted",
+   "parts": 32
   },
   {
    "process": "make",
    "material": "stainless",
-   "parts": 33
-  },
-  {
-   "process": "fab-shop",
-   "material": "stainless",
-   "parts": 3
+   "parts": 13
   },
   {
    "process": "make",
    "material": "steel",
+   "parts": 2
+  },
+  {
+   "process": "fab-shop",
+   "material": "stainless",
    "parts": 2
   },
   {
@@ -1571,17 +1571,17 @@
   [
    "base_ext_clip_left",
    {
-    "process": "make",
+    "process": "laser",
     "material": "painted",
-    "note": "3 x 3 x 3/16 in stock angle clip, 1.5 in long: extension rail to the front end rail (0023, 0046) (painted)"
+    "note": "3 x 3 x 3/16 in stock angle clip, 1.5 in long: extension rail to the front end rail (0023, 0046) (painted); 0094: laser-cut (and bent) from sheet instead of sto"
    }
   ],
   [
    "base_ext_clip_right",
    {
-    "process": "make",
+    "process": "laser",
     "material": "painted",
-    "note": "3 x 3 x 3/16 in stock angle clip, 1.5 in long: extension rail to the front end rail (0023, 0046) (painted)"
+    "note": "3 x 3 x 3/16 in stock angle clip, 1.5 in long: extension rail to the front end rail (0023, 0046) (painted); 0094: laser-cut (and bent) from sheet instead of sto"
    }
   ],
   [
@@ -1715,9 +1715,9 @@
   [
    "cable_tray_signal",
    {
-    "process": "make",
+    "process": "laser",
     "material": "painted",
-    "note": "2 x 2 x 1/8 in stock steel angle cable ledge (floor + outer wall, 0047) under the deck's +Y long rail on flat-bar strap hangers (0013) (painted)"
+    "note": "2 x 2 x 1/8 in stock steel angle cable ledge (floor + outer wall, 0047) under the deck's +Y long rail on flat-bar strap hangers (0013) (painted); 0094: laser-cu"
    }
   ],
   [
@@ -1765,7 +1765,15 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "16 ga 304 round plenum (rolled band + bottom disc, riveted lip) the tray seats on, cut flat at the oven's front; outlet slot with a mesh basket; chaff-drawer sl"
+    "note": "16 ga 304 round plenum (rolled band in two halves spliced by riveted straps + bottom disc, riveted lip) the tray seats on, cut flat at the oven's front; outlet "
+   }
+  ],
+  [
+   "cooling_plenum_splices",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "two 16 ga 304 splice straps closing the plenum band's two seams, rolled to its outside, 6 x 3/16 in rivets each (0094)"
    }
   ],
   [
@@ -1773,7 +1781,15 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "20 in 304 tray, 16 ga floor perforated 0.125 in (40 % open), 3 in wall; lifts off"
+    "note": "20 in 304 tray, 16 ga floor perforated 0.125 in (40 % open), 3 in wall rolled in two halves, spliced by riveted straps outside (0094); lifts off"
+   }
+  ],
+  [
+   "cooling_tray_splices",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "two 16 ga 304 splice straps closing the tray wall's two seams, rolled to its outside, 6 x 3/16 in rivets each (0094)"
    }
   ],
   [
@@ -1827,9 +1843,9 @@
   [
    "cyclone",
    {
-    "process": "fab-shop",
+    "process": "laser",
     "material": "stainless",
-    "note": "6.7 in Lapple cyclone, 16 ga 304: tangential 4.02 x 1.23 in inlet, 4.50 in vortex finder, 13.4 + 13.4 in body + cone (0011, 0019)"
+    "note": "6.7 in Lapple cyclone, 16 ga 304: tangential 4.02 x 1.23 in inlet, 4.50 in vortex finder, 13.4 + 13.4 in body + cone (0011, 0019); 0095: 12-sided body and cone "
    }
   ],
   [
@@ -1837,7 +1853,15 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "band round the cyclone's body and two 3/16 in legs with bent feet, one on the drum deck plate, one on the +Y deck rail, 2 x M6 each; carries the cyclone and its"
+    "note": "3/16 in 304 leg, two bends: bolted under the cyclone ring's -Y ear (2 x M6), its foot on the drum deck plate (2 x M6) (0095)"
+   }
+  ],
+  [
+   "cyclone_bracket_1",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "3/16 in 304 leg, two bends: bolted under the cyclone ring's +Y ear (2 x M6), its foot on the +Y deck rail (2 x M6) (0095)"
    }
   ],
   [
@@ -1883,33 +1907,33 @@
   [
    "deck_corner_leg_0",
    {
-    "process": "make",
+    "process": "laser",
     "material": "painted",
-    "note": "stock angle clip: post to the deck corner plate, 2 x M8 to the post, foot under the plate on the long-rail bolt (VET-1) (painted)"
+    "note": "stock angle clip: post to the deck corner plate, 2 x M8 to the post, foot under the plate on the long-rail bolt (VET-1) (painted); 0094: laser-cut (and bent) fr"
    }
   ],
   [
    "deck_corner_leg_1",
    {
-    "process": "make",
+    "process": "laser",
     "material": "painted",
-    "note": "stock angle clip: post to the deck corner plate, 2 x M8 to the post, foot under the plate on the long-rail bolt (VET-1) (painted)"
+    "note": "stock angle clip: post to the deck corner plate, 2 x M8 to the post, foot under the plate on the long-rail bolt (VET-1) (painted); 0094: laser-cut (and bent) fr"
    }
   ],
   [
    "deck_corner_leg_2",
    {
-    "process": "make",
+    "process": "laser",
     "material": "painted",
-    "note": "stock angle clip: post to the deck corner plate, 2 x M8 to the post, foot under the plate on the long-rail bolt (VET-1) (painted)"
+    "note": "stock angle clip: post to the deck corner plate, 2 x M8 to the post, foot under the plate on the long-rail bolt (VET-1) (painted); 0094: laser-cut (and bent) fr"
    }
   ],
   [
    "deck_corner_leg_3",
    {
-    "process": "make",
+    "process": "laser",
     "material": "painted",
-    "note": "stock angle clip: post to the deck corner plate, 2 x M8 to the post, foot under the plate on the long-rail bolt (VET-1) (painted)"
+    "note": "stock angle clip: post to the deck corner plate, 2 x M8 to the post, foot under the plate on the long-rail bolt (VET-1) (painted); 0094: laser-cut (and bent) fr"
    }
   ],
   [
@@ -1997,7 +2021,7 @@
    {
     "process": "laser",
     "material": "painted",
-    "note": "3/8 in mild steel base plate; two formed pedestals bolt on (0028, no welds); bolted to the drum deck (painted)"
+    "note": "1/4 in base plate; two formed pedestals bolt on (0028, no welds); bolted to the drum deck (painted)"
    }
   ],
   [
@@ -2059,25 +2083,25 @@
   [
    "drum_paddle_centre_0",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
-    "note": "stock 1 x 1/8 in 304 flat bar, twisted 85 deg in a vice, 2 x M5: scatters the falling beans lengthwise (0080)"
+    "note": "stock 1 x 1/8 in 304 flat bar, twisted 85 deg in a vice, 2 x M5: scatters the falling beans lengthwise (0080); 0094: laser-cut (and bent) from sheet instead of "
    }
   ],
   [
    "drum_paddle_centre_1",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
-    "note": "stock 1 x 1/8 in 304 flat bar, twisted 85 deg in a vice, 2 x M5: scatters the falling beans lengthwise (0080)"
+    "note": "stock 1 x 1/8 in 304 flat bar, twisted 85 deg in a vice, 2 x M5: scatters the falling beans lengthwise (0080); 0094: laser-cut (and bent) from sheet instead of "
    }
   ],
   [
    "drum_paddle_centre_2",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
-    "note": "stock 1 x 1/8 in 304 flat bar, twisted 85 deg in a vice, 2 x M5: scatters the falling beans lengthwise (0080)"
+    "note": "stock 1 x 1/8 in 304 flat bar, twisted 85 deg in a vice, 2 x M5: scatters the falling beans lengthwise (0080); 0094: laser-cut (and bent) from sheet instead of "
    }
   ],
   [
@@ -2115,65 +2139,65 @@
   [
    "drum_paddle_post_0",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
-    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)"
+    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instea"
    }
   ],
   [
    "drum_paddle_post_1",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
-    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)"
+    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instea"
    }
   ],
   [
    "drum_paddle_post_2",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
-    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)"
+    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instea"
    }
   ],
   [
    "drum_paddle_post_3",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
-    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)"
+    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instea"
    }
   ],
   [
    "drum_paddle_post_4",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
-    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)"
+    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instea"
    }
   ],
   [
    "drum_paddle_post_5",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
-    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)"
+    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instea"
    }
   ],
   [
    "drum_paddle_post_6",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
-    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)"
+    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instea"
    }
   ],
   [
    "drum_paddle_post_7",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
-    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080)"
+    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instea"
    }
   ],
   [
@@ -2285,7 +2309,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "3/8 in 304 plate, a third of the ring that backs the rear rope seal; 2 x M5 tapped into its outer edge (0083)"
+    "note": "3/8 in 304, a third of the ring that backs the rear rope seal: two 3/16 in laser layers joined by 3 flush rivets, then drill and tap 2 x M5 radially into the ou"
    }
   ],
   [
@@ -2293,7 +2317,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "3/8 in 304 plate, a third of the ring that backs the rear rope seal; 2 x M5 tapped into its outer edge (0083)"
+    "note": "3/8 in 304, a third of the ring that backs the rear rope seal: two 3/16 in laser layers joined by 3 flush rivets, then drill and tap 2 x M5 radially into the ou"
    }
   ],
   [
@@ -2301,7 +2325,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "3/8 in 304 plate, a third of the ring that backs the rear rope seal; 2 x M5 tapped into its outer edge (0083)"
+    "note": "3/8 in 304, a third of the ring that backs the rear rope seal: two 3/16 in laser layers joined by 3 flush rivets, then drill and tap 2 x M5 radially into the ou"
    }
   ],
   [
@@ -2381,31 +2405,31 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "1/4 in 304 plate: hinged, gasketed, draw-latched side door with 1 in board backing (4 x M5); door switch interlock key on 2 x M5"
+    "note": "3/16 in 304 plate: hinged, gasketed, draw-latched side door with 1 in board backing (4 x M5); door switch interlock key on 2 x M5"
    }
   ],
   [
    "firebrick_rails",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
-    "note": "stock 304 angle (lip at the inner edge) + flat bar; bricks slide in from the side door (0051)"
+    "note": "stock 304 angle (lip at the inner edge) + flat bar; bricks slide in from the side door (0051); 0094: laser-cut (and bent) from sheet instead of stock 304 angle "
    }
   ],
   [
    "front_rail_clip_0",
    {
-    "process": "make",
+    "process": "laser",
     "material": "painted",
-    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle clip: lowered front rail to the post (0071) (painted)"
+    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle clip: lowered front rail to the post (0071) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x "
    }
   ],
   [
    "front_rail_clip_1",
    {
-    "process": "make",
+    "process": "laser",
     "material": "painted",
-    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle clip: lowered front rail to the post (0071) (painted)"
+    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle clip: lowered front rail to the post (0071) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x "
    }
   ],
   [
@@ -2515,7 +2539,7 @@
   [
    "housing_foot_0",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
     "note": "1-1/4 x 1-1/4 x 3/16 in stock 304 angle: housing to the drum deck plate, 2 x M6 tapped, 1 x M8 slot: nut snug, not tight, so it slides as the shell grows (0083)"
    }
@@ -2523,7 +2547,7 @@
   [
    "housing_foot_1",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
     "note": "1-1/4 x 1-1/4 x 3/16 in stock 304 angle: housing to the drum deck plate, 2 x M6 tapped, 1 x M8 slot: nut snug, not tight, so it slides as the shell grows (0083)"
    }
@@ -2531,17 +2555,17 @@
   [
    "housing_foot_2",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
-    "note": "1-1/4 x 1-1/4 x 3/16 in stock 304 angle: housing to the drum deck plate, 2 x M6 tapped, 1 x M8 (0083)"
+    "note": "1-1/4 x 1-1/4 x 3/16 in stock 304 angle: housing to the drum deck plate, 2 x M6 tapped, 1 x M8 (0083); 0094: laser-cut (and bent) from sheet instead of stock 30"
    }
   ],
   [
    "housing_foot_3",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
-    "note": "1-1/4 x 1-1/4 x 3/16 in stock 304 angle: housing to the drum deck plate, 2 x M6 tapped, 1 x M8 (0083)"
+    "note": "1-1/4 x 1-1/4 x 3/16 in stock 304 angle: housing to the drum deck plate, 2 x M6 tapped, 1 x M8 (0083); 0094: laser-cut (and bent) from sheet instead of stock 30"
    }
   ],
   [
@@ -2571,33 +2595,33 @@
   [
    "housing_skin_clip_0",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
-    "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the front ring (0083)"
+    "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the front ring (0083); 0094: laser-cut (and bent) from sheet instead of stock 304 angle 1 x 1"
    }
   ],
   [
    "housing_skin_clip_1",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
-    "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the front ring (0083)"
+    "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the front ring (0083); 0094: laser-cut (and bent) from sheet instead of stock 304 angle 1 x 1"
    }
   ],
   [
    "housing_skin_clip_2",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
-    "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the rear plate (0083)"
+    "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the rear plate (0083); 0094: laser-cut (and bent) from sheet instead of stock 304 angle 1 x 1"
    }
   ],
   [
    "housing_skin_clip_3",
    {
-    "process": "make",
+    "process": "laser",
     "material": "stainless",
-    "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the rear plate (0083)"
+    "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the rear plate (0083); 0094: laser-cut (and bent) from sheet instead of stock 304 angle 1 x 1"
    }
   ],
   [
@@ -2747,65 +2771,65 @@
   [
    "post_bracket_a_0",
    {
-    "process": "make",
+    "process": "laser",
     "material": "painted",
-    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to long rail (0046) (painted)"
+    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to long rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2"
    }
   ],
   [
    "post_bracket_a_1",
    {
-    "process": "make",
+    "process": "laser",
     "material": "painted",
-    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to long rail (0046) (painted)"
+    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to long rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2"
    }
   ],
   [
    "post_bracket_a_2",
    {
-    "process": "make",
+    "process": "laser",
     "material": "painted",
-    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to long rail (0046) (painted)"
+    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to long rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2"
    }
   ],
   [
    "post_bracket_a_3",
    {
-    "process": "make",
+    "process": "laser",
     "material": "painted",
-    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to long rail (0046) (painted)"
+    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to long rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2"
    }
   ],
   [
    "post_bracket_b_0",
    {
-    "process": "make",
+    "process": "laser",
     "material": "painted",
-    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to end rail (0046) (painted)"
+    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to end rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 "
    }
   ],
   [
    "post_bracket_b_1",
    {
-    "process": "make",
+    "process": "laser",
     "material": "painted",
-    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to end rail (0046) (painted)"
+    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to end rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 "
    }
   ],
   [
    "post_bracket_b_2",
    {
-    "process": "make",
+    "process": "laser",
     "material": "painted",
-    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to end rail (0046) (painted)"
+    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to end rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 "
    }
   ],
   [
    "post_bracket_b_3",
    {
-    "process": "make",
+    "process": "laser",
     "material": "painted",
-    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to end rail (0046) (painted)"
+    "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to end rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 "
    }
   ],
   [
@@ -2869,15 +2893,15 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "1/4 in 304 spacer ring round the glass: sets how far its two gaskets are squeezed (0083)"
+    "note": "3/16 in 304 spacer ring round the glass: sets how far its two gaskets are squeezed (0083, 0094)"
    }
   ],
   [
    "station_post",
    {
-    "process": "make",
+    "process": "laser",
     "material": "painted",
-    "note": "2 x 2 x 3/16 in stock angle on the deck rail: operator station, faceplate switch and their cables (0086)"
+    "note": "2 x 2 x 3/16 in stock angle on the deck rail: operator station, faceplate switch and their cables (0086); 0094: laser-cut (and bent) from sheet instead of stock"
    }
   ],
   [

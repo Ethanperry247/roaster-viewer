@@ -985,7 +985,7 @@ document.addEventListener("keydown", e => {
 // ---------------------------------------------------------------- perf (?perf) + test hooks
 const perfEl = $("perf"), frameMs = [];
 if (PERF) perfEl.style.display = "block";
-window.__twin = { parts, state, select: n => select(parts.get(n)), setView, applyColors, frameMs, pick,
+window.__twin = { parts, state, select: n => select(parts.get(n)), setView, applyColors, frameMs, pick, applyVisibility, frameBox, boxOf, VIEWS,
   info: () => ({ calls: renderer.info.render.calls, tris: renderer.info.render.triangles, parts: parts.size,
     meshes: meshCount, batches: Object.keys(batches) }) };
 
