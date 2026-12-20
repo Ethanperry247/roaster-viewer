@@ -24,7 +24,7 @@ Generated from the design model on 2026-12-20; every sheet names the code it com
 can't disagree. <b>Draft: the machine is not built, no gas has been connected, and the open items below are not closed.</b>
 Print this page to PDF for a reviewer.</p>
 <div class="status">Requirement status: 8 met, 9 drafted, 21 gap, 3 conflict, 6 test, 9 paper, 2 unread.</div>
-<nav><ol><li><a href='#R-01'>Ratings (draft rating plate)</a></li><li><a href='#E-01'>Power one-line</a></li><li><a href='#E-02'>Safety ladder and sequence of operation</a></li><li><a href='#E-03'>Control panel: devices, heat and checks</a></li><li><a href='#E-04'>I/O list and terminals</a></li><li><a href='#G-01'>Gas train P&amp;ID</a></li><li><a href='#G-02'>Gas train calculations</a></li><li><a href='#D-01'>Device schedule (electrical, gas and safety parts)</a></li><li><a href='#D-02'>Hazard analysis</a></li><li><a href='#D-03'>Commissioning tests (record on the built machine)</a></li><li><a href='#D-04'>Requirement status and open items</a></li></ol></nav>
+<nav><ol><li><a href='#R-01'>Ratings (draft rating plate)</a></li><li><a href='#E-01'>Power one-line</a></li><li><a href='#E-02'>Safety ladder and sequence of operation</a></li><li><a href='#E-03'>Control panel: devices, heat and checks</a></li><li><a href='#E-03a'>Panel layout and short-circuit current rating</a></li><li><a href='#E-04'>I/O list and terminals</a></li><li><a href='#E-05'>Wire list: panel wiring and field cables</a></li><li><a href='#E-06'>Grounding and bonding plan</a></li><li><a href='#G-01'>Gas train P&amp;ID</a></li><li><a href='#G-02'>Gas train calculations</a></li><li><a href='#D-01'>Device schedule (electrical, gas and safety parts)</a></li><li><a href='#D-02'>Hazard analysis</a></li><li><a href='#D-03'>Commissioning tests (record on the built machine)</a></li><li><a href='#D-04'>Requirement status and open items</a></li></ol></nav>
 <section id='R-01'><h2><span class='no'>R-01</span> Ratings (draft rating plate)</h2><div class='wrap'><table><tr><th>Item</th><th>Value</th></tr>
 <tr><td>Appliance</td><td>Commercial coffee roaster, gas fired, batch drum (5lb-low), up to 5 lb green per batch</td></tr>
 <tr><td>Fuels</td><td>propane (LP) or natural gas, converted by orifices and the valve&#x27;s regulator spring</td></tr>
@@ -354,7 +354,150 @@ Protection and code:
 [PASS] Panel air at the design room temperature vs the drives&#x27; full-current limit: 42.7 C (limit &lt;= 50 C (GS10 IP20))
         106 W inside; sealed it would be 104 C; room 35 C
 [PASS] DIN rail space: 656 mm (limit &lt;= 705 mm (2 rails))
-        drives back-plate mounted beside the rails</pre><p class='src'>Source in the model: controls/panel.py, decisions 0052, 0053, 0096</p></section><section id='E-04'><h2><span class='no'>E-04</span> I/O list and terminals</h2><div class='wrap'><table><tr><th>Tag</th><th>Description</th><th>Kind</th><th>Signal</th><th>Range</th><th>Terminal</th><th>Cable</th></tr>
+        drives back-plate mounted beside the rails
+[FAIL] Panel devices fit the enclosure&#x27;s back plate: 216 % of the plate&#x27;s height (limit &lt;= 100 %)
+        needs 456 x 672 mm, plate 412 x 311 mm; split: power box 427 x 407 mm, control box 456 x 265 mm (0099)</pre><p class='src'>Source in the model: controls/panel.py, decisions 0052, 0053, 0096</p></section><section id='E-03a'><h2><span class='no'>E-03a</span> Panel layout and short-circuit current rating</h2><p class='lede'>On the current enclosure the devices need 456 x 672 mm of back plate and it has 412 x 311 mm: <b>does not fit</b>. The split into a power box and a control box is drawn below (open: ELEC-12).</p><div class='dwg'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 743 751" width="743" font-family="sans-serif"><rect width="100%" height="100%" fill="#fff"/>
+<text x="30" y="20" font-size="14" font-weight="bold">Power box back plate: 427 x 407 mm needed (0099)</text>
+<rect x="30" y="30" width="683" height="651" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="30" y="198" width="683" height="64" fill="#eee" stroke="#bbb"/>
+<text x="34" y="234" font-size="10" fill="#666">wire duct</text>
+<rect x="62" y="62" width="72" height="136" fill="#fde7d9" stroke="#222"/>
+<text x="98" y="84" font-size="11" font-weight="bold" text-anchor="middle">Q1</text>
+<text x="98" y="104" font-size="9" text-anchor="middle">SIRCO M 30 A</text>
+<text x="98" y="115" font-size="9" text-anchor="middle">UL 98</text>
+<rect x="137" y="62" width="61" height="128" fill="#fde7d9" stroke="#222"/>
+<text x="168" y="84" font-size="11" font-weight="bold" text-anchor="middle">F1</text>
+<text x="168" y="104" font-size="9" text-anchor="middle">Class T</text>
+<text x="168" y="115" font-size="9" text-anchor="middle">2-pole,</text>
+<text x="168" y="126" font-size="9" text-anchor="middle">TJN10</text>
+<text x="168" y="137" font-size="9" text-anchor="middle">(drum)</text>
+<rect x="201" y="62" width="61" height="128" fill="#fde7d9" stroke="#222"/>
+<text x="232" y="84" font-size="11" font-weight="bold" text-anchor="middle">F2</text>
+<text x="232" y="104" font-size="9" text-anchor="middle">Class T</text>
+<text x="232" y="115" font-size="9" text-anchor="middle">2-pole,</text>
+<text x="232" y="126" font-size="9" text-anchor="middle">TJN15</text>
+<text x="232" y="137" font-size="9" text-anchor="middle">(exhaust)</text>
+<rect x="265" y="62" width="61" height="128" fill="#fde7d9" stroke="#222"/>
+<text x="296" y="84" font-size="11" font-weight="bold" text-anchor="middle">F3</text>
+<text x="296" y="104" font-size="9" text-anchor="middle">Class T</text>
+<text x="296" y="115" font-size="9" text-anchor="middle">2-pole,</text>
+<text x="296" y="126" font-size="9" text-anchor="middle">TJN15</text>
+<text x="296" y="137" font-size="9" text-anchor="middle">(cooling)</text>
+<rect x="329" y="62" width="56" height="128" fill="#fde7d9" stroke="#222"/>
+<text x="357" y="84" font-size="11" font-weight="bold" text-anchor="middle">F4</text>
+<text x="357" y="104" font-size="9" text-anchor="middle">Class CC</text>
+<text x="357" y="115" font-size="9" text-anchor="middle">2-pole</text>
+<text x="357" y="126" font-size="9" text-anchor="middle">(agitator)</text>
+<rect x="388" y="62" width="56" height="128" fill="#fde7d9" stroke="#222"/>
+<text x="416" y="84" font-size="11" font-weight="bold" text-anchor="middle">F5</text>
+<text x="416" y="104" font-size="9" text-anchor="middle">Class CC</text>
+<text x="416" y="115" font-size="9" text-anchor="middle">2-pole</text>
+<text x="416" y="126" font-size="9" text-anchor="middle">(control</text>
+<text x="416" y="137" font-size="9" text-anchor="middle">power)</text>
+<rect x="448" y="62" width="160" height="32" fill="#e3eefb" stroke="#222"/>
+<text x="528" y="84" font-size="11" font-weight="bold" text-anchor="middle">PE</text>
+<text x="528" y="104" font-size="9" text-anchor="middle">PE bar</text>
+<rect x="62" y="342" width="109" height="205" fill="#fde7d9" stroke="#222"/>
+<text x="116" y="364" font-size="11" font-weight="bold" text-anchor="middle">U1</text>
+<text x="116" y="384" font-size="9" text-anchor="middle">GS11N-20P2 drum</text>
+<text x="116" y="395" font-size="9" text-anchor="middle">VFD</text>
+<rect x="219" y="342" width="115" height="227" fill="#fde7d9" stroke="#222"/>
+<text x="276" y="364" font-size="11" font-weight="bold" text-anchor="middle">U2</text>
+<text x="276" y="384" font-size="9" text-anchor="middle">GS11N-20P5 exhaust</text>
+<text x="276" y="395" font-size="9" text-anchor="middle">VFD</text>
+<rect x="382" y="342" width="115" height="227" fill="#fde7d9" stroke="#222"/>
+<text x="440" y="364" font-size="11" font-weight="bold" text-anchor="middle">U3</text>
+<text x="440" y="384" font-size="9" text-anchor="middle">GS11N-20P5 cooling</text>
+<text x="440" y="395" font-size="9" text-anchor="middle">VFD</text>
+<rect x="545" y="342" width="136" height="120" fill="#fde7d9" stroke="#222"/>
+<text x="613" y="364" font-size="11" font-weight="bold" text-anchor="middle">T1</text>
+<text x="613" y="384" font-size="9" text-anchor="middle">TR75VA004 240:24 VAC</text>
+<text x="613" y="395" font-size="9" text-anchor="middle">Class 2</text>
+<text x="30" y="731" font-size="10">Orange: power circuit (counts for the SCCR). Blue: Class 2 / control. Sizes are the makers' typical dimensions [verify on each datasheet].</text>
+</svg>
+</div><div class='dwg'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 524" width="790" font-family="sans-serif"><rect width="100%" height="100%" fill="#fff"/>
+<text x="30" y="20" font-size="14" font-weight="bold">Control box back plate: 456 x 265 mm needed (0099)</text>
+<rect x="30" y="30" width="730" height="424" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="30" y="206" width="730" height="64" fill="#eee" stroke="#bbb"/>
+<text x="34" y="242" font-size="10" fill="#666">wire duct</text>
+<rect x="62" y="62" width="64" height="144" fill="#fde7d9" stroke="#222"/>
+<text x="94" y="84" font-size="11" font-weight="bold" text-anchor="middle">PS1</text>
+<text x="94" y="104" font-size="9" text-anchor="middle">PSB24-060S-P</text>
+<text x="94" y="115" font-size="9" text-anchor="middle">24 VDC</text>
+<rect x="129" y="62" width="37" height="144" fill="#e3eefb" stroke="#222"/>
+<text x="148" y="84" font-size="11" font-weight="bold" text-anchor="middle">SR1</text>
+<text x="148" y="104" font-size="9" text-anchor="middle">Dold</text>
+<text x="148" y="115" font-size="9" text-anchor="middle">LG5925</text>
+<text x="148" y="126" font-size="9" text-anchor="middle">e-stop</text>
+<text x="148" y="137" font-size="9" text-anchor="middle">relay</text>
+<rect x="169" y="62" width="37" height="144" fill="#e3eefb" stroke="#222"/>
+<text x="188" y="84" font-size="11" font-weight="bold" text-anchor="middle">CR1</text>
+<text x="188" y="104" font-size="9" text-anchor="middle">Finder</text>
+<text x="188" y="115" font-size="9" text-anchor="middle">7S</text>
+<text x="188" y="126" font-size="9" text-anchor="middle">force-guided</text>
+<text x="188" y="137" font-size="9" text-anchor="middle">(limits)</text>
+<rect x="209" y="62" width="37" height="144" fill="#e3eefb" stroke="#222"/>
+<text x="228" y="84" font-size="11" font-weight="bold" text-anchor="middle">CRA</text>
+<text x="228" y="104" font-size="9" text-anchor="middle">Finder</text>
+<text x="228" y="115" font-size="9" text-anchor="middle">7S</text>
+<text x="228" y="126" font-size="9" text-anchor="middle">force-guided</text>
+<text x="228" y="137" font-size="9" text-anchor="middle">(air</text>
+<rect x="249" y="62" width="48" height="128" fill="#e3eefb" stroke="#222"/>
+<text x="273" y="84" font-size="11" font-weight="bold" text-anchor="middle">LR</text>
+<text x="273" y="104" font-size="9" text-anchor="middle">IDEC</text>
+<text x="273" y="115" font-size="9" text-anchor="middle">RR2KP</text>
+<text x="273" y="126" font-size="9" text-anchor="middle">latching</text>
+<text x="273" y="137" font-size="9" text-anchor="middle">+</text>
+<rect x="300" y="62" width="37" height="144" fill="#e3eefb" stroke="#222"/>
+<text x="319" y="84" font-size="11" font-weight="bold" text-anchor="middle">TDR1</text>
+<text x="319" y="104" font-size="9" text-anchor="middle">30 s</text>
+<text x="319" y="115" font-size="9" text-anchor="middle">timer</text>
+<rect x="340" y="62" width="37" height="128" fill="#fde7d9" stroke="#222"/>
+<text x="359" y="84" font-size="11" font-weight="bold" text-anchor="middle">K1</text>
+<text x="359" y="104" font-size="9" text-anchor="middle">agitator</text>
+<text x="359" y="115" font-size="9" text-anchor="middle">relay</text>
+<rect x="380" y="62" width="120" height="144" fill="#e3eefb" stroke="#222"/>
+<text x="440" y="84" font-size="11" font-weight="bold" text-anchor="middle">A1</text>
+<text x="440" y="104" font-size="9" text-anchor="middle">SC11S-B modulator</text>
+<text x="440" y="115" font-size="9" text-anchor="middle">conditioner</text>
+<rect x="504" y="62" width="102" height="128" fill="#e3eefb" stroke="#222"/>
+<text x="555" y="84" font-size="11" font-weight="bold" text-anchor="middle">KA</text>
+<text x="555" y="104" font-size="9" text-anchor="middle">interposing</text>
+<text x="555" y="115" font-size="9" text-anchor="middle">relays x4</text>
+<rect x="62" y="270" width="208" height="152" fill="#e3eefb" stroke="#222"/>
+<text x="166" y="292" font-size="11" font-weight="bold" text-anchor="middle">CPU</text>
+<text x="166" y="312" font-size="9" text-anchor="middle">reComputer R1100 controller</text>
+<rect x="273" y="270" width="58" height="144" fill="#e3eefb" stroke="#222"/>
+<text x="302" y="292" font-size="11" font-weight="bold" text-anchor="middle">TC1</text>
+<text x="302" y="312" font-size="9" text-anchor="middle">8-ch Type</text>
+<text x="302" y="323" font-size="9" text-anchor="middle">K module</text>
+<rect x="334" y="270" width="58" height="144" fill="#e3eefb" stroke="#222"/>
+<text x="363" y="292" font-size="11" font-weight="bold" text-anchor="middle">TC2</text>
+<text x="363" y="312" font-size="9" text-anchor="middle">8-ch Type</text>
+<text x="363" y="323" font-size="9" text-anchor="middle">K module</text>
+<rect x="395" y="270" width="58" height="144" fill="#e3eefb" stroke="#222"/>
+<text x="424" y="292" font-size="11" font-weight="bold" text-anchor="middle">AIO</text>
+<text x="424" y="312" font-size="9" text-anchor="middle">8 AI + 4</text>
+<text x="424" y="323" font-size="9" text-anchor="middle">AO module</text>
+<rect x="456" y="270" width="272" height="80" fill="#fde7d9" stroke="#222"/>
+<text x="592" y="292" font-size="11" font-weight="bold" text-anchor="middle">X1</text>
+<text x="592" y="312" font-size="9" text-anchor="middle">terminal blocks (field wiring)</text>
+<text x="30" y="504" font-size="10">Orange: power circuit (counts for the SCCR). Blue: Class 2 / control. Sizes are the makers' typical dimensions [verify on each datasheet].</text>
+</svg>
+</div><p><b>Panel SCCR: 10 kA</b> (lowest-rated power component; UL 508A SB4). Mark it on the nameplate (NEC 409.110). Higher needs terminal blocks with a marked rating.</p><div class='wrap'><table><tr><th>Tag</th><th>Component</th><th>SCCR</th><th>Basis</th></tr>
+<tr><td>Q1</td><td>SIRCO M 30 A UL 98</td><td>100 kA</td><td>Socomec: 100 kA with Class J fuses ahead, max 30 A</td></tr>
+<tr><td>F1</td><td>Class T 2-pole, TJN10 (drum)</td><td>200 kA</td><td>Mersen 60307T holder 200 kA</td></tr>
+<tr><td>F2</td><td>Class T 2-pole, TJN15 (exhaust)</td><td>200 kA</td><td>Mersen 60307T holder 200 kA</td></tr>
+<tr><td>F3</td><td>Class T 2-pole, TJN15 (cooling)</td><td>200 kA</td><td>Mersen 60307T holder 200 kA</td></tr>
+<tr><td>F4</td><td>Class CC 2-pole (agitator)</td><td>200 kA</td><td>Mersen USCC2 with Class CC fuses [verify]</td></tr>
+<tr><td>F5</td><td>Class CC 2-pole (control power)</td><td>200 kA</td><td>Mersen USCC2 with Class CC fuses [verify]</td></tr>
+<tr><td>U1</td><td>GS11N-20P2 drum VFD</td><td>100 kA</td><td>GS10: 100 kA with the chart&#x27;s Class T fuses</td></tr>
+<tr><td>U2</td><td>GS11N-20P5 exhaust VFD</td><td>100 kA</td><td>GS10: 100 kA with the chart&#x27;s Class T fuses</td></tr>
+<tr><td>U3</td><td>GS11N-20P5 cooling VFD</td><td>100 kA</td><td>GS10: 100 kA with the chart&#x27;s Class T fuses</td></tr>
+<tr><td>T1</td><td>TR75VA004 240:24 VAC Class 2</td><td>protected</td><td>on the load side of F5: protected by Class CC fuses, which UL 508A SB4.2 allows for a control transformer [verify]</td></tr>
+<tr><td>PS1</td><td>PSB24-060S-P 24 VDC</td><td>protected</td><td>on the load side of F5 (Class CC) [verify]</td></tr>
+<tr><td>K1</td><td>agitator relay</td><td>protected</td><td>on the load side of F4 (Class CC) [verify]</td></tr>
+<tr><td>X1</td><td>terminal blocks (field wiring)</td><td>10 kA</td><td>UL 508A Table SB4.1 default for terminal blocks unless the blocks carry a marked higher rating</td></tr></table></div><p class='src'>Source in the model: controls/panel.py (layout, layout_svg, sccr), decision 0099</p></section><section id='E-04'><h2><span class='no'>E-04</span> I/O list and terminals</h2><div class='wrap'><table><tr><th>Tag</th><th>Description</th><th>Kind</th><th>Signal</th><th>Range</th><th>Terminal</th><th>Cable</th></tr>
 <tr><td>TE-101</td><td>Bean probe, 1/8 in Type K</td><td>TC</td><td>Type K</td><td>0-300 C</td><td>TC1.TC1</td><td>cable_tc</td></tr>
 <tr><td>TE-102</td><td>Inlet air, fast 1/16 in exposed junction</td><td>TC</td><td>Type K</td><td>0-500 C</td><td>TC1.TC2</td><td>cable_tc</td></tr>
 <tr><td>TE-103</td><td>Exhaust air above the hood</td><td>TC</td><td>Type K</td><td>0-400 C</td><td>TC1.TC3</td><td>cable_tc</td></tr>
@@ -401,7 +544,195 @@ Protection and code:
 <tr><td>M-801</td><td>Drum gearmotor (VFD output)</td><td>MOTOR</td><td>VFD 3-ph 230 V</td><td>0-60 Hz</td><td>MCC.M-801</td><td>cable_vfd</td></tr>
 <tr><td>M-802</td><td>Exhaust blower (VFD output)</td><td>MOTOR</td><td>VFD 3-ph 230 V</td><td>0-60 Hz</td><td>MCC.M-802</td><td>cable_vfd90</td></tr>
 <tr><td>M-803</td><td>Cooling blower (VFD output)</td><td>MOTOR</td><td>VFD 3-ph 230 V</td><td>0-60 Hz</td><td>MCC.M-803</td><td>cable_vfd</td></tr>
-<tr><td>M-804</td><td>Agitator gearmotor</td><td>MOTOR</td><td>230 VAC</td><td>on/off</td><td>MCC.M-804</td><td>cable_power</td></tr></table></div><p class='src'>Source in the model: controls/io_list.py</p></section><section id='G-01'><h2><span class='no'>G-01</span> Gas train P&amp;ID</h2><div class='dwg'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 420" width="1180" height="420" font-family="sans-serif"><rect width="1180" height="420" fill="#fff"/>
+<tr><td>M-804</td><td>Agitator gearmotor</td><td>MOTOR</td><td>230 VAC</td><td>on/off</td><td>MCC.M-804</td><td>cable_power</td></tr></table></div><p class='src'>Source in the model: controls/io_list.py</p></section><section id='E-05'><h2><span class='no'>E-05</span> Wire list: panel wiring and field cables</h2><div class='wrap'><table><tr><th>Wire</th><th>From</th><th>To</th><th>Size</th><th>Colour</th><th>Note</th></tr>
+<tr><td>L1</td><td>cord (black)</td><td>Q1.1</td><td>10 AWG</td><td>black</td><td>30 A branch at the outlet</td></tr>
+<tr><td>L2</td><td>cord (red)</td><td>Q1.3</td><td>10 AWG</td><td>black</td><td></td></tr>
+<tr><td>PE</td><td>cord (green)</td><td>PE bar</td><td>10 AWG</td><td>green/yellow</td><td>first and last: earth before the lines</td></tr>
+<tr><td>1L1</td><td>Q1.2</td><td>F1.1, F2.1, F3.1, F4.1, F5.1</td><td>10 AWG</td><td>black</td><td>distribution: jumpers or a listed block</td></tr>
+<tr><td>1L2</td><td>Q1.4</td><td>F1.3, F2.3, F3.3, F4.3, F5.3</td><td>10 AWG</td><td>black</td><td></td></tr>
+<tr><td>11L1</td><td>F1.2</td><td>U1 drum VFD L1</td><td>14 AWG</td><td>black</td><td>fused 10 A</td></tr>
+<tr><td>11L2</td><td>F1.4</td><td>U1 drum VFD L2</td><td>14 AWG</td><td>black</td><td></td></tr>
+<tr><td>12L1</td><td>F2.2</td><td>U2 exhaust VFD L1</td><td>14 AWG</td><td>black</td><td>fused 15 A</td></tr>
+<tr><td>12L2</td><td>F2.4</td><td>U2 exhaust VFD L2</td><td>14 AWG</td><td>black</td><td></td></tr>
+<tr><td>13L1</td><td>F3.2</td><td>U3 cooling VFD L1</td><td>14 AWG</td><td>black</td><td>fused 15 A</td></tr>
+<tr><td>13L2</td><td>F3.4</td><td>U3 cooling VFD L2</td><td>14 AWG</td><td>black</td><td></td></tr>
+<tr><td>14L1</td><td>F4.2</td><td>K1 agitator relay L1</td><td>14 AWG</td><td>black</td><td>fused 3 A</td></tr>
+<tr><td>14L2</td><td>F4.4</td><td>K1 agitator relay L2</td><td>14 AWG</td><td>black</td><td></td></tr>
+<tr><td>15L1</td><td>F5.2</td><td>T1 / PS1 control power L1</td><td>14 AWG</td><td>black</td><td>fused 3 A</td></tr>
+<tr><td>15L2</td><td>F5.4</td><td>T1 / PS1 control power L2</td><td>14 AWG</td><td>black</td><td></td></tr>
+<tr><td>U1-UVW</td><td>U1 U/V/W + PE</td><td>drum gearmotor (field cable)</td><td>shielded VFD cable</td><td>per the cable</td><td>shield bonded 360 deg at both ends</td></tr>
+<tr><td>U2-UVW</td><td>U2 U/V/W + PE</td><td>exhaust blower (field cable)</td><td>shielded VFD cable</td><td>per the cable</td><td>shield bonded 360 deg at both ends</td></tr>
+<tr><td>U3-UVW</td><td>U3 U/V/W + PE</td><td>cooling blower (field cable)</td><td>shielded VFD cable</td><td>per the cable</td><td>shield bonded 360 deg at both ends</td></tr>
+<tr><td>K1-M</td><td>K1 contacts</td><td>agitator gearmotor (field cable)</td><td>16 AWG</td><td>black</td><td></td></tr>
+<tr><td>24VAC-R</td><td>T1 secondary R</td><td>SR1 safety outputs, gas string (rung 5)</td><td>18 AWG</td><td>red</td><td>Class 2</td></tr>
+<tr><td>24VAC-C</td><td>T1 secondary C</td><td>burner control, gas valve, SC11S-B, limits</td><td>18 AWG</td><td>red/white</td><td>Class 2 common; bonded to PE at one point (NEC 725 / burner maker)</td></tr>
+<tr><td>24VDC+</td><td>PS1 +</td><td>SR1, CR1, CRA, controller, I/O</td><td>18 AWG</td><td>blue</td><td>Class 2</td></tr>
+<tr><td>24VDC-</td><td>PS1 -</td><td>0 V bus</td><td>18 AWG</td><td>blue/white</td><td>bonded to PE at one point</td></tr>
+<tr><td>PE-n</td><td>PE bar</td><td>U1-U3, T1, PS1, back plate, door, every field cable&#x27;s PE</td><td>per the circuit</td><td>green/yellow</td><td>one conductor per terminal</td></tr></table></div><div class='wrap'><table><tr><th>Cable</th><th>Tag</th><th>Device</th><th>Type</th><th>Conductors (wire no. colour)</th><th>Terminal</th><th>Cut m</th></tr>
+<tr><td>W-TE-101</td><td>TE-101</td><td>Bean probe, 1/8 in Type K</td><td>cable_tc 20 AWG</td><td>TE-101-1 YE, TE-101-2 RD</td><td>TC1.TC1</td><td>2.65</td></tr>
+<tr><td>W-TE-102</td><td>TE-102</td><td>Inlet air, fast 1/16 in exposed junction</td><td>cable_tc 20 AWG</td><td>TE-102-1 YE, TE-102-2 RD</td><td>TC1.TC2</td><td>2.94</td></tr>
+<tr><td>W-TE-103</td><td>TE-103</td><td>Exhaust air above the hood</td><td>cable_tc 20 AWG</td><td>TE-103-1 YE, TE-103-2 RD</td><td>TC1.TC3</td><td>3.71</td></tr>
+<tr><td>W-TE-104</td><td>TE-104</td><td>Oven box (thermowell)</td><td>cable_tc 20 AWG</td><td>TE-104-1 YE, TE-104-2 RD</td><td>TC1.TC4</td><td>2.75</td></tr>
+<tr><td>W-TE-105</td><td>TE-105</td><td>Firebrick core (through the brick door)</td><td>cable_tc 20 AWG</td><td>TE-105-1 YE, TE-105-2 RD</td><td>TC1.TC5</td><td>2.62</td></tr>
+<tr><td>W-TT-106</td><td>TT-106</td><td>Drum surface IR pyrometer</td><td>cable_sihf 0.75 mm2</td><td>TT-106-1 BN, TT-106-2 BK, TT-106-3 GY, TT-106-4 GNYE</td><td>AIO1.AI1</td><td>2.58</td></tr>
+<tr><td>W-PDT-201</td><td>PDT-201</td><td>Drum pressure drop</td><td>cable_sihf 0.75 mm2</td><td>PDT-201-1 BN, PDT-201-2 BK, PDT-201-3 GY, PDT-201-4 GNYE</td><td>AIO1.AI2</td><td>2.96</td></tr>
+<tr><td>W-PT-202</td><td>PT-202</td><td>Drum suction (reserved channel, no device yet)</td><td>-</td><td>inside the panel</td><td>AIO1.AI3</td><td>-</td></tr>
+<tr><td>W-VT-150</td><td>VT-150</td><td>Crack pickup: accelerometer on the faceplate</td><td>-</td><td>inside the panel</td><td>PC.VT-150</td><td>-</td></tr>
+<tr><td>W-MT-181</td><td>MT-181</td><td>Room air: temperature, humidity, barometric pressure</td><td>-</td><td>inside the panel</td><td>RS485.MT-181</td><td>-</td></tr>
+<tr><td>W-WT-170</td><td>WT-170</td><td>Batch scale: green in, roasted out</td><td>-</td><td>inside the panel</td><td>PC.WT-170</td><td>-</td></tr>
+<tr><td>W-MT-182</td><td>MT-182</td><td>Exhaust humidity (port on the stack, capped)</td><td>-</td><td>inside the panel</td><td>PC.MT-182</td><td>-</td></tr>
+<tr><td>W-AE-160</td><td>AE-160</td><td>Bean colour at the faceplate window</td><td>-</td><td>inside the panel</td><td>PC.AE-160</td><td>-</td></tr>
+<tr><td>W-XE-161</td><td>XE-161</td><td>Bean camera at the faceplate window</td><td>-</td><td>inside the panel</td><td>PC.XE-161</td><td>-</td></tr>
+<tr><td>W-ZS-301</td><td>ZS-301</td><td>Hopper slide gate closed</td><td>cable_mgt 18 AWG</td><td>ZS-301-1 WH, ZS-301-2 WH</td><td>DIO1.DI1</td><td>3.48</td></tr>
+<tr><td>W-ZS-302</td><td>ZS-302</td><td>Cyclone chaff can in place</td><td>cable_mgt 18 AWG</td><td>ZS-302-1 WH, ZS-302-2 WH</td><td>DIO1.DI2</td><td>1.78</td></tr>
+<tr><td>W-ZY-303</td><td>ZY-303</td><td>Drop door open / close (two interposing relays reverse the actuator)</td><td>cable_mgt 18 AWG</td><td>ZY-303-1 WH, ZY-303-2 WH</td><td>DIO1.DO1</td><td>2.69</td></tr>
+<tr><td>W-ZS-303</td><td>ZS-303</td><td>Drop door closed</td><td>cable_mgt 18 AWG</td><td>ZS-303-1 WH, ZS-303-2 WH</td><td>DIO1.DI3</td><td>2.77</td></tr>
+<tr><td>W-TSH-401</td><td>TSH-401</td><td>Oven high limit, own Type K into the FM limit</td><td>cable_tc 20 AWG</td><td>TSH-401-1 YE, TSH-401-2 RD</td><td>HL.TC.TSH-401</td><td>2.74</td></tr>
+<tr><td>W-PDSL-402</td><td>PDSL-402</td><td>Air proving on box depression (Dwyer 1910-00)</td><td>cable_sihf 0.75 mm2</td><td>PDSL-402-1 BN, PDSL-402-2 BK, PDSL-402-3 GY, PDSL-402-4 GNYE</td><td>SAFETY.1</td><td>2.85</td></tr>
+<tr><td>W-TSH-403</td><td>TSH-403</td><td>Flame rollout, manual reset</td><td>cable_mgt 18 AWG</td><td>TSH-403-1 WH, TSH-403-2 WH</td><td>SAFETY.2</td><td>1.66</td></tr>
+<tr><td>W-TSH-404</td><td>TSH-404</td><td>Fan-inlet trip (capillary STB), manual reset</td><td>cable_mgt 18 AWG</td><td>TSH-404-1 WH, TSH-404-2 WH</td><td>SAFETY.3</td><td>2.58</td></tr>
+<tr><td>W-ZSC-405</td><td>ZSC-405</td><td>Firebrick door closed</td><td>cable_sihf 0.75 mm2</td><td>ZSC-405-1 BN, ZSC-405-2 BK, ZSC-405-3 GY, ZSC-405-4 GNYE</td><td>SAFETY.4</td><td>2.96</td></tr>
+<tr><td>W-HS-406</td><td>HS-406</td><td>E-stop, 2 NC channels into the monitored safety relay (0039, 0085)</td><td>cable_sihf 0.75 mm2</td><td>HS-406-1 BN, HS-406-2 BK, HS-406-3 GY, HS-406-4 GNYE</td><td>SAFETY.5</td><td>1.69</td></tr>
+<tr><td>W-TSH-407</td><td>TSH-407</td><td>Exhaust high limit, manual reset: drum or chaff fire</td><td>-</td><td>inside the panel</td><td>SAFETY.6</td><td>not routed (VAR-7)</td></tr>
+<tr><td>W-PSL-408</td><td>PSL-408</td><td>Gas pressure low, manual reset</td><td>-</td><td>inside the panel</td><td>SAFETY.7</td><td>not routed (VAR-7)</td></tr>
+<tr><td>W-PSH-409</td><td>PSH-409</td><td>Gas pressure high, manual reset</td><td>-</td><td>inside the panel</td><td>SAFETY.8</td><td>not routed (VAR-7)</td></tr>
+<tr><td>W-ZSC-410</td><td>ZSC-410</td><td>Faceplate on: gas, drum and agitator stop without it</td><td>-</td><td>inside the panel</td><td>SAFETY.9</td><td>not routed (VAR-7)</td></tr>
+<tr><td>W-HS-411</td><td>HS-411</td><td>E-stop reset button (on the safety relay)</td><td>-</td><td>inside the panel</td><td>SAFETY.10</td><td>not routed (VAR-7)</td></tr>
+<tr><td>W-HS-412</td><td>HS-412</td><td>Burner lockout reset button</td><td>-</td><td>inside the panel</td><td>SAFETY.11</td><td>not routed (VAR-7)</td></tr>
+<tr><td>W-BZ-501</td><td>BZ-501</td><td>Spark igniter high-voltage lead</td><td>cable_ignition HV 7 mm</td><td>BZ-501-1 RD</td><td>FSG.BZ-501</td><td>1.54</td></tr>
+<tr><td>W-BE-502</td><td>BE-502</td><td>Flame rod sense lead</td><td>cable_mgt 18 AWG</td><td>BE-502-1 WH, BE-502-2 WH</td><td>FSG.BE-502</td><td>1.55</td></tr>
+<tr><td>W-XV-503</td><td>XV-503</td><td>Combination gas valve (two-stage)</td><td>cable_mgt 18 AWG</td><td>XV-503-1 WH, XV-503-2 WH</td><td>FSG.XV-503</td><td>1.58</td></tr>
+<tr><td>W-BS-504</td><td>BS-504</td><td>Flame proven / lockout (safeguard alarm contact)</td><td>-</td><td>inside the panel</td><td>DIO1.DI4</td><td>-</td></tr>
+<tr><td>W-JB-505</td><td>JB-505</td><td>Feeder to the ignition box: 24 VAC, call for heat, high fire, lockout</td><td>cable_ctrl7 0.75 mm2</td><td>JB-505-1 BK1, JB-505-2 BK2, JB-505-3 BK3, JB-505-4 BK4, JB-505-5 BK5, JB-505-6 BK6, JB-505-7 GNYE</td><td>FSG.JB-505</td><td>1.60</td></tr>
+<tr><td>W-ZC-601</td><td>ZC-601</td><td>Dilution damper command</td><td>cable_sihf 0.75 mm2</td><td>ZC-601-1 BN, ZC-601-2 BK, ZC-601-3 GY, ZC-601-4 GNYE</td><td>AIO1.AO1</td><td>3.15</td></tr>
+<tr><td>W-ZT-602</td><td>ZT-602</td><td>Dilution damper feedback</td><td>-</td><td>inside the panel</td><td>AIO1.AI4</td><td>-</td></tr>
+<tr><td>W-YC-701</td><td>YC-701</td><td>Start permit to the hardwired air check (0085)</td><td>-</td><td>inside the panel</td><td>DIO1.DO2</td><td>-</td></tr>
+<tr><td>W-YC-702</td><td>YC-702</td><td>High fire (VR8305 second stage): held on while firing, the modulator trims (0097)</td><td>-</td><td>inside the panel</td><td>DIO1.DO3</td><td>-</td></tr>
+<tr><td>W-XCV-506</td><td>XCV-506</td><td>Gas modulation command to the SC11S-B signal conditioner (0097)</td><td>-</td><td>inside the panel</td><td>AIO1.AO2</td><td>-</td></tr>
+<tr><td>W-YC-705</td><td>YC-705</td><td>Call for heat (in series ahead of the burner control, 0085)</td><td>-</td><td>inside the panel</td><td>DIO1.DO4</td><td>-</td></tr>
+<tr><td>W-YC-703</td><td>YC-703</td><td>Agitator run</td><td>-</td><td>inside the panel</td><td>DIO1.DO5</td><td>-</td></tr>
+<tr><td>W-YC-704</td><td>YC-704</td><td>Cooling blower run (VFD run input, 0037)</td><td>-</td><td>inside the panel</td><td>DIO1.DO6</td><td>-</td></tr>
+<tr><td>W-M-801</td><td>M-801</td><td>Drum gearmotor (VFD output)</td><td>cable_vfd 1.5 mm2</td><td>M-801-1 BN, M-801-2 BK, M-801-3 GY, M-801-4 GNYE</td><td>MCC.M-801</td><td>2.41</td></tr>
+<tr><td>W-M-802</td><td>M-802</td><td>Exhaust blower (VFD output)</td><td>cable_vfd90 1.5 mm2</td><td>M-802-1 BK, M-802-2 WH, M-802-3 RD, M-802-4 GN</td><td>MCC.M-802</td><td>2.76</td></tr>
+<tr><td>W-M-803</td><td>M-803</td><td>Cooling blower (VFD output)</td><td>cable_vfd 1.5 mm2</td><td>M-803-1 BN, M-803-2 BK, M-803-3 GY, M-803-4 GNYE</td><td>MCC.M-803</td><td>2.16</td></tr>
+<tr><td>W-M-804</td><td>M-804</td><td>Agitator gearmotor</td><td>cable_power 1.0 mm2</td><td>M-804-1 BN, M-804-2 BU, M-804-3 GNYE</td><td>MCC.M-804</td><td>1.80</td></tr></table></div><p class='src'>Source in the model: controls/wiring.py, cad/cabling.py (routes and cut lengths; the old layout&#x27;s: VAR-7), controls/io_list.py (terminals)</p></section><section id='E-06'><h2><span class='no'>E-06</span> Grounding and bonding plan</h2><pre>Bonding plan (0099): the cord&#x27;s PE -&gt; PE bar -&gt; frame (base_end_rail_front); 168 metal parts bonded through bolted / threaded / clamped joints
+Must bond (11): agitator_gearmotor, burner_manifold, burner_tubes, cooling_fan, drum_gearbox, drum_motor, exhaust_fan, gas_modulator, gas_pipe, ignition_box, oven_shell
+Bonding jumpers needed: none
+Bonded through their own cable&#x27;s PE conductor: none
+Joints through paint (112): star washer under the head or masked faying surfaces at each:
+  post_bracket_b_0 - base_end_rail_front (bolted)
+  corner_plate_0 - base_end_rail_front (bolted)
+  post_bracket_b_2 - base_end_rail_front (bolted)
+  corner_plate_2 - base_end_rail_front (bolted)
+  base_ext_clip_left - base_end_rail_front (bolted)
+  base_ext_clip_right - base_end_rail_front (bolted)
+  post_bracket_b_0 - post_0 (bolted)
+  corner_plate_0 - base_long_rail_left (bolted)
+  caster_0 - corner_plate_0 (bolted)
+  post_bracket_b_2 - post_2 (bolted)
+  corner_plate_2 - base_long_rail_right (bolted)
+  caster_2 - corner_plate_2 (bolted)
+  base_ext_clip_left - base_ext_rail_left (bolted)
+  base_ext_clip_right - base_ext_rail_right (bolted)
+  post_bracket_a_0 - post_0 (bolted)
+  front_rail_clip_0 - post_0 (bolted)
+  deck_corner_leg_0 - post_0 (bolted)
+  post_bracket_a_1 - base_long_rail_left (bolted)
+  corner_plate_1 - base_long_rail_left (bolted)
+  base_tee_1_0 - base_long_rail_left (bolted)
+  base_tee_2_0 - base_long_rail_left (bolted)
+  base_tee_3_0 - base_long_rail_left (bolted)
+  controls_bracket_0 - base_long_rail_left (bolted)
+  controls_bracket_1 - base_long_rail_left (bolted)
+  gas_pipe_bracket - base_long_rail_left (bolted)
+  post_bracket_a_2 - post_2 (bolted)
+  front_rail_clip_1 - post_2 (bolted)
+  deck_corner_leg_2 - post_2 (bolted)
+  air_switch_plate - post_2 (bolted)
+  post_bracket_a_3 - base_long_rail_right (bolted)
+  corner_plate_3 - base_long_rail_right (bolted)
+  base_tee_1_1 - base_long_rail_right (bolted)
+  base_tee_2_1 - base_long_rail_right (bolted)
+  base_tee_3_1 - base_long_rail_right (bolted)
+  cooling_fan_rails - base_ext_rail_left (bolted)
+  ext_corner_plate_0 - base_ext_rail_left (bolted)
+  tray_post_clip_0 - base_ext_rail_left (bolted)
+  ext_corner_plate_2 - base_ext_rail_right (bolted)
+  tray_post_clip_1 - base_ext_rail_right (bolted)
+  front_rail_clip_0 - deck_end_rail_front (bolted)
+  deck_corner_leg_0 - deck_corner_0 (clamped)
+  post_bracket_a_1 - post_1 (bolted)
+  corner_plate_1 - base_end_rail_rear (bolted)
+  caster_1 - corner_plate_1 (bolted)
+  base_tee_1_0 - base_cross_1 (bolted)
+  base_tee_2_0 - base_cross_2 (bolted)
+  base_tee_3_0 - base_cross_3 (bolted)
+  gas_pipe_bracket - gas_pipe (clamped)
+  deck_corner_leg_2 - deck_corner_2 (clamped)
+  post_bracket_a_3 - post_3 (bolted)
+  caster_3 - corner_plate_3 (bolted)
+  cooling_fan - cooling_fan_rails (bolted)
+  ext_corner_plate_0 - base_ext_end_rail (bolted)
+  caster_4 - ext_corner_plate_0 (bolted)
+  tray_post_clip_0 - tray_post_0 (bolted)
+  caster_5 - ext_corner_plate_2 (bolted)
+  tray_post_clip_1 - tray_post_1 (bolted)
+  front_shelf_plate - deck_end_rail_front (bolted)
+  deck_corner_0 - deck_long_rail_left (bolted)
+  post_bracket_b_1 - post_1 (bolted)
+  deck_corner_leg_1 - post_1 (bolted)
+  post_bracket_b_3 - base_end_rail_rear (bolted)
+  oven_post_0 - base_cross_1 (bolted)
+  oven_post_2 - base_cross_1 (bolted)
+  oven_post_1 - base_cross_2 (bolted)
+  oven_post_3 - base_cross_2 (bolted)
+  deck_corner_2 - deck_long_rail_right (bolted)
+  deck_corner_leg_3 - post_3 (bolted)
+  cooling_plenum - front_shelf_plate (clamped)
+  agitator_gearmotor - front_shelf_plate (screwed)
+  cable_tray_power - deck_long_rail_left (bolted)
+  deck_corner_1 - deck_long_rail_left (bolted)
+  deck_tee_1_0 - deck_long_rail_left (bolted)
+  station_post - deck_long_rail_left (bolted)
+  cable_tray_signal - deck_long_rail_right (bolted)
+  deck_corner_3 - deck_long_rail_right (bolted)
+  deck_tee_1_1 - deck_long_rail_right (bolted)
+  cyclone_bracket_1 - deck_long_rail_right (bolted)
+  limit_box_strap - deck_long_rail_right (bolted)
+  cable_posts - cable_tray_power (bolted)
+  deck_corner_1 - deck_end_rail_rear (bolted)
+  deck_tee_1_0 - deck_cross_1 (bolted)
+  faceplate_switch_strap - station_post (bolted)
+  handle_upright_foot_0 - deck_end_rail_rear (bolted)
+  handle_upright_foot_1 - deck_end_rail_rear (bolted)
+  drum_deck_plate - deck_cross_1 (bolted)
+  rear_deck_plate - deck_cross_1 (bolted)
+  handle_upright_foot_0 - handle_upright_0 (bolted)
+  handle_upright_foot_1 - handle_upright_1 (bolted)
+  drive_stand - drum_deck_plate (bolted)
+  drum_deck_standoffs - drum_deck_plate (bolted)
+  housing_foot_0 - drum_deck_plate (bolted)
+  housing_foot_1 - drum_deck_plate (bolted)
+  housing_foot_2 - drum_deck_plate (bolted)
+  housing_foot_3 - drum_deck_plate (bolted)
+  ignition_box_hanger - drum_deck_plate (bolted)
+  exhaust_fan - rear_deck_plate (bolted)
+  burner_rail - oven_shell (screwed)
+  drive_pedestal_bearing - drive_stand (bolted)
+  drive_torque_arm - drive_stand (screwed)
+  drive_guard - drive_stand (screwed)
+  ignition_box_hanger - ignition_box (rivet)
+  secondary_air_shutter - oven_shell (screwed)
+  rollout_switch - oven_shell (screwed)
+  air_switch_tap - oven_shell (threaded_pipe)
+  burner_blank - oven_shell (screwed)
+  dilution_damper - oven_shell (threaded_pipe)
+  oven_thermowells - oven_shell (threaded_pipe)
+  hot_air_duct - oven_shell (clamped)
+  oven_shell - hot_subplate (bolted)
+  ignition_box_lid - ignition_box (screwed)
+  chaff_can_shield - hot_subplate (bolted)
+Metal not reached (69, no electrical equipment: no bond needed, listed for the reviewer): agitator_arms, agitator_hub, agitator_shaft, bearing_front, bearing_rear, chaff_can, chaff_drawer, cooling_mesh_basket, cooling_tray, cooling_tray_splices, discharge_spout, door_switch_key, drop_chute, drop_door, drop_door_hinge, drop_door_lever, drum_hub, drum_paddle_centre_0, drum_paddle_centre_1, drum_paddle_centre_2, drum_paddle_collar_0, drum_paddle_collar_1, drum_paddle_outer_0, drum_paddle_outer_1, drum_paddle_outer_2, drum_paddle_outer_3, drum_paddle_post_0, drum_paddle_post_1, drum_paddle_post_2, drum_paddle_post_3, drum_paddle_post_4, drum_paddle_post_5, drum_paddle_post_6, drum_paddle_post_7, drum_paddle_ribbon_0, drum_paddle_ribbon_1, drum_paddle_ribbon_2, drum_paddle_ribbon_3, drum_paddle_shovel_0, drum_paddle_shovel_1, drum_paddle_shovel_2, drum_paddle_shovel_3, drum_paddle_spider_0, drum_paddle_spider_1, drum_perf_disc, drum_pipe, drum_rear_plate, drum_rear_seal_ring_0, drum_rear_seal_ring_1, drum_rear_seal_ring_2, drum_shaft, faceplate_knobs, firebrick_door, firebrick_rails, hopper, hopper_gate_blade, hopper_gate_guide, housing_rod_spacers, housing_shell, oven_baffle, oven_liner, push_handle, secondary_air_slot, shaft_face_seal, shaft_seal_collar, sight_glass_bezel, sight_glass_spacer, tray_gate, trier</pre><p class='src'>Source in the model: controls/bonding.py: the joint table from the frame, NEC 250.4, 250.104(B)</p></section><section id='G-01'><h2><span class='no'>G-01</span> Gas train P&amp;ID</h2><div class='dwg'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 420" width="1180" height="420" font-family="sans-serif"><rect width="1180" height="420" fill="#fff"/>
 <rect x="20" y="130" width="110" height="80" rx="8" fill="#f3f3f3" stroke="#888"/>
 <text x="75" y="152" font-size="11" text-anchor="middle" font-weight="bold">40 lb LP x2</text>
 <text x="75" y="166" font-size="10" text-anchor="middle" font-weight="normal">MEGR-253HP</text>

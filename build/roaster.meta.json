@@ -15480,6 +15480,14 @@
    "note": "drives back-plate mounted beside the rails"
   },
   {
+   "name": "Panel devices fit the enclosure's back plate",
+   "value": 216.21621621621622,
+   "unit": "% of the plate's height",
+   "limit": "<= 100 %",
+   "passed": false,
+   "note": "needs 456 x 672 mm, plate 412 x 311 mm; split: power box 427 x 407 mm, control box 456 x 265 mm (0099)"
+  },
+  {
    "name": "drum_deck_plate: bending at the transport factor (plate model)",
    "value": 12.40968705260037,
    "unit": "x vs yield",
