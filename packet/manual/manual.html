@@ -1,0 +1,200 @@
+<h3>Installation</h3>
+<p>Install per the fuel gas code in force (IFGC / NFPA 54), the electrical code (NEC) and these instructions. A licensed gas</p>
+<p>fitter makes the gas connection; a licensed electrician provides the circuit and receptacle.</p>
+<h4>1. Location</h4>
+<ol>
+<li>Indoors, on a level noncombustible floor, away from drafts, with the operator side clear for the drop door and cooling tray.</li>
+<li>Clearances to combustible construction: until the clearance test (D-03) sets them, keep 18 in at the sides and back and keep the stack clearances its vent listing requires. Mark the tested values on the rating plate.</li>
+<li>Lock the casters. Lift the stack, hopper and cooling vent riser onto the machine after moving it.</li>
+</ol>
+<h4>2. Venting (combustion products and roast exhaust)</h4>
+<ol>
+<li>The exhaust blower pushes the gases out, so the vent runs under positive pressure: use a vent listed for it (UL 1738 special gas vent, stainless, sealed joints), 5 in and 5 in to suit the stacks.</li>
+<li>Terminate outdoors, away from doors, windows and air intakes as the fuel gas code requires (IFGC 503.8). Never into a garage, attic or another flue.</li>
+<li>Provide make-up air for the 53 SCFM roast exhaust and the cooling air, and fit a carbon monoxide alarm in the room.</li>
+</ol>
+<h4>3. Gas supply</h4>
+<ol>
+<li>Supply pressure at the appliance inlet: natural gas 5-7 in W.C., propane 11 in W.C.; never above 1/2 psi (the combination valve&#x27;s limit).</li>
+<li>Building side: a listed manual shutoff, a union and a sediment trap ahead of the connector.</li>
+<li>Connect with the listed connector kit with its quick disconnect (Dormont 1650KITCF48). Anchor the restraining cable to the wall so the connector can&#x27;t be strained when the machine moves.</li>
+<li>Propane: confirm the orifices are #56 and the valve has its propane spring (kit 396021); natural gas: #49, factory spring.</li>
+<li>Leak test every joint before lighting (gas procedure section 1).</li>
+</ol>
+<h4>4. Electrical</h4>
+<ol>
+<li>Supply: 240 V 3-phase 60 Hz, a 30 A 3-pole branch circuit, NEMA L15-30 receptacle (or as the cord&#x27;s plug), grounded. No neutral is used.</li>
+<li>On a high-leg delta supply, meter and label the high leg (about 208 V to ground). The machine uses no neutral and no line-to-ground voltage, so any leg may be L1, L2 or L3 (E-101 note 3).</li>
+<li>Ground-fault protection: where the code requires it on this receptacle, measure the drives&#x27; leakage first (D-03).</li>
+</ol>
+<h4>5. Commissioning</h4>
+<p>Run every test on sheet D-03 and record the results before the first roast.</p><h3>Operation</h3><h3>Operating procedures (DOC-5)</h3>
+<p>Each step follows what the controller does (<code>controls/controller.py</code>) and the decisions cited. Numbers are the twin&#x27;s</p>
+<p>until the real machine is calibrated (TWIN-2).</p>
+<h4>Before the first fire of the day</h4>
+<ol>
+<li><b>Site:</b></li>
+</ol>
+<ul>
+<li>level the cart and lock all six casters;</li>
+<li>check the clearances on the rating plate (18 in until the clearance test sets them);</li>
+<li>run the stack outdoors or to the approved vent (research 13 §2.3).</li>
+</ul>
+<ol>
+<li><b>Power (0100):</b> plug the one cord into the 240 V 3-phase 30 A receptacle (NEMA L15-30). Close the panel&#x27;s main disconnect Q1.</li>
+<li><b>Gas (0032, <code>procedures/gas-train.md</code>):</b></li>
+</ol>
+<ul>
+<li>put the propane cylinders outdoors, upright, on the auto-changeover. Use 40 lb cylinders below about 45 °F;</li>
+<li>connect the hose at the quick-disconnect and open the T-203 ball valve;</li>
+<li>leak-check any joint broken since the last use.</li>
+</ul>
+<ol>
+<li><b>Housekeeping:</b> empty the chaff can and the cooling-tray chaff drawer. Check that the cyclone and hood are clean (fire, 0040).</li>
+<li><b>Fire kit:</b> fill the quench sprayer and keep it at the roaster.</li>
+<li><b>Firebrick door</b> closed (its switch is in the gas string).</li>
+</ol>
+<h4>Warm-up (about 30 min, 0030)</h4>
+<ol>
+<li><b>Start.</b> The controller runs:</li>
+</ol>
+<ul>
+<li><b>PURGE:</b> fan off for a moment to check the air switch is open, then 30 s of proven air on the hardware timer;</li>
+<li><b>IGNITE:</b> the Fenwal 35-60 purges another 15 s, sparks, and proves flame within 4 s;</li>
+<li><b>PREHEAT:</b> inlet soak at 275 °C (5 lb profile; 230 °C for 1 lb).</li>
+</ul>
+<ol>
+<li><b>READY:</b> comes on once the exhaust settles (under 1 °C/min over 5 min, minimum 10 min). That takes about 32 min from cold. Charging earlier gives a slow first batch.</li>
+<li><b>Ignition failure:</b> goes to FAULT, and the lockout relay holds the gas off, even through a power cut. Find the cause, then press the lockout reset button. It purges again on restart. Don&#x27;t keep resetting: twice, then call a technician.</li>
+</ol>
+<h4>Roasting</h4>
+<ol>
+<li><b>Charge:</b> with READY on, press charge and load the green beans through the hopper. The inlet follows the profile:</li>
+</ol>
+<p>   | Batch | Inlet profile |</p>
+<p>   |---|---|</p>
+<p>   | 5 lb | 290 → 280 °C |</p>
+<p>   | 3 lb | 290 → 270 °C |</p>
+<p>   | 1 lb | 190 → 290 °C (rising) |</p>
+<ol>
+<li><b>Watch the bean temperature and RoR in Artisan.</b> Typical 5 lb timings on a soaked machine:</li>
+</ol>
+<ul>
+<li>turning point ~73 °C;</li>
+<li>first crack ~8 min;</li>
+<li>drop at the target colour.</li>
+</ul>
+<ol>
+<li><b>Drop:</b> open the drop door. Beans go down the chute into the cooling tray. Start the agitator and cooling blower; the tray cools 5 lb in about 1–2 min (0035).</li>
+<li><b>Next batch:</b> the controller returns to READY. Charge when it shows READY again. The first 2–3 batches of a day run a little long while the machine soaks (PHY-6).</li>
+</ol>
+<h4>Alarms</h4>
+<div class='wrap'><table><tr><th>Alarm</th><th>What the machine does</th><th>What you do</th></tr><tr><td><b>Fault</b>: inlet / bean / oven over limit, open thermocouple, air or flame lost</td><td>Gas off; blower and drum keep running</td><td>Find the cause, reset</td></tr><tr><td><b>Fire</b>: exhaust above inlet, or the FIRE button (0040)</td><td>Gas off, <b>blower off</b>, drum turning</td><td>See below</td></tr><tr><td><b>E-stop</b> (0039)</td><td>Gas off; drum and agitator stop by wire; blowers keep running</td><td>Clear the cause, release, reset</td></tr></table></div>
+<p>For a high limit, rollout or fan-inlet trip, find the cause before pressing the device&#x27;s manual reset.</p>
+<p><b>Fire (0040):</b></p>
+<ul>
+<li>don&#x27;t open the drop door, drum or chaff can;</li>
+<li>spray in short bursts through the quench port while the drum turns.</li>
+</ul>
+<h4>Shutdown</h4>
+<ol>
+<li><b>Stop.</b> The controller goes to COOL: burner off, blower and drum running until the inlet and exhaust are below 60 °C, then OFF.</li>
+<li><b>Gas:</b> close the T-203 and the cylinder valves. Disconnect the hose.</li>
+<li><b>Clean-out:</b> empty the chaff can and drawer. Brush the cooling-tray screen once it&#x27;s cool.</li>
+</ol>
+<h4>Fuel swap (LP ↔ NG)</h4>
+<p>Follow <code>procedures/gas-train.md</code> §3 (orifices #56 ↔ #48, VR8305 conversion kit, pressure check).</p>
+<h4>Travel packing (0022, 0024)</h4>
+<ol>
+<li><b>Wait until cold.</b> All TCs below 40 °C. The heat network puts touchable parts at room temperature after cool-down.</li>
+<li><b>Gas:</b> cylinders off the cart, valves closed and capped, strapped upright in the open bed, never in the enclosed trailer (research 13 §3.4).</li>
+<li><b>Lift off and stow:</b> the stack, hopper and hopper chute, fan-inlet duct and its wrap, the cyclone&#x27;s chaff can, the cooling tray and agitator arms, and the drop chute. These are the parts marked <code>removable_for_travel</code>.</li>
+<li><b>Secure:</b> lock the casters, then strap the cart down at the four tie-down points (CAD-62, to be added).</li>
+<li><b>Unpacking:</b> reverse order, then do the leak check and pressure check before the first fire.</li>
+</ol><h3>Gas procedures</h3><h3>Gas train: leak test, pressure checks and fuel changeover (GAS-4, GAS-5)</h3>
+<p>Numbers come from <code>roaster-twin gas</code> (decision 0032). Re-run it after any change to the burner input, the tube</p>
+<p>count or the gas settings.</p>
+<p>Have a licensed gas fitter do or check the first installation, any fuel conversion, and the work at the building side</p>
+<p>of the QD. This procedure is for the cart&#x27;s own train.</p>
+<h4>Test points (from the supply side to the burner)</h4>
+<div class='wrap'><table><tr><th>Tap</th><th>Where</th><th>Reads</th></tr><tr><td>PT-1</td><td>Jomar T-203 ⅛ in side tap</td><td>supply at the cart (QD inlet)</td></tr><tr><td>PT-2</td><td>VR8305 inlet tap (⅛ NPT, 3/16 in Allen plug)</td><td>valve inlet</td></tr><tr><td>PT-3</td><td>VR8305 outlet tap</td><td>regulated valve outlet</td></tr><tr><td>PT-4</td><td>tapped cap at the manifold&#x27;s far end</td><td>manifold: what the orifices see</td></tr></table></div>
+<p>Use a digital manometer good to 0.1 in WC (research 06). Open one tap at a time and re-plug it with LP-rated</p>
+<p>thread sealant, not PTFE tape (68-0109).</p>
+<h4>1. Leak test (after assembly, after any joint is broken, and yearly)</h4>
+<ol>
+<li><b>Close everything.</b> Close the T-203 and turn the VR8305 knob to OFF.</li>
+<li><b>Pressurise the inlet side.</b> Connect the hose at the QD and open the cylinder (or the building valve).</li>
+<li><b>Hold test on the inlet side:</b></li>
+</ol>
+<ul>
+<li>put the manometer on PT-1;</li>
+<li>open the T-203, then close the supply at the cylinder or building valve;</li>
+<li>the reading must not fall over 10 min (temperature drift &lt; 0.1 in WC).</li>
+</ul>
+<ol>
+<li><b>Inlet-side joints:</b></li>
+</ol>
+<ul>
+<li>with the T-203 open, put leak-detector solution (not soap with ammonia or chlorine) on every joint from the QD to the VR8305 inlet: QD plug, T-203 ends, tee, drip cap, union, inlet bushing.</li>
+</ul>
+<ol>
+<li><b>Downstream joints (needs ignition):</b></li>
+</ol>
+<ul>
+<li>with the burner lit through the flame safeguard&#x27;s sequence, check the outlet bushing, the nipple to the manifold, the manifold, the spuds and PT-4&#x27;s cap the same way.</li>
+</ul>
+<ol>
+<li><b>Any bubbles:</b> shut off, depressurise, remake the joint, and repeat from 3.</li>
+</ol>
+<h4>2. Pressure check at commissioning (both fuels)</h4>
+<p>Targets at full fire. Record each one.</p>
+<div class='wrap'><table><tr><th></th><th>LP</th><th>NG</th></tr><tr><td>PT-1 supply, static / firing</td><td>~11 / ≥ 10.9</td><td>5–7 / ≥ 4.9</td></tr><tr><td>PT-3 VR8305 outlet</td><td><b>9.5</b> (set)</td><td><b>3.5</b></td></tr><tr><td>PT-4 manifold</td><td>~9.5</td><td>~3.5</td></tr><tr><td>Orifices</td><td>#56</td><td>#49</td></tr></table></div>
+<p>All pressures are in in WC.</p>
+<ol>
+<li><b>Set the regulator:</b> at full fire, adjust the VR8305&#x27;s regulator screw (under the cap) to the PT-3 value.</li>
+<li><b>Check the regulator has headroom:</b> PT-2 should sit at least 1 in WC above PT-3. If it doesn&#x27;t, the supply is too low:</li>
+</ol>
+<ul>
+<li>LP: check the changeover&#x27;s second stage and the hose;</li>
+<li>NG: check the building supply.</li>
+</ul>
+<ol>
+<li><b>Low fire:</b> the VR8305&#x27;s low stage (HI terminal off) is the low fire. Confirm a stable flame and the CO with the combustion analyzer (analyzer_rental in the catalogue). (0102: no needle valve or modulator.) Check the VR8305 monthly: it is designed for 3-4 cycles an hour and this machine cycles more (Resideo 69-1226).</li>
+<li><b>Check the orifice coefficient</b> (0.75 is an [assumed] value). Clock the input from the fuel use:</li>
+</ol>
+<ul>
+<li>LP: weigh the cylinder over 10 min of full fire; expect 39k BTU/h ≈ 0.43 gal/h ≈ 0.8 kg/h;</li>
+<li>NG: time the gas meter.</li>
+</ul>
+<p>   If the input is more than 5 % off, change the orifice drill by one size, or put the measured Cd in</p>
+<p>   <code>GasSpec.orifice_cd</code> and re-run <code>roaster-twin gas</code>.</p>
+<h4>3. Fuel changeover (LP ↔ NG)</h4>
+<p>Orifice and regulator spring are a matched pair: never change one without the other. Label the manifold with the</p>
+<p>fuel it is set for.</p>
+<ol>
+<li><b>Shut down and isolate:</b></li>
+</ol>
+<ul>
+<li>shut down and cool;</li>
+<li>close the T-203 and disconnect the hose at the QD;</li>
+<li>isolate power to the flame safeguard.</li>
+</ul>
+<ol>
+<li><b>Change the orifices:</b> swap the three spuds (LP #56 ↔ NG #48), and leave the blanked fourth position plugged.</li>
+<li><b>Change the regulator spring:</b> fit the VR8305 conversion kit (396021 NG → LP for the Q-suffix valve, per Resideo 69-1226 Table 4; 393691 is for the H/K/M suffixes. LP → NG: check 69-1226 for the Q valve&#x27;s kit (0102) and its label.</li>
+<li><b>Swap the hose:</b> LP hose to the changeover regulator, or the building&#x27;s NG appliance connector.</li>
+<li><b>Re-test:</b> leak test (§1), then the pressure check (§2) with the new targets.</li>
+<li><b>Re-check the flame:</b> inshot primary air is fixed, so confirm a clean blue flame at full and low fire with the analyzer.</li>
+</ol>
+<h4>4. Cylinders (LP)</h4>
+<ul>
+<li><b>Size:</b> use <b>40 lb</b> cylinders on the MEGR-253HP auto-changeover; it draws from one at a time. A 40 lb cylinder</li>
+</ul>
+<p>  holds full fire down to about 26 °F until it is 20 % full; a 20 lb cylinder needs about 68 °F at 20 % full</p>
+<p>  (<code>roaster-twin gas</code>).</p>
+<ul>
+<li><b>Placement:</b> cylinders stay outdoors, upright, off the cart while roasting (0004, 0019).</li>
+<li><b>Transport:</b> valves closed and capped, strapped, never in the enclosed trailer (research 13 §3.4).</li>
+</ul><h3>Maintenance</h3>
+<p>Shut off the gas at the manual valve and unplug the machine before opening any panel or the oven.</p>
+<div class='wrap'><table><tr><th>Interval</th><th>Task</th></tr><tr><td>Every batch</td><td>Empty the chaff can before it is 3/4 full.</td></tr><tr><td>Daily</td><td>Brush the cooling tray floor and the chaff drawer. Check the cyclone&#x27;s cone and tip are clear.</td></tr><tr><td>Weekly</td><td>Clean the drum&#x27;s inside through the front; check the faceplate gasket and the sight glass purge slot.</td></tr><tr><td>Monthly</td><td>Operational check of the gas valve (Resideo 69-1226: this machine cycles more than 3-4 times an hour). Test the e-stop, both door switches, the air switch (stop the blower while firing) and the lockout reset.</td></tr><tr><td>Quarterly</td><td>Unbolt and clean the cyclone (its flanges and gasket tape come apart), the exhaust spool and the stack foot.</td></tr><tr><td>Yearly</td><td>Gas leak test (gas procedure section 1); combustion test (CO); check each limit controller trips at its setting; check every bonding connection.</td></tr></table></div>

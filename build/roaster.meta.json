@@ -27,8 +27,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 14.7,
-   "frame_stress_mpa": 21.6,
+   "frame_sf": 14.74,
+   "frame_stress_mpa": 21.5,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -62,8 +62,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.59,
-   "frame_stress_mpa": 36.9,
+   "frame_sf": 7.83,
+   "frame_stress_mpa": 40.5,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -95,10 +95,10 @@
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 20.0,
+   "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.24,
-   "frame_stress_mpa": 43.8,
+   "frame_sf": 6.75,
+   "frame_stress_mpa": 46.9,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -132,8 +132,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.79,
-   "frame_stress_mpa": 36.1,
+   "frame_sf": 8.53,
+   "frame_stress_mpa": 37.2,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -165,10 +165,10 @@
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 20.0,
+   "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 26.61,
-   "frame_stress_mpa": 11.9,
+   "frame_sf": 25.99,
+   "frame_stress_mpa": 12.2,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -200,10 +200,10 @@
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 20.0,
+   "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 27.82,
-   "frame_stress_mpa": 11.4,
+   "frame_sf": 27.15,
+   "frame_stress_mpa": 11.7,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -237,8 +237,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 26.4,
-   "frame_stress_mpa": 12.0,
+   "frame_sf": 24.04,
+   "frame_stress_mpa": 13.2,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -270,10 +270,10 @@
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 20.5,
+   "surface_temp_c": 20.4,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.75,
-   "frame_stress_mpa": 36.2,
+   "frame_sf": 8.19,
+   "frame_stress_mpa": 38.7,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -307,8 +307,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 6.15,
-   "frame_stress_mpa": 51.5,
+   "frame_sf": 5.63,
+   "frame_stress_mpa": 56.3,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -340,10 +340,10 @@
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 21.8,
+   "surface_temp_c": 21.9,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.45,
-   "frame_stress_mpa": 37.5,
+   "frame_sf": 8.56,
+   "frame_stress_mpa": 37.0,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -375,10 +375,10 @@
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 21.2,
+   "surface_temp_c": 21.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 5.82,
-   "frame_stress_mpa": 54.5,
+   "frame_sf": 5.8,
+   "frame_stress_mpa": 54.7,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -634,7 +634,7 @@
    "mass_items": [],
    "catalog": "frame_angle",
    "group": "cart_base",
-   "surface_temp_c": 20.9,
+   "surface_temp_c": 21.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "local metal supplier",
    "cat_model": "A36 angle",
@@ -666,7 +666,7 @@
    "mass_items": [],
    "catalog": "frame_angle",
    "group": "cart_base",
-   "surface_temp_c": 20.9,
+   "surface_temp_c": 21.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "local metal supplier",
    "cat_model": "A36 angle",
@@ -762,7 +762,7 @@
    "mass_items": [],
    "catalog": "frame_angle",
    "group": "cart_base",
-   "surface_temp_c": 20.6,
+   "surface_temp_c": 20.7,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "local metal supplier",
    "cat_model": "A36 angle",
@@ -918,7 +918,7 @@
     110.0,
     161.9
    ],
-   "mass_kg": 0.28,
+   "mass_kg": 0.29,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_base",
@@ -988,8 +988,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 16.54,
-   "frame_stress_mpa": 19.2,
+   "frame_sf": 15.06,
+   "frame_stress_mpa": 21.0,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1023,8 +1023,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 19.4,
-   "frame_stress_mpa": 16.3,
+   "frame_sf": 20.07,
+   "frame_stress_mpa": 15.8,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1058,8 +1058,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 29.09,
-   "frame_stress_mpa": 10.9,
+   "frame_sf": 30.11,
+   "frame_stress_mpa": 10.5,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1205,7 +1205,7 @@
    "evidence": "Service Caster SCC-SS316TTL20S514-PPUB product page: wheel 127 x 31.8, mounting height 155.6, plate 92.1 x 63.5, bolts 76.2 x 44.45 (data/part_dimensions.json 'caster')",
    "material": "steel",
    "source": "buy",
-   "note": "5 in total-lock plate caster, zinc-plated (0045; was Service Caster SS316, same plate and height; upgrade: Colson 2-series)",
+   "note": "5 in total-lock plate caster, NSF/ANSI 2 (0106: Pegasus P12S-URP050K-12-TB; upgrade: Colson 2.05456.944 BRK4 FSI, 304, same plate, 1.6 mm taller)",
    "design_temp_c": null,
    "bbox_mm": [
     43.7,
@@ -1226,10 +1226,10 @@
    "catalog": "caster",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "Service Caster",
-   "cat_model": "SCC-TTL20S514-SPUS",
-   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
-   "cat_usd": 55.89,
+   "cat_maker": "Pegasus",
+   "cat_model": "P12S-URP050K-12-TB",
+   "cat_desc": "5 x 1-1/4 in total-lock caster, red urethane, 330 lb, 6-3/16 in high, bolt spacing 1-3/4 x 3-1/16 in; NSF per Zoro's listing only (NSF/ANSI 4 5.22 needs NSF/ANSI 2: confirm on info.nsf.org, else take the Colson FSI). Replaces Service Caster SCC-TTL20S514-SPUS, which has no NSF listing (0106)",
+   "cat_usd": 21.35,
    "cat_verified": false
   },
   "caster_wheel_0": {
@@ -1263,10 +1263,10 @@
    "catalog": "caster",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "Service Caster",
-   "cat_model": "SCC-TTL20S514-SPUS",
-   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
-   "cat_usd": 55.89,
+   "cat_maker": "Pegasus",
+   "cat_model": "P12S-URP050K-12-TB",
+   "cat_desc": "5 x 1-1/4 in total-lock caster, red urethane, 330 lb, 6-3/16 in high, bolt spacing 1-3/4 x 3-1/16 in; NSF per Zoro's listing only (NSF/ANSI 4 5.22 needs NSF/ANSI 2: confirm on info.nsf.org, else take the Colson FSI). Replaces Service Caster SCC-TTL20S514-SPUS, which has no NSF listing (0106)",
+   "cat_usd": 21.35,
    "cat_verified": false
   },
   "caster_1": {
@@ -1279,7 +1279,7 @@
    "evidence": "Service Caster SCC-SS316TTL20S514-PPUB product page: wheel 127 x 31.8, mounting height 155.6, plate 92.1 x 63.5, bolts 76.2 x 44.45 (data/part_dimensions.json 'caster')",
    "material": "steel",
    "source": "buy",
-   "note": "5 in total-lock plate caster, zinc-plated (0045; was Service Caster SS316, same plate and height; upgrade: Colson 2-series)",
+   "note": "5 in total-lock plate caster, NSF/ANSI 2 (0106: Pegasus P12S-URP050K-12-TB; upgrade: Colson 2.05456.944 BRK4 FSI, 304, same plate, 1.6 mm taller)",
    "design_temp_c": null,
    "bbox_mm": [
     956.5,
@@ -1300,10 +1300,10 @@
    "catalog": "caster",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "Service Caster",
-   "cat_model": "SCC-TTL20S514-SPUS",
-   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
-   "cat_usd": 55.89,
+   "cat_maker": "Pegasus",
+   "cat_model": "P12S-URP050K-12-TB",
+   "cat_desc": "5 x 1-1/4 in total-lock caster, red urethane, 330 lb, 6-3/16 in high, bolt spacing 1-3/4 x 3-1/16 in; NSF per Zoro's listing only (NSF/ANSI 4 5.22 needs NSF/ANSI 2: confirm on info.nsf.org, else take the Colson FSI). Replaces Service Caster SCC-TTL20S514-SPUS, which has no NSF listing (0106)",
+   "cat_usd": 21.35,
    "cat_verified": false
   },
   "caster_wheel_1": {
@@ -1337,10 +1337,10 @@
    "catalog": "caster",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "Service Caster",
-   "cat_model": "SCC-TTL20S514-SPUS",
-   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
-   "cat_usd": 55.89,
+   "cat_maker": "Pegasus",
+   "cat_model": "P12S-URP050K-12-TB",
+   "cat_desc": "5 x 1-1/4 in total-lock caster, red urethane, 330 lb, 6-3/16 in high, bolt spacing 1-3/4 x 3-1/16 in; NSF per Zoro's listing only (NSF/ANSI 4 5.22 needs NSF/ANSI 2: confirm on info.nsf.org, else take the Colson FSI). Replaces Service Caster SCC-TTL20S514-SPUS, which has no NSF listing (0106)",
+   "cat_usd": 21.35,
    "cat_verified": false
   },
   "caster_2": {
@@ -1353,7 +1353,7 @@
    "evidence": "Service Caster SCC-SS316TTL20S514-PPUB product page: wheel 127 x 31.8, mounting height 155.6, plate 92.1 x 63.5, bolts 76.2 x 44.45 (data/part_dimensions.json 'caster')",
    "material": "steel",
    "source": "buy",
-   "note": "5 in total-lock plate caster, zinc-plated (0045; was Service Caster SS316, same plate and height; upgrade: Colson 2-series)",
+   "note": "5 in total-lock plate caster, NSF/ANSI 2 (0106: Pegasus P12S-URP050K-12-TB; upgrade: Colson 2.05456.944 BRK4 FSI, 304, same plate, 1.6 mm taller)",
    "design_temp_c": null,
    "bbox_mm": [
     43.7,
@@ -1374,10 +1374,10 @@
    "catalog": "caster",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "Service Caster",
-   "cat_model": "SCC-TTL20S514-SPUS",
-   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
-   "cat_usd": 55.89,
+   "cat_maker": "Pegasus",
+   "cat_model": "P12S-URP050K-12-TB",
+   "cat_desc": "5 x 1-1/4 in total-lock caster, red urethane, 330 lb, 6-3/16 in high, bolt spacing 1-3/4 x 3-1/16 in; NSF per Zoro's listing only (NSF/ANSI 4 5.22 needs NSF/ANSI 2: confirm on info.nsf.org, else take the Colson FSI). Replaces Service Caster SCC-TTL20S514-SPUS, which has no NSF listing (0106)",
+   "cat_usd": 21.35,
    "cat_verified": false
   },
   "caster_wheel_2": {
@@ -1411,10 +1411,10 @@
    "catalog": "caster",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "Service Caster",
-   "cat_model": "SCC-TTL20S514-SPUS",
-   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
-   "cat_usd": 55.89,
+   "cat_maker": "Pegasus",
+   "cat_model": "P12S-URP050K-12-TB",
+   "cat_desc": "5 x 1-1/4 in total-lock caster, red urethane, 330 lb, 6-3/16 in high, bolt spacing 1-3/4 x 3-1/16 in; NSF per Zoro's listing only (NSF/ANSI 4 5.22 needs NSF/ANSI 2: confirm on info.nsf.org, else take the Colson FSI). Replaces Service Caster SCC-TTL20S514-SPUS, which has no NSF listing (0106)",
+   "cat_usd": 21.35,
    "cat_verified": false
   },
   "caster_3": {
@@ -1427,7 +1427,7 @@
    "evidence": "Service Caster SCC-SS316TTL20S514-PPUB product page: wheel 127 x 31.8, mounting height 155.6, plate 92.1 x 63.5, bolts 76.2 x 44.45 (data/part_dimensions.json 'caster')",
    "material": "steel",
    "source": "buy",
-   "note": "5 in total-lock plate caster, zinc-plated (0045; was Service Caster SS316, same plate and height; upgrade: Colson 2-series)",
+   "note": "5 in total-lock plate caster, NSF/ANSI 2 (0106: Pegasus P12S-URP050K-12-TB; upgrade: Colson 2.05456.944 BRK4 FSI, 304, same plate, 1.6 mm taller)",
    "design_temp_c": null,
    "bbox_mm": [
     956.5,
@@ -1448,10 +1448,10 @@
    "catalog": "caster",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "Service Caster",
-   "cat_model": "SCC-TTL20S514-SPUS",
-   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
-   "cat_usd": 55.89,
+   "cat_maker": "Pegasus",
+   "cat_model": "P12S-URP050K-12-TB",
+   "cat_desc": "5 x 1-1/4 in total-lock caster, red urethane, 330 lb, 6-3/16 in high, bolt spacing 1-3/4 x 3-1/16 in; NSF per Zoro's listing only (NSF/ANSI 4 5.22 needs NSF/ANSI 2: confirm on info.nsf.org, else take the Colson FSI). Replaces Service Caster SCC-TTL20S514-SPUS, which has no NSF listing (0106)",
+   "cat_usd": 21.35,
    "cat_verified": false
   },
   "caster_wheel_3": {
@@ -1485,10 +1485,10 @@
    "catalog": "caster",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "Service Caster",
-   "cat_model": "SCC-TTL20S514-SPUS",
-   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
-   "cat_usd": 55.89,
+   "cat_maker": "Pegasus",
+   "cat_model": "P12S-URP050K-12-TB",
+   "cat_desc": "5 x 1-1/4 in total-lock caster, red urethane, 330 lb, 6-3/16 in high, bolt spacing 1-3/4 x 3-1/16 in; NSF per Zoro's listing only (NSF/ANSI 4 5.22 needs NSF/ANSI 2: confirm on info.nsf.org, else take the Colson FSI). Replaces Service Caster SCC-TTL20S514-SPUS, which has no NSF listing (0106)",
+   "cat_usd": 21.35,
    "cat_verified": false
   },
   "caster_4": {
@@ -1501,7 +1501,7 @@
    "evidence": "Service Caster SCC-SS316TTL20S514-PPUB product page: wheel 127 x 31.8, mounting height 155.6, plate 92.1 x 63.5, bolts 76.2 x 44.45 (data/part_dimensions.json 'caster')",
    "material": "steel",
    "source": "buy",
-   "note": "5 in total-lock plate caster, zinc-plated (0045; was Service Caster SS316, same plate and height; upgrade: Colson 2-series)",
+   "note": "5 in total-lock plate caster, NSF/ANSI 2 (0106: Pegasus P12S-URP050K-12-TB; upgrade: Colson 2.05456.944 BRK4 FSI, 304, same plate, 1.6 mm taller)",
    "design_temp_c": null,
    "bbox_mm": [
     -316.4,
@@ -1522,10 +1522,10 @@
    "catalog": "caster",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "Service Caster",
-   "cat_model": "SCC-TTL20S514-SPUS",
-   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
-   "cat_usd": 55.89,
+   "cat_maker": "Pegasus",
+   "cat_model": "P12S-URP050K-12-TB",
+   "cat_desc": "5 x 1-1/4 in total-lock caster, red urethane, 330 lb, 6-3/16 in high, bolt spacing 1-3/4 x 3-1/16 in; NSF per Zoro's listing only (NSF/ANSI 4 5.22 needs NSF/ANSI 2: confirm on info.nsf.org, else take the Colson FSI). Replaces Service Caster SCC-TTL20S514-SPUS, which has no NSF listing (0106)",
+   "cat_usd": 21.35,
    "cat_verified": false
   },
   "caster_wheel_4": {
@@ -1559,10 +1559,10 @@
    "catalog": "caster",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "Service Caster",
-   "cat_model": "SCC-TTL20S514-SPUS",
-   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
-   "cat_usd": 55.89,
+   "cat_maker": "Pegasus",
+   "cat_model": "P12S-URP050K-12-TB",
+   "cat_desc": "5 x 1-1/4 in total-lock caster, red urethane, 330 lb, 6-3/16 in high, bolt spacing 1-3/4 x 3-1/16 in; NSF per Zoro's listing only (NSF/ANSI 4 5.22 needs NSF/ANSI 2: confirm on info.nsf.org, else take the Colson FSI). Replaces Service Caster SCC-TTL20S514-SPUS, which has no NSF listing (0106)",
+   "cat_usd": 21.35,
    "cat_verified": false
   },
   "caster_5": {
@@ -1575,7 +1575,7 @@
    "evidence": "Service Caster SCC-SS316TTL20S514-PPUB product page: wheel 127 x 31.8, mounting height 155.6, plate 92.1 x 63.5, bolts 76.2 x 44.45 (data/part_dimensions.json 'caster')",
    "material": "steel",
    "source": "buy",
-   "note": "5 in total-lock plate caster, zinc-plated (0045; was Service Caster SS316, same plate and height; upgrade: Colson 2-series)",
+   "note": "5 in total-lock plate caster, NSF/ANSI 2 (0106: Pegasus P12S-URP050K-12-TB; upgrade: Colson 2.05456.944 BRK4 FSI, 304, same plate, 1.6 mm taller)",
    "design_temp_c": null,
    "bbox_mm": [
     -316.4,
@@ -1596,10 +1596,10 @@
    "catalog": "caster",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "Service Caster",
-   "cat_model": "SCC-TTL20S514-SPUS",
-   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
-   "cat_usd": 55.89,
+   "cat_maker": "Pegasus",
+   "cat_model": "P12S-URP050K-12-TB",
+   "cat_desc": "5 x 1-1/4 in total-lock caster, red urethane, 330 lb, 6-3/16 in high, bolt spacing 1-3/4 x 3-1/16 in; NSF per Zoro's listing only (NSF/ANSI 4 5.22 needs NSF/ANSI 2: confirm on info.nsf.org, else take the Colson FSI). Replaces Service Caster SCC-TTL20S514-SPUS, which has no NSF listing (0106)",
+   "cat_usd": 21.35,
    "cat_verified": false
   },
   "caster_wheel_5": {
@@ -1633,10 +1633,10 @@
    "catalog": "caster",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "Service Caster",
-   "cat_model": "SCC-TTL20S514-SPUS",
-   "cat_desc": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
-   "cat_usd": 55.89,
+   "cat_maker": "Pegasus",
+   "cat_model": "P12S-URP050K-12-TB",
+   "cat_desc": "5 x 1-1/4 in total-lock caster, red urethane, 330 lb, 6-3/16 in high, bolt spacing 1-3/4 x 3-1/16 in; NSF per Zoro's listing only (NSF/ANSI 4 5.22 needs NSF/ANSI 2: confirm on info.nsf.org, else take the Colson FSI). Replaces Service Caster SCC-TTL20S514-SPUS, which has no NSF listing (0106)",
+   "cat_usd": 21.35,
    "cat_verified": false
   },
   "deck_long_rail_left": {
@@ -1659,14 +1659,14 @@
     38.1,
     762.0
    ],
-   "mass_kg": 2.55,
+   "mass_kg": 2.54,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
-   "surface_temp_c": 21.3,
+   "surface_temp_c": 21.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 4.72,
-   "frame_stress_mpa": 67.1,
+   "frame_sf": 4.39,
+   "frame_stress_mpa": 72.2,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1698,7 +1698,7 @@
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
-   "surface_temp_c": 41.0,
+   "surface_temp_c": 42.8,
    "surface_temp_source": "heat network (PHY-63)",
    "frame_sf": 4.5,
    "frame_stress_mpa": 70.5,
@@ -1735,8 +1735,8 @@
    "group": "cart_deck",
    "surface_temp_c": 22.8,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 10.73,
-   "frame_stress_mpa": 29.5,
+   "frame_sf": 10.32,
+   "frame_stress_mpa": 30.7,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1800,7 +1800,7 @@
    "mass_items": [],
    "catalog": "frame_angle",
    "group": "cart_deck",
-   "surface_temp_c": 22.1,
+   "surface_temp_c": 22.2,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "local metal supplier",
    "cat_model": "A36 angle",
@@ -1832,10 +1832,10 @@
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
-   "surface_temp_c": 23.1,
+   "surface_temp_c": 23.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.65,
-   "frame_stress_mpa": 36.7,
+   "frame_sf": 7.94,
+   "frame_stress_mpa": 39.9,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1867,10 +1867,10 @@
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
-   "surface_temp_c": 34.8,
+   "surface_temp_c": 34.9,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 3.38,
-   "frame_stress_mpa": 93.8,
+   "frame_sf": 3.37,
+   "frame_stress_mpa": 94.1,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1902,7 +1902,7 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
-   "surface_temp_c": 21.0,
+   "surface_temp_c": 20.9,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
@@ -2030,7 +2030,7 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
-   "surface_temp_c": 35.8,
+   "surface_temp_c": 37.1,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
@@ -2062,7 +2062,7 @@
    "mass_items": [],
    "catalog": "frame_angle",
    "group": "cart_deck",
-   "surface_temp_c": 24.7,
+   "surface_temp_c": 25.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "local metal supplier",
    "cat_model": "A36 angle",
@@ -2090,11 +2090,11 @@
     685.8,
     723.9
    ],
-   "mass_kg": 0.46,
+   "mass_kg": 0.42,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
-   "surface_temp_c": 30.0,
+   "surface_temp_c": 30.9,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
@@ -2126,7 +2126,7 @@
    "mass_items": [],
    "catalog": "frame_angle",
    "group": "cart_deck",
-   "surface_temp_c": 23.1,
+   "surface_temp_c": 23.3,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "local metal supplier",
    "cat_model": "A36 angle",
@@ -2190,7 +2190,7 @@
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
-   "surface_temp_c": 37.6,
+   "surface_temp_c": 38.8,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
@@ -4194,7 +4194,7 @@
    "mass_kg": 8.77,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 25.7,
+   "surface_temp_c": 25.6,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "ceramic_spacer_0": {
@@ -4476,7 +4476,7 @@
    "mass_kg": 12.87,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 35.9,
+   "surface_temp_c": 35.7,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "oven_board": {
@@ -4530,6 +4530,33 @@
    "mass_items": [],
    "catalog": null
   },
+  "burner_port_sleeves": {
+   "name": "burner_port_sleeves",
+   "subsystem": "heat",
+   "layers": [
+    "heat",
+    "air"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "4 x 16 ga 304 square sleeves through the burner-tube openings, end tabs bent over shell and liner: no board edge in the air path (Z83.11 4.22, 0105)",
+   "design_temp_c": 300,
+   "bbox_mm": [
+    236.5,
+    190.5,
+    480.1,
+    432.0,
+    220.5,
+    523.2
+   ],
+   "mass_kg": 0.24,
+   "mass_items": [],
+   "catalog": null,
+   "surface_temp_c": 28.6,
+   "surface_temp_source": "heat network (PHY-63)"
+  },
   "secondary_air_slot": {
    "name": "secondary_air_slot",
    "subsystem": "heat",
@@ -4554,7 +4581,7 @@
    "mass_kg": 0.13,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 31.0,
+   "surface_temp_c": 30.9,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "secondary_air_shutter": {
@@ -4581,7 +4608,7 @@
    "mass_kg": 0.2,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 34.3,
+   "surface_temp_c": 34.2,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "rollout_switch": {
@@ -4608,7 +4635,7 @@
    "mass_kg": 0.05,
    "mass_items": [],
    "catalog": "rollout_switch",
-   "surface_temp_c": 35.1,
+   "surface_temp_c": 35.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "White-Rodgers",
    "cat_model": "3L12-300 (300 F, manual reset)",
@@ -4640,7 +4667,7 @@
    "mass_kg": 0.02,
    "mass_items": [],
    "catalog": "airflow_switch",
-   "surface_temp_c": 35.3,
+   "surface_temp_c": 35.1,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Dwyer",
    "cat_model": "1910-00",
@@ -4784,7 +4811,7 @@
    "mass_kg": 1.75,
    "mass_items": [],
    "catalog": "draw_latch",
-   "surface_temp_c": 24.3,
+   "surface_temp_c": 24.2,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Zoro Select",
    "cat_model": "4RRK6",
@@ -4882,7 +4909,7 @@
    "mass_kg": 0.08,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 35.2,
+   "surface_temp_c": 35.1,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "burner_manifold": {
@@ -4996,13 +5023,13 @@
    "mass_kg": 0.1,
    "mass_items": [],
    "catalog": "igniter_flame_rod",
-   "surface_temp_c": 31.3,
+   "surface_temp_c": 31.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "TBD",
-   "cat_model": "TBD",
-   "cat_desc": "Spark igniter + flame rod set",
+   "cat_maker": "Fenwal",
+   "cat_model": "22-100001-062 + 22-100001-080",
+   "cat_desc": "Single-rod spark electrode (sparks to the burner, 0.125 in gap) + remote flame sense rod for the Fenwal 35-60 remote-sense control; CSA certified, alumina insulators, rods to 1190 C (Fenwal F-22-100)",
    "cat_usd": 40,
-   "cat_verified": false
+   "cat_verified": true
   },
   "dilution_damper": {
    "name": "dilution_damper",
@@ -5028,7 +5055,7 @@
    "mass_kg": 1.2,
    "mass_items": [],
    "catalog": "damper",
-   "surface_temp_c": 26.9,
+   "surface_temp_c": 26.8,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Steel & O'Brien",
    "cat_model": "BFVTC-2-304-SILICONE-RED",
@@ -5088,7 +5115,7 @@
    "mass_kg": 0.15,
    "mass_items": [],
    "catalog": "sight_glass",
-   "surface_temp_c": 32.6,
+   "surface_temp_c": 32.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "McMaster-Carr",
    "cat_model": "8477K78 borosilicate 2-1/2 in (faceplate) + 84815K41 glass-ceramic (oven port)",
@@ -5120,7 +5147,7 @@
    "mass_kg": 0.2,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 33.7,
+   "surface_temp_c": 33.6,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "gas_pipe": {
@@ -5139,11 +5166,11 @@
     229.4,
     12.4,
     379.2,
-    793.6,
+    766.7,
     59.3,
     523.5
    ],
-   "mass_kg": 1.27,
+   "mass_kg": 1.32,
    "mass_items": [],
    "catalog": "gas_fittings",
    "surface_temp_c": 20.0,
@@ -5154,8 +5181,8 @@
    "cat_usd": 60,
    "cat_verified": false
   },
-  "gas_modulator": {
-   "name": "gas_modulator",
+  "gas_pressure_switch_low": {
+   "name": "gas_pressure_switch_low",
    "subsystem": "gas",
    "layers": [
     "heat",
@@ -5163,27 +5190,59 @@
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "aluminum",
+   "material": "black",
    "source": "buy",
-   "note": "Maxitrol Selectra M420-1/2 (NG) / M420H-1/2 (LP conversion kit) modulating valve, CSA, upright, last in the train; 0-20 VDC from the SC11S-B signal conditioner in the panel (0097)",
+   "note": "Dungs GML-A4-4-4 #266945: low gas, at the valve inlet; manual reset, 1-20 in WC, UL 353 / FM / CSA; 1/8 NPT tee in the VR8305's tap, street elbow, nipple, 1/8 x 1/4 bushing (0096, 0106)",
    "design_temp_c": null,
    "bbox_mm": [
-    437.0,
-    10.3,
-    478.6,
-    500.5,
-    61.3,
-    577.6
+    567.1,
+    4.8,
+    563.1,
+    681.1,
+    70.8,
+    638.1
    ],
-   "mass_kg": 0.7,
+   "mass_kg": 0.35,
    "mass_items": [],
-   "catalog": "gas_modulator",
+   "catalog": "gas_pressure_switch",
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "Maxitrol",
-   "cat_model": "M420-1/2 (NG; M420H-1/2 in the LP kit) + SC11S-B",
-   "cat_desc": "Modulating gas valve, CSA, 1/2 x 1/2, 0 V = low fire (bypass), driven by a signal conditioner (24 VAC; 0-10 V or 4-20 mA in, 0-20 VDC out, 5-30 s start timer at low fire)",
-   "cat_usd": 525,
+   "cat_maker": "Honeywell",
+   "cat_model": "C6097A3012 low; C6097B series high, TBC",
+   "cat_desc": "Gas pressure switch for propane and natural gas, manual reset (one low, one high)",
+   "cat_usd": 390,
+   "cat_verified": false
+  },
+  "gas_pressure_switch_high": {
+   "name": "gas_pressure_switch_high",
+   "subsystem": "gas",
+   "layers": [
+    "heat",
+    "controls"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "black",
+   "source": "buy",
+   "note": "Dungs GMH-A4-4-4 #266927: high gas, at the valve outlet; manual reset, 1-20 in WC, UL 353 / FM / CSA; 1/8 NPT tee in the VR8305's tap, street elbow, nipple, 1/8 x 1/4 bushing (0096, 0106)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    413.2,
+    4.8,
+    563.1,
+    501.9,
+    70.8,
+    638.1
+   ],
+   "mass_kg": 0.35,
+   "mass_items": [],
+   "catalog": "gas_pressure_switch",
+   "surface_temp_c": 20.0,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "Honeywell",
+   "cat_model": "C6097A3012 low; C6097B series high, TBC",
+   "cat_desc": "Gas pressure switch for propane and natural gas, manual reset (one low, one high)",
+   "cat_usd": 390,
    "cat_verified": false
   },
   "gas_combination_valve": {
@@ -5200,10 +5259,10 @@
    "note": "Resideo VR8305Q4500 two-stage 24 V combination valve, LP set 9.5 in WC / NG 3.5 in WC (0032); inlet tap = supply test point, outlet tap = valve outlet",
    "design_temp_c": null,
    "bbox_mm": [
-    509.8,
+    482.9,
     1.7,
     465.6,
-    638.4,
+    611.5,
     70.0,
     600.6
    ],
@@ -5237,10 +5296,10 @@
    "note": "sediment trap: 3 in nipple + cap off the tee's branch (IFGC 408.4)",
    "design_temp_c": null,
    "bbox_mm": [
-    711.4,
+    684.5,
     19.9,
     401.8,
-    743.2,
+    716.2,
     51.7,
     473.2
    ],
@@ -5268,10 +5327,10 @@
    "note": "Jomar T-203 102-303 1/2 in FIP gas ball valve (UL YRPV / YSDT, CSA Z21.15), 1/8 in side tap = inlet test point; lever along the line = open, across = closed",
    "design_temp_c": null,
    "bbox_mm": [
-    743.9,
+    716.9,
     19.1,
     415.8,
-    796.8,
+    769.9,
     69.7,
     478.0
    ],
@@ -5300,10 +5359,10 @@
    "note": "Safety-Quik plug half of the Dormont 1650 hose kit (the socket rides on the hose)",
    "design_temp_c": null,
    "bbox_mm": [
-    763.7,
+    736.8,
     19.6,
     338.6,
-    791.7,
+    764.8,
     52.0,
     379.2
    ],
@@ -5343,7 +5402,7 @@
    "mass_kg": 0.23,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 35.7,
+   "surface_temp_c": 35.6,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "housing_shell": {
@@ -5568,10 +5627,10 @@
    "mass_kg": 0.08,
    "mass_items": [],
    "catalog": "rope_seal",
-   "cat_maker": "Palmetto",
-   "cat_model": "1382",
-   "cat_desc": "Braided graphite/PTFE packing 3/8 in square, ~288 C, for the drum's rear seal",
-   "cat_usd": 48.69,
+   "cat_maker": "McMaster-Carr",
+   "cat_model": "9441K15",
+   "cat_desc": "Braided PTFE packing 3/8 in square, FDA 21 CFR 177.1550, 550 F (288 C), for the drum's rear seal: it touches the drum shell the beans ride in (0106, NSF/ANSI 4 4.1: was Palmetto 1382 graphite/PTFE, which has no food-contact documentation)",
+   "cat_usd": 45,
    "cat_verified": false
   },
   "plenum_spreader": {
@@ -6896,7 +6955,7 @@
     520.7,
     1164.3
    ],
-   "mass_kg": 7.09,
+   "mass_kg": 7.07,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air"
@@ -6938,17 +6997,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "12 ga 304 curved blade, 40 deg, 35 mm tall: pushes the bottom layer to the front; 3 bent tabs, press-in M5 studs, nuts outside the shell (0080)",
+   "note": "12 ga 304 curved blade, 40 deg, 35 mm tall: pushes the bottom layer to the front; 3 tabs through slots in the shell, each clamped outside between two blocks by an M3 screw: nothing but smooth 304 inside the drum (NSF/ANSI 4 5.5.1, 0106)",
    "design_temp_c": 222,
    "bbox_mm": [
     223.1,
     444.8,
-    981.2,
+    985.4,
     377.9,
-    516.7,
-    1103.7
+    526.9,
+    1104.2
    ],
-   "mass_kg": 0.16,
+   "mass_kg": 0.15,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air"
@@ -6963,17 +7022,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "12 ga 304 curved blade, 40 deg, 35 mm tall: pushes the bottom layer to the front; 3 bent tabs, press-in M5 studs, nuts outside the shell (0080)",
+   "note": "12 ga 304 curved blade, 40 deg, 35 mm tall: pushes the bottom layer to the front; 3 tabs through slots in the shell, each clamped outside between two blocks by an M3 screw: nothing but smooth 304 inside the drum (NSF/ANSI 4 5.5.1, 0106)",
    "design_temp_c": 222,
    "bbox_mm": [
     223.1,
-    225.7,
+    225.2,
     1088.4,
     377.9,
-    348.2,
-    1160.3
+    344.0,
+    1170.5
    ],
-   "mass_kg": 0.16,
+   "mass_kg": 0.15,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air"
@@ -6988,17 +7047,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "12 ga 304 curved blade, 40 deg, 35 mm tall: pushes the bottom layer to the front; 3 bent tabs, press-in M5 studs, nuts outside the shell (0080)",
+   "note": "12 ga 304 curved blade, 40 deg, 35 mm tall: pushes the bottom layer to the front; 3 tabs through slots in the shell, each clamped outside between two blocks by an M3 screw: nothing but smooth 304 inside the drum (NSF/ANSI 4 5.5.1, 0106)",
    "design_temp_c": 222,
    "bbox_mm": [
     223.1,
-    169.1,
-    869.2,
+    158.9,
+    868.8,
     377.9,
     241.0,
-    991.8
+    987.6
    ],
-   "mass_kg": 0.16,
+   "mass_kg": 0.15,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air"
@@ -7013,17 +7072,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "12 ga 304 curved blade, 40 deg, 35 mm tall: pushes the bottom layer to the front; 3 bent tabs, press-in M5 studs, nuts outside the shell (0080)",
+   "note": "12 ga 304 curved blade, 40 deg, 35 mm tall: pushes the bottom layer to the front; 3 tabs through slots in the shell, each clamped outside between two blocks by an M3 screw: nothing but smooth 304 inside the drum (NSF/ANSI 4 5.5.1, 0106)",
    "design_temp_c": 222,
    "bbox_mm": [
     223.1,
-    337.6,
-    812.7,
+    341.8,
+    802.5,
     377.9,
-    460.1,
+    460.6,
     884.6
    ],
-   "mass_kg": 0.16,
+   "mass_kg": 0.15,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air"
@@ -7038,17 +7097,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instead of 1/2 x 1/8 in 304 flat bar, cut 100 mm, 2 bends, 2 holes",
+   "note": "1/8 in 304 laser-cut post, flat: its foot tab through the shell, clamped outside between two blocks by an M3 screw; its top tab through a slot in the ribbon, twisted 90 deg and the joint sealed with NSF 51 sealant (0106)",
    "design_temp_c": 222,
    "bbox_mm": [
-    269.0,
-    425.4,
-    1030.1,
-    287.5,
-    486.7,
-    1102.7
+    273.7,
+    430.2,
+    1039.0,
+    286.5,
+    500.1,
+    1085.1
    ],
-   "mass_kg": 0.03,
+   "mass_kg": 0.02,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air"
@@ -7063,17 +7122,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instead of 1/2 x 1/8 in 304 flat bar, cut 100 mm, 2 bends, 2 holes",
+   "note": "1/8 in 304 laser-cut post, flat: its foot tab through the shell, clamped outside between two blocks by an M3 screw; its top tab through a slot in the ribbon, twisted 90 deg and the joint sealed with NSF 51 sealant (0106)",
    "design_temp_c": 222,
    "bbox_mm": [
-    334.8,
-    435.2,
-    949.9,
-    353.3,
-    516.3,
-    973.3
+    339.5,
+    441.1,
+    938.8,
+    352.3,
+    521.5,
+    962.0
    ],
-   "mass_kg": 0.03,
+   "mass_kg": 0.02,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air"
@@ -7088,7 +7147,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "12 ga 304 curved ribbon, 44 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080)",
+   "note": "12 ga 304 curved ribbon, 44 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080); slotted for the posts' twisted tabs, which are sealed (0106)",
    "design_temp_c": 222,
    "bbox_mm": [
     254.6,
@@ -7113,17 +7172,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instead of 1/2 x 1/8 in 304 flat bar, cut 100 mm, 2 bends, 2 holes",
+   "note": "1/8 in 304 laser-cut post, flat: its foot tab through the shell, clamped outside between two blocks by an M3 screw; its top tab through a slot in the ribbon, twisted 90 deg and the joint sealed with NSF 51 sealant (0106)",
    "design_temp_c": 222,
    "bbox_mm": [
-    269.0,
-    226.7,
-    1069.0,
-    287.5,
-    299.3,
-    1130.2
+    273.7,
+    244.3,
+    1073.8,
+    286.5,
+    290.4,
+    1143.6
    ],
-   "mass_kg": 0.03,
+   "mass_kg": 0.02,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air"
@@ -7138,17 +7197,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instead of 1/2 x 1/8 in 304 flat bar, cut 100 mm, 2 bends, 2 holes",
+   "note": "1/8 in 304 laser-cut post, flat: its foot tab through the shell, clamped outside between two blocks by an M3 screw; its top tab through a slot in the ribbon, twisted 90 deg and the joint sealed with NSF 51 sealant (0106)",
    "design_temp_c": 222,
    "bbox_mm": [
-    334.8,
-    356.1,
-    1078.8,
-    353.3,
-    379.5,
-    1159.9
+    339.5,
+    367.4,
+    1084.7,
+    352.3,
+    390.6,
+    1165.1
    ],
-   "mass_kg": 0.03,
+   "mass_kg": 0.02,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air"
@@ -7163,7 +7222,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "12 ga 304 curved ribbon, 44 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080)",
+   "note": "12 ga 304 curved ribbon, 44 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080); slotted for the posts' twisted tabs, which are sealed (0106)",
    "design_temp_c": 222,
    "bbox_mm": [
     254.6,
@@ -7188,17 +7247,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instead of 1/2 x 1/8 in 304 flat bar, cut 100 mm, 2 bends, 2 holes",
+   "note": "1/8 in 304 laser-cut post, flat: its foot tab through the shell, clamped outside between two blocks by an M3 screw; its top tab through a slot in the ribbon, twisted 90 deg and the joint sealed with NSF 51 sealant (0106)",
    "design_temp_c": 222,
    "bbox_mm": [
-    269.0,
-    199.1,
-    870.3,
-    287.5,
-    260.4,
-    942.8
+    273.7,
+    185.7,
+    887.9,
+    286.5,
+    255.6,
+    934.0
    ],
-   "mass_kg": 0.03,
+   "mass_kg": 0.02,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air"
@@ -7213,17 +7272,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instead of 1/2 x 1/8 in 304 flat bar, cut 100 mm, 2 bends, 2 holes",
+   "note": "1/8 in 304 laser-cut post, flat: its foot tab through the shell, clamped outside between two blocks by an M3 screw; its top tab through a slot in the ribbon, twisted 90 deg and the joint sealed with NSF 51 sealant (0106)",
    "design_temp_c": 222,
    "bbox_mm": [
-    334.8,
-    169.5,
-    999.7,
-    353.3,
-    250.6,
-    1023.1
+    339.5,
+    164.3,
+    1011.0,
+    352.3,
+    244.7,
+    1034.2
    ],
-   "mass_kg": 0.03,
+   "mass_kg": 0.02,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air"
@@ -7238,7 +7297,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "12 ga 304 curved ribbon, 44 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080)",
+   "note": "12 ga 304 curved ribbon, 44 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080); slotted for the posts' twisted tabs, which are sealed (0106)",
    "design_temp_c": 222,
    "bbox_mm": [
     254.6,
@@ -7263,17 +7322,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instead of 1/2 x 1/8 in 304 flat bar, cut 100 mm, 2 bends, 2 holes",
+   "note": "1/8 in 304 laser-cut post, flat: its foot tab through the shell, clamped outside between two blocks by an M3 screw; its top tab through a slot in the ribbon, twisted 90 deg and the joint sealed with NSF 51 sealant (0106)",
    "design_temp_c": 222,
    "bbox_mm": [
-    269.0,
-    386.5,
-    842.7,
-    287.5,
-    459.1,
-    904.0
+    273.7,
+    395.4,
+    829.3,
+    286.5,
+    441.5,
+    899.1
    ],
-   "mass_kg": 0.03,
+   "mass_kg": 0.02,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air"
@@ -7288,17 +7347,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instead of 1/2 x 1/8 in 304 flat bar, cut 100 mm, 2 bends, 2 holes",
+   "note": "1/8 in 304 laser-cut post, flat: its foot tab through the shell, clamped outside between two blocks by an M3 screw; its top tab through a slot in the ribbon, twisted 90 deg and the joint sealed with NSF 51 sealant (0106)",
    "design_temp_c": 222,
    "bbox_mm": [
-    334.8,
-    306.3,
-    813.1,
-    353.3,
-    329.7,
-    894.1
+    339.5,
+    295.2,
+    807.9,
+    352.3,
+    318.4,
+    888.3
    ],
-   "mass_kg": 0.03,
+   "mass_kg": 0.02,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air"
@@ -7313,7 +7372,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "12 ga 304 curved ribbon, 44 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080)",
+   "note": "12 ga 304 curved ribbon, 44 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080); slotted for the posts' twisted tabs, which are sealed (0106)",
    "design_temp_c": 222,
    "bbox_mm": [
     254.6,
@@ -7523,17 +7582,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "12 ga 304 end shovel, one bend, 2 x M6 through the perforated disc and a rear-plate spoke: keeps the back corner moving (0080)",
+   "note": "12 ga 304 end shovel, its two tabs bent back through slots in the perforated disc and a rear-plate spoke, each clamped behind the plate between two blocks by an M3 screw (0106): keeps the back corner moving (0080)",
    "design_temp_c": 222,
    "bbox_mm": [
     383.5,
     424.9,
     974.5,
-    402.0,
+    414.3,
     488.9,
     998.5
    ],
-   "mass_kg": 0.06,
+   "mass_kg": 0.07,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air"
@@ -7548,17 +7607,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "12 ga 304 end shovel, one bend, 2 x M6 through the perforated disc and a rear-plate spoke: keeps the back corner moving (0080)",
+   "note": "12 ga 304 end shovel, its two tabs bent back through slots in the perforated disc and a rear-plate spoke, each clamped behind the plate between two blocks by an M3 screw (0106): keeps the back corner moving (0080)",
    "design_temp_c": 222,
    "bbox_mm": [
     383.5,
     330.9,
     1068.5,
-    402.0,
+    414.3,
     354.9,
     1132.5
    ],
-   "mass_kg": 0.06,
+   "mass_kg": 0.07,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air"
@@ -7573,17 +7632,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "12 ga 304 end shovel, one bend, 2 x M6 through the perforated disc and a rear-plate spoke: keeps the back corner moving (0080)",
+   "note": "12 ga 304 end shovel, its two tabs bent back through slots in the perforated disc and a rear-plate spoke, each clamped behind the plate between two blocks by an M3 screw (0106): keeps the back corner moving (0080)",
    "design_temp_c": 222,
    "bbox_mm": [
     383.5,
     196.9,
     974.5,
-    402.0,
+    414.3,
     260.9,
     998.5
    ],
-   "mass_kg": 0.06,
+   "mass_kg": 0.07,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air"
@@ -7598,17 +7657,42 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "12 ga 304 end shovel, one bend, 2 x M6 through the perforated disc and a rear-plate spoke: keeps the back corner moving (0080)",
+   "note": "12 ga 304 end shovel, its two tabs bent back through slots in the perforated disc and a rear-plate spoke, each clamped behind the plate between two blocks by an M3 screw (0106): keeps the back corner moving (0080)",
    "design_temp_c": 222,
    "bbox_mm": [
     383.5,
     330.9,
     840.5,
-    402.0,
+    414.3,
     354.9,
     904.5
    ],
-   "mass_kg": 0.06,
+   "mass_kg": 0.07,
+   "mass_items": [],
+   "catalog": null,
+   "temp_source": "thermal model, empty machine, 250 C inlet, design air"
+  },
+  "drum_paddle_blocks": {
+   "name": "drum_paddle_blocks",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "56 clamp blocks, 3/16 in 304, 9 x 6 mm with an M3 clearance hole: one each side of each tab, sitting on the drum; an M3 x 16 A2 button-head screw + all-metal lock nut through block, tab and block (0106)",
+   "design_temp_c": 222,
+   "bbox_mm": [
+    234.9,
+    159.1,
+    802.7,
+    414.0,
+    526.7,
+    1170.3
+   ],
+   "mass_kg": 0.1,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air"
@@ -7624,13 +7708,13 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "disc plasma-cut from stock perforated 304 sheet (18 ga, 1/8 in holes on 3/16 in centres, 40% open) on the rear plate's drum side: keeps the beans in, lets the hot air through; held by the shovel bolts, the hub screws and 4 rim screws (0080)",
+   "note": "disc plasma-cut from stock perforated 304 sheet (18 ga, 1/8 in holes on 3/16 in centres, 40% open) on the rear plate's drum side: keeps the beans in, lets the hot air through; held by the shovels' clamp tabs and 4 rim tabs through the plate, twisted behind it (0106)",
    "design_temp_c": 222,
    "bbox_mm": [
     402.0,
     176.8,
     820.4,
-    403.2,
+    411.0,
     509.0,
     1152.6
    ],
@@ -7682,14 +7766,14 @@
    "note": "A2/A4: M5 press-in studs + wedge-lock + thin nuts (flights), M6 ISO 10642 countersunk (none since 0053), M6 press-in studs + nuts (rear-plate tabs), 1/4-28 cap screws (hub)",
    "design_temp_c": 222,
    "bbox_mm": [
-    243.5,
-    159.0,
-    802.6,
-    415.0,
-    526.8,
-    1170.4
+    235.2,
+    159.2,
+    802.8,
+    414.4,
+    526.6,
+    1170.2
    ],
-   "mass_kg": 0.33,
+   "mass_kg": 0.18,
    "mass_items": [],
    "catalog": "fasteners",
    "temp_source": "thermal model, empty machine, 250 C inlet, design air",
@@ -8521,7 +8605,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "buy",
-   "note": "6.7 in 304 chaff can (3.8 L), 22 ga wall, rolled rim on a quick-release cam latch ring, two handles; hangs from the cyclone's dust outlet on the latch ring (0069)",
+   "note": "6.7 in 304 chaff can (3.8 L), 22 ga wall, rolled rim on a quick-release cam latch ring, two handles in silicone grip sleeves (0105); hangs from the cyclone's dust outlet on the latch ring (0069)",
    "design_temp_c": 204,
    "bbox_mm": [
     601.1,
@@ -8562,10 +8646,10 @@
     645.7,
     764.7
    ],
-   "mass_kg": 4.21,
+   "mass_kg": 4.2,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 43.5,
+   "surface_temp_c": 43.6,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "fan_inlet_duct": {
@@ -8850,7 +8934,7 @@
    "mass_kg": 0.47,
    "mass_items": [],
    "catalog": "frame_gusset",
-   "surface_temp_c": 122.9,
+   "surface_temp_c": 123.7,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
@@ -8928,7 +9012,7 @@
    "evidence": "",
    "material": "painted",
    "source": "make",
-   "note": "1.5 in mild steel tube upright for the push handle, cut 8.76 in (0024) (painted)",
+   "note": "1.5 in tube upright for the push handle and the control box's rear side, cut 30.8 in (0024, 0104) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
     1130.3,
@@ -8936,16 +9020,16 @@
     764.7,
     1168.4,
     80.2,
-    987.1
+    1546.3
    ],
-   "mass_kg": 0.49,
+   "mass_kg": 1.84,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
-   "surface_temp_c": 21.4,
+   "surface_temp_c": 20.5,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 670.87,
-   "frame_stress_mpa": 0.5,
+   "frame_sf": 57.51,
+   "frame_stress_mpa": 5.5,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -8971,13 +9055,45 @@
     723.9,
     1173.2,
     83.1,
-    893.9
+    873.9
    ],
-   "mass_kg": 0.27,
+   "mass_kg": 0.24,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
-   "surface_temp_c": 22.1,
+   "surface_temp_c": 21.8,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "SendCutSend / OSH Cut",
+   "cat_model": "custom DXF",
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
+   "cat_verified": false
+  },
+  "handle_bracket_0": {
+   "name": "handle_bracket_0",
+   "subsystem": "cart",
+   "layers": [
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "painted",
+   "source": "laser",
+   "note": "3/16 in mild steel handle bracket on the upright, 2 x M8, 1 in grip hole (0024) (painted)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    1130.3,
+    37.3,
+    882.1,
+    1238.4,
+    42.1,
+    972.1
+   ],
+   "mass_kg": 0.34,
+   "mass_items": [],
+   "catalog": "frame_gusset",
+   "group": "cart_deck",
+   "surface_temp_c": 20.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
@@ -9005,15 +9121,15 @@
     643.7,
     987.1
    ],
-   "mass_kg": 0.49,
+   "mass_kg": 0.51,
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_deck",
-   "surface_temp_c": 21.4,
+   "surface_temp_c": 21.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 104.63,
-   "frame_stress_mpa": 3.0,
-   "frame_case": "corner",
+   "frame_sf": 116.34,
+   "frame_stress_mpa": 2.7,
+   "frame_case": "brake",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
    "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
@@ -9038,13 +9154,45 @@
     723.9,
     1173.2,
     646.6,
-    893.9
+    873.9
    ],
-   "mass_kg": 0.27,
+   "mass_kg": 0.24,
    "mass_items": [],
    "catalog": "frame_gusset",
    "group": "cart_deck",
    "surface_temp_c": 22.1,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "SendCutSend / OSH Cut",
+   "cat_model": "custom DXF",
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
+   "cat_verified": false
+  },
+  "handle_bracket_1": {
+   "name": "handle_bracket_1",
+   "subsystem": "cart",
+   "layers": [
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "painted",
+   "source": "laser",
+   "note": "3/16 in mild steel handle bracket on the upright, 2 x M8, 1 in grip hole (0024) (painted)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    1130.3,
+    643.7,
+    882.1,
+    1238.4,
+    648.5,
+    972.1
+   ],
+   "mass_kg": 0.34,
+   "mass_items": [],
+   "catalog": "frame_gusset",
+   "group": "cart_deck",
+   "surface_temp_c": 21.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "SendCutSend / OSH Cut",
    "cat_model": "custom DXF",
@@ -9062,20 +9210,20 @@
    "evidence": "",
    "material": "painted",
    "source": "make",
-   "note": "1 in OD grip tube, cut to length, end plugs; through holes in the two uprights (0069) (painted)",
+   "note": "1 in OD mild steel grip tube, cut to length, end plugs; through the two handle brackets (0024) (painted)",
    "design_temp_c": null,
    "bbox_mm": [
-    1136.6,
-    30.1,
+    1200.7,
+    29.3,
     914.4,
-    1162.0,
-    655.7,
+    1226.1,
+    656.5,
     939.8
    ],
    "mass_kg": 2.49,
    "mass_items": [],
    "catalog": "frame_tube",
-   "surface_temp_c": 20.9,
+   "surface_temp_c": 20.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -9508,7 +9656,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "two 16 ga 304 splice straps closing the tray wall's two seams, rolled to its outside, 6 x 3/16 in rivets each (0094)",
+   "note": "two 16 ga 304 splice straps closing the tray wall's two seams, rolled to its outside, 6 x 3/16 in rivets each (0094); the seam and rivets sealed inside with NSF/ANSI 51 sealant (0106)",
    "design_temp_c": 220,
    "bbox_mm": [
     -89.1,
@@ -9560,7 +9708,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "16 ga 304 discharge chute, one bent blank: a level lip at floor height over the plenum's rim, a 35 deg floor with 40 mm side walls, riveted to the gate guides' lips (lifts off with the tray); into a bucket on the floor in front (0073)",
+   "note": "16 ga 304 discharge chute, one bent blank: a level lip at floor height over the plenum's rim, a 35 deg floor with 40 mm side walls, riveted to the gate guides' lips (lifts off with the tray); into a bucket on the floor in front (0073); bends over a 1/8 in radius nose, the lip rivets sealed with NSF/ANSI 51 sealant (0106)",
    "design_temp_c": 220,
    "bbox_mm": [
     -469.6,
@@ -9966,10 +10114,10 @@
     326.3,
     261.9,
     1127.3,
-    571.5,
+    638.7,
     1248.3
    ],
-   "mass_kg": 6.99,
+   "mass_kg": 7.09,
    "mass_items": [],
    "catalog": null,
    "route": [
@@ -9979,23 +10127,23 @@
      325.42499999999995
     ],
     [
-     672.6999999999999,
+     605.45,
      389.84999999999997,
      325.42499999999995
     ],
     [
      790.8,
-     507.95,
+     575.1999999999999,
      325.42499999999995
     ],
     [
      1063.8,
-     507.95,
+     575.1999999999999,
      325.42499999999995
     ],
     [
      1063.8,
-     507.95,
+     575.1999999999999,
      1982.0
     ]
    ],
@@ -10017,10 +10165,10 @@
    "design_temp_c": 160,
    "bbox_mm": [
     1000.3,
-    444.4,
+    511.7,
     1248.3,
     1127.3,
-    571.5,
+    638.7,
     1982.0
    ],
    "mass_kg": 2.78,
@@ -10047,10 +10195,10 @@
     296.4,
     1520.0,
     1130.3,
-    574.5,
+    641.7,
     1844.0
    ],
-   "mass_kg": 0.91,
+   "mass_kg": 1.03,
    "mass_items": [],
    "catalog": "fasteners",
    "cat_maker": "any",
@@ -10063,21 +10211,22 @@
    "name": "controls_enclosure",
    "subsystem": "controls",
    "layers": [
-    "controls"
+    "controls",
+    "structure"
    ],
    "fidelity": "L1",
    "evidence": "",
-   "material": "controls",
-   "source": "buy",
-   "note": "16 x 12 x 8 in steel enclosure, e.g. Hammond 1418B8LP + back panel, filtered inlet fan and exhaust grille (0076). 16 x 12 x 8 in polycarbonate NEMA 4X enclosure (the 1 kg panel: three GS10 drives, controller, I/O, PSU) standing on edge under the deck on the -Y side, door facing out that side (0068)",
+   "material": "painted",
+   "source": "laser",
+   "note": "power box, made: 14 ga steel, 455 x 480 x 150 mm, back panel on press-in studs, closed-cell gasket, door-interlocked Q1 handle, filtered inlet fan and exhaust grille, PE stud; holds Q1, the Class T and CC fuses, three GS13N drives, T1, PS1, K1 (E-301, 0104)",
    "design_temp_c": 40,
    "bbox_mm": [
-    827.6,
-    122.0,
+    950.3,
+    40.1,
     204.8,
-    1138.4,
-    355.2,
-    617.2
+    1125.3,
+    495.1,
+    684.8
    ],
    "mass_kg": 4.77,
    "mass_items": [
@@ -10148,6 +10297,10 @@
     }
    ],
    "catalog": "enclosure",
+   "need": [
+    425.0,
+    408.0
+   ],
    "surface_temp_c": 20.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "TBD",
@@ -10167,17 +10320,17 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "3/16 in bent bracket across the -Y base rail and under the control box, flange down, 2 x M8 into the rail (0068)",
+   "note": "3/16 in bent bar across base cross 3 and the rear end rail under the power box, flange down between the tubes, M8 each end into a rivnut (0104)",
    "design_temp_c": null,
    "bbox_mm": [
-    879.5,
-    4.0,
-    160.0,
-    919.5,
-    355.2,
+    797.5,
+    104.0,
+    170.0,
+    1168.4,
+    140.0,
     204.8
    ],
-   "mass_kg": 0.99,
+   "mass_kg": 0.82,
    "mass_items": [],
    "catalog": "frame_gusset",
    "surface_temp_c": 20.0,
@@ -10199,17 +10352,17 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "3/16 in bent bracket across the -Y base rail and under the control box, flange down, 2 x M8 into the rail (0068)",
+   "note": "3/16 in bent bar across base cross 3 and the rear end rail under the power box, flange down between the tubes, M8 each end into a rivnut (0104)",
    "design_temp_c": null,
    "bbox_mm": [
-    926.5,
-    4.0,
-    160.0,
-    966.5,
-    355.2,
+    797.5,
+    409.1,
+    170.0,
+    1168.4,
+    445.1,
     204.8
    ],
-   "mass_kg": 0.99,
+   "mass_kg": 0.82,
    "mass_items": [],
    "catalog": "frame_gusset",
    "surface_temp_c": 20.0,
@@ -10218,6 +10371,108 @@
    "cat_model": "custom DXF",
    "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
    "cat_usd": 3.0,
+   "cat_verified": false
+  },
+  "control_mast_0": {
+   "name": "control_mast_0",
+   "subsystem": "cart",
+   "layers": [
+    "structure",
+    "controls"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "painted",
+   "source": "make",
+   "note": "1.5 in square tube mast for the control box's front side, chop-sawn, holes on the laser (0104)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    712.0,
+    -0.0,
+    762.0,
+    750.1,
+    38.1,
+    1546.3
+   ],
+   "mass_kg": 1.86,
+   "mass_items": [],
+   "catalog": "frame_tube",
+   "surface_temp_c": 20.2,
+   "surface_temp_source": "heat network (PHY-63)",
+   "frame_sf": 51.59,
+   "frame_stress_mpa": 6.1,
+   "frame_case": "brake",
+   "cat_maker": "local metal supplier",
+   "cat_model": "A500 HSS 1.5 x 1.5",
+   "cat_desc": "Square tube 1.5 x 1.5 in A500 steel (16 ga, 11 ga), 20 ft lengths (0045: was 304)",
+   "cat_usd": 90,
+   "cat_verified": false
+  },
+  "control_mast_plate_0": {
+   "name": "control_mast_plate_0",
+   "subsystem": "cart",
+   "layers": [
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "painted",
+   "source": "laser",
+   "note": "3/16 in plate: control mast to the deck rail's outer face, 4 x M8 (0104)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    687.0,
+    -4.8,
+    723.9,
+    775.1,
+    0.0,
+    943.9
+   ],
+   "mass_kg": 0.71,
+   "mass_items": [],
+   "catalog": "frame_gusset",
+   "surface_temp_c": 20.6,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "SendCutSend / OSH Cut",
+   "cat_model": "custom DXF",
+   "cat_desc": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
+   "cat_usd": 3.0,
+   "cat_verified": false
+  },
+  "control_box": {
+   "name": "control_box",
+   "subsystem": "controls",
+   "layers": [
+    "controls",
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "painted",
+   "source": "laser",
+   "note": "control box, made: 14 ga steel, 379 x 410 x 150 mm, Class 2 only: safety relays, Watlow limits, timer, flame safeguard, controller I/O, terminals (E-302); door faces the operator's side (0104)",
+   "design_temp_c": 40,
+   "bbox_mm": [
+    750.6,
+    1.0,
+    1136.3,
+    1129.8,
+    163.0,
+    1546.3
+   ],
+   "mass_kg": 8.33,
+   "mass_items": [],
+   "catalog": "enclosure",
+   "need": [
+    284.0,
+    385.0
+   ],
+   "surface_temp_c": 20.1,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "TBD",
+   "cat_model": "NEMA 12 PC",
+   "cat_desc": "Polycarbonate enclosure, NEMA 12 with a filtered 120 mm inlet fan and exhaust grille (0052: sealed 4X would put the drives at ~60 C)",
+   "cat_usd": 90,
    "cat_verified": false
   },
   "gas_pipe_bracket": {
@@ -10234,10 +10489,10 @@
    "note": "3/16 in plate bent into an L (laser + 1 bend): foot 2 x M8 through the -Y base rail and its tee gusset, leg up beside the QD nipple; 1/2 in pipe U-bolt (1/4-20, nuts behind the leg) (VET-1) (painted)",
    "design_temp_c": 60,
    "bbox_mm": [
-    764.1,
+    689.8,
     12.8,
     200.0,
-    838.7,
+    750.8,
     58.8,
     410.8
    ],
@@ -10298,7 +10553,7 @@
    "mass_kg": 0.04,
    "mass_items": [],
    "catalog": "tray_angle",
-   "surface_temp_c": 20.8,
+   "surface_temp_c": 20.7,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "local metal supplier",
    "cat_model": "A36 angle + flat bar",
@@ -10330,7 +10585,7 @@
    "mass_kg": 0.04,
    "mass_items": [],
    "catalog": "tray_angle",
-   "surface_temp_c": 32.4,
+   "surface_temp_c": 33.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "local metal supplier",
    "cat_model": "A36 angle + flat bar",
@@ -10459,7 +10714,7 @@
    "mass_kg": 0.56,
    "mass_items": [],
    "catalog": "cable_clips",
-   "surface_temp_c": 20.7,
+   "surface_temp_c": 20.6,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "any",
    "cat_model": "304 P-clip",
@@ -10606,7 +10861,7 @@
    "mass_kg": 0.12,
    "mass_items": [],
    "catalog": "door_switch",
-   "surface_temp_c": 20.5,
+   "surface_temp_c": 20.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Omron",
    "cat_model": "D4NS-3BF + D4DS-K1 key",
@@ -10697,7 +10952,7 @@
    "mass_kg": 0.12,
    "mass_items": [],
    "catalog": "door_switch",
-   "surface_temp_c": 34.2,
+   "surface_temp_c": 34.1,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Omron",
    "cat_model": "D4NS-3BF + D4DS-K1 key",
@@ -10818,7 +11073,7 @@
    "mass_kg": 0.46,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 21.3,
+   "surface_temp_c": 21.4,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "air_switch": {
@@ -10831,7 +11086,7 @@
    "evidence": "",
    "material": "controls",
    "source": "buy",
-   "note": "Dwyer 1910-00 airflow switch, diaphragm upright, tube to the oven tap; 180 F limit (0086)",
+   "note": "Dungs AA-A2 air switch across the cyclone, stainless tubes to its inlet and outlet taps, mounted cool here (0102)",
    "design_temp_c": 50,
    "bbox_mm": [
     107.9,
@@ -10850,64 +11105,6 @@
    "cat_model": "1910-00",
    "cat_desc": "Air-proving switch on the oven-box tap (box depression vs. room), 0.07-0.15 in WC, set 0.075 in WC falling (0010)",
    "cat_usd": 80,
-   "cat_verified": false
-  },
-  "limit_box_strap": {
-   "name": "limit_box_strap",
-   "subsystem": "controls",
-   "layers": [
-    "controls",
-    "structure"
-   ],
-   "fidelity": "L1",
-   "evidence": "",
-   "material": "painted",
-   "source": "laser",
-   "note": "3/16 in flat strap: fan-inlet limit's box to the deck rail (0086)",
-   "design_temp_c": null,
-   "bbox_mm": [
-    870.0,
-    642.9,
-    578.0,
-    930.0,
-    647.7,
-    758.0
-   ],
-   "mass_kg": 0.4,
-   "mass_items": [],
-   "catalog": null,
-   "surface_temp_c": 33.4,
-   "surface_temp_source": "heat network (PHY-63)"
-  },
-  "fan_limit_box": {
-   "name": "fan_limit_box",
-   "subsystem": "controls",
-   "layers": [
-    "controls"
-   ],
-   "fidelity": "L1",
-   "evidence": "",
-   "material": "controls",
-   "source": "buy",
-   "note": "fan-inlet capillary limit in a small box, manual reset button underneath (0011, 0086)",
-   "design_temp_c": 50,
-   "bbox_mm": [
-    860.0,
-    572.9,
-    582.9,
-    940.0,
-    642.9,
-    703.9
-   ],
-   "mass_kg": 0.13,
-   "mass_items": [],
-   "catalog": "fan_inlet_trip",
-   "surface_temp_c": 27.9,
-   "surface_temp_source": "heat network (PHY-63)",
-   "cat_maker": "Jumo / E.G.O. / IMIT",
-   "cat_model": "TBC",
-   "cat_desc": "Manual-reset capillary safety limit (STB), set 175-180 C, + thermowell",
-   "cat_usd": 125,
    "cat_verified": false
   },
   "crack_pickup": {
@@ -11595,6 +11792,35 @@
    "cat_usd": 120,
    "cat_verified": false
   },
+  "asm_bolts_fhandle0": {
+   "name": "asm_bolts_fhandle0",
+   "subsystem": "cart",
+   "layers": [
+    "structure"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    1141.3,
+    32.0,
+    891.1,
+    1157.3,
+    92.3,
+    963.1
+   ],
+   "mass_kg": 0.07,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
   "asm_bolts_hup1_rail": {
    "name": "asm_bolts_hup1_rail",
    "subsystem": "cart",
@@ -11643,6 +11869,35 @@
     1178.5,
     644.6,
     830.0
+   ],
+   "mass_kg": 0.07,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_fhandle1": {
+   "name": "asm_bolts_fhandle1",
+   "subsystem": "cart",
+   "layers": [
+    "structure"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    1141.3,
+    593.5,
+    891.1,
+    1157.3,
+    653.8,
+    963.1
    ],
    "mass_kg": 0.07,
    "mass_items": [],
@@ -11952,8 +12207,8 @@
    "cat_usd": 120,
    "cat_verified": false
   },
-  "asm_bolts_encl_brk0": {
-   "name": "asm_bolts_encl_brk0",
+  "asm_bolts_pbox_brk0cros": {
+   "name": "asm_bolts_pbox_brk0cros",
    "subsystem": "cart",
    "layers": [
     "structure",
@@ -11963,17 +12218,17 @@
    "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
    "material": "stainless",
    "source": "buy",
-   "note": "2 x M8 x 20 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "note": "1 x M8 x 20 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    881.5,
-    11.0,
+    808.5,
+    114.0,
     184.8,
-    917.5,
-    27.0,
+    824.5,
+    130.0,
     210.1
    ],
-   "mass_kg": 0.04,
+   "mass_kg": 0.02,
    "mass_items": [],
    "catalog": "fasteners",
    "cat_maker": "any",
@@ -11982,11 +12237,42 @@
    "cat_usd": 120,
    "cat_verified": false
   },
-  "asm_bolts_encl_box0": {
-   "name": "asm_bolts_encl_box0",
+  "asm_bolts_pbox_brk0end_": {
+   "name": "asm_bolts_pbox_brk0end_",
+   "subsystem": "cart",
+   "layers": [
+    "structure",
+    "controls"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "1 x M8 x 20 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    1141.3,
+    114.0,
+    184.8,
+    1157.3,
+    130.0,
+    210.1
+   ],
+   "mass_kg": 0.02,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_pbox_box0": {
+   "name": "asm_bolts_pbox_box0",
    "subsystem": "controls",
    "layers": [
-    "controls"
+    "controls",
+    "structure"
    ],
    "fidelity": "L2",
    "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
@@ -11995,11 +12281,11 @@
    "note": "2 x M6 A2-70 ISO 4017 screw, tapped x 12 mm",
    "design_temp_c": null,
    "bbox_mm": [
-    893.7,
-    157.0,
+    974.5,
+    117.0,
     196.0,
-    905.3,
-    320.2,
+    1076.1,
+    127.0,
     212.0
    ],
    "mass_kg": 0.01,
@@ -12011,8 +12297,8 @@
    "cat_usd": 120,
    "cat_verified": false
   },
-  "asm_bolts_encl_brk1": {
-   "name": "asm_bolts_encl_brk1",
+  "asm_bolts_pbox_brk1cros": {
+   "name": "asm_bolts_pbox_brk1cros",
    "subsystem": "cart",
    "layers": [
     "structure",
@@ -12022,17 +12308,17 @@
    "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
    "material": "stainless",
    "source": "buy",
-   "note": "2 x M8 x 20 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "note": "1 x M8 x 20 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    928.5,
-    11.0,
+    808.5,
+    419.1,
     184.8,
-    964.5,
-    27.0,
+    824.5,
+    435.1,
     210.1
    ],
-   "mass_kg": 0.04,
+   "mass_kg": 0.02,
    "mass_items": [],
    "catalog": "fasteners",
    "cat_maker": "any",
@@ -12041,11 +12327,42 @@
    "cat_usd": 120,
    "cat_verified": false
   },
-  "asm_bolts_encl_box1": {
-   "name": "asm_bolts_encl_box1",
+  "asm_bolts_pbox_brk1end_": {
+   "name": "asm_bolts_pbox_brk1end_",
+   "subsystem": "cart",
+   "layers": [
+    "structure",
+    "controls"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "1 x M8 x 20 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    1141.3,
+    419.1,
+    184.8,
+    1157.3,
+    435.1,
+    210.1
+   ],
+   "mass_kg": 0.02,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_pbox_box1": {
+   "name": "asm_bolts_pbox_box1",
    "subsystem": "controls",
    "layers": [
-    "controls"
+    "controls",
+    "structure"
    ],
    "fidelity": "L2",
    "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
@@ -12054,14 +12371,132 @@
    "note": "2 x M6 A2-70 ISO 4017 screw, tapped x 12 mm",
    "design_temp_c": null,
    "bbox_mm": [
-    940.7,
-    157.0,
+    974.5,
+    422.1,
     196.0,
-    952.3,
-    320.2,
+    1076.1,
+    432.1,
     212.0
    ],
    "mass_kg": 0.01,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_cmast_rail": {
+   "name": "asm_bolts_cmast_rail",
+   "subsystem": "cart",
+   "layers": [
+    "structure"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    692.0,
+    -10.1,
+    735.0,
+    753.1,
+    50.2,
+    751.0
+   ],
+   "mass_kg": 0.07,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_cmast_m": {
+   "name": "asm_bolts_cmast_m",
+   "subsystem": "cart",
+   "layers": [
+    "structure"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    723.1,
+    -10.1,
+    794.0,
+    739.1,
+    50.2,
+    930.0
+   ],
+   "mass_kg": 0.07,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_cbox_front": {
+   "name": "asm_bolts_cbox_front",
+   "subsystem": "controls",
+   "layers": [
+    "controls",
+    "structure"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M6 A2-70 ISO 4017 screw, tapped x 45 mm",
+   "design_temp_c": null,
+   "bbox_mm": [
+    708.0,
+    20.5,
+    1190.5,
+    757.0,
+    30.5,
+    1492.0
+   ],
+   "mass_kg": 0.02,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "any",
+   "cat_model": "ISO / ASME",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_cbox_rear": {
+   "name": "asm_bolts_cbox_rear",
+   "subsystem": "controls",
+   "layers": [
+    "controls",
+    "structure"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M6 A2-70 ISO 4017 screw, tapped x 45 mm",
+   "design_temp_c": null,
+   "bbox_mm": [
+    1123.4,
+    56.1,
+    1190.5,
+    1172.4,
+    66.1,
+    1492.0
+   ],
+   "mass_kg": 0.02,
    "mass_items": [],
    "catalog": "fasteners",
    "cat_maker": "any",
@@ -12081,13 +12516,13 @@
    "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
    "material": "stainless",
    "source": "buy",
-   "note": "2 x M8 x 60 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "note": "2 x M8 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    803.7,
+    691.8,
     19.0,
-    144.8,
-    836.7,
+    149.8,
+    724.8,
     35.0,
     210.1
    ],
@@ -12336,65 +12771,6 @@
    "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
    "cat_usd": 120,
    "cat_verified": false
-  },
-  "asm_bolts_limit_strap": {
-   "name": "asm_bolts_limit_strap",
-   "subsystem": "controls",
-   "layers": [
-    "controls",
-    "structure"
-   ],
-   "fidelity": "L2",
-   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
-   "material": "stainless",
-   "source": "buy",
-   "note": "2 x M6 x 55 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
-   "design_temp_c": null,
-   "bbox_mm": [
-    879.0,
-    638.9,
-    737.0,
-    921.0,
-    697.9,
-    749.0
-   ],
-   "mass_kg": 0.03,
-   "mass_items": [],
-   "catalog": "fasteners",
-   "cat_maker": "any",
-   "cat_model": "ISO / ASME",
-   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
-   "cat_usd": 120,
-   "cat_verified": false
-  },
-  "asm_bolts_limit_box": {
-   "name": "asm_bolts_limit_box",
-   "subsystem": "controls",
-   "layers": [
-    "controls"
-   ],
-   "fidelity": "L2",
-   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
-   "material": "stainless",
-   "source": "buy",
-   "note": "2 x M5 x 16 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
-   "design_temp_c": null,
-   "bbox_mm": [
-    880.0,
-    637.4,
-    663.9,
-    920.0,
-    656.9,
-    673.9
-   ],
-   "mass_kg": 0.01,
-   "mass_items": [],
-   "catalog": "fasteners",
-   "cat_maker": "any",
-   "cat_model": "ISO / ASME",
-   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk",
-   "cat_usd": 120,
-   "cat_verified": false
   }
  },
  "overlays": {
@@ -12613,6 +12989,15 @@
      571.4,
      535.3,
      625.8
+    ]
+   },
+   {
+    "tag": "TSH-407",
+    "name": "Exhaust high limit (hardwired, own Type K)",
+    "pos": [
+     498.4984136171275,
+     427.3336819177113,
+     1322.9281757913943
     ]
    }
   ],
@@ -13054,143 +13439,11 @@
    ],
    "stack": 0.7337330000000002,
    "cooling_vent": [
-    2.6502936217162625,
+    2.678149483785853,
     3
    ]
   },
   "cables": [
-   {
-    "tag": "TSH-403",
-    "cable": "cable_mgt",
-    "cls": "control",
-    "od": 6.0,
-    "stage": 1,
-    "pts": [
-     [
-      827.6,
-      153.8,
-      585.4
-     ],
-     [
-      757.6,
-      153.8,
-      585.4
-     ],
-     [
-      757.6,
-      66.5,
-      585.4
-     ],
-     [
-      120.0,
-      66.5,
-      585.4
-     ],
-     [
-      120.0,
-      66.5,
-      660.1
-     ],
-     [
-      120.0,
-      66.5,
-      669.0
-     ],
-     [
-      334.3,
-      66.5,
-      669.0
-     ],
-     [
-      334.3,
-      170.5,
-      620.7
-     ]
-    ]
-   },
-   {
-    "tag": "TSH-404",
-    "cable": "cable_mgt",
-    "cls": "control",
-    "od": 6.0,
-    "stage": 1,
-    "pts": [
-     [
-      827.6,
-      185.5,
-      585.4
-     ],
-     [
-      757.6,
-      185.5,
-      585.4
-     ],
-     [
-      757.6,
-      66.5,
-      585.4
-     ],
-     [
-      155.0,
-      66.5,
-      585.4
-     ],
-     [
-      155.0,
-      66.5,
-      660.1
-     ],
-     [
-      1100.0,
-      66.5,
-      660.1
-     ],
-     [
-      1150.0,
-      66.5,
-      440.0
-     ]
-    ]
-   },
-   {
-    "tag": "HS-406",
-    "cable": "cable_sihf",
-    "cls": "signal",
-    "od": 7.4,
-    "stage": 1,
-    "pts": [
-     [
-      827.6,
-      217.2,
-      585.4
-     ],
-     [
-      757.6,
-      217.2,
-      585.4
-     ],
-     [
-      757.6,
-      66.5,
-      585.4
-     ],
-     [
-      120.0,
-      66.5,
-      585.4
-     ],
-     [
-      120.0,
-      66.5,
-      660.1
-     ],
-     [
-      120.0,
-      66.5,
-      960.0
-     ]
-    ]
-   },
    {
     "tag": "JB-505",
     "cable": "cable_ctrl7",
@@ -13199,39 +13452,14 @@
     "stage": 1,
     "pts": [
      [
-      827.6,
-      249.0,
-      585.4
+      950.3,
+      80.1,
+      244.8
      ],
      [
-      757.6,
-      249.0,
-      585.4
-     ],
-     [
-      757.6,
-      66.5,
-      585.4
-     ],
-     [
-      155.0,
-      66.5,
-      585.4
-     ],
-     [
-      155.0,
-      66.5,
-      660.1
-     ],
-     [
-      230.0,
-      66.5,
-      660.1
-     ],
-     [
-      290.0,
-      100.0,
-      530.0
+      799.4,
+      163.5,
+      603.5
      ]
     ]
    },
@@ -13243,39 +13471,29 @@
     "stage": 1,
     "pts": [
      [
-      827.6,
-      280.8,
-      585.4
+      950.3,
+      111.9,
+      244.8
      ],
      [
-      757.6,
-      280.8,
-      585.4
+      910.3,
+      81.9,
+      254.8
      ],
      [
-      757.6,
-      66.5,
-      585.4
+      835.0,
+      65.0,
+      675.0
      ],
      [
-      155.0,
-      66.5,
-      585.4
+      721.5,
+      63.3,
+      675.2
      ],
      [
-      155.0,
-      66.5,
-      660.1
-     ],
-     [
-      832.7,
-      66.5,
-      660.1
-     ],
-     [
-      832.7,
-      66.5,
-      737.0
+      745.0,
+      85.0,
+      875.0
      ],
      [
       749.2,
@@ -13292,34 +13510,34 @@
     "stage": 1,
     "pts": [
      [
-      827.6,
-      312.5,
-      585.4
+      950.3,
+      143.6,
+      244.8
      ],
      [
-      757.6,
-      312.5,
-      585.4
+      839.2,
+      406.1,
+      100.5
      ],
      [
-      757.6,
-      66.5,
-      585.4
-     ],
-     [
+      1135.0,
       155.0,
-      66.5,
-      585.4
+      95.0
      ],
      [
-      155.0,
-      66.5,
-      660.1
+      1185.0,
+      145.0,
+      145.0
      ],
      [
-      1132.1,
-      66.5,
-      660.1
+      1185.0,
+      375.0,
+      775.0
+     ],
+     [
+      1065.0,
+      115.0,
+      875.0
      ],
      [
       1132.1,
@@ -13336,44 +13554,34 @@
     "stage": 1,
     "pts": [
      [
-      827.6,
-      153.8,
-      553.7
+      950.3,
+      175.4,
+      244.8
      ],
      [
-      757.6,
-      153.8,
-      553.7
+      870.3,
+      175.4,
+      244.8
      ],
      [
-      757.6,
-      66.5,
-      553.7
+      565.0,
+      75.0,
+      225.0
      ],
      [
-      -120.0,
-      66.5,
-      553.7
+      125.0,
+      75.0,
+      435.0
      ],
      [
-      -120.0,
-      66.5,
-      660.1
+      -65.0,
+      115.0,
+      515.0
      ],
      [
-      -184.7,
-      66.5,
-      660.1
-     ],
-     [
-      -184.7,
-      330.0,
-      600.0
-     ],
-     [
-      -184.7,
-      246.8,
-      600.0
+      -115.0,
+      165.0,
+      525.0
      ],
      [
       -184.7,
@@ -13390,29 +13598,14 @@
     "stage": 1,
     "pts": [
      [
-      827.6,
-      185.5,
-      553.7
+      950.3,
+      207.1,
+      244.8
      ],
      [
-      757.6,
-      185.5,
-      553.7
-     ],
-     [
-      757.6,
-      66.5,
-      553.7
-     ],
-     [
-      -62.0,
-      66.5,
-      553.7
-     ],
-     [
-      -62.0,
-      66.5,
-      660.1
+      800.3,
+      367.1,
+      224.8
      ],
      [
       -62.0,
@@ -13429,39 +13622,44 @@
     "stage": 1,
     "pts": [
      [
-      1138.4,
-      153.8,
-      585.4
+      790.6,
+      163.0,
+      1176.3
      ],
      [
-      1188.4,
-      153.8,
-      585.4
+      790.6,
+      213.0,
+      1176.3
      ],
      [
-      1188.4,
-      619.3,
-      585.4
+      805.0,
+      295.0,
+      965.0
      ],
      [
-      650.0,
-      619.3,
-      585.4
+      795.0,
+      305.0,
+      805.0
      ],
      [
-      650.0,
-      619.3,
-      660.1
+      765.0,
+      615.0,
+      805.0
      ],
      [
-      60.0,
-      619.3,
-      660.1
+      715.0,
+      665.0,
+      805.0
      ],
      [
-      60.0,
-      619.3,
-      852.2
+      95.0,
+      635.0,
+      835.0
+     ],
+     [
+      65.0,
+      615.0,
+      855.0
      ],
      [
       132.2,
@@ -13478,49 +13676,44 @@
     "stage": 1,
     "pts": [
      [
-      1138.4,
-      185.5,
-      585.4
+      822.4,
+      163.0,
+      1176.3
      ],
      [
-      1188.4,
-      185.5,
-      585.4
+      822.4,
+      213.0,
+      1176.3
      ],
      [
-      1188.4,
-      619.3,
-      585.4
+      825.0,
+      235.0,
+      825.0
      ],
      [
-      650.0,
-      619.3,
-      585.4
+      765.0,
+      615.0,
+      805.0
      ],
      [
-      650.0,
-      619.3,
-      660.1
+      695.0,
+      695.0,
+      795.0
      ],
      [
-      60.0,
-      619.3,
-      660.1
+      545.0,
+      655.0,
+      785.0
      ],
      [
-      60.0,
-      619.3,
-      669.0
+      535.0,
+      645.0,
+      785.0
      ],
      [
-      446.1,
-      619.3,
-      669.0
-     ],
-     [
-      446.1,
-      600.0,
-      749.3
+      445.0,
+      605.0,
+      745.0
      ],
      [
       446.1,
@@ -13537,39 +13730,19 @@
     "stage": 1,
     "pts": [
      [
-      1138.4,
-      217.2,
-      585.4
+      854.1,
+      163.0,
+      1176.3
      ],
      [
-      1188.4,
-      217.2,
-      585.4
+      854.1,
+      213.0,
+      1176.3
      ],
      [
-      1188.4,
-      619.3,
-      585.4
-     ],
-     [
-      650.0,
-      619.3,
-      585.4
-     ],
-     [
-      650.0,
-      619.3,
-      660.1
-     ],
-     [
-      60.0,
-      619.3,
-      660.1
-     ],
-     [
-      60.0,
-      619.3,
-      1580.0
+      65.0,
+      615.0,
+      1585.0
      ],
      [
       453.0,
@@ -13586,44 +13759,54 @@
     "stage": 1,
     "pts": [
      [
-      1138.4,
-      249.0,
-      585.4
+      885.9,
+      163.0,
+      1176.3
      ],
      [
-      1188.4,
-      249.0,
-      585.4
+      885.9,
+      213.0,
+      1176.3
      ],
      [
-      1188.4,
-      619.3,
-      585.4
+      825.0,
+      275.0,
+      1015.0
      ],
      [
-      650.0,
-      619.3,
-      585.4
+      785.0,
+      325.0,
+      805.0
      ],
      [
-      650.0,
-      619.3,
-      660.1
+      765.0,
+      605.0,
+      805.0
      ],
      [
-      60.0,
-      619.3,
-      660.1
+      755.0,
+      625.0,
+      795.0
      ],
      [
-      60.0,
-      619.3,
-      669.0
+      715.0,
+      665.0,
+      785.0
      ],
      [
-      529.4,
-      619.3,
-      669.0
+      645.0,
+      665.0,
+      785.0
+     ],
+     [
+      625.0,
+      645.0,
+      785.0
+     ],
+     [
+      595.0,
+      605.0,
+      745.0
      ],
      [
       529.4,
@@ -13640,49 +13823,59 @@
     "stage": 1,
     "pts": [
      [
-      1138.4,
-      280.8,
-      585.4
+      917.6,
+      163.0,
+      1176.3
      ],
      [
-      1188.4,
-      280.8,
-      585.4
+      917.6,
+      213.0,
+      1176.3
      ],
      [
-      1188.4,
-      619.3,
-      585.4
+      825.0,
+      295.0,
+      1015.0
      ],
      [
-      650.0,
-      619.3,
-      585.4
+      825.0,
+      295.0,
+      815.0
      ],
      [
-      650.0,
-      619.3,
-      660.1
+      765.0,
+      605.0,
+      795.0
      ],
      [
-      60.0,
-      619.3,
-      660.1
+      755.0,
+      625.0,
+      785.0
      ],
      [
-      60.0,
-      619.3,
-      669.0
+      715.0,
+      665.0,
+      785.0
+     ],
+     [
+      645.0,
+      665.0,
+      785.0
+     ],
+     [
+      625.0,
+      645.0,
+      785.0
+     ],
+     [
+      605.0,
+      625.0,
+      765.0
      ],
      [
       345.0,
-      619.3,
-      669.0
-     ],
-     [
-      345.0,
-      600.0,
-      669.0
+      525.0,
+      535.0
      ],
      [
       345.0,
@@ -13693,45 +13886,55 @@
    },
    {
     "tag": "TT-106",
-    "cable": "cable_sihf",
-    "cls": "signal",
-    "od": 7.4,
+    "cable": "cable_mgt",
+    "cls": "control",
+    "od": 6.0,
     "stage": 3,
     "pts": [
      [
-      1138.4,
-      312.5,
-      585.4
+      949.4,
+      163.0,
+      1176.3
      ],
      [
-      1188.4,
-      312.5,
-      585.4
+      949.4,
+      223.0,
+      1176.3
      ],
      [
-      1188.4,
-      619.3,
-      585.4
+      835.0,
+      285.0,
+      1035.0
      ],
      [
-      650.0,
-      619.3,
-      585.4
+      825.0,
+      295.0,
+      1005.0
      ],
      [
-      650.0,
-      619.3,
-      660.1
+      825.0,
+      295.0,
+      815.0
      ],
      [
-      60.0,
-      619.3,
-      660.1
+      765.0,
+      615.0,
+      805.0
      ],
      [
-      60.0,
-      619.3,
-      986.5
+      715.0,
+      665.0,
+      805.0
+     ],
+     [
+      115.0,
+      655.0,
+      865.0
+     ],
+     [
+      65.0,
+      615.0,
+      985.0
      ],
      [
       206.3,
@@ -13748,34 +13951,49 @@
     "stage": 2,
     "pts": [
      [
-      1138.4,
-      153.8,
-      553.7
+      981.1,
+      163.0,
+      1176.3
      ],
      [
-      1188.4,
-      153.8,
-      553.7
+      981.1,
+      233.0,
+      1176.3
      ],
      [
-      1188.4,
-      619.3,
-      553.7
+      835.0,
+      235.0,
+      1275.0
      ],
      [
-      650.0,
-      619.3,
-      553.7
+      665.0,
+      355.0,
+      1445.0
      ],
      [
-      650.0,
-      619.3,
-      660.1
+      645.0,
+      375.0,
+      1465.0
      ],
      [
-      60.0,
-      619.3,
-      660.1
+      605.0,
+      395.0,
+      1485.0
+     ],
+     [
+      415.0,
+      445.0,
+      1485.0
+     ],
+     [
+      355.0,
+      505.0,
+      1465.0
+     ],
+     [
+      65.0,
+      615.0,
+      1305.0
      ],
      [
       60.0,
@@ -13792,39 +14010,19 @@
     "stage": 2,
     "pts": [
      [
-      1138.4,
-      185.5,
-      553.7
+      1012.9,
+      163.0,
+      1176.3
      ],
      [
-      1188.4,
-      185.5,
-      553.7
+      1012.9,
+      223.0,
+      1176.3
      ],
      [
-      1188.4,
-      619.3,
-      553.7
-     ],
-     [
-      650.0,
-      619.3,
-      553.7
-     ],
-     [
-      650.0,
-      619.3,
-      660.1
-     ],
-     [
-      60.0,
-      619.3,
-      660.1
-     ],
-     [
-      60.0,
-      619.3,
-      1640.0
+      65.0,
+      615.0,
+      1645.0
      ],
      [
       0.0,
@@ -13841,39 +14039,34 @@
     "stage": 2,
     "pts": [
      [
-      1138.4,
-      217.2,
-      553.7
+      1044.6,
+      163.0,
+      1176.3
      ],
      [
-      1188.4,
-      217.2,
-      553.7
+      1074.6,
+      223.0,
+      1176.3
      ],
      [
-      1188.4,
-      619.3,
-      553.7
+      985.0,
+      5.0,
+      785.0
      ],
      [
-      650.0,
-      619.3,
-      553.7
+      835.0,
+      75.0,
+      785.0
      ],
      [
-      650.0,
-      619.3,
-      660.1
+      825.0,
+      125.0,
+      785.0
      ],
      [
-      747.0,
-      619.3,
-      660.1
-     ],
-     [
-      747.0,
-      589.9,
-      660.1
+      795.0,
+      615.0,
+      815.0
      ],
      [
       747.0,
@@ -13890,44 +14083,39 @@
     "stage": 1,
     "pts": [
      [
-      1138.4,
-      249.0,
-      553.7
+      790.6,
+      163.0,
+      1208.0
      ],
      [
-      1188.4,
-      249.0,
-      553.7
+      790.6,
+      223.0,
+      1208.0
      ],
      [
-      1188.4,
-      619.3,
-      553.7
+      535.0,
+      495.0,
+      1185.0
      ],
      [
-      650.0,
-      619.3,
-      553.7
+      485.0,
+      545.0,
+      1185.0
      ],
      [
-      650.0,
-      619.3,
-      660.1
+      265.0,
+      585.0,
+      1145.0
      ],
      [
-      60.0,
-      619.3,
-      660.1
+      185.0,
+      585.0,
+      1065.0
      ],
      [
-      60.0,
-      619.3,
-      1002.6
-     ],
-     [
-      121.0,
-      529.4,
-      1002.6
+      125.0,
+      525.0,
+      1005.0
      ],
      [
       136.0,
@@ -13944,49 +14132,54 @@
     "stage": 1,
     "pts": [
      [
-      1138.4,
-      280.8,
-      553.7
+      822.4,
+      163.0,
+      1208.0
      ],
      [
-      1188.4,
-      280.8,
-      553.7
+      822.4,
+      223.0,
+      1208.0
      ],
      [
-      1188.4,
-      619.3,
-      553.7
+      315.0,
+      15.0,
+      805.0
      ],
      [
-      650.0,
-      619.3,
-      553.7
+      195.0,
+      115.0,
+      805.0
      ],
      [
-      650.0,
-      619.3,
-      660.1
+      185.0,
+      125.0,
+      805.0
      ],
      [
-      60.0,
-      619.3,
-      660.1
+      175.0,
+      135.0,
+      815.0
      ],
      [
-      60.0,
-      619.3,
-      1002.6
+      165.0,
+      145.0,
+      825.0
      ],
      [
-      121.0,
-      529.4,
-      1002.6
+      155.0,
+      155.0,
+      835.0
      ],
      [
-      121.0,
-      463.9,
-      964.6
+      155.0,
+      175.0,
+      855.0
+     ],
+     [
+      125.0,
+      465.0,
+      965.0
      ],
      [
       176.2,
@@ -14003,44 +14196,49 @@
     "stage": 1,
     "pts": [
      [
-      1138.4,
-      312.5,
-      553.7
+      854.1,
+      163.0,
+      1208.0
      ],
      [
-      1188.4,
-      312.5,
-      553.7
+      854.1,
+      213.0,
+      1208.0
      ],
      [
-      1188.4,
-      619.3,
-      553.7
+      785.0,
+      335.0,
+      805.0
      ],
      [
-      650.0,
-      619.3,
-      553.7
+      765.0,
+      605.0,
+      805.0
      ],
      [
-      650.0,
-      619.3,
-      660.1
+      755.0,
+      625.0,
+      795.0
      ],
      [
-      60.0,
-      619.3,
-      660.1
+      715.0,
+      665.0,
+      785.0
      ],
      [
-      60.0,
-      619.3,
-      669.0
+      645.0,
+      665.0,
+      785.0
      ],
      [
-      547.4,
-      619.3,
-      669.0
+      625.0,
+      645.0,
+      785.0
+     ],
+     [
+      545.0,
+      615.0,
+      755.0
      ],
      [
       547.4,
@@ -14057,44 +14255,79 @@
     "stage": 1,
     "pts": [
      [
-      1138.4,
-      153.8,
-      521.9
+      885.9,
+      163.0,
+      1208.0
      ],
      [
-      1188.4,
-      153.8,
-      521.9
+      845.9,
+      233.0,
+      1208.0
      ],
      [
-      1188.4,
-      619.3,
-      521.9
+      835.0,
+      185.0,
+      1135.0
      ],
      [
-      650.0,
-      619.3,
-      521.9
+      715.0,
+      55.0,
+      1005.0
      ],
      [
-      650.0,
-      619.3,
-      660.1
+      695.0,
+      55.0,
+      985.0
      ],
      [
-      60.0,
-      619.3,
-      660.1
+      685.0,
+      55.0,
+      955.0
      ],
      [
-      60.0,
-      619.3,
-      669.0
+      605.0,
+      75.0,
+      695.0
      ],
      [
-      500.0,
-      619.3,
-      669.0
+      575.0,
+      105.0,
+      665.0
+     ],
+     [
+      565.0,
+      115.0,
+      655.0
+     ],
+     [
+      545.0,
+      115.0,
+      635.0
+     ],
+     [
+      505.0,
+      105.0,
+      625.0
+     ],
+     [
+      235.0,
+      115.0,
+      595.0
+     ],
+     [
+      185.0,
+      165.0,
+      545.0
+     ],
+     [
+      5.0,
+      615.0,
+      545.0
+     ],
+     [
+      435.0,
+      615.0,
+      615.0
      ],
      [
       530.0,
@@ -14104,61 +14337,242 @@
     ]
    },
    {
+    "tag": "TSH-403",
+    "cable": "cable_mgt",
+    "cls": "control",
+    "od": 6.0,
+    "stage": 1,
+    "pts": [
+     [
+      917.6,
+      163.0,
+      1208.0
+     ],
+     [
+      917.6,
+      223.0,
+      1208.0
+     ],
+     [
+      875.0,
+      185.0,
+      1135.0
+     ],
+     [
+      715.0,
+      55.0,
+      1005.0
+     ],
+     [
+      375.0,
+      115.0,
+      655.0
+     ],
+     [
+      335.0,
+      155.0,
+      625.0
+     ],
+     [
+      334.3,
+      170.5,
+      620.7
+     ]
+    ]
+   },
+   {
+    "tag": "TSH-404",
+    "cable": "cable_tc",
+    "cls": "signal",
+    "od": 4.0,
+    "stage": 1,
+    "pts": [
+     [
+      949.4,
+      163.0,
+      1208.0
+     ],
+     [
+      949.4,
+      213.0,
+      1208.0
+     ],
+     [
+      835.0,
+      555.0,
+      1085.0
+     ],
+     [
+      835.0,
+      595.0,
+      1045.0
+     ],
+     [
+      865.0,
+      645.0,
+      1025.0
+     ],
+     [
+      926.0,
+      662.9,
+      1020.0
+     ]
+    ]
+   },
+   {
     "tag": "ZSC-405",
+    "cable": "cable_mgt",
+    "cls": "control",
+    "od": 6.0,
+    "stage": 1,
+    "pts": [
+     [
+      981.1,
+      163.0,
+      1208.0
+     ],
+     [
+      981.1,
+      223.0,
+      1208.0
+     ],
+     [
+      835.0,
+      285.0,
+      1035.0
+     ],
+     [
+      825.0,
+      295.0,
+      1005.0
+     ],
+     [
+      825.0,
+      295.0,
+      815.0
+     ],
+     [
+      765.0,
+      605.0,
+      785.0
+     ],
+     [
+      755.0,
+      625.0,
+      785.0
+     ],
+     [
+      715.0,
+      665.0,
+      785.0
+     ],
+     [
+      645.0,
+      665.0,
+      785.0
+     ],
+     [
+      625.0,
+      645.0,
+      785.0
+     ],
+     [
+      585.0,
+      605.0,
+      745.0
+     ],
+     [
+      515.0,
+      545.0,
+      665.0
+     ],
+     [
+      513.3,
+      526.1,
+      767.0
+     ]
+    ]
+   },
+   {
+    "tag": "HS-406",
     "cable": "cable_sihf",
     "cls": "signal",
     "od": 7.4,
     "stage": 1,
     "pts": [
      [
-      1138.4,
-      185.5,
-      521.9
+      1012.9,
+      163.0,
+      1208.0
      ],
      [
-      1188.4,
-      185.5,
-      521.9
+      1012.9,
+      233.0,
+      1208.0
      ],
      [
-      1188.4,
-      619.3,
-      521.9
+      925.0,
+      185.0,
+      1135.0
      ],
      [
-      650.0,
-      619.3,
-      521.9
+      905.0,
+      165.0,
+      1115.0
      ],
      [
-      650.0,
-      619.3,
-      660.1
+      755.0,
+      55.0,
+      1115.0
      ],
      [
-      60.0,
-      619.3,
-      660.1
+      715.0,
+      55.0,
+      1155.0
      ],
      [
-      60.0,
-      619.3,
-      669.0
+      515.0,
+      5.0,
+      1255.0
      ],
      [
-      513.3,
-      619.3,
-      669.0
+      155.0,
+      5.0,
+      1255.0
      ],
      [
-      513.3,
-      546.1,
-      669.0
+      -40.0,
+      20.0,
+      1085.0
      ],
      [
-      513.3,
-      526.1,
-      767.0
+      120.0,
+      66.5,
+      960.0
+     ]
+    ]
+   },
+   {
+    "tag": "TSH-407",
+    "cable": "cable_tc",
+    "cls": "signal",
+    "od": 4.0,
+    "stage": 1,
+    "pts": [
+     [
+      1044.6,
+      163.0,
+      1208.0
+     ],
+     [
+      530.0,
+      440.0,
+      1360.0
+     ],
+     [
+      498.5,
+      479.1,
+      1322.9
      ]
     ]
    },
@@ -14170,54 +14584,137 @@
     "stage": 2,
     "pts": [
      [
-      1138.4,
-      217.2,
-      521.9
+      790.6,
+      163.0,
+      1239.8
      ],
      [
-      1188.4,
-      217.2,
-      521.9
+      790.6,
+      233.0,
+      1239.8
      ],
      [
-      1188.4,
-      619.3,
-      521.9
+      1045.0,
+      285.0,
+      1135.0
      ],
      [
-      650.0,
-      619.3,
-      521.9
+      1055.0,
+      295.0,
+      1125.0
      ],
      [
-      650.0,
-      619.3,
-      660.1
+      1065.0,
+      305.0,
+      1115.0
      ],
      [
-      60.0,
-      619.3,
-      660.1
+      1095.0,
+      335.0,
+      1115.0
      ],
      [
-      60.0,
-      619.3,
-      669.0
+      1115.0,
+      395.0,
+      1115.0
      ],
      [
-      560.0,
-      619.3,
-      669.0
+      1125.0,
+      465.0,
+      1105.0
      ],
      [
-      731.7,
-      480.0,
-      669.0
+      1185.0,
+      565.0,
+      1005.0
+     ],
+     [
+      1135.0,
+      615.0,
+      1005.0
+     ],
+     [
+      1115.0,
+      635.0,
+      985.0
+     ],
+     [
+      1045.0,
+      705.0,
+      765.0
+     ],
+     [
+      1010.8,
+      704.0,
+      706.6
+     ],
+     [
+      853.0,
+      360.0,
+      713.0
+     ],
+     [
+      805.0,
+      395.0,
+      655.0
      ],
      [
       731.7,
       375.9,
       631.9
+     ]
+    ]
+   },
+   {
+    "tag": "PSL-408",
+    "cable": "cable_mgt",
+    "cls": "control",
+    "od": 6.0,
+    "stage": 1,
+    "pts": [
+     [
+      621.4,
+      130.0,
+      627.0
+     ],
+     [
+      601.4,
+      110.0,
+      617.0
+     ],
+     [
+      624.1,
+      70.8,
+      618.1
+     ]
+    ]
+   },
+   {
+    "tag": "PSH-409",
+    "cable": "cable_mgt",
+    "cls": "control",
+    "od": 6.0,
+    "stage": 1,
+    "pts": [
+     [
+      621.4,
+      155.0,
+      627.0
+     ],
+     [
+      515.0,
+      45.0,
+      625.0
+     ],
+     [
+      485.0,
+      25.0,
+      645.0
+     ],
+     [
+      457.6,
+      37.8,
+      638.1
      ]
     ]
    },
@@ -14232,16 +14729,6 @@
       621.4,
       100.0,
       530.0
-     ],
-     [
-      120.0,
-      66.5,
-      530.0
-     ],
-     [
-      120.0,
-      66.5,
-      780.0
      ],
      [
       334.3,
@@ -14263,16 +14750,6 @@
       535.0
      ],
      [
-      120.0,
-      66.5,
-      535.0
-     ],
-     [
-      120.0,
-      66.5,
-      785.0
-     ],
-     [
       354.3,
       150.5,
       531.2
@@ -14292,22 +14769,7 @@
       530.0
      ],
      [
-      120.0,
-      66.5,
-      530.0
-     ],
-     [
-      120.0,
-      66.5,
-      669.0
-     ],
-     [
-      514.1,
-      66.5,
-      669.0
-     ],
-     [
-      574.1,
+      547.2,
       66.5,
       600.6
      ]
@@ -14857,8 +15319,8 @@
  },
  "heights_in": {
   "overall": 78.03149606299213,
-  "fixed": 59.05511811023624,
-  "without_top_parts": 59.05511811023624
+  "fixed": 60.876653543307086,
+  "without_top_parts": 60.876653543307086
  },
  "dimensions": [
   {
@@ -14869,7 +15331,7 @@
     0
    ],
    "b": [
-    1180.54,
+    1238.3999999999999,
     839.0078653472694,
     0
    ],
@@ -14878,17 +15340,17 @@
     1,
     0
    ],
-   "value_mm": 1650.1
+   "value_mm": 1708.0
   },
   {
    "label": "Overall width",
    "a": [
-    1300.54,
+    1358.3999999999999,
     -12.140000000000008,
     0
    ],
    "b": [
-    1300.54,
+    1358.3999999999999,
     719.0078653472694,
     0
    ],
@@ -14902,12 +15364,12 @@
   {
    "label": "Overall height",
    "a": [
-    1300.54,
+    1358.3999999999999,
     839.0078653472694,
     0
    ],
    "b": [
-    1300.54,
+    1358.3999999999999,
     839.0078653472694,
     1982.0
    ],
@@ -14928,14 +15390,14 @@
    "b": [
     -589.5826927995153,
     -72.14000000000001,
-    987.1000000999999
+    1546.2669999999998
    ],
    "off": [
     -1,
     0,
     0
    ],
-   "value_mm": 987.1
+   "value_mm": 1546.3
   },
   {
    "label": "Drum axis",
@@ -14998,19 +15460,19 @@
  "fidelity": {
   "by_level": {
    "L0": 0,
-   "L1": 253,
-   "L2": 158,
+   "L1": 259,
+   "L2": 164,
    "L3": 1
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 253.5,
-   "L2": 68.0,
+   "L1": 265.9,
+   "L2": 68.2,
    "L3": 1.9
   },
-  "typed_masses": 22,
-  "catalog_verified": 10,
-  "catalog_total": 139,
+  "typed_masses": 23,
+  "catalog_verified": 13,
+  "catalog_total": 141,
   "params_assumed": 90,
   "physics": [
    {
@@ -15353,7 +15815,7 @@
   },
   {
    "name": "Cooling fan delivers its minimum flow into a max batch",
-   "value": 316.05781242757996,
+   "value": 316.00298708740104,
    "unit": "CFM",
    "limit": ">= 300 CFM",
    "passed": true,
@@ -15361,7 +15823,7 @@
   },
   {
    "name": "Cool a max batch to 40 C at the fan's flow",
-   "value": 1.1969648740874554,
+   "value": 1.1970932329395476,
    "unit": "min",
    "limit": "<= 4.0 min",
    "passed": true,
@@ -15369,7 +15831,7 @@
   },
   {
    "name": "Cooling-fan inlet air within the fan's rating",
-   "value": 170.00105931379642,
+   "value": 170.0059137994491,
    "unit": "C",
    "limit": "<= 204 C",
    "passed": 1.0,
@@ -15385,27 +15847,35 @@
   },
   {
    "name": "Air-switch setpoint within the switch's range",
-   "value": 0.075,
+   "value": 0.25,
    "unit": "in WC",
-   "limit": "0.07-0.15 in WC",
+   "limit": "0.16-1.20 in WC",
    "passed": true,
-   "note": "Dwyer 1910-00 on the oven-box tap"
+   "note": "Dungs AA-A2 across the cyclone (0102)"
+  },
+  {
+   "name": "Cyclone differential proves air, min SCFM cold",
+   "value": 1.7825205568985194,
+   "unit": "x setpoint",
+   "limit": ">= 1.5 x",
+   "passed": true,
+   "note": "0.446 in WC vs setpoint 0.250 in WC"
+  },
+  {
+   "name": "Cyclone differential proves air, min SCFM hot",
+   "value": 2.968232679003964,
+   "unit": "x setpoint",
+   "limit": ">= 1.5 x",
+   "passed": true,
+   "note": "0.742 in WC vs setpoint 0.250 in WC"
   },
   {
    "name": "Fan-off natural draft stays below the air-switch setpoint",
-   "value": 37.67244134666045,
+   "value": 11.301732403998134,
    "unit": "% of setpoint",
    "limit": "<= 50 %",
    "passed": true,
    "note": "0.028 in WC: 1.22 m column at 300 C, no flow (upper bound)"
-  },
-  {
-   "name": "Box depression proves air, 3 tubes (min SCFM, damper wide open)",
-   "value": 1.6769473687322265,
-   "unit": "x setpoint",
-   "limit": ">= 1.5 x",
-   "passed": true,
-   "note": "0.126 in WC vs setpoint 0.075 in WC"
   },
   {
    "name": "Combustion-zone air at full fire, 3 tubes (min SCFM, damper wide open)",
@@ -15449,15 +15919,15 @@
   },
   {
    "name": "Circuit A nameplate load",
-   "value": 20.65,
+   "value": 9.649999999999999,
    "unit": "A",
    "limit": "<= 24 A (80 % of 30 A)",
    "passed": true,
-   "note": "drum_vfd 5.1, exhaust_vfd 7.3, cooling_vfd 7.3, agitator 0.45, controls 0.5"
+   "note": "drum_vfd 1.9, exhaust_vfd 3.4, cooling_vfd 3.4, agitator 0.45, controls 0.5"
   },
   {
    "name": "Running power on an inverter generator",
-   "value": 468.4229070274413,
+   "value": 468.5117832180383,
    "unit": "W",
    "limit": "<= 4400 W (80 % of 5500 W)",
    "passed": true,
@@ -15465,31 +15935,23 @@
   },
   {
    "name": "Panel air at the design room temperature vs the drives' full-current limit",
-   "value": 42.705553116726634,
+   "value": 42.45885932579564,
    "unit": "C",
    "limit": "<= 50 C (GS10 IP20)",
    "passed": true,
-   "note": "106 W inside; sealed it would be 104 C; room 35 C"
-  },
-  {
-   "name": "DIN rail space",
-   "value": 656.0,
-   "unit": "mm",
-   "limit": "<= 705 mm (2 rails)",
-   "passed": true,
-   "note": "drives back-plate mounted beside the rails"
+   "note": "103 W inside; sealed it would be 101 C; room 35 C"
   },
   {
    "name": "Panel devices fit the enclosure's back plate",
-   "value": 216.21621621621622,
-   "unit": "% of the plate's height",
+   "value": 94.77967344783636,
+   "unit": "% of the tightest box dimension",
    "limit": "<= 100 %",
-   "passed": false,
-   "note": "needs 456 x 672 mm, plate 412 x 311 mm; split: power box 427 x 407 mm, control box 456 x 265 mm (0099)"
+   "passed": true,
+   "note": "power box inside 451 x 476 x 148 mm holds 425 x 408 mm of layout and the 114 mm deep drives; control box inside 375 x 406 mm holds 284 x 385 mm (0104)"
   },
   {
    "name": "drum_deck_plate: bending at the transport factor (plate model)",
-   "value": 12.40968705260037,
+   "value": 12.444796265837688,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
@@ -15497,7 +15959,7 @@
   },
   {
    "name": "drum_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.339993369416988,
+   "value": 0.3392623885706097,
    "unit": "mm",
    "limit": "<= 2.5 mm (span/250)",
    "passed": 1.0,
@@ -15505,15 +15967,15 @@
   },
   {
    "name": "hot_subplate: bending at the transport factor (plate model)",
-   "value": 10.037925603806196,
+   "value": 10.006430216927539,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
-   "note": "4.8 mm painted, 70 kg carried, 25 MPa at 2 g (PHY-70)"
+   "note": "4.8 mm painted, 71 kg carried, 25 MPa at 2 g (PHY-70)"
   },
   {
    "name": "hot_subplate: deflection at 1 g (plate model)",
-   "value": 0.3846321715870397,
+   "value": 0.3858428070272275,
    "unit": "mm",
    "limit": "<= 2.1 mm (span/250)",
    "passed": 1.0,
@@ -15553,19 +16015,19 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 98.92266822985536,
+   "value": 109.20884023947437,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
-   "note": "static 74 kg x 1.33; CoM 18.2 in from the front"
+   "note": "static 82 kg x 1.33; CoM 19.0 in from the front"
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 94.18881229522746,
+   "value": 104.6770138143311,
    "unit": "kg",
    "limit": "<= 136 kg rating",
    "passed": true,
-   "note": "static 71 kg x 1.33; CoM 18.0 in from the front"
+   "note": "static 79 kg x 1.33; CoM 18.7 in from the front"
   },
   {
    "name": "Every lift-off group is a one-person lift",
@@ -15577,27 +16039,27 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 16.382267463687032,
+   "value": 15.296481710574659,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 27.3 in high, 326 kg; push-to-tip 702 N at the handle"
+   "note": "worst left (-Y); CoM 28.2 in high, 338 kg; push-to-tip 701 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 16.382267463687032,
+   "value": 15.296481710574659,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 27.3 in high, 326 kg; push-to-tip 702 N at the handle"
+   "note": "worst left (-Y); CoM 28.2 in high, 338 kg; push-to-tip 701 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 16.70846650567812,
+   "value": 15.411423284138271,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 25.8 in high, 303 kg; push-to-tip 630 N at the handle"
+   "note": "worst left (-Y); CoM 26.8 in high, 315 kg; push-to-tip 626 N at the handle"
   },
   {
    "name": "Overall width rolling (incl. caster swivel)",
@@ -15749,7 +16211,7 @@
    "unit": "parts outside",
    "limit": "0",
    "passed": false,
-   "note": "184 made parts; outside: drum_shaft; accepted shop work: drum_pipe (0079)"
+   "note": "191 made parts; outside: drum_shaft; accepted shop work: drum_pipe (0079)"
   },
   {
    "name": "Housing rods: spring travel vs the hot shell's growth",
@@ -15761,23 +16223,23 @@
   },
   {
    "name": "Flat parts can be cut as drawn (edges, webs, gauges, holes)",
-   "value": 5,
+   "value": 7,
    "unit": "parts",
    "limit": "0",
    "passed": false,
-   "note": "79 flat profiles; drum_paddle_post_0: 0.4 mm hole 3.1 mm from the edge (needs 3.2); drum_paddle_post_1: 0.4 mm hole 3.1 mm from the edge (needs 3.2); drum_paddle_spider_0: 9.3 mm hole 2.3 mm from the edge (needs 4.7); drum_paddle_spider_1: 6.0 mm hole 2.0 mm from the edge (needs 3.2); cable_tray_signal: 0 bolt holes drawn, the joints need 2 (0082)"
+   "note": "80 flat profiles; drum_paddle_outer_0: 3.4 mm hole 1.5 mm from the edge (needs 2.7); drum_paddle_post_0: 0 bolt holes drawn, the joints need 1; drum_paddle_spider_0: 9.3 mm hole 2.3 mm from the edge (needs 4.7); drum_paddle_spider_1: 6.0 mm hole 2.0 mm from the edge (needs 3.2); drum_paddle_shovel_0: 3.4 mm hole 1.5 mm from the edge (needs 2.7); drum_paddle_blocks: 3.4 mm hole 1.2 mm from the edge (needs 4.8); cable_tray_signal: 0 bolt holes drawn, the joints need 2 (0082)"
   },
   {
    "name": "Every part is drawn as it will be on the finished machine",
-   "value": 119,
+   "value": 120,
    "unit": "to do",
    "limit": "0",
    "passed": false,
-   "note": "307 parts final, 98 unfinished, 7 stand-ins, 14 things not in the model at all (roaster-twin vet, 0084)"
+   "note": "318 parts final, 99 unfinished, 7 stand-ins, 14 things not in the model at all (roaster-twin vet, 0084)"
   },
   {
    "name": "Housing skin: heat network agrees with the thermal model",
-   "value": 39.83090956310571,
+   "value": 39.83106794569666,
    "unit": "C",
    "limit": "51 +/- 20 C",
    "passed": true,
@@ -15793,7 +16255,7 @@
   },
   {
    "name": "Push handle below the grip limit",
-   "value": 20.883198372506698,
+   "value": 20.451016616981903,
    "unit": "C",
    "limit": "<= 43 C",
    "passed": true,
@@ -15801,7 +16263,7 @@
   },
   {
    "name": "Casters below their temperature limit",
-   "value": 20.09464759946575,
+   "value": 20.099764589979802,
    "unit": "C",
    "limit": "<= 70 C",
    "passed": true,
@@ -15809,7 +16271,7 @@
   },
   {
    "name": "Drum bearings below the grease limit (heat network)",
-   "value": 104.44254076864917,
+   "value": 104.44274485886021,
    "unit": "C",
    "limit": "<= 120 C",
    "passed": true,
@@ -15817,15 +16279,15 @@
   },
   {
    "name": "Reachable hot surfaces are guarded, insulated or labelled",
-   "value": 14,
+   "value": 0,
    "unit": "parts",
    "limit": "0",
-   "passed": false,
-   "note": "burner_tubes 500 C; cyclone 224 C; chaff_can 204 C; fan_inlet_duct 204 C; cooling_plenum 170 C; cooling_tray_splices 167 C; exhaust_fan 165 C; recirc_tee_capped 165 C; stack 165 C; cooling_plenum_splices 137 C; cyclone_bracket_1 123 C; fan_inlet_bleed 111 C; discharge_spout 111 C; faceplate_switch_key 66 C (>60 C within 120 mm of the outside, 500-1900 mm up)"
+   "passed": true,
+   "note": "none (>60 C within 120 mm of the outside, 500-1900 mm up)"
   },
   {
    "name": "Heat-sensitive bought parts below their makers' ratings",
-   "value": -6.041152907614077,
+   "value": -6.040988051995363,
    "unit": "C over",
    "limit": "<= 0 C over",
    "passed": true,
@@ -15833,35 +16295,35 @@
   },
   {
    "name": "Cables clear hot surfaces above their rating",
-   "value": 34,
+   "value": 1,
    "unit": "runs",
    "limit": "0 within 6 in",
    "passed": false,
-   "note": "HS-406 (cable_sihf, 180 C) 78 mm from cooling_tray (220 C); HS-406 (cable_sihf, 180 C) 152 mm from drum_pipe (222 C); JB-505 (cable_ctrl7, 90 C) 76 mm from burner_tubes (150 C); JB-505 (cable_ctrl7, 90 C) 103 mm from burner_rail (103 C)"
+   "note": "ZC-601 (cable_sihf, 180 C) 152 mm from chaff_can (204 C)"
   },
   {
    "name": "Cables do not pass through parts",
-   "value": 51,
+   "value": 0,
    "unit": "runs",
    "limit": "0",
-   "passed": false,
-   "note": "TSH-403 passes through ignition_box (centre 0.3 mm from it, radius 3.0); TSH-403 passes through gas_combination_valve (centre 1.2 mm from it, radius 3.0); TSH-404 passes through ignition_box (centre 0.3 mm from it, radius 3.0); TSH-404 passes through gas_combination_valve (centre 1.2 mm from it, radius 3.0)"
+   "passed": true,
+   "note": ""
   },
   {
    "name": "Thermocouple / analog runs separated from VFD and spark leads",
-   "value": 6.095804280417773,
+   "value": 6.371100245810884,
    "unit": "in",
    "limit": ">= 6 in",
    "passed": true,
-   "note": "ZC-601 vs M-802"
+   "note": "TE-102 vs M-801"
   },
   {
    "name": "Every bend fits the cable's minimum radius",
-   "value": 22,
+   "value": 1,
    "unit": "segments",
    "limit": "0 (R >= 6 x OD)",
    "passed": false,
-   "note": "TSH-403 segment 4 is 9 mm, bends need 36 mm (R 36 mm); JB-505 segment 3 is 75 mm, bends need 102 mm (R 51 mm); JB-505 segment 4 is 75 mm, bends need 84 mm (R 51 mm); M-801 segment 3 is 75 mm, bends need 115 mm (R 58 mm)"
+   "note": "ZC-601 segment 18 is 20 mm, bends need 38 mm (R 44 mm)"
   },
   {
    "name": "Cables to parts that lift off or open end in a connector",
@@ -15872,12 +16334,20 @@
    "note": ""
   },
   {
-   "name": "Cable glands fit the top half of an enclosure end face",
-   "value": 15,
-   "unit": "glands",
-   "limit": "<= 36",
+   "name": "Every cable found a route",
+   "value": 0,
+   "unit": "cables",
+   "limit": "0",
    "passed": true,
-   "note": "32 mm pitch"
+   "note": ""
+  },
+  {
+   "name": "Cable glands fit half of each box's gland face",
+   "value": 35.18518518518518,
+   "unit": "% of the face",
+   "limit": "<= 100 %",
+   "passed": true,
+   "note": "32 mm pitch; power box front face, control box back face"
   },
   {
    "name": "Catalog cable quantities cover the routed cut lengths",
@@ -15889,10 +16359,10 @@
   },
   {
    "name": "Spark lead from the flame safeguard to the igniter",
-   "value": 5.038999491267241,
+   "value": 2.1521050847817973,
    "unit": "ft",
    "limit": "<= 3 ft",
-   "passed": false,
+   "passed": true,
    "note": "DSI modules limit the high-voltage lead [datasheet, verify]"
   },
   {
@@ -15929,11 +16399,11 @@
   },
   {
    "name": "AIO1 AO channels with spares",
-   "value": 2,
+   "value": 1,
    "unit": "of 4",
    "limit": "spare >= 1",
    "passed": true,
-   "note": "2 spare (TBD)"
+   "note": "3 spare (TBD)"
   },
   {
    "name": "DIO1 DI channels with spares",
@@ -15985,7 +16455,7 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 3.378789128712597,
+   "value": 3.3699053813742723,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -15993,7 +16463,7 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 11.937031706385346,
+   "value": 11.158512392896942,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -16001,7 +16471,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.961534387726635,
+   "value": 0.9907547345564525,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,

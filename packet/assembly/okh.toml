@@ -1,0 +1,15 @@
+# OKH-LOSH style manifest (decision 0103). Licence and release: not decided (owner).
+okhv = "OKH-LOSHv1.0"
+name = "Gas drum coffee roaster, 5 lb (5lb-low)"
+repo = ""
+version = "working draft"
+license = ""
+licensor = ""
+documentation-language = "en"
+function = "Roasts up to 5 lb of green coffee per batch in a gas-heated rotating drum, then cools it on an agitated tray."
+technology-readiness-level = "OTRL-3"
+documentation-readiness-level = "ODRL-3"
+standard-compliance = ["ANSI Z83.11 / CSA 1.8 (target, field evaluation)", "NFPA 54 / IFGC", "NFPA 70 (NEC)",
+                       "UL 508A (practice)"]
+bom = "packet/index.html#D-01"
+manufacturing-instructions = "packet/assembly/guide.html"

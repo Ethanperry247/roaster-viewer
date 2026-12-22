@@ -1,24 +1,24 @@
 {
  "design": "5lb-low",
  "totals": {
-  "stage1": 13626.55,
-  "stage2": 14636.55
+  "stage1": 13159.62,
+  "stage2": 14169.62
  },
- "unverified_frac": 0.905,
+ "unverified_frac": 0.897,
  "by_category": {
-  "safety": 2744.0,
+  "safety": 2784.0,
   "air": 2238.42,
   "cooling": 1600.99,
-  "controls": 1189.0,
-  "gas": 1020.0,
+  "controls": 1364.0,
   "drive": 919.0,
   "wiring": 909.9,
   "heat": 760.0,
-  "hardware": 692.16,
-  "drum": 444.74,
+  "hardware": 737.16,
+  "gas": 495.0,
+  "drum": 441.05,
   "sensors": 370.0,
-  "mobility": 335.34,
-  "structure": 303.0,
+  "structure": 312.0,
+  "mobility": 128.1,
   "commissioning": 100.0
  },
  "lines": [
@@ -51,9 +51,9 @@
   {
    "key": "exhaust_vfd",
    "category": "air",
-   "description": "VFD, 120 V 1-ph in, 1/2 hp, 230 V 3-ph out (CT input 9.4 A, output 2.5 A); the PBS upgrade's larger motor would need the 1 hp GS11N-11P0 (18 A input: its own circuit) [5lb-low: 230 V 1-ph input, CT 7.3 A in (0096)]",
+   "description": "VFD, 120 V 1-ph in, 1/2 hp, 230 V 3-ph out (CT input 9.4 A, output 2.5 A); the PBS upgrade's larger motor would need the 1 hp GS11N-11P0 (18 A input: its own circuit) [5lb-low: 230 V 3-ph input, CT 3.4 A in (0100)]",
    "maker": "AutomationDirect",
-   "model": "GS11N-20P5",
+   "model": "GS13N-20P5",
    "qty": 1,
    "usd": 174,
    "line_usd": 174,
@@ -220,14 +220,27 @@
   {
    "key": "vfd_fuses",
    "category": "controls",
-   "description": "Class J 10 A time-delay fuses (JHL10 / AJT10) + DIN fuse holders, one per GS10 input (GS10 fuse chart) [5lb-low: Class T, both lines of each drive (UL use needs Class T); 3 x Mersen 60307T 2-pole DIN holders (200 kA) (0096)]",
+   "description": "Class J 10 A time-delay fuses (JHL10 / AJT10) + DIN fuse holders, one per GS10 input (GS10 fuse chart) [5lb-low: Class T 300 V on all three lines of each drive (UL use needs Class T); 3 x 3-pole 300 V Class T DIN holders (0100, 0102)]",
    "maker": "Mersen / Littelfuse / Edison",
-   "model": "2 x TJN10 (drum) + 4 x TJN15 (blowers) + 3 x Mersen 60307T",
-   "qty": 6,
+   "model": "3 x Mersen A3T10 (drum) + 6 x A3T15 (blowers) + 3 x Littelfuse LFT300303C",
+   "qty": 9,
    "usd": 25.0,
-   "line_usd": 150.0,
+   "line_usd": 225.0,
    "stage": 1,
    "status": "base",
+   "verified": false
+  },
+  {
+   "key": "enclosure",
+   "category": "controls",
+   "description": "Polycarbonate enclosure, NEMA 12 with a filtered 120 mm inlet fan and exhaust grille (0052: sealed 4X would put the drives at ~60 C) [5lb-low: made 14 ga steel boxes (0104): power box in the rear bay, control box on its masts; per box ~$35 sheet, ~$15 gasket/hinge/latch/studs, + filter fan and grille on the power box [assumed]]",
+   "maker": "TBD",
+   "model": "NEMA 12 PC",
+   "qty": 2,
+   "usd": 95.0,
+   "line_usd": 190.0,
+   "stage": 1,
+   "status": "value",
    "verified": false
   },
   {
@@ -270,19 +283,6 @@
    "verified": false
   },
   {
-   "key": "enclosure",
-   "category": "controls",
-   "description": "Polycarbonate enclosure, NEMA 12 with a filtered 120 mm inlet fan and exhaust grille (0052: sealed 4X would put the drives at ~60 C)",
-   "maker": "TBD",
-   "model": "NEMA 12 PC",
-   "qty": 1,
-   "usd": 90,
-   "line_usd": 90,
-   "stage": 1,
-   "status": "value",
-   "verified": false
-  },
-  {
    "key": "panel_fan",
    "category": "controls",
    "description": "150 mm 24 VDC filter fan (>= 25 CFM through the filter) + exhaust grille and filter mats (enclosure ventilation, 0052/0053)",
@@ -298,9 +298,9 @@
   {
    "key": "supply_cord",
    "category": "controls",
-   "description": "Supply cord: 10 AWG 3-conductor SOOW, 6 ft, NEMA 6-30P (3-wire outlet) or 14-30P (4-wire, neutral unused), strain-relief cord grip into the panel [5lb-low: 0096]",
+   "description": "Supply cord: 10 AWG SOOW, 6 ft, a 30 A plug to match the shop's receptacle (0100: 4-conductor + NEMA L15-30P for 240 V 3-phase; 0096: 3-conductor + 6-30P single phase), strain-relief cord grip [5lb-low: 0096]",
    "maker": "any (UL listed cord set)",
-   "model": "10/3 SOOW + 6-30P",
+   "model": "10/4 SOOW + L15-30P",
    "qty": 1,
    "usd": 60,
    "line_usd": 60,
@@ -402,9 +402,9 @@
   {
    "key": "cooling_vfd",
    "category": "cooling",
-   "description": "VFD for the cooling blower: same as the exhaust's (soft start, speed trim, one spare covers both) [5lb-low: 230 V 1-ph input, CT 7.3 A in (0096)]",
+   "description": "VFD for the cooling blower: same as the exhaust's (soft start, speed trim, one spare covers both) [5lb-low: 230 V 3-ph input, CT 3.4 A in (0100)]",
    "maker": "AutomationDirect",
-   "model": "GS11N-20P5",
+   "model": "GS13N-20P5",
    "qty": 1,
    "usd": 174,
    "line_usd": 174,
@@ -480,9 +480,9 @@
   {
    "key": "drum_vfd",
    "category": "drive",
-   "description": "VFD, 120 V 1-ph in, 1/4 hp (CT input 6.0 A, output 1.6 A) [5lb-low: 230 V 1-ph input, CT 5.1 A in (0096)]",
+   "description": "VFD, 120 V 1-ph in, 1/4 hp (CT input 6.0 A, output 1.6 A) [5lb-low: 230 V 3-ph input, CT 1.9 A in (0100)]",
    "maker": "AutomationDirect",
-   "model": "GS11N-20P2",
+   "model": "GS13N-20P2",
    "qty": 1,
    "usd": 164,
    "line_usd": 164,
@@ -582,19 +582,6 @@
    "verified": false
   },
   {
-   "key": "rope_seal",
-   "category": "drum",
-   "description": "Braided graphite/PTFE packing 3/8 in square, ~288 C, for the drum's rear seal",
-   "maker": "Palmetto",
-   "model": "1382",
-   "qty": 1,
-   "usd": 48.69,
-   "line_usd": 48.69,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
    "key": "shaft_seal_kit",
    "category": "drum",
    "description": "Rear shaft face seal: graphite sheet washer, 304 machinery bushing 1 x 1-1/2 in 10 ga, 1 in stainless wave spring, Ruland SP-16-SS collar (0054)",
@@ -621,14 +608,14 @@
    "verified": false
   },
   {
-   "key": "gas_modulator",
-   "category": "gas",
-   "description": "Modulating gas valve, CSA, 1/2 x 1/2, 0 V = low fire (bypass), driven by a signal conditioner (24 VAC; 0-10 V or 4-20 mA in, 0-20 VDC out, 5-30 s start timer at low fire)",
-   "maker": "Maxitrol",
-   "model": "M420-1/2 (NG; M420H-1/2 in the LP kit) + SC11S-B",
+   "key": "rope_seal",
+   "category": "drum",
+   "description": "Braided PTFE packing 3/8 in square, FDA 21 CFR 177.1550, 550 F (288 C), for the drum's rear seal: it touches the drum shell the beans ride in (0106, NSF/ANSI 4 4.1: was Palmetto 1382 graphite/PTFE, which has no food-contact documentation)",
+   "maker": "McMaster-Carr",
+   "model": "9441K15",
    "qty": 1,
-   "usd": 525,
-   "line_usd": 525,
+   "usd": 45,
+   "line_usd": 45,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -777,6 +764,32 @@
    "verified": false
   },
   {
+   "key": "gasket_food",
+   "category": "hardware",
+   "description": "FDA silicone sheet 1/16 in, 21 CFR 177.2600, 450 F: gaskets in the bean path that are not over 230 C (hopper gate, cooling tray seals) (0106)",
+   "maker": "McMaster-Carr",
+   "model": "5773T21",
+   "qty": 1,
+   "usd": 30,
+   "line_usd": 30,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "sealant_nsf51",
+   "category": "hardware",
+   "description": "High-temperature RTV silicone listed to NSF/ANSI 51 (500 F per the NSF listing), for food-zone seams narrower than 1/8 in (NSF/ANSI 4 5.4.4): the tray splices, the paddle posts' twisted tabs in the ribbons, the spout's rivets (0106)",
+   "maker": "AST (American Sealants)",
+   "model": "27105 AST-RTV Hi-Temp Red",
+   "qty": 1,
+   "usd": 15,
+   "line_usd": 15,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "fiber_board",
    "category": "heat",
    "description": "Ceramic fiber board 1 in, 2300 F (oven lining + firewall)",
@@ -844,15 +857,15 @@
   {
    "key": "igniter_flame_rod",
    "category": "heat",
-   "description": "Spark igniter + flame rod set",
-   "maker": "TBD",
-   "model": "TBD",
+   "description": "Single-rod spark electrode (sparks to the burner, 0.125 in gap) + remote flame sense rod for the Fenwal 35-60 remote-sense control; CSA certified, alumina insulators, rods to 1190 C (Fenwal F-22-100)",
+   "maker": "Fenwal",
+   "model": "22-100001-062 + 22-100001-080",
    "qty": 1,
    "usd": 40,
    "line_usd": 40,
    "stage": 1,
    "status": "base",
-   "verified": false
+   "verified": true
   },
   {
    "key": "firebrick",
@@ -870,12 +883,12 @@
   {
    "key": "caster",
    "category": "mobility",
-   "description": "5 in total-lock caster, zinc-plated steel, same plate and height as the SS316 model (0045)",
-   "maker": "Service Caster",
-   "model": "SCC-TTL20S514-SPUS",
+   "description": "5 x 1-1/4 in total-lock caster, red urethane, 330 lb, 6-3/16 in high, bolt spacing 1-3/4 x 3-1/16 in; NSF per Zoro's listing only (NSF/ANSI 4 5.22 needs NSF/ANSI 2: confirm on info.nsf.org, else take the Colson FSI). Replaces Service Caster SCC-TTL20S514-SPUS, which has no NSF listing (0106)",
+   "maker": "Pegasus",
+   "model": "P12S-URP050K-12-TB",
    "qty": 6,
-   "usd": 55.89,
-   "line_usd": 335.34,
+   "usd": 21.35,
+   "line_usd": 128.1,
    "stage": 1,
    "status": "value",
    "verified": false
@@ -885,7 +898,7 @@
    "category": "safety",
    "description": "Exhaust high limit, manual reset, own sensor, about 270 C [5lb-low: FM 3545 limit, own Type K, set 520 F (0096)]",
    "maker": "TBD",
-   "model": "Dwyer/Love 16L2030 + Type K",
+   "model": "Watlow LVG6LU00001000A + Type K (0102: FM23FPUS0027)",
    "qty": 1,
    "usd": 422.0,
    "line_usd": 422.0,
@@ -898,7 +911,7 @@
    "category": "safety",
    "description": "FM 3545 thermocouple limit + dedicated Type K (oven/inlet) [5lb-low: FM 3545, cULus, 100-240 VAC from L1-L2, Type K to 2372 F, latching (0096)]",
    "maker": "Watlow / Love / West",
-   "model": "Dwyer/Love 16L2030 + Type K",
+   "model": "Watlow LVG6LU00001000A + Type K (0102: FM23FPUS0027)",
    "qty": 1,
    "usd": 422.0,
    "line_usd": 422.0,
@@ -911,7 +924,7 @@
    "category": "safety",
    "description": "Manual-reset capillary safety limit (STB), set 175-180 C, + thermowell [5lb-low: a third FM limit with its own Type K instead of a capillary STB (no UL 350 F STB on a US shelf) (0096)]",
    "maker": "Jumo / E.G.O. / IMIT",
-   "model": "Dwyer/Love 16L2030 + Type K",
+   "model": "Watlow LVG6LU00001000A + Type K (0102: FM23FPUS0027)",
    "qty": 1,
    "usd": 422.0,
    "line_usd": 422.0,
@@ -924,7 +937,7 @@
    "category": "safety",
    "description": "Monitored e-stop relay, latching lockout relay, 30 s timer, 2 control relays, 2 reset buttons [5lb-low: SR1 cULus/TUV PLe; CR1/CRA force-guided on the 24 VDC limits loop; LR holds through a power cut (0085, 0096)]",
    "maker": "TBD",
-   "model": "Dold LG5925-48-61-24 (SR1) + 2 x Finder 7S.12.9.024.5110 (CR1, CRA) + IDEC RR2KP-UAC24V/SR3P-05 (LR) + AutomationDirect T2R-ND-30-24AD (TDR1)",
+   "model": "Dold LG5925-48-61-24 (SR1) + 2 x Omron G7SA-3A1B DC24 / P7SA-10F-ND (CR1, CRA) + IDEC RR2KP-UDC24V/SR3P-05 (LR) + TRM-10-D-24AD/70170-D (TDR1) (0102)",
    "qty": 1,
    "usd": 400.0,
    "line_usd": 400.0,
@@ -935,9 +948,9 @@
   {
    "key": "gas_pressure_switch",
    "category": "safety",
-   "description": "Gas pressure switch for propane and natural gas, manual reset (one low, one high) [5lb-low: UL 353, FM, CSA, manual reset, 1-20 in WC (NG and LP); gold contacts for the ~50 mA 24 VAC string (0096)]",
+   "description": "Gas pressure switch for propane and natural gas, manual reset (one low, one high) [5lb-low: UL 353, FM, CSA, manual reset, 1-20 in WC (NG and LP); silver contacts: they switch the limits relay's coil (gold is limited to 20 mA) (0102)]",
    "maker": "Honeywell",
-   "model": "Dungs GML-A4-4-4 gold #266963 (low) + GMH-A4-4-4 gold #266961 (high)",
+   "model": "Dungs GML-A4-4-4 #266945 (low) + GMH-A4-4-4 #266927 (high), 24 V lamps 244157",
    "qty": 2,
    "usd": 165.0,
    "line_usd": 330.0,
@@ -974,12 +987,12 @@
   {
    "key": "airflow_switch",
    "category": "safety",
-   "description": "Air-proving switch on the oven-box tap (box depression vs. room), 0.07-0.15 in WC, set 0.075 in WC falling (0010) [5lb-low: UL/CSA/FM; 180 F limit: mounted cool on a 1-2 ft stainless sensing coil with a drip leg (0096)]",
+   "description": "Air-proving switch on the oven-box tap (box depression vs. room), 0.07-0.15 in WC, set 0.075 in WC falling (0010) [5lb-low: UL 353 / CSA / FM; across the cyclone (0.25 in WC falling); 140 F limit: mounted cool on stainless sensing tubes (0102)]",
    "maker": "Dwyer",
-   "model": "Dwyer 1910-00",
+   "model": "Dungs AA-A2-4-2 #266910",
    "qty": 1,
-   "usd": 80.0,
-   "line_usd": 80.0,
+   "usd": 120.0,
+   "line_usd": 120.0,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1000,9 +1013,9 @@
   {
    "key": "estop",
    "category": "safety",
-   "description": "E-stop, 3 NC contact blocks: gas string, hardwired drum + agitator stop, controller status (0039)",
+   "description": "E-stop, 3 NC contact blocks: gas string, hardwired drum + agitator stop, controller status (0039) [5lb-low: 1 NO + 3 NC: 2 safety channels, status (0102)]",
    "maker": "IDEC",
-   "model": "XW1E-BV403M-R",
+   "model": "IDEC XW1E-BV413M-R",
    "qty": 1,
    "usd": 50,
    "line_usd": 50,
@@ -1120,9 +1133,9 @@
    "description": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
    "maker": "SendCutSend / OSH Cut",
    "model": "custom DXF",
-   "qty": 26,
+   "qty": 29,
    "usd": 3.0,
-   "line_usd": 78.0,
+   "line_usd": 87.0,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1312,15 +1325,15 @@
   {
    "key": "cable_ignition",
    "category": "wiring",
-   "description": "Silicone/fiberglass ignition lead, 7 mm, 250 C (often supplied with the igniter)",
-   "maker": "any",
-   "model": "DSI ignition lead (rating TBC)",
+   "description": "High-voltage ignition cable, silicone over copper, 7 mm, 25 kV DC, 250 C, UL Type 3257, 1/4 in female QC both ends, 30 in (routed 26 in; Fenwal recommends <= 36 in, F-05-1000)",
+   "maker": "Fenwal",
+   "model": "05-125948-030",
    "qty": 8,
    "usd": 3.0,
    "line_usd": 24.0,
    "stage": 1,
    "status": "base",
-   "verified": false
+   "verified": true
   },
   {
    "key": "cable_vfd90",
@@ -1496,17 +1509,17 @@
   {
    "process": "laser",
    "material": "stainless",
-   "parts": 79
+   "parts": 81
   },
   {
    "process": "laser",
    "material": "painted",
-   "parts": 54
+   "parts": 58
   },
   {
    "process": "make",
    "material": "painted",
-   "parts": 32
+   "parts": 33
   },
   {
    "process": "make",
@@ -1728,6 +1741,14 @@
    }
   ],
   [
+   "burner_port_sleeves",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "4 x 16 ga 304 square sleeves through the burner-tube openings, end tabs bent over shell and liner: no board edge in the air path (Z83.11 4.22, 0105)"
+   }
+  ],
+  [
    "burner_rail",
    {
     "process": "laser",
@@ -1776,11 +1797,35 @@
    }
   ],
   [
+   "control_box",
+   {
+    "process": "laser",
+    "material": "painted",
+    "note": "control box, made: 14 ga steel, 379 x 410 x 150 mm, Class 2 only: safety relays, Watlow limits, timer, flame safeguard, controller I/O, terminals (E-302); door "
+   }
+  ],
+  [
+   "control_mast_0",
+   {
+    "process": "make",
+    "material": "painted",
+    "note": "1.5 in square tube mast for the control box's front side, chop-sawn, holes on the laser (0104)"
+   }
+  ],
+  [
+   "control_mast_plate_0",
+   {
+    "process": "laser",
+    "material": "painted",
+    "note": "3/16 in plate: control mast to the deck rail's outer face, 4 x M8 (0104)"
+   }
+  ],
+  [
    "controls_bracket_0",
    {
     "process": "laser",
     "material": "painted",
-    "note": "3/16 in bent bracket across the -Y base rail and under the control box, flange down, 2 x M8 into the rail (0068)"
+    "note": "3/16 in bent bar across base cross 3 and the rear end rail under the power box, flange down between the tubes, M8 each end into a rivnut (0104)"
    }
   ],
   [
@@ -1788,7 +1833,15 @@
    {
     "process": "laser",
     "material": "painted",
-    "note": "3/16 in bent bracket across the -Y base rail and under the control box, flange down, 2 x M8 into the rail (0068)"
+    "note": "3/16 in bent bar across base cross 3 and the rear end rail under the power box, flange down between the tubes, M8 each end into a rivnut (0104)"
+   }
+  ],
+  [
+   "controls_enclosure",
+   {
+    "process": "laser",
+    "material": "painted",
+    "note": "power box, made: 14 ga steel, 455 x 480 x 150 mm, back panel on press-in studs, closed-cell gasket, door-interlocked Q1 handle, filtered inlet fan and exhaust g"
    }
   ],
   [
@@ -1828,7 +1881,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "two 16 ga 304 splice straps closing the tray wall's two seams, rolled to its outside, 6 x 3/16 in rivets each (0094)"
+    "note": "two 16 ga 304 splice straps closing the tray wall's two seams, rolled to its outside, 6 x 3/16 in rivets each (0094); the seam and rivets sealed inside with NSF"
    }
   ],
   [
@@ -2120,6 +2173,14 @@
    }
   ],
   [
+   "drum_paddle_blocks",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "56 clamp blocks, 3/16 in 304, 9 x 6 mm with an M3 clearance hole: one each side of each tab, sitting on the drum; an M3 x 16 A2 button-head screw + all-metal lo"
+   }
+  ],
+  [
    "drum_paddle_centre_0",
    {
     "process": "laser",
@@ -2148,7 +2209,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "12 ga 304 curved blade, 40 deg, 35 mm tall: pushes the bottom layer to the front; 3 bent tabs, press-in M5 studs, nuts outside the shell (0080)"
+    "note": "12 ga 304 curved blade, 40 deg, 35 mm tall: pushes the bottom layer to the front; 3 tabs through slots in the shell, each clamped outside between two blocks by "
    }
   ],
   [
@@ -2156,7 +2217,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "12 ga 304 curved blade, 40 deg, 35 mm tall: pushes the bottom layer to the front; 3 bent tabs, press-in M5 studs, nuts outside the shell (0080)"
+    "note": "12 ga 304 curved blade, 40 deg, 35 mm tall: pushes the bottom layer to the front; 3 tabs through slots in the shell, each clamped outside between two blocks by "
    }
   ],
   [
@@ -2164,7 +2225,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "12 ga 304 curved blade, 40 deg, 35 mm tall: pushes the bottom layer to the front; 3 bent tabs, press-in M5 studs, nuts outside the shell (0080)"
+    "note": "12 ga 304 curved blade, 40 deg, 35 mm tall: pushes the bottom layer to the front; 3 tabs through slots in the shell, each clamped outside between two blocks by "
    }
   ],
   [
@@ -2172,7 +2233,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "12 ga 304 curved blade, 40 deg, 35 mm tall: pushes the bottom layer to the front; 3 bent tabs, press-in M5 studs, nuts outside the shell (0080)"
+    "note": "12 ga 304 curved blade, 40 deg, 35 mm tall: pushes the bottom layer to the front; 3 tabs through slots in the shell, each clamped outside between two blocks by "
    }
   ],
   [
@@ -2180,7 +2241,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instea"
+    "note": "1/8 in 304 laser-cut post, flat: its foot tab through the shell, clamped outside between two blocks by an M3 screw; its top tab through a slot in the ribbon, tw"
    }
   ],
   [
@@ -2188,7 +2249,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instea"
+    "note": "1/8 in 304 laser-cut post, flat: its foot tab through the shell, clamped outside between two blocks by an M3 screw; its top tab through a slot in the ribbon, tw"
    }
   ],
   [
@@ -2196,7 +2257,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instea"
+    "note": "1/8 in 304 laser-cut post, flat: its foot tab through the shell, clamped outside between two blocks by an M3 screw; its top tab through a slot in the ribbon, tw"
    }
   ],
   [
@@ -2204,7 +2265,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instea"
+    "note": "1/8 in 304 laser-cut post, flat: its foot tab through the shell, clamped outside between two blocks by an M3 screw; its top tab through a slot in the ribbon, tw"
    }
   ],
   [
@@ -2212,7 +2273,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instea"
+    "note": "1/8 in 304 laser-cut post, flat: its foot tab through the shell, clamped outside between two blocks by an M3 screw; its top tab through a slot in the ribbon, tw"
    }
   ],
   [
@@ -2220,7 +2281,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instea"
+    "note": "1/8 in 304 laser-cut post, flat: its foot tab through the shell, clamped outside between two blocks by an M3 screw; its top tab through a slot in the ribbon, tw"
    }
   ],
   [
@@ -2228,7 +2289,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instea"
+    "note": "1/8 in 304 laser-cut post, flat: its foot tab through the shell, clamped outside between two blocks by an M3 screw; its top tab through a slot in the ribbon, tw"
    }
   ],
   [
@@ -2236,7 +2297,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "stock 1/2 x 1/8 in 304 flat bar, saw-cut, bent twice (foot on the shell, lap on the ribbon), drilled 2 x M5 (0080); 0094: laser-cut (and bent) from sheet instea"
+    "note": "1/8 in 304 laser-cut post, flat: its foot tab through the shell, clamped outside between two blocks by an M3 screw; its top tab through a slot in the ribbon, tw"
    }
   ],
   [
@@ -2244,7 +2305,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "12 ga 304 curved ribbon, 44 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080)"
+    "note": "12 ga 304 curved ribbon, 44 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080); slotted for the posts' twist"
    }
   ],
   [
@@ -2252,7 +2313,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "12 ga 304 curved ribbon, 44 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080)"
+    "note": "12 ga 304 curved ribbon, 44 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080); slotted for the posts' twist"
    }
   ],
   [
@@ -2260,7 +2321,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "12 ga 304 curved ribbon, 44 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080)"
+    "note": "12 ga 304 curved ribbon, 44 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080); slotted for the posts' twist"
    }
   ],
   [
@@ -2268,7 +2329,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "12 ga 304 curved ribbon, 44 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080)"
+    "note": "12 ga 304 curved ribbon, 44 mm wide, opposite hand: scoops the layer above and pushes it to the rear; on two flat-bar posts (0080); slotted for the posts' twist"
    }
   ],
   [
@@ -2276,7 +2337,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "12 ga 304 end shovel, one bend, 2 x M6 through the perforated disc and a rear-plate spoke: keeps the back corner moving (0080)"
+    "note": "12 ga 304 end shovel, its two tabs bent back through slots in the perforated disc and a rear-plate spoke, each clamped behind the plate between two blocks by an"
    }
   ],
   [
@@ -2284,7 +2345,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "12 ga 304 end shovel, one bend, 2 x M6 through the perforated disc and a rear-plate spoke: keeps the back corner moving (0080)"
+    "note": "12 ga 304 end shovel, its two tabs bent back through slots in the perforated disc and a rear-plate spoke, each clamped behind the plate between two blocks by an"
    }
   ],
   [
@@ -2292,7 +2353,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "12 ga 304 end shovel, one bend, 2 x M6 through the perforated disc and a rear-plate spoke: keeps the back corner moving (0080)"
+    "note": "12 ga 304 end shovel, its two tabs bent back through slots in the perforated disc and a rear-plate spoke, each clamped behind the plate between two blocks by an"
    }
   ],
   [
@@ -2300,7 +2361,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "12 ga 304 end shovel, one bend, 2 x M6 through the perforated disc and a rear-plate spoke: keeps the back corner moving (0080)"
+    "note": "12 ga 304 end shovel, its two tabs bent back through slots in the perforated disc and a rear-plate spoke, each clamped behind the plate between two blocks by an"
    }
   ],
   [
@@ -2496,11 +2557,27 @@
    }
   ],
   [
+   "handle_bracket_0",
+   {
+    "process": "laser",
+    "material": "painted",
+    "note": "3/16 in mild steel handle bracket on the upright, 2 x M8, 1 in grip hole (0024) (painted)"
+   }
+  ],
+  [
+   "handle_bracket_1",
+   {
+    "process": "laser",
+    "material": "painted",
+    "note": "3/16 in mild steel handle bracket on the upright, 2 x M8, 1 in grip hole (0024) (painted)"
+   }
+  ],
+  [
    "handle_upright_0",
    {
     "process": "make",
     "material": "painted",
-    "note": "1.5 in mild steel tube upright for the push handle, cut 8.76 in (0024) (painted)"
+    "note": "1.5 in tube upright for the push handle and the control box's rear side, cut 30.8 in (0024, 0104) (painted)"
    }
   ],
   [
@@ -2704,14 +2781,6 @@
    }
   ],
   [
-   "limit_box_strap",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in flat strap: fan-inlet limit's box to the deck rail (0086)"
-   }
-  ],
-  [
    "oven_baffle",
    {
     "process": "laser",
@@ -2876,7 +2945,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "1 in OD grip tube, cut to length, end plugs; through holes in the two uprights (0069) (painted)"
+    "note": "1 in OD mild steel grip tube, cut to length, end plugs; through the two handle brackets (0024) (painted)"
    }
   ],
   [
