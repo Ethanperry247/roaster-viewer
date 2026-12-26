@@ -1,0 +1,117 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Laser-cut blower</title>
+<style>
+*{box-sizing:border-box}body{margin:0;height:100vh;display:grid;grid-template-columns:minmax(0,1fr) 330px;font:16px/1.45 system-ui,sans-serif;background:#f4f5f6;color:#15181b}
+#v{position:relative;overflow:hidden}canvas{display:block}aside{background:#fff;padding:20px;overflow:auto}h1{font-size:25px;line-height:1.1;margin:0 0 10px}p{margin:0 0 14px}
+label{display:block;margin:12px 0;font-weight:600}input[type=range]{width:100%;height:30px}button{font:inherit;padding:9px 12px;margin:0 6px 8px 0;border:1px solid #888;background:#fff;border-radius:6px;cursor:pointer}
+li{list-style:none;padding:8px 10px;border-left:12px solid var(--c);margin:0 0 6px;background:#f4f5f6;cursor:pointer}ul{padding:0}li:hover{background:#e3e6e9}
+@media(max-width:760px){body{grid-template-columns:1fr;grid-template-rows:55vh auto;height:auto}}
+.on{background:#15181b;color:#fff}</style><script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script></head><body>
+<div id="v"></div><aside><h1>Laser-cut blower</h1><p>Drag to turn, scroll to zoom. Hover over a part below to pick it out.</p><p><b>Wheel type</b><br><button id="wc">Leaning blades: the alternative</button><button id="we">Straight blades: first build</button></p>
+<label>Pull apart<input id="ex" type="range" min="0" max="1" step=".01" value="0.75"></label>
+<button id="b0">Together</button><button id="b1">Apart</button><button id="b2">Hub plates</button><button id="b3">Heat shield</button><button id="b4">Housing</button><label><input id="hs" type="checkbox"> Show the housing</label><label style="display:none"><input id="ts" type="checkbox"> Show the test box</label>
+<ul id="l"></ul><p>Concept only. The motor follows its maker's drawing. Wheel size follows a Cincinnati PB-9 catalog wheel (9 x 2-7/8 in). The wheel has had a computer stress and vibration check. Nothing has been tested.</p></aside>
+<script type="module">
+import * as T from 'three';import{OrbitControls}from'three/addons/controls/OrbitControls.js';
+const q=new URLSearchParams(location.search),$=i=>document.getElementById(i),v=$('v');
+const r=new T.WebGLRenderer({antialias:true});v.append(r.domElement);const s=new T.Scene;s.background=new T.Color('#dfe4e8');
+const cam=new T.PerspectiveCamera(35,1,1,4000),ct=new OrbitControls(cam,r.domElement);
+s.add(new T.HemisphereLight('#fff','#8a929a',2.2));for(const[a,b,c,i]of[[300,400,500,2],[-400,100,200,1]]){const d=new T.DirectionalLight('#fff',i);d.position.set(a,b,c);s.add(d)}
+const w=new T.Group;s.add(w);const items=[];
+
+const P={motor:['#59636d','Motor (bought)','56C, 3/4 hp. Drawn from the 1/2 hp drawing.'],sling:['#c0504a','Heat slinger','A thin disc with bent-up fins. It spins with the shaft, sheds the heat that travels along it.'],shield:['#c9ced3','Fixed shield plate','Bare stainless, on the cool motor side. Blocks heat radiating from the housing.'],spacer:['#8f5a3c','Spacer rings','Small stacked rings that hold the slinger and wheel at the right distance.'],mount:['#8a7fa8','Mounting disc','Bolts to the motor face with the motor\'s own four bolt holes and centers on it.'],guard:['#7a5c99','Slotted ring','Thin stainless. Holds the whole housing onto the motor, lets little heat through, and keeps fingers out.'],disc:['#4f86b5','Back disc','1/8 in plate. Outer holes take balance screws.'],hub:['#e07b28','Hub: 7 laser-cut plates','Stainless, like the disc, so they grow together when hot. They sandwich the back disc. Solid plates center it, and two have a jaw that one bolt squeezes onto the shaft.'],blade:['#d9b52f','Blades','Flat blanks with two bends each. Held and located by their bolts.'],ring:['#5fa58a','Front ring','Ties the front edges of the blades together.'],bolt:['#262a2e','Bolts and locknuts','Everything comes apart.'],grille:['#b9862f','Finger guards','Over the inlet and outlet when no duct is attached.'],stand:['#7f9a6a','Housing stand','Two bent channels, one each side, from the base up to shaft height. They bolt to both side plates.'],base:['#6d7f8f','Base','Motor and housing stand separately, so the hot housing never bolts to the motor.'],box:['#7d8c5c','Test box','Flat 3/16 in steel panels through-bolted to a square-tube frame, with the blower bolted to its floor. Air enters behind offset plates, so nothing has a straight way out.'],wrap:['#2f8f8a','Rolled wrap','One strip, rolled slightly too open so it springs out against the sleeves.'],gasket:['#c2563f','Seals','A heat-resistant silicone band on each plate, which the strip\'s edges press into, and a close ring around the shaft.'],sleeve:['#a9b84a','Sleeves','Short tubes on the long bolts. They set the strip\'s shape and stop the gasket being over-squeezed.'],housing:['#9aa7b3','Housing side plates','Two flat plates. Ten long bolts outside the wrap pull them together and trap it.']};
+const M={};for(const k in P)M[k]=new T.MeshStandardMaterial({color:P[k][0],metalness:.25,roughness:.55,transparent:k=='housing'||k=='box',opacity:k=='housing'?.28:k=='box'?.22:1,side:k=='housing'||k=='wrap'?2:0,depthWrite:k!='housing'&&k!='box'});
+let style=null,fan=false,only=null;
+function put(k,g,z,o={}){const h=new T.Group,i=new T.Group,m=new T.Mesh(g,M[k]);h.rotation.z=o.a||0;i.position.x=o.r||0;i.rotation.z=o.f||0;m.position.set(o.x||0,o.y||0,z);if(o.rx)m.rotation.x=o.rx;if(o.rz)m.rotation.z=o.rz;i.add(m);h.add(i);w.add(h);items.push({k,m,h,style,t:o.t,p:m.position.clone(),d:new T.Vector3(...(o.d||[0,0,0]))})}
+const H=Math.PI/2,D=Math.PI/180;
+const ext=(s,t)=>new T.ExtrudeGeometry(s,{depth:t,bevelEnabled:false,curveSegments:48});
+const circ=R=>{const h=new T.Shape;h.absarc(0,0,R,0,Math.PI*2,false);return h};
+const hole=(h,x,y,R)=>{const p=new T.Path;p.absarc(x,y,R,0,Math.PI*2,true);h.holes.push(p)};
+const poly=(C,a)=>{const p=new C;a.forEach(([x,y],i)=>i?p.lineTo(x,y):p.moveTo(x,y));p.closePath();return p};
+const rot=(x,y,a)=>[x*Math.cos(a)-y*Math.sin(a),x*Math.sin(a)+y*Math.cos(a)];
+const arc=(R,a,b,n=24)=>Array.from({length:n+1},(_,i)=>rot(R,0,(a+(b-a)*i/n)*D));
+const cyl=(R,L,n=32,open=false)=>new T.CylinderGeometry(R,R,L,n,1,open);
+function bt(ax,x,y,z,L,R=2.5,o={}){const e=ax=='x'?{rz:H}:ax=='z'?{rx:H}:{},n=items.length;put('bolt',cyl(R,L,16),z,{x,y,...e,...o});for(const s of[-1,1]){const q=s*(L/2-R*.6);put('bolt',cyl(R*1.8,R*1.3,6),ax=='z'?z+q:z,{x:ax=='x'?x+q:x,y:ax=='y'?y+q:y,...e,...o})}for(const i of items.slice(n)){i.bx=o.bx;i.hs=o.hs}}
+// axial layout, mm from the motor face
+const Rb=7.94,RO=114.3,t8=3.175,tb=1.5,cool=false/* closer-mounted variant, dropped: both blowers see ~165 C air */,zB=cool?0:23,zD=cool?17.2:34.2,zH=zD+t8,zR=zH+73,zF=cool?107:124;
+const E={sl:55,sh:95,gd:130,bp:180,h0:270,di:320,hu:400,ri:590,fr:700};
+// motor: 2.06 in shaft, 9.83 in body, 5.875 in bolt circle
+put('motor',cyl(82,250,64),-125,{rx:H});put('motor',cyl(57,4),2,{rx:H});put('motor',cyl(Rb,48.3),28.1,{rx:H});put('motor',new T.BoxGeometry(4.76,4.76,35),34.8,{y:-7.9});
+put('motor',new T.BoxGeometry(50,82,82),-150,{x:-105});put('motor',new T.BoxGeometry(140,5,130),-120,{y:-88});
+// bore with key notch at the bottom
+const bore=()=>poly(T.Path,[...arc(Rb,-72,252,48),[-2.4,-10.4],[2.4,-10.4]]);
+// heat shield: finned disc on the shaft, fixed plate on the motor face, guard band on the housing
+if(!cool){const f=circ(60);hole(f,0,0,Rb);const N=16,d=[0,0,E.sl];for(let i=0;i<N;i++)f.holes.push(poly(T.Path,[[24,0],[55,0],[55,6.3],[24,6.3]].map(p=>rot(...p,i*2*Math.PI/N))));put('sling',ext(f,1.2),6,{d});
+ for(let i=0;i<N;i++)put('sling',ext(poly(T.Shape,[[24,0],[55,0],[55,4.5],[52,6.3],[27,6.3],[24,4.5]]),1.2),7.1,{a:i*2*Math.PI/N,rx:H,d});
+ const tube=(z,L,dd)=>{const s=circ(14);hole(s,0,0,Rb);put('spacer',ext(s,L),z,{d:dd})};tube(4.6,1.4,[0,0,E.sl-18]);for(let i=0;i<7;i++)tube(7.2+i*3.4,3.3,[0,0,E.sl+(i<3?22:E.h0-E.sl-30)]);
+ const sh=circ(88);hole(sh,0,0,18);for(const a of[45,135,225,315])hole(sh,...rot(74.6,0,a*D),4.9);put('shield',ext(sh,1.2),16,{d:[0,0,E.sh]});
+ for(const a of[45,135,225,315]){const s=circ(8);hole(s,0,0,4.9);const[x,y]=rot(74.6,0,a*D);put('spacer',ext(s,12.7),3.2,{x,y,d:[0,0,E.sh-22]});put('bolt',cyl(4.7,26),6,{x,y,rx:H,t:'hs',d:[0,0,E.sh+22]});put('bolt',cyl(8.2,5),19.8,{x,y,rx:H,t:'hs',d:[0,0,E.sh+22]})}
+ // slotted ring: carries the housing off the motor face, 8 bolted tabs at each end
+ const gd=[0,0,E.gd],R=112,NS=48,pw=2*Math.PI*R/NS,band=(z,L)=>{const s=circ(R);hole(s,0,0,R-1.2);put('guard',ext(s,L),z,{d:gd})};band(6.1,3);band(17.1,3);
+ for(let i=0;i<NS;i++)put('guard',new T.BoxGeometry(1.2,5,8),13.1,{a:i*2*Math.PI/NS,x:R-.6,d:gd});
+ {const s=circ(131);hole(s,0,0,57.15);for(const a of[45,135,225,315])hole(s,...rot(74.6,0,a*D),4.9);for(let i=0;i<8;i++)hole(s,...rot(122,0,(i+.5)*45*D),2.7);put('mount',ext(s,3.2),0,{d:[0,0,25]})}
+ for(let i=0;i<8;i++){const a=(i+.5)*45*D,[x,y]=rot(122,0,a);for(const[z,n]of[[3.8,5.2],[22.4,21]]){put('guard',new T.BoxGeometry(18,18,1.2),z,{a,x:R+7.8,d:gd});put('guard',new T.BoxGeometry(1.2,18,3),n,{a,x:R-.6,d:gd})}bt('z',x,y,2.4,13,2.5,{t:'hs',d:[0,0,E.gd-40]});bt('z',x,y,23.7,14,2.5,{t:'hs',d:[0,0,E.gd+25]})}}
+// cooling version: housing bolts straight to the motor face, wheel sits close, spare shaft is filled with rings
+else{const ring=(z,L,d)=>{const s=circ(14);hole(s,0,0,Rb);put('spacer',ext(s,L),z,{d})};for(let i=0;i<3;i++)ring(4.5+i*3.17,3.1,[0,0,E.bp+45]);for(let i=0;i<4;i++)ring(zH+6*t8+.1+i*3.25,3.2,[0,0,E.hu+110]);
+ const c=circ(14);hole(c,0,0,3.3);put('spacer',ext(c,t8),52.6,{d:[0,0,E.hu+125]});for(const a of[45,135,225,315]){const[x,y]=rot(74.6,0,a*D),d=[0,0,E.bp+45];put('bolt',cyl(4.7,22),-6,{x,y,rx:H,d});put('bolt',cyl(8.2,5),t8+2.5,{x,y,rx:H,d})}}
+// hub
+const hb=[0,45,135,180,225,315],RH=38;const base=()=>{const h=circ(RH);for(const a of hb)hole(h,...rot(31,0,a*D),2.7);return h};
+const solid=()=>{const h=base();h.holes.push(bore());return h},win=(h,x0,x1)=>h.holes.push(poly(T.Path,[[x0,13.5],[x1,13.5],[x1,28],[x0,28]]));
+const jaw=()=>{const h=base(),e=[[.6,25],[7,25]],R=[...arc(11,50,-35),...Array.from({length:9},(_,i)=>{const e=-35*D,q=e+Math.PI+(i+1)*18*D;return[12.3*Math.cos(e)+1.3*Math.cos(q),12.3*Math.sin(e)+1.3*Math.sin(q)]}),...arc(13.6,-35,30),[14.5,13.5],[14.5,28]];const right=[[.6,7.92],...e,...R],left=right.map(([x,y])=>[-x,y]).reverse();
+ h.holes.push(poly(T.Path,[...left,...arc(Rb,94.4,252,30),[-2.4,-10.4],[2.4,-10.4],...arc(Rb,288,445.6,30),...right].filter((p,i,a)=>!i||Math.hypot(p[0]-a[i-1][0],p[1]-a[i-1][1])>.01)));return h};
+[0,0,1,2,2,1,3].forEach((k,i)=>{const h=k==1?jaw():k==3?base():solid();if(k==2)win(h,-14.5,14.5);if(k==3){win(h,-14.5,-6);win(h,6,14.5);cool?h.holes.push(bore()):hole(h,0,0,3.3)}
+ put('hub',ext(h,t8-.12),i?zH+(i-1)*t8:zD-t8,{d:[0,0,i?E.hu+(i-1)*17:E.h0]});items.at(-1).n=i});
+{const z=zH+3*t8,d=[0,45,E.hu+42];put('bolt',cyl(2.5,27),z,{y:19,rz:H,d});for(const s of[-1,1]){put('bolt',cyl(4.4,4,6),z,{x:s*11.2,y:19,rz:H,d});put('hub',new T.BoxGeometry(1.9,10,12.6),z,{x:s*8.1,y:19,d})}}
+const ht=6*t8;for(const a of hb){const o={a:a*D,x:31,rx:H,d:[0,0,E.hu+130]};put('bolt',cyl(2.5,ht+2*t8+6),zD+ht/2,o);put('bolt',cyl(4.4,2.7),zD-t8-1.4,{...o});put('bolt',cyl(4.4,3.4,6),zH+ht+1.8,o)}
+{const z=cool?52.6+t8:zH+ht,d=[0,0,E.hu+150];put('bolt',cyl(3.1,22),z-7,{rx:H,d});put('bolt',cyl(5.5,4,6),z+2,{rx:H,d})}
+// wheels
+function wheel(name,n,r1,phi,holesAt){style=name;const F=phi*D,arm=r1*Math.sin(F),L=Math.sqrt(111.5*111.5-arm*arm)-r1*Math.cos(F),W=73,mid=L*.52,bs=[mid-13,mid+15],st=360/n,s0=phi?19:3;
+ const loc=(s,y,i)=>{const[x,v]=rot(s,y,F);return rot(r1+x,v,i*st*D)};
+ const face=(R,back)=>{const h=circ(R);if(back){h.holes.push(bore());for(const a of hb)hole(h,...rot(31,0,a*D),2.7)}else hole(h,0,0,66);for(let i=0;i<n;i++){for(const s of bs)hole(h,...loc(s,8,i),2.6);if(back)for(const q of holesAt)hole(h,...rot(109.2,0,(i*st+q)*D),1.7)}return h};
+ put('disc',ext(face(RO,true),t8),zD,{d:[0,0,E.di]});put('ring',ext(face(RO,false),tb),zR,{d:[0,0,E.ri]});
+ const e=[55*Math.cos(F),-55*Math.sin(F),(E.di+E.ri)/2],t=mid;
+ for(let i=0;i<n;i++){const o={a:i*st*D,r:r1,f:F,d:e};
+  put('blade',ext(poly(T.Shape,[[0,0],[L,0],[L,W],[0,W]]),tb),zH,{...o,y:tb,rx:H});
+  for(const z of[zH,zR-tb]){const f=poly(T.Shape,[[s0>3?4:0,tb],[L,tb],[L-2,14],[s0,14]]);for(const s of bs)hole(f,s,8,2.6);put('blade',ext(f,tb),z,o)}
+  for(const s of bs)for(const[z,th,q]of[[zD,t8,E.di-35],[zR,tb,E.ri+35]]){const c=z==zD?z+(th+tb)/2:z+(th-tb)/2,g=(th+tb)/2+1.75,b={...o,x:s,y:8,rx:H,d:[0,0,q]};put('bolt',cyl(2.5,13),c,b);put('bolt',cyl(4.4,3.3,6),c-g,b);put('bolt',cyl(4.4,3.3,6),c+g,b)}}
+ style=null}
+wheel('c',8,66,65,[47,57,67]);wheel('e',6,64,0,[20,30,40,50]);
+// housing
+{const R0=137,G=62,sp=o=>Array.from({length:73},(_,i)=>rot(R0+o+G*i/72,0,-i/72*1.5*Math.PI));const X=165,out=o=>[...sp(o),[X,R0+G+o],[X,72-o],[143+o,48]];
+ const pl=(r)=>{const h=poly(T.Shape,out(16));hole(h,0,0,r);return h};const back=pl(cool?57.15:22);if(cool)for(const a of[45,135,225,315])hole(back,...rot(74.6,0,a*D),4.9);else{for(const a of[60,180,300])hole(back,...rot(40,0,a*D),1.7);for(let i=0;i<8;i++)hole(back,...rot(122,0,(i+.5)*45*D),2.7)}
+ const rods=[-25,-65,-105,-145,-185,-225,-262].map(a=>rot(R0+7.4+G*-a/270,0,a*D)).concat([[60,R0+G+7.4],[150,R0+G+7.4],[153,62]]);for(const h of[back])for(const[x,y]of rods)hole(h,x,y,2.8);
+ put('housing',ext(back,t8),zB,{d:[0,0,E.bp]});const fr=pl(64);for(const[x,y]of rods)hole(fr,x,y,2.8);for(let i=0;i<6;i++)hole(fr,...rot(73,0,(i*60+30)*D),2.7);put('housing',ext(fr,t8),zF,{d:[0,0,E.fr]});
+ put('housing',cyl(64,15,64,true),zF-7.5,{rx:H,d:[0,0,E.fr]});
+ const op=[[X,72],[143,48],...sp(0),[X,R0+G]],pos=[],ix=[],z0=zB+t8;op.forEach(([x,y],i)=>{pos.push(x,y,0,x,y,zF-z0);if(i)ix.push(2*i-2,2*i-1,2*i,2*i-1,2*i+1,2*i)});const g=new T.BufferGeometry;g.setAttribute('position',new T.Float32BufferAttribute(pos,3));g.setIndex(ix);g.computeVertexNormals();put('wrap',g,z0,{d:[0,0,E.bp+20]});
+ for(const[i,[x,y]]of rods.entries()){const d=[0,0,E.fr+60],e=0;put('bolt',cyl(2.5,zF-zB+14+2*e),(zF+zB)/2+1.5,{x,y,rx:H,d});put('bolt',cyl(4.4,3.5,6),zF+5+e,{x,y,rx:H,d});put('bolt',cyl(4.4,3.5,6),zB-2-e,{x,y,rx:H,d})}
+ for(const i of items)if(i.k=='bolt'&&i.d.z==E.fr+60)i.hs=true;
+ // sealing: a soft gasket band on each plate, sleeves on the long bolts, close ring round the shaft
+ for(const[z,d]of[[z0,E.bp+10],[zF-1.6,E.fr-14]]){const h=poly(T.Shape,out(16));h.holes.push(poly(T.Path,[...sp(-12),[X-1,R0+G-12],[X-1,84],[136,60]].reverse()));for(const[x,y]of rods)hole(h,x,y,7.2);put('gasket',ext(h,1.6),z,{d:[0,0,d]})}
+ for(const[x,y]of rods){const s=circ(7);hole(s,0,0,2.8);put('sleeve',ext(s,zF-z0),z0,{x,y,d:[0,0,E.bp+75]})}
+ if(!cool){const s=circ(46);hole(s,0,0,14.6);for(const a of[60,180,300])hole(s,...rot(40,0,a*D),2.2);put('gasket',ext(s,2),zB-2,{d:[0,0,E.bp-28]});for(const a of[60,180,300]){const[x,y]=rot(40,0,a*D);bt('z',x,y,zB+.6,9,1.5,{hs:true,d:[0,0,E.bp-10]})}}
+ // finger guards: inlet grille, ring tabs and front plate share six bolts; outlet guard on two bent angles
+ const gf=E.fr+90,gz=zF+4.7;for(let i=0;i<6;i++)put('housing',new T.BoxGeometry(17,14,1.5),zF+3.9,{a:(i*60+30)*D,x:72,d:[0,0,E.fr+30]});
+ {const s=circ(80);hole(s,0,0,65);for(let i=0;i<6;i++)hole(s,...rot(73,0,(i*60+30)*D),2.7);put('grille',ext(s,1.9),gz,{d:[0,0,gf]})}for(const R of[14,26.5,39,51.5]){const s=circ(R);hole(s,0,0,R-2.4);put('grille',ext(s,1.9),gz,{d:[0,0,gf]})}for(let i=0;i<3;i++)put('grille',new T.BoxGeometry(134,3,1.9),gz+1,{a:i*Math.PI/3,d:[0,0,gf]});
+ for(let i=0;i<6;i++){const[x,y]=rot(73,0,(i*60+30)*D);bt('z',x,y,zF+2.6,16,2.5,{hs:true,d:[0,0,gf+30]})}
+ const od=[60,0,E.bp+20],zs=[[zB-1.5,zB-9.5,zB+1],[zF+4.7,zF+12.7,zF+2.6]];for(let i=0;i<11;i++)put('grille',new T.BoxGeometry(1.9,2.4,zF-zB+36),(zF+zB)/2+1,{x:X+4,y:73+i*12.4,d:od});
+ for(const[za,zb,zc]of zs){put('grille',new T.BoxGeometry(20,140,3),za,{x:X-10,y:135,d:[25,0,E.bp+20]});put('grille',new T.BoxGeometry(3,140,16),zb,{x:X+1.5,y:135,d:[25,0,E.bp+20]});put('grille',new T.BoxGeometry(1.9,140,15),zb,{x:X+4,y:135,d:od});for(const y of[85,185]){bt('z',X-11,y,zc,16,2.5,{hs:true,d:[25,0,E.bp+20]});bt('x',X+3,y+8,zb,15,2.5,{hs:true,d:[80,0,E.bp+20]})}}
+ for(const x of[-62,62])for(const z of[-158,-82])bt('y',x,-90,z,22,4.7);
+}
+// test box: panels through-bolted to a 1.5 in tube frame; every tube is held by two panels, so they brace the corners
+if(0)/* on hold until manufacturing; was drawn for the old base plate */{const A=300,B0=240,cy=30,Z0=-340,Z1=250,zc=(Z0+Z1)/2,dz=Z1-Z0,p=4.8,q=21.5,B=(x,y,z,X,Y,Z)=>put('box',new T.BoxGeometry(x,y,z),Z,{x:X,y:Y+cy}),K={bx:true},b=(a,x,y,z,L=54)=>bt(a,x,y+cy,z,L,3.1,K);
+ for(const s of[-1,1]){B(p,2*B0,dz,s*A,0,zc);B(2*A,p,dz,0,s*B0,zc);
+  for(const c of[-1,1]){B(38,38,dz-10,s*(A-q),c*(B0-q),zc);for(const z of[-240,-45,150]){b('x',s*(A-q),c*(B0-q),z);b('y',s*(A-q),c*(B0-q),z+30)}}
+  for(const z of[Z0+q,Z1-q]){B(2*A-90,38,38,0,s*(B0-q),z);B(38,2*B0-90,38,s*(A-q),0,z);for(const u of[-170,0,170]){b('y',u,s*(B0-q),z);b('z',u+25,s*(B0-q),z)}for(const u of[-120,120]){b('x',s*(A-q),u,z);b('z',s*(A-q),u+25,z)}}}
+ for(const[z,o]of[[Z0,-60],[Z1,60]]){const h=poly(T.Shape,[[-A,-B0+cy],[A,-B0+cy],[A,B0+cy],[-A,B0+cy]]);hole(h,0,0,85);put('box',ext(h,p),z-(o>0?0:p));B(300,300,p,0,-cy,z+o);for(const x of[-130,130])for(const y of[-130,130]){put('box',cyl(8,52),z+o/2,{x,y,rx:H});bt('z',x,y,z+o/2,84,3.1,K)}}
+ for(const x of[-100,100])for(const z of[-268,118])bt('y',x,-207,z,26,3.9,K)}
+let cur='c';const setw=c=>{cur=c;$('wc').className=c=='c'?'on':'';$('we').className=c=='e'?'on':'';go()};
+let queued=false,wasOnly=null;function draw(){if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;r.render(s,cam)})}
+function go(){draw();if(typeof M!='undefined'&&wasOnly!==only){wasOnly=only;paint()}const e=+$('ex').value;for(const i of items){i.m.position.copy(i.p).addScaledVector(i.d,e);if(fan&&i.n!=null){const top=i.n<4;i.m.position.set(top?(i.n-1.5)*84:(i.n-5)*84,top?46:-46,0)}i.m.visible=only?(only.includes('wrap')?['wrap','housing','gasket','sleeve'].includes(i.k)||i.k=='bolt'&&i.d.z==E.fr+60:only.includes(i.k)||i.t=='hs'):fan?i.n!=null:i.k=='box'||i.bx?$('ts').checked:(i.k!='housing'&&i.k!='wrap'&&i.k!='grille'&&i.k!='gasket'&&i.k!='sleeve'&&i.k!='stand'&&!i.hs||$('hs').checked)&&(!i.style||i.style==cur)}}
+const view=(p,t=[0,0,20])=>{cam.position.set(...p);ct.target.set(...t);ct.update()};
+$('ex').oninput=$('hs').onchange=$('ts').onchange=ev=>{if(ev.target.type=='checkbox')only=null;if(fan)view([1080,480,1060],[0,-20,270]);fan=false;go()};$('b0').onclick=()=>{only=null;fan=false;$('ex').value=0;go();view([470,290,640],[0,-30,10])};$('b1').onclick=()=>{only=null;fan=false;$('ex').value=1;go();view([1080,480,1060],[0,-20,270])};
+$('b4').onclick=()=>{fan=false;$('hs').checked=$('ts').checked=false;$('ex').value=.6;only=['wrap'];lock=null;paint();go();view([640,360,1080],[0,0,270])};$('b3').onclick=()=>{fan=false;$('hs').checked=$('ts').checked=false;$('ex').value=.75;only=['motor','sling','shield','guard','mount'];lock=null;paint();go();view([330,170,420],[0,0,40])};$('b2').onclick=()=>{only=null;$('ex').value=1;$('hs').checked=false;fan=true;lock=null;paint();go();view([60,-40,620],[0,0,0])};
+let lock=null;function paint(h){draw();for(const k in M){const on=h?k==h:!lock||lock.includes(k);const b=k=='housing'?.28:k=='box'?.22:k=='shield'&&only?.4:k=='wrap'&&!only?.45:1;M[k].opacity=on?b:.07;M[k].transparent=!on||b<1;M[k].depthWrite=on&&b==1;M[k].needsUpdate=true}}
+
+$('l').innerHTML=Object.entries(P).filter(([k])=>items.some(i=>i.k==k)).map(([k,p])=>`<li data-k="${k}" style="--c:${p[0]}"><b>${p[1]}</b><br>${p[2]}</li>`).join('');for(const e of document.querySelectorAll('li')){e.onmouseenter=()=>paint(e.dataset.k);e.onmouseleave=()=>paint()}
+new ResizeObserver(()=>{r.setSize(v.clientWidth,v.clientHeight);r.setPixelRatio(Math.min(devicePixelRatio,2));cam.aspect=v.clientWidth/v.clientHeight;cam.updateProjectionMatrix();draw()}).observe(v);
+$('wc').onclick=()=>setw('c');$('we').onclick=()=>setw('e');setw(q.get('w')||'e');$('b0').click();if(q.get('b'))$(q.get('b')).click();if(q.get('t')){$('ts').checked=true;go();view([800,520,1150],[0,0,-40])}if(q.get('h')){$('hs').checked=true;go()}ct.addEventListener('change',draw);draw();
+</script></body></html>
