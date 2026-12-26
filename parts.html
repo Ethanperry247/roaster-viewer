@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Roaster Parts List</title>
 <style>
-/* 0075: the parts list (bill of materials) for one design, read from build/(variants/<name>/)bom.json */
+/* 0075: the parts list (bill of materials) for the design, read from build/bom.json */
 :root{color-scheme:light dark;--bg:#ffffff;--ink:#16191d;--mut:#5c6670;--rule:#dde2e7;--fill:#f3f5f7;--accent:#b5562a;--warn:#9a6a00}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121518;--ink:#e9edf1;--mut:#9aa5b0;--rule:#2b3138;--fill:#1a1f25;--accent:#e08a5c;--warn:#e0b04a}}
 :root[data-theme="dark"]{--bg:#121518;--ink:#e9edf1;--mut:#9aa5b0;--rule:#2b3138;--fill:#1a1f25;--accent:#e08a5c;--warn:#e0b04a}
@@ -39,7 +39,6 @@ tr.cat td{background:var(--fill);font-weight:700}
 <p><a id="back" href="index.html">&larr; Back to the 3D viewer</a></p>
 <h1>Parts list</h1>
 <p class="lede" id="lede">Bought parts with approximate prices, totalled by subsystem, and the parts that are made (cut, bent or machined), which need quotes.</p>
-<nav id="designs"></nav>
 <div class="figs" id="figs"></div>
 <p class="note" id="caveat"></p>
 <h2>Bought parts</h2>
@@ -49,21 +48,11 @@ tr.cat td{background:var(--fill);font-weight:700}
 <div class="wrap"><table id="made"><thead><tr><th>Part</th><th>Process</th><th>Material</th></tr></thead><tbody></tbody></table></div>
 </main>
 <script>
-const MAIN = "5lb-low";   // 0091
-const DESIGNS = [["5lb-low", "5 lb low · main"], ["5lb", "5 lb tall · alt"], ["1kg", "1 kg · alt"], ["1kg-e", "1 kg compact blowers · alt"], ["1kg-low", "1 kg low · alt"]];
-const v = new URLSearchParams(location.search).get("variant") || MAIN;
 const usd = x => x == null ? "—" : "$" + Math.round(x).toLocaleString("en-US");
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
-const nav = document.getElementById("designs");
-for (const [k, label] of DESIGNS) {
-  const a = document.createElement("a"); a.href = "parts.html?variant=" + k; a.textContent = label;
-  if (k === v) a.className = "on"; nav.appendChild(a);
-}
-document.getElementById("back").href = v === MAIN ? "index.html" : "index.html?variant=" + v;
-const url = v === MAIN ? "build/bom.json" : `build/variants/${v}/bom.json`;
+const url = "build/bom.json";   // 0131: the main design only (the alternatives are archived)
 fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(b => {
-  const label = (DESIGNS.find(d => d[0] === v) || [v, v])[1];
-  document.getElementById("lede").textContent = `${label}: bought parts with approximate prices, totalled by subsystem, and the parts that are made, which need quotes.`;
+  document.getElementById("lede").textContent = `5 lb low: bought parts with approximate prices, totalled by subsystem, and the parts that are made, which need quotes.`;
   const cats = Object.entries(b.by_category);
   document.getElementById("figs").innerHTML =
     `<div class="fig"><b>${usd(b.totals.stage1)}</b><span>bought parts, first build (manual)</span></div>` +
@@ -90,7 +79,7 @@ fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
   document.querySelector("#made tbody").innerHTML = b.made_parts.map(([name, m]) =>
     `<tr><td>${esc(name.replaceAll("_", " "))}<div class="desc">${esc(m.note)}</div></td><td>${esc(m.process)}</td><td>${esc(m.material)}</td></tr>`).join("");
 }).catch(e => {
-  document.getElementById("figs").innerHTML = `<p class="note">No parts list for this design yet (${esc(e.message)}): run <code>roaster-twin build${v === MAIN ? "" : " --variant " + v}</code>.</p>`;
+  document.getElementById("figs").innerHTML = `<p class="note">No parts list for this design yet (${esc(e.message)}): run <code>roaster-twin build</code>.</p>`;
 });
 </script>
 </body>

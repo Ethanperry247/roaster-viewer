@@ -110,20 +110,8 @@ function resize() {
 new ResizeObserver(resize).observe(vp);
 
 // ---------------------------------------------------------------- load
-// 0091: the 5 lb low is the main design (build/); the alternatives load from build/variants/<name>/ (?variant=1kg).
-const MAIN = "5lb-low";
-const VARIANT = new URLSearchParams(location.search).get("variant") || MAIN;
-const BASE = VARIANT === MAIN ? "build/" : `build/variants/${VARIANT}/`;
-{ const pl = document.getElementById("btn-parts"); if (pl) pl.href = "parts.html?variant=" + VARIANT; }   // 0075
-for (const b of document.querySelectorAll("#variant button")) {
-  b.classList.toggle("on", b.dataset.variant === VARIANT);
-  b.onclick = () => { const u = new URL(location.href); u.searchParams.set("variant", b.dataset.variant); location.href = u; };
-}
-if (VARIANT.startsWith("1kg")) document.getElementById("brand-sub").textContent = {
-  "1kg-e": "0.3–1 kg gas hot-air drum roaster (alternative, Elektror compact blowers)",
-  "1kg-low": "0.3–1 kg gas hot-air drum roaster (alternative, oven in the lower frame)",
-}[VARIANT] ?? "0.3–1 kg gas hot-air drum roaster (alternative)";
-if (VARIANT === "5lb") document.getElementById("brand-sub").textContent = "1–5 lb gas hot-air drum roaster (alternative: the original tall layout)";
+// 0091: the 5 lb low is the main design (build/); 0131: the only one (the alternatives are archived).
+const BASE = "build/";
 let meta, gltf, cfd = null;
 try {
   [gltf, meta] = await Promise.all([
@@ -133,10 +121,11 @@ try {
     fetch(BASE + "roaster.meta.json").then(r => r.json()),
   ]);
 } catch (e) {
-  status.textContent = `Could not load the model (${BASE}roaster.glb). Run \`roaster-twin build${VARIANT === MAIN ? "" : " --variant " + VARIANT}\` first.`;
+  status.textContent = `Could not load the model (${BASE}roaster.glb). Run \`roaster-twin build\` first.`;
   throw e;
 }
-if (VARIANT === "5lb") { try { const r = await fetch(BASE + "cfd.json"); if (r.ok) cfd = await r.json(); } catch { /* no CFD in this build */ } }
+// 0131: the stored CFD was the archived original 5 lb's; the overlay below stays idle (cfd null) until FID-27 runs it
+// on the main design and the export writes build/cfd.json again
 scene.add(gltf.scene);
 gltf.scene.updateMatrixWorld(true);
 
@@ -149,15 +138,61 @@ const LIVE_NODES = {
 };
 // three batches: static parts; the drum (turns with the drum pivot in the live roast); the burner tubes (their
 // own material, so they can glow). Each mesh is one instance; a part's instances share its colour and visibility.
-const groupOf = n => LIVE_NODES.dr(n) || n === "drum_shaft" ? "drum" : n === "burner_tubes" ? "burner" : "static";
+// 0124: a part marked perforated (meta.perforated) gets a batch of its own, "<group>|perf|<name>", whose shader cuts its
+// holes at true size (perfMaterial); a drum one still turns with the drum (every "drum..." batch goes on the pivot).
+const groupOf = n => (LIVE_NODES.dr(n) || n === "drum_shaft" ? "drum" : n === "burner_tubes" ? "burner" : "static")
+  + (meta.parts[n]?.perforated ? "|perf|" + n : "");
 const parts = new Map();          // name -> { name, meta, group, inst: [instanceId], base: [Color], matrices: [Matrix4] }
 const buckets = { static: [], drum: [], burner: [] };
 gltf.scene.traverse(o => {
   if (!meta.parts[o.name] || parts.has(o.name)) return;
   const p = { name: o.name, meta: meta.parts[o.name], group: groupOf(o.name), inst: [], base: [], matrices: [] };
-  o.traverse(m => { if (m.isMesh) buckets[p.group].push({ mesh: m, part: p }); });
+  o.traverse(m => { if (m.isMesh) (buckets[p.group] ??= []).push({ mesh: m, part: p }); });
   parts.set(o.name, p);
 });
+// 0124: holes cut in the fragment shader, in the batch's own frame (they turn with the drum): round holes on a 60 deg
+// stagger, only on faces square to the plate's axis and inside its annulus. Too small on screen to resolve, the plate
+// is drawn as a screen-door at its open fraction instead (no moire), so it always reads as see-through.
+function perfMaterial(pf) {
+  const mat = new THREE.MeshStandardMaterial({ color: 0xffffff, metalness: 0.25, roughness: 0.55 });
+  const c = cad(...pf.centre_mm), ax = { x: 0, y: 2, z: 1 }[pf.axis];        // CAD axis -> three component
+  mat.onBeforeCompile = sh => {
+    Object.assign(sh.uniforms, {
+      perfC: { value: c }, perfAx: { value: ax }, perfR: { value: pf.hole_d_mm / 2000 }, perfP: { value: pf.pitch_mm / 1000 },
+      perfOpen: { value: pf.open_frac }, perfR1: { value: pf.r_mm / 1000 }, perfR0: { value: (pf.r_in_mm ?? 0) / 1000 },
+    });
+    sh.vertexShader = "varying vec3 vPerfPos;\nvarying vec3 vPerfN;\n" + sh.vertexShader.replace("#include <batching_vertex>",
+      `#include <batching_vertex>
+      #ifdef USE_BATCHING
+        vPerfPos = (batchingMatrix * vec4(position, 1.0)).xyz; vPerfN = mat3(batchingMatrix) * normal;
+      #else
+        vPerfPos = position; vPerfN = normal;
+      #endif`);
+    sh.fragmentShader = `uniform vec3 perfC; uniform int perfAx; uniform float perfR, perfP, perfOpen, perfR1, perfR0;
+      varying vec3 vPerfPos; varying vec3 vPerfN;
+      ` + sh.fragmentShader.replace("void main() {", `void main() {
+      {
+        vec3 d = vPerfPos - perfC, n = normalize(vPerfN);
+        float an = perfAx == 0 ? n.x : perfAx == 1 ? n.y : n.z;
+        vec2 q = perfAx == 0 ? d.yz : perfAx == 1 ? d.xz : d.xy;
+        float rr = length(q);
+        if (abs(an) > 0.7 && rr < perfR1 && rr > perfR0) {
+          float h = perfP * 0.8660254, fw = length(fwidth(q));
+          if (fw < perfR * 0.6) {
+            float j0 = floor(q.y / h + 0.5), best = 1e9;
+            for (int k = -1; k <= 1; k++) {
+              float j = j0 + float(k), off = mod(j, 2.0) * 0.5 * perfP;
+              vec2 cc = vec2(floor((q.x - off) / perfP + 0.5) * perfP + off, j * h);
+              best = min(best, distance(q, cc));
+            }
+            if (best < perfR) discard;
+          } else if (fract(sin(dot(floor(gl_FragCoord.xy), vec2(12.9898, 78.233))) * 43758.5453) < perfOpen) discard;
+        }
+      }`);
+  };
+  mat.customProgramCacheKey = () => "perf";
+  return mat;
+}
 function clean(g) {                // one layout for every batch: indexed, position + normal
   const out = new THREE.BufferGeometry();
   out.setAttribute("position", g.getAttribute("position"));
@@ -171,7 +206,8 @@ for (const [key, list] of Object.entries(buckets)) {
   if (!list.length) continue;
   const geos = list.map(s => clean(s.mesh.geometry));
   const nV = geos.reduce((a, g) => a + g.getAttribute("position").count, 0), nI = geos.reduce((a, g) => a + g.index.count, 0);
-  const mat = new THREE.MeshStandardMaterial({ color: 0xffffff, metalness: 0.25, roughness: 0.55 });
+  const pf = key.includes("|perf|") ? list[0].part.meta.perforated : null;
+  const mat = pf ? perfMaterial(pf) : new THREE.MeshStandardMaterial({ color: 0xffffff, metalness: 0.25, roughness: 0.55 });
   const b = new THREE.BatchedMesh(list.length, nV, nI, mat);
   b.name = key; byInstance[key] = [];
   list.forEach((s, k) => {
@@ -396,7 +432,8 @@ const FOCUS = {
 // the turning drum with its shell hidden: the paddles, rear plate, hub and shaft (0080)
 function showInsideDrum(dur) {
   showAll();
-  state.only = new Set([...parts.keys()].filter(n => /^drum_(paddle|flight|rear_plate|perf_disc|hub|shaft$)/.test(n)));
+  // 0125: with drum_fasteners (every paddle-cage, flight and hub bolt in one part): left out, every hole was empty
+  state.only = new Set([...parts.keys()].filter(n => /^drum_(paddle|flight|rear_plate|perf_disc|hub|shaft$|fasteners$)/.test(n)));
   applyVisibility();
   for (const id of ["ov-names", "ov-air"]) if ($(id)?.checked) $(id).click();       // out of the way
   frameBox(boxOf([...state.only].filter(n => n !== "drum_shaft")), VIEWS.iso, dur);
@@ -826,7 +863,7 @@ if (meta.fidelity) {
 
 // ---------------------------------------------------------------- live virtual roaster (roaster-twin serve)
 const drumPivot = new THREE.Object3D();
-{ // on the drum pipe's axis, for every design (the variants have no bed overlay: their drum used to vanish here)
+{ // on the drum pipe's axis
   const b = parts.get("drum_pipe").meta.bbox_mm;
   drumPivot.position.copy(cad(b[0], (b[1] + b[4]) / 2, (b[2] + b[5]) / 2));
   scene.add(drumPivot);
@@ -839,7 +876,10 @@ async function api(msg) {
 }
 function liveFrame(dt) {
   const s = live.s;
-  if (!drumAttached && batches.drum) { drumPivot.attach(batches.drum); drumAttached = true; }
+  if (!drumAttached && batches.drum) {           // 0124: and the drum's perforated parts' own batches
+    for (const [k, b] of Object.entries(batches)) if (k === "drum" || k.startsWith("drum|perf|")) drumPivot.attach(b);
+    drumAttached = true;
+  }
   const rpm = 45 * (s.drum_hz ?? 0) / 50;
   drumPivot.rotation.x += dt * rpm / 60 * 2 * Math.PI * Math.min(s.speed ?? 1, 3) * -1;
   const glow = s.flame ? (s.high ? 1 : 0.55) : 0;

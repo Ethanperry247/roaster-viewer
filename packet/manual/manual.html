@@ -15,10 +15,10 @@
 </ol>
 <h4>3. Gas supply</h4>
 <ol>
-<li>Supply pressure at the appliance inlet: natural gas 5-7 in W.C., propane 11 in W.C.; never above 1/2 psi (the combination valve&#x27;s limit).</li>
+<li>Supply pressure at the appliance inlet: natural gas 5-7 in W.C.; never above 1/2 psi (the combination valve&#x27;s limit).</li>
 <li>Building side: a listed manual shutoff, a union and a sediment trap ahead of the connector.</li>
 <li>Connect with the listed connector kit with its quick disconnect (Dormont 1650KITCF48). Anchor the restraining cable to the wall so the connector can&#x27;t be strained when the machine moves.</li>
-<li>Propane: confirm the orifices are #56 and the valve has its propane spring (kit 396021); natural gas: #49, factory spring.</li>
+<li>Natural gas only (0126): the orifices are #49 and the valve keeps its factory natural-gas spring. The machine is not convertible: never fit propane parts.</li>
 <li>Leak test every joint before lighting (gas procedure section 1).</li>
 </ol>
 <h4>4. Electrical</h4>
@@ -27,7 +27,14 @@
 <li>On a high-leg delta supply, meter and label the high leg (about 208 V to ground). The machine uses no neutral and no line-to-ground voltage, so any leg may be L1, L2 or L3 (E-101 note 3).</li>
 <li>Ground-fault protection: where the code requires it on this receptacle, measure the drives&#x27; leakage first (D-03).</li>
 </ol>
-<h4>5. Commissioning</h4>
+<h4>5. Quench water and the fire system (0129, 0130)</h4>
+<ol>
+<li>A licensed plumber fits, at the wall: a 1/2 in shutoff and a <b>reduced-pressure backflow assembly</b> (ASSE 1013, Watts LF009-QT 1/2 in) 12-30 in over the floor with its air-gap fitting piped to a floor drain. An atmospheric vacuum breaker is not allowed (a valve is downstream). It is tested when fitted and every year by a certified tester.</li>
+<li>Water: 40-80 psi. Connect the 1/2 in braided hose from the backflow assembly to the machine&#x27;s inlet ball valve. The machine&#x27;s regulator is set to 50 psi (the solenoid opens to 70 psi).</li>
+<li>The fire box takes its own power from the machine&#x27;s supply on its own fuse and keeps a 24 V battery charged (4 Ah, about 4 h with the power off). Let it charge 8 h before the first roast: a low battery blocks the start.</li>
+<li>Commissioning: with the burner cold and the drum empty, press FIRE and let the sequence run: check the 20 s delay, the blowers stopping, the water burst, no water with the drop door open, the water draining to the catch pot and none in the oven (look through the firebrick door). Then cut the power and repeat on the battery. Open the bypass valve HV-906 by hand: water flows with no power. Empty the catch pot.</li>
+</ol>
+<h4>6. Commissioning</h4>
 <p>Run every test on sheet D-03 and record the results before the first roast.</p><h3>Operation</h3><h3>Operating procedures (DOC-5)</h3>
 <p>Each step follows what the controller does (<code>controls/controller.py</code>) and the decisions cited. Numbers are the twin&#x27;s</p>
 <p>until the real machine is calibrated (TWIN-2).</p>
@@ -42,16 +49,23 @@
 </ul>
 <ol>
 <li><b>Power (0100):</b> plug the one cord into the 240 V 3-phase 30 A receptacle (NEMA L15-30). Close the panel&#x27;s main disconnect Q1.</li>
-<li><b>Gas (0032, <code>procedures/gas-train.md</code>):</b></li>
+<li><b>Gas (0126: natural gas only, <code>procedures/gas-train.md</code>):</b></li>
 </ol>
 <ul>
-<li>put the propane cylinders outdoors, upright, on the auto-changeover. Use 40 lb cylinders below about 45 °F;</li>
-<li>connect the hose at the quick-disconnect and open the T-203 ball valve;</li>
+<li>connect the hose at the quick-disconnect to the building&#x27;s natural-gas shutoff and open both valves;</li>
 <li>leak-check any joint broken since the last use.</li>
 </ul>
 <ol>
 <li><b>Housekeeping:</b> empty the chaff can and the cooling-tray chaff drawer. Check that the cyclone and hood are clean (fire, 0040).</li>
-<li><b>Fire kit:</b> fill the quench sprayer and keep it at the roaster.</li>
+<li><b>Fire system (0129, 0130):</b></li>
+</ol>
+<ul>
+<li>the fire box shows READY (green) and no warning (a broken fire thermocouple or a low battery blocks the start);</li>
+<li>the quench water: the wall valve and the machine&#x27;s inlet valve HV-908 open, the bypass HV-906 <b>closed</b>, the hose&#x27;s quick-connect clicked onto the faceplate;</li>
+<li>the catch pot under the deck behind the oven empty (open its bottom valve over a bucket, close it again);</li>
+<li>the hand crank in its holder (the drum won&#x27;t start without it).</li>
+</ul>
+<ol>
 <li><b>Firebrick door</b> closed (its switch is in the gas string).</li>
 </ol>
 <h4>Warm-up (about 30 min, 0030)</h4>
@@ -89,21 +103,35 @@
 <li><b>Next batch:</b> the controller returns to READY. Charge when it shows READY again. The first 2–3 batches of a day run a little long while the machine soaks (PHY-6).</li>
 </ol>
 <h4>Alarms</h4>
-<div class='wrap'><table><tr><th>Alarm</th><th>What the machine does</th><th>What you do</th></tr><tr><td><b>Fault</b>: inlet / bean / oven over limit, open thermocouple, air or flame lost</td><td>Gas off; blower and drum keep running</td><td>Find the cause, reset</td></tr><tr><td><b>Fire</b>: exhaust above inlet, or the FIRE button (0040)</td><td>Gas off, <b>blower off</b>, drum turning</td><td>See below</td></tr><tr><td><b>E-stop</b> (0039)</td><td>Gas off; drum and agitator stop by wire; blowers keep running</td><td>Clear the cause, release, reset</td></tr></table></div>
+<div class='wrap'><table><tr><th>Alarm</th><th>What the machine does</th><th>What you do</th></tr><tr><td><b>Fault</b>: inlet / bean / oven over limit, open thermocouple, air or flame lost</td><td>Gas off; blower and drum keep running</td><td>Find the cause, reset</td></tr><tr><td><b>Fire</b> (0129): a fire thermocouple over 270 °C, or the yellow FIRE button</td><td>Horn; gas off at once; door locked; drum turning; after 20 s blowers off and water bursts</td><td>See below</td></tr><tr><td><b>Fire system warning</b>: a broken fire thermocouple, low battery, on battery</td><td>Horn chirp, lamp; a roast in progress finishes; no new start</td><td>Replace the TC / let the battery charge</td></tr><tr><td><b>E-stop</b> (0129: someone caught): red mushroom</td><td>Everything that moves stops: drum, agitator, both blowers; gas off; water already running stays on</td><td>Clear the cause, release, reset</td></tr></table></div>
 <p>For a high limit, rollout or fan-inlet trip, find the cause before pressing the device&#x27;s manual reset.</p>
-<p><b>Fire (0040):</b></p>
+<p><b>Fire (0129, 0130):</b></p>
 <ul>
-<li>don&#x27;t open the drop door, drum or chaff can;</li>
-<li>spray in short bursts through the quench port while the drum turns.</li>
+<li>don&#x27;t open the drop door, the drum or the chaff can: air feeds the fire. Stand back from the faceplate (steam);</li>
+<li>during the 20 s delay: press FIRE again for water now, or turn the CANCEL key if it is a false alarm (no water;</li>
 </ul>
+<p>  the gas stays off until the key resets the fire box);</p>
+<ul>
+<li>the water comes in 25 s bursts while a fire thermocouple stays over 270 °C (up to 3); press FIRE for another burst,</li>
+</ul>
+<p>  or open the bypass valve HV-906 by hand (it works with no power);</p>
+<ul>
+<li>reset with the key once both fire thermocouples read under 150 °C; empty the catch pot; check the drum&#x27;s run-out</li>
+</ul>
+<p>  and clean the cyclone, chaff can, hood and ducts before the next start.</p>
+<p><b>Power cut (0130):</b> the gas valve closes and everything stops; the fire box runs on its battery (4 h and more). Pull</p>
+<p>the drop door&#x27;s quick-release pin to drop the beans into the tray and spread them by hand; take the crank from its</p>
+<p>holder and turn the drum every minute or so until the bean probe reads under 100 °C (about an hour); put the crank</p>
+<p>back before power returns or the drum won&#x27;t start.</p>
 <h4>Shutdown</h4>
 <ol>
 <li><b>Stop.</b> The controller goes to COOL: burner off, blower and drum running until the inlet and exhaust are below 60 °C, then OFF.</li>
-<li><b>Gas:</b> close the T-203 and the cylinder valves. Disconnect the hose.</li>
+<li><b>Gas:</b> close the T-203 and the building&#x27;s shutoff. Disconnect the hose. Close the quench water&#x27;s inlet valve.</li>
 <li><b>Clean-out:</b> empty the chaff can and drawer. Brush the cooling-tray screen once it&#x27;s cool.</li>
 </ol>
-<h4>Fuel swap (LP ↔ NG)</h4>
-<p>Follow <code>procedures/gas-train.md</code> §3 (orifices #56 ↔ #48, VR8305 conversion kit, pressure check).</p>
+<h4>Fuel</h4>
+<p>Natural gas only (0126): orifices #49, the VR8305&#x27;s factory spring. The machine is not convertible. (The older designs&#x27;</p>
+<p>LP/NG swap is <code>procedures/gas-train.md</code> §3, orifices #56 ↔ #49.)</p>
 <h4>Travel packing (0022, 0024)</h4>
 <ol>
 <li><b>Wait until cold.</b> All TCs below 40 °C. The heat network puts touchable parts at room temperature after cool-down.</li>
@@ -168,7 +196,8 @@
 </ul>
 <p>   If the input is more than 5 % off, change the orifice drill by one size, or put the measured Cd in</p>
 <p>   <code>GasSpec.orifice_cd</code> and re-run <code>roaster-twin gas</code>.</p>
-<h4>3. Fuel changeover (LP ↔ NG)</h4>
+<h4>3. Fuel changeover (LP ↔ NG): not on the main design</h4>
+<p>0126: the 5 lb low is natural gas only and not convertible. This section stays for the archived alternatives.</p>
 <p>Orifice and regulator spring are a matched pair: never change one without the other. Label the manifold with the</p>
 <p>fuel it is set for.</p>
 <ol>
@@ -180,13 +209,13 @@
 <li>isolate power to the flame safeguard.</li>
 </ul>
 <ol>
-<li><b>Change the orifices:</b> swap the three spuds (LP #56 ↔ NG #48), and leave the blanked fourth position plugged.</li>
+<li><b>Change the orifices:</b> swap the three spuds (LP #56 ↔ NG #49, 0126: was #48 from the 50k design), and leave the blanked fourth position plugged.</li>
 <li><b>Change the regulator spring:</b> fit the VR8305 conversion kit (396021 NG → LP for the Q-suffix valve, per Resideo 69-1226 Table 4; 393691 is for the H/K/M suffixes. LP → NG: check 69-1226 for the Q valve&#x27;s kit (0102) and its label.</li>
 <li><b>Swap the hose:</b> LP hose to the changeover regulator, or the building&#x27;s NG appliance connector.</li>
 <li><b>Re-test:</b> leak test (§1), then the pressure check (§2) with the new targets.</li>
 <li><b>Re-check the flame:</b> inshot primary air is fixed, so confirm a clean blue flame at full and low fire with the analyzer.</li>
 </ol>
-<h4>4. Cylinders (LP)</h4>
+<h4>4. Cylinders (LP): not on the main design (0126)</h4>
 <ul>
 <li><b>Size:</b> use <b>40 lb</b> cylinders on the MEGR-253HP auto-changeover; it draws from one at a time. A 40 lb cylinder</li>
 </ul>
@@ -197,4 +226,4 @@
 <li><b>Transport:</b> valves closed and capped, strapped, never in the enclosed trailer (research 13 §3.4).</li>
 </ul><h3>Maintenance</h3>
 <p>Shut off the gas at the manual valve and unplug the machine before opening any panel or the oven.</p>
-<div class='wrap'><table><tr><th>Interval</th><th>Task</th></tr><tr><td>Every batch</td><td>Empty the chaff can before it is 3/4 full.</td></tr><tr><td>Daily</td><td>Brush the cooling tray floor and the chaff drawer. Check the cyclone&#x27;s cone and tip are clear.</td></tr><tr><td>Weekly</td><td>Clean the drum&#x27;s inside through the front; check the faceplate gasket and the sight glass purge slot.</td></tr><tr><td>Monthly</td><td>Operational check of the gas valve (Resideo 69-1226: this machine cycles more than 3-4 times an hour). Test the e-stop, both door switches, the air switch (stop the blower while firing) and the lockout reset.</td></tr><tr><td>Quarterly</td><td>Unbolt and clean the cyclone (its flanges and gasket tape come apart), the exhaust spool and the stack foot.</td></tr><tr><td>Yearly</td><td>Gas leak test (gas procedure section 1); combustion test (CO); check each limit controller trips at its setting; check every bonding connection.</td></tr></table></div>
+<div class='wrap'><table><tr><th>Interval</th><th>Task</th></tr><tr><td>Every batch</td><td>Empty the chaff can before it is 3/4 full.</td></tr><tr><td>Daily</td><td>Brush the cooling tray floor and the chaff drawer. Check the cyclone&#x27;s cone and tip are clear.</td></tr><tr><td>Weekly</td><td>Clean the drum&#x27;s inside through the front; check the faceplate gasket and the sight glass purge slot.</td></tr><tr><td>Monthly</td><td>Operational check of the gas valve (Resideo 69-1226: this machine cycles more than 3-4 times an hour). Test the e-stop, both door switches, the air switch (stop the blower while firing) and the lockout reset.</td></tr><tr><td>Quarterly</td><td>Unbolt and clean the cyclone (its flanges and gasket tape come apart), the exhaust spool and the stack foot.</td></tr><tr><td>Yearly</td><td>Gas leak test (gas procedure section 1); combustion test (CO); check each limit controller trips at its setting; check every bonding connection.</td></tr><tr><td>Fire system (0129, 0130)</td><td>Monthly: press FIRE with the burner cold and cancel with the key in the delay; empty the catch pot; check the fire box shows no warning. Yearly: backflow assembly test (certified tester), a full wet test with the drum empty, a battery run-down test (replace the battery every 3-5 years or when it fails).</td></tr></table></div>
