@@ -1,17 +1,17 @@
 {
  "design": "5lb-low",
  "totals": {
-  "stage1": 18855.06,
-  "stage2": 20421.06
+  "stage1": 18976.72,
+  "stage2": 20542.72
  },
- "unverified_frac": 0.897,
+ "unverified_frac": 0.9,
  "by_category": {
   "safety": 5928.0,
-  "air": 3843.42,
-  "cooling": 1606.99,
-  "wiring": 1549.9,
-  "controls": 1409.0,
-  "drive": 944.0,
+  "air": 3827.42,
+  "wiring": 1707.9,
+  "cooling": 1590.99,
+  "controls": 1415.66,
+  "drive": 933.0,
   "heat": 760.0,
   "hardware": 740.76,
   "sensors": 460.0,
@@ -77,12 +77,12 @@
   {
    "key": "exhaust_vfd",
    "category": "air",
-   "description": "VFD, 120 V 1-ph in, 1/2 hp, 230 V 3-ph out (CT input 9.4 A, output 2.5 A); the PBS upgrade's larger motor would need the 1 hp GS11N-11P0 (18 A input: its own circuit) [5lb-low: 230 V 3-ph input, CT 3.4 A in (0100)]",
+   "description": "VFD, 120 V 1-ph in, 1/2 hp, 230 V 3-ph out (CT input 9.4 A, output 2.5 A); the PBS upgrade's larger motor would need the 1 hp GS11N-11P0 (18 A input: its own circuit) [5lb-low: 230 V 1-ph input, CT 7.3 A in, 2.8 A out (0140)]",
    "maker": "AutomationDirect",
-   "model": "GS13N-20P5",
+   "model": "GS11N-20P5",
    "qty": 1,
-   "usd": 174,
-   "line_usd": 174,
+   "usd": 158.0,
+   "line_usd": 158.0,
    "stage": 1,
    "status": "base",
    "verified": true
@@ -389,12 +389,12 @@
   {
    "key": "vfd_fuses",
    "category": "controls",
-   "description": "Class J 10 A time-delay fuses (JHL10 / AJT10) + DIN fuse holders, one per GS10 input (GS10 fuse chart) [5lb-low: Class T 300 V on all three lines of each drive (UL use needs Class T); 3 x 3-pole 300 V Class T DIN holders (0100, 0102)]",
+   "description": "Class J 10 A time-delay fuses (JHL10 / AJT10) + DIN fuse holders, one per GS10 input (GS10 fuse chart) [5lb-low: Class T 300 V on both lines of each drive (UL use needs Class T); a 2-pole 300 V Class T DIN holder per drive (0140; 0102's 3-pole holders were for 3-phase)]",
    "maker": "Mersen / Littelfuse / Edison",
-   "model": "3 x Mersen A3T10 (drum) + 6 x A3T15 (blowers) + 3 x Littelfuse LFT300303C",
-   "qty": 9,
-   "usd": 25.0,
-   "line_usd": 225.0,
+   "model": "2 x Mersen A3T10 (drum) + 4 x A3T15 (blowers) + 3 x Littelfuse LFT300302C",
+   "qty": 3,
+   "usd": 77.22,
+   "line_usd": 231.66,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -441,7 +441,7 @@
   {
    "key": "main_disconnect",
    "category": "controls",
-   "description": "Main disconnect, UL 98 non-fusible, 30 A, 2 of 3 poles, door-interlocked lockable red/yellow handle + shaft (100 kA SCCR with Class J fuses ahead, max 30 A) [5lb-low: 0096]",
+   "description": "Main disconnect, UL 98 non-fusible, 30 A, 2 of 3 poles used (0140: 240 V 1-ph), door-interlocked lockable red/yellow handle + shaft (100 kA SCCR with Class J fuses ahead, max 30 A) [5lb-low: 0096]",
    "maker": "Socomec",
    "model": "SIRCO M UL 98 22013003 + 147E1111 handle + 14070515 shaft",
    "qty": 1,
@@ -480,9 +480,9 @@
   {
    "key": "supply_cord",
    "category": "controls",
-   "description": "Supply cord: 10 AWG SOOW, 6 ft, a 30 A plug to match the shop's receptacle (0100: 4-conductor + NEMA L15-30P for 240 V 3-phase; 0096: 3-conductor + 6-30P single phase), strain-relief cord grip [5lb-low: 0096]",
+   "description": "Supply cord: 10 AWG SOOW, 6 ft, 3-conductor (L1, L2, ground) + a NEMA L6-30P locking plug for the shop's 240 V single-phase 30 A L6-30R (0140; 0100's 10/4 + L15-30P was for 3-phase), strain-relief cord grip [5lb-low: 0096]",
    "maker": "any (UL listed cord set)",
-   "model": "10/4 SOOW + L15-30P",
+   "model": "10/3 SOOW + L6-30P",
    "qty": 1,
    "usd": 60,
    "line_usd": 60,
@@ -571,12 +571,12 @@
   {
    "key": "cooling_vfd",
    "category": "cooling",
-   "description": "VFD for the cooling blower: same as the exhaust's (soft start, speed trim, one spare covers both) [5lb-low: 230 V 3-ph input, CT 3.4 A in (0100)]",
+   "description": "VFD for the cooling blower: same as the exhaust's (soft start, speed trim, one spare covers both) [5lb-low: 230 V 1-ph input, CT 7.3 A in, 2.8 A out (0140)]",
    "maker": "AutomationDirect",
-   "model": "GS13N-20P5",
+   "model": "GS11N-20P5",
    "qty": 1,
-   "usd": 174,
-   "line_usd": 174,
+   "usd": 158.0,
+   "line_usd": 158.0,
    "stage": 1,
    "status": "base",
    "verified": true
@@ -662,12 +662,12 @@
   {
    "key": "drum_vfd",
    "category": "drive",
-   "description": "VFD, 120 V 1-ph in, 1/4 hp (CT input 6.0 A, output 1.6 A) [5lb-low: 230 V 3-ph input, CT 1.9 A in (0100)]",
+   "description": "VFD, 120 V 1-ph in, 1/4 hp (CT input 6.0 A, output 1.6 A) [5lb-low: 230 V 1-ph input, CT 5.1 A in, 1.6 A out (0140)]",
    "maker": "AutomationDirect",
-   "model": "GS13N-20P2",
+   "model": "GS11N-20P2",
    "qty": 1,
-   "usd": 164,
-   "line_usd": 164,
+   "usd": 153.0,
+   "line_usd": 153.0,
    "stage": 1,
    "status": "base",
    "verified": true
@@ -1661,6 +1661,19 @@
    "verified": false
   },
   {
+   "key": "cable_ptfe5s",
+   "category": "wiring",
+   "description": "PTFE control cable 5G1.5 mm2, nickel-plated Cu braid screen, -190..+260 C: JB-1's analog home run past the cyclone (0139)",
+   "maker": "Lapp",
+   "model": "\u00d6LFLEX HEAT 260 C MC 5G1.5, 0091336",
+   "qty": 10,
+   "usd": 8.0,
+   "line_usd": 80.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "cable_glands",
    "category": "wiring",
    "description": "Cable glands at every drawn box entry (0117): Lapp SKINTOP ST-M 20x1.5, grey polyamide, IP68, clamps 7-13 mm (every cable but the 4 mm Type K duplex); the Type K leads in SKINTOP ST-M 16x1.5 (part number to read off Lapp's catalogue before ordering) + locknuts",
@@ -1682,19 +1695,6 @@
    "qty": 3,
    "usd": 25,
    "line_usd": 75,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
-   "key": "tc_connector",
-   "category": "wiring",
-   "description": "Miniature Type K female on each probe's moulded male, cable in its screw clamp [5lb-low: + the two fire thermocouples (0129, 0128)]",
-   "maker": "Omega",
-   "model": "SMPW-K-F",
-   "qty": 8,
-   "usd": 9,
-   "line_usd": 72,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1734,6 +1734,45 @@
    "qty": 15,
    "usd": 4.0,
    "line_usd": 60.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "cable_ptfe5",
+   "category": "wiring",
+   "description": "PTFE control cable 5G1.5 mm2, -190..+260 C, unshielded: JB-1's field I/O home run past the cyclone (0139)",
+   "maker": "Lapp",
+   "model": "\u00d6LFLEX HEAT 260 MC 5G1.5, 0091317",
+   "qty": 10,
+   "usd": 6.0,
+   "line_usd": 60.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "tc_connector",
+   "category": "wiring",
+   "description": "Miniature Type K female on each probe's moulded male, cable in its screw clamp [5lb-low: + the two fire thermocouples (0129, 0128); 0139: three of the eight are HMPW-K-F (tc_connector_ht)]",
+   "maker": "Omega",
+   "model": "SMPW-K-F",
+   "qty": 5,
+   "usd": 9,
+   "line_usd": 45,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "tc_connector_ht",
+   "category": "wiring",
+   "description": "High-temperature miniature Type K female (liquid crystal polymer, -29..260 C) on the hot probes' moulded males: TE-102, TE-902 (TSH-902), TSH-404 (0139)",
+   "maker": "Omega",
+   "model": "HMPW-K-F",
+   "qty": 3,
+   "usd": 15,
+   "line_usd": 45,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -2016,7 +2055,7 @@
   {
    "process": "laser",
    "material": "stainless",
-   "parts": 129
+   "parts": 136
   },
   {
    "process": "laser",
@@ -2376,6 +2415,22 @@
    }
   ],
   [
+   "cable_post_be502",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "BE-502's lead clip (0139): 3 mm 304, laser-cut and bent once: a foot on two PEM FH4-M5 studs in the oven shell's -Y face between the secondary-air shutter and t"
+   }
+  ],
+  [
+   "cable_post_bz501",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "BZ-501's lead clip (0139): 3 mm 304, laser-cut and bent once: a foot on two PEM FH4-M5 studs in the oven shell's -Y face between the secondary-air shutter and t"
+   }
+  ],
+  [
    "cable_post_inlet",
    {
     "process": "laser",
@@ -2532,7 +2587,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "pull-out chaff drawer, front of the plenum: 16 ga 304, one blank with four sides bent up, a finger hole in the front, a 90 mm hole round the agitator drive"
+    "note": "pull-out chaff drawer, front of the plenum: 16 ga 304, one blank with four sides bent up, a 22 mm finger hole in the front, a 90 mm hole round the agitator driv"
    }
   ],
   [
@@ -2645,6 +2700,14 @@
     "process": "laser",
     "material": "stainless",
     "note": "16 ga 304 tray floor, perforated 0.125 in (40 % open, 60 deg stagger; the viewer draws the holes, 0124): a flat laser-cut disc, 8 tabs bent down 90 deg into the"
+   }
+  ],
+  [
+   "cooling_tray_floor_bar",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "16 ga 304 hat-section cross-bar under the tray floor: 30 mm top against the floor, two 10 mm legs, a 16 mm tab bent down at each end to the skirt's foot, one ra"
    }
   ],
   [
@@ -2956,7 +3019,7 @@
    {
     "process": "make",
     "material": "painted",
-    "note": "HSS 6 x 6 x 1/4 in, cut 6.47 in, + 1/2 x 6 in flat-bar spacer (+ 0.7 mm shims) under both pillow blocks; 4 x M8 to the base plate (0047) (painted)"
+    "note": "HSS 6 x 6 x 1/4 in, cut 6.47 in, + a 1/2 in spacer of two 1/4 in mild steel plates (+ 0.7 mm shims) under both pillow blocks; 4 x M8 to the base plate (0047) (p"
    }
   ],
   [
@@ -3061,6 +3124,38 @@
     "process": "laser",
     "material": "stainless",
     "note": "1/8 in 304 flat blade, 31.8 x 119 mm, laser-cut with its 2 x d 4.5 holes; flat, nothing formed (0123). Set askew to the shaft (49 deg round it end to end) and t"
+   }
+  ],
+  [
+   "drum_paddle_clip_0_0",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "14 ga 304 collar clip: an L, the foot on the spider's lug on one ISO 7380-1 M4 + DIN 980 V lock nut, the leg down the OF-SP collar's flat on a 1/4-28 x 5/16 in "
+   }
+  ],
+  [
+   "drum_paddle_clip_0_1",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "14 ga 304 collar clip: an L, the foot on the spider's lug on one ISO 7380-1 M4 + DIN 980 V lock nut, the leg down the OF-SP collar's flat on a 1/4-28 x 5/16 in "
+   }
+  ],
+  [
+   "drum_paddle_clip_1_0",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "14 ga 304 collar clip: an L, the foot on the spider's lug on one ISO 7380-1 M4 + DIN 980 V lock nut, the leg down the OF-SP collar's flat on a 1/4-28 x 5/16 in "
+   }
+  ],
+  [
+   "drum_paddle_clip_1_1",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "14 ga 304 collar clip: an L, the foot on the spider's lug on one ISO 7380-1 M4 + DIN 980 V lock nut, the leg down the OF-SP collar's flat on a 1/4-28 x 5/16 in "
    }
   ],
   [
@@ -3236,7 +3331,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "11 ga 304 spider: plasma-cut disc with an arm to each centre blade, arm ends bent to the blade; 4 screws into its clamp collar (0080)"
+    "note": "11 ga 304 spider: plasma-cut disc with an arm to each centre blade, arm ends bent to the blade, two short lugs; held to its collar by two 14 ga clips on the col"
    }
   ],
   [
@@ -3244,7 +3339,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "11 ga 304 spider: plasma-cut disc with an arm to each centre blade, arm ends bent to the blade; 4 screws into its clamp collar (0080)"
+    "note": "11 ga 304 spider: plasma-cut disc with an arm to each centre blade, arm ends bent to the blade, two short lugs; held to its collar by two 14 ga clips on the col"
    }
   ],
   [

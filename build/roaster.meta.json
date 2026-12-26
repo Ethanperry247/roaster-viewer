@@ -27,8 +27,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 12.43,
-   "frame_stress_mpa": 25.5,
+   "frame_sf": 12.38,
+   "frame_stress_mpa": 25.6,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -62,8 +62,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.18,
-   "frame_stress_mpa": 44.2,
+   "frame_sf": 7.16,
+   "frame_stress_mpa": 44.3,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -97,8 +97,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.06,
-   "frame_stress_mpa": 44.9,
+   "frame_sf": 7.03,
+   "frame_stress_mpa": 45.1,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -132,8 +132,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.4,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.06,
-   "frame_stress_mpa": 39.3,
+   "frame_sf": 8.05,
+   "frame_stress_mpa": 39.4,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -165,9 +165,9 @@
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 20.2,
+   "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 25.58,
+   "frame_sf": 25.53,
    "frame_stress_mpa": 12.4,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
@@ -200,9 +200,9 @@
    "mass_items": [],
    "catalog": "frame_tube",
    "group": "cart_base",
-   "surface_temp_c": 20.2,
+   "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 23.98,
+   "frame_sf": 23.94,
    "frame_stress_mpa": 13.2,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
@@ -237,8 +237,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 20.02,
-   "frame_stress_mpa": 15.8,
+   "frame_sf": 19.97,
+   "frame_stress_mpa": 15.9,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -272,8 +272,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.8,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.77,
-   "frame_stress_mpa": 36.2,
+   "frame_sf": 8.74,
+   "frame_stress_mpa": 36.3,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -307,8 +307,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 11.01,
-   "frame_stress_mpa": 28.8,
+   "frame_sf": 10.98,
+   "frame_stress_mpa": 28.9,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -342,8 +342,8 @@
    "group": "cart_base",
    "surface_temp_c": 21.5,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 9.31,
-   "frame_stress_mpa": 34.0,
+   "frame_sf": 9.29,
+   "frame_stress_mpa": 34.1,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -377,7 +377,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.7,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 14.28,
+   "frame_sf": 14.25,
    "frame_stress_mpa": 22.2,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -429,7 +429,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to long rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 x 3/16 in, cut 1.50 in, drilled",
+   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to long rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 x 3/16 in, cut 1.50 in, holes laser cut (0138)",
    "design_temp_c": null,
    "bbox_mm": [
     103.1,
@@ -462,7 +462,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to end rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 x 3/16 in, cut 1.50 in, drilled",
+   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to end rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 x 3/16 in, cut 1.50 in, holes laser cut (0138)",
    "design_temp_c": null,
    "bbox_mm": [
     65.0,
@@ -476,7 +476,6 @@
    "mass_items": [],
    "catalog": "frame_angle",
    "group": "cart_base",
-   "corners_rounded_mm": 6.0,
    "surface_temp_c": 20.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "local metal supplier",
@@ -528,7 +527,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to long rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 x 3/16 in, cut 1.50 in, drilled",
+   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to long rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 x 3/16 in, cut 1.50 in, holes laser cut (0138)",
    "design_temp_c": null,
    "bbox_mm": [
     1066.8,
@@ -561,7 +560,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to end rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 x 3/16 in, cut 1.50 in, drilled",
+   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to end rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 x 3/16 in, cut 1.50 in, holes laser cut (0138)",
    "design_temp_c": null,
    "bbox_mm": [
     1130.3,
@@ -627,7 +626,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to long rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 x 3/16 in, cut 1.50 in, drilled",
+   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to long rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 x 3/16 in, cut 1.50 in, holes laser cut (0138)",
    "design_temp_c": null,
    "bbox_mm": [
     103.1,
@@ -660,7 +659,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to end rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 x 3/16 in, cut 1.50 in, drilled",
+   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to end rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 x 3/16 in, cut 1.50 in, holes laser cut (0138)",
    "design_temp_c": null,
    "bbox_mm": [
     65.0,
@@ -726,7 +725,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to long rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 x 3/16 in, cut 1.50 in, drilled",
+   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to long rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 x 3/16 in, cut 1.50 in, holes laser cut (0138)",
    "design_temp_c": null,
    "bbox_mm": [
     1066.8,
@@ -759,7 +758,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to end rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 x 3/16 in, cut 1.50 in, drilled",
+   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle, 1.5 in long: post to end rail (0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 x 3/16 in, cut 1.50 in, holes laser cut (0138)",
    "design_temp_c": null,
    "bbox_mm": [
     1130.3,
@@ -1006,7 +1005,7 @@
    "group": "cart_base",
    "surface_temp_c": 21.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 17.07,
+   "frame_sf": 17.02,
    "frame_stress_mpa": 18.6,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -1041,8 +1040,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.7,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 20.43,
-   "frame_stress_mpa": 15.5,
+   "frame_sf": 20.36,
+   "frame_stress_mpa": 15.6,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1076,7 +1075,7 @@
    "group": "cart_base",
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 25.56,
+   "frame_sf": 25.48,
    "frame_stress_mpa": 12.4,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
@@ -1095,7 +1094,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "3 x 3 x 3/16 in stock angle clip, 1.5 in long: extension rail to the front end rail (0023, 0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 3 x 3 x 3/16 in, cut 1.50 in, drilled",
+   "note": "3 x 3 x 3/16 in stock angle clip, 1.5 in long: extension rail to the front end rail (0023, 0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 3 x 3 x 3/16 in, cut 1.50 in, holes laser cut (0138)",
    "design_temp_c": null,
    "bbox_mm": [
     -11.2,
@@ -1161,7 +1160,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "3 x 3 x 3/16 in stock angle clip, 1.5 in long: extension rail to the front end rail (0023, 0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 3 x 3 x 3/16 in, cut 1.50 in, drilled",
+   "note": "3 x 3 x 3/16 in stock angle clip, 1.5 in long: extension rail to the front end rail (0023, 0046) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 3 x 3 x 3/16 in, cut 1.50 in, holes laser cut (0138)",
    "design_temp_c": null,
    "bbox_mm": [
     -11.2,
@@ -1687,8 +1686,8 @@
    "group": "cart_deck",
    "surface_temp_c": 21.0,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 6.73,
-   "frame_stress_mpa": 47.1,
+   "frame_sf": 6.7,
+   "frame_stress_mpa": 47.3,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1722,8 +1721,8 @@
    "group": "cart_deck",
    "surface_temp_c": 32.9,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 7.15,
-   "frame_stress_mpa": 44.3,
+   "frame_sf": 7.13,
+   "frame_stress_mpa": 44.4,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1757,8 +1756,8 @@
    "group": "cart_deck",
    "surface_temp_c": 25.4,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 10.01,
-   "frame_stress_mpa": 31.7,
+   "frame_sf": 9.96,
+   "frame_stress_mpa": 31.8,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1776,7 +1775,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle clip: lowered front rail to the post (0071) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 x 3/16 in, cut 1.50 in, drilled",
+   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle clip: lowered front rail to the post (0071) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 x 3/16 in, cut 1.50 in, holes laser cut (0138)",
    "design_temp_c": null,
    "bbox_mm": [
     65.0,
@@ -1809,7 +1808,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle clip: lowered front rail to the post (0071) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 x 3/16 in, cut 1.50 in, drilled",
+   "note": "2-1/2 x 2-1/2 x 3/16 in stock angle clip: lowered front rail to the post (0071) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2-1/2 x 2-1/2 x 3/16 in, cut 1.50 in, holes laser cut (0138)",
    "design_temp_c": null,
    "bbox_mm": [
     65.0,
@@ -1858,8 +1857,8 @@
    "group": "cart_deck",
    "surface_temp_c": 21.9,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.43,
-   "frame_stress_mpa": 37.6,
+   "frame_sf": 8.41,
+   "frame_stress_mpa": 37.7,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1893,8 +1892,8 @@
    "group": "cart_deck",
    "surface_temp_c": 33.7,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 4.41,
-   "frame_stress_mpa": 71.9,
+   "frame_sf": 4.4,
+   "frame_stress_mpa": 72.0,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -1945,7 +1944,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "stock angle clip: post to the deck corner plate, 2 x M8 to the post, foot under the plate on the long-rail bolt (VET-1) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2 x 2 x 3/16 in, cut 1.50 in, drilled",
+   "note": "stock angle clip: post to the deck corner plate, 2 x M8 to the post, foot under the plate on the long-rail bolt (VET-1) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2 x 2 x 3/16 in, cut 1.50 in, holes laser cut (0138)",
    "design_temp_c": null,
    "bbox_mm": [
     103.1,
@@ -2011,7 +2010,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "stock angle clip: post to the deck corner plate, 2 x M8 to the post, foot under the plate on the long-rail bolt (VET-1) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2 x 2 x 3/16 in, cut 1.50 in, drilled",
+   "note": "stock angle clip: post to the deck corner plate, 2 x M8 to the post, foot under the plate on the long-rail bolt (VET-1) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2 x 2 x 3/16 in, cut 1.50 in, holes laser cut (0138)",
    "design_temp_c": null,
    "bbox_mm": [
     1079.5,
@@ -2077,7 +2076,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "stock angle clip: post to the deck corner plate, 2 x M8 to the post, foot under the plate on the long-rail bolt (VET-1) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2 x 2 x 3/16 in, cut 1.50 in, drilled",
+   "note": "stock angle clip: post to the deck corner plate, 2 x M8 to the post, foot under the plate on the long-rail bolt (VET-1) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2 x 2 x 3/16 in, cut 1.50 in, holes laser cut (0138)",
    "design_temp_c": null,
    "bbox_mm": [
     103.1,
@@ -2143,7 +2142,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "stock angle clip: post to the deck corner plate, 2 x M8 to the post, foot under the plate on the long-rail bolt (VET-1) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2 x 2 x 3/16 in, cut 1.50 in, drilled",
+   "note": "stock angle clip: post to the deck corner plate, 2 x M8 to the post, foot under the plate on the long-rail bolt (VET-1) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2 x 2 x 3/16 in, cut 1.50 in, holes laser cut (0138)",
    "design_temp_c": null,
    "bbox_mm": [
     1079.5,
@@ -2270,7 +2269,7 @@
    ],
    "surface_temp_c": 20.2,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 23.89,
+   "frame_sf": 23.84,
    "frame_stress_mpa": 13.3,
    "frame_case": "corner",
    "cat_maker": "local metal supplier",
@@ -4333,7 +4332,7 @@
    "mass_kg": 8.77,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 45.9,
+   "surface_temp_c": 45.8,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "ceramic_spacer_0": {
@@ -4615,7 +4614,7 @@
    "mass_kg": 12.87,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 94.0,
+   "surface_temp_c": 93.6,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "oven_board": {
@@ -4704,7 +4703,7 @@
    "mass_kg": 0.24,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 60.1,
+   "surface_temp_c": 59.9,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "secondary_air_slot": {
@@ -4731,7 +4730,7 @@
    "mass_kg": 0.13,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 70.4,
+   "surface_temp_c": 70.2,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "secondary_air_shutter": {
@@ -4758,7 +4757,7 @@
    "mass_kg": 0.2,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 86.3,
+   "surface_temp_c": 86.0,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "rollout_switch": {
@@ -4785,7 +4784,7 @@
    "mass_kg": 0.01,
    "mass_items": [],
    "catalog": "rollout_switch",
-   "surface_temp_c": 91.8,
+   "surface_temp_c": 91.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "White-Rodgers",
    "cat_model": "3L12-300 (300 F, manual reset)",
@@ -4900,7 +4899,7 @@
    "mass_kg": 1.75,
    "mass_items": [],
    "catalog": "draw_latch",
-   "surface_temp_c": 38.9,
+   "surface_temp_c": 38.8,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Zoro Select",
    "cat_model": "4RRK6",
@@ -5004,7 +5003,7 @@
    "mass_kg": 0.08,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 90.7,
+   "surface_temp_c": 90.3,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "burner_manifold": {
@@ -5062,7 +5061,7 @@
    "mass_kg": 0.87,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 120.6,
+   "surface_temp_c": 120.4,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "burner_manifold_clamps": {
@@ -5118,7 +5117,7 @@
    "mass_kg": 0.1,
    "mass_items": [],
    "catalog": "igniter_flame_rod",
-   "surface_temp_c": 43.6,
+   "surface_temp_c": 43.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Fenwal",
    "cat_model": "22-100001-062 + 22-100001-080",
@@ -5150,7 +5149,7 @@
    "mass_kg": 1.2,
    "mass_items": [],
    "catalog": "damper",
-   "surface_temp_c": 51.8,
+   "surface_temp_c": 51.6,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Steel & O'Brien",
    "cat_model": "BFVTC-2-304-SILICONE-RED",
@@ -5210,7 +5209,7 @@
    "mass_kg": 0.15,
    "mass_items": [],
    "catalog": "sight_glass",
-   "surface_temp_c": 77.6,
+   "surface_temp_c": 77.3,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "McMaster-Carr",
    "cat_model": "8477K78 borosilicate 2-1/2 in (faceplate) + 84815K41 glass-ceramic (oven port)",
@@ -5242,7 +5241,7 @@
    "mass_kg": 0.2,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 83.5,
+   "surface_temp_c": 83.2,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "gas_pipe": {
@@ -5503,7 +5502,7 @@
    "mass_kg": 0.23,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 57.0,
+   "surface_temp_c": 56.8,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "housing_shell": {
@@ -5787,7 +5786,7 @@
    "mass_kg": 0.13,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 38.4,
+   "surface_temp_c": 38.3,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "plenum_spreader_screws": {
@@ -5932,16 +5931,16 @@
    "design_temp_c": 150,
    "bbox_mm": [
     187.5,
-    343.4,
+    342.8,
     874.4,
     192.2,
-    393.9,
+    394.5,
     907.4
    ],
    "mass_kg": 0.06,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 50.9,
+   "surface_temp_c": 50.8,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drop_door_hinge_spacer_b": {
@@ -5993,7 +5992,7 @@
    "mass_kg": 0.02,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 47.0,
+   "surface_temp_c": 46.9,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "drop_door_lever": {
@@ -6011,13 +6010,13 @@
    "design_temp_c": 150,
    "bbox_mm": [
     129.3,
-    374.5,
+    372.9,
     804.4,
     186.5,
     466.7,
     867.9
    ],
-   "mass_kg": 0.2,
+   "mass_kg": 0.21,
    "mass_items": [],
    "catalog": null,
    "surface_temp_c": 42.5,
@@ -6046,7 +6045,7 @@
    "mass_kg": 0.44,
    "mass_items": [],
    "catalog": "door_actuator",
-   "surface_temp_c": 36.6,
+   "surface_temp_c": 36.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Progressive Automations",
    "cat_model": "PA-14-2-35, 24 V [datasheet; price not re-checked, verify]",
@@ -6577,7 +6576,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the front ring (0083); 0094: laser-cut (and bent) from sheet instead of stock 304 angle 1 x 1 x 1/8 in, cut 1.97 in, drilled and tapped",
+   "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the front ring (0083); 0094: laser-cut (and bent) from sheet instead of stock 304 angle 1 x 1 x 1/8 in, cut 1.97 in, tap-drill holes laser cut, tapped (0138)",
    "design_temp_c": 100,
    "bbox_mm": [
     201.8,
@@ -6603,7 +6602,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the front ring (0083); 0094: laser-cut (and bent) from sheet instead of stock 304 angle 1 x 1 x 1/8 in, cut 1.97 in, drilled and tapped",
+   "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the front ring (0083); 0094: laser-cut (and bent) from sheet instead of stock 304 angle 1 x 1 x 1/8 in, cut 1.97 in, tap-drill holes laser cut, tapped (0138)",
    "design_temp_c": 100,
    "bbox_mm": [
     201.8,
@@ -6629,7 +6628,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the rear plate (0083); 0094: laser-cut (and bent) from sheet instead of stock 304 angle 1 x 1 x 1/8 in, cut 1.97 in, drilled and tapped",
+   "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the rear plate (0083); 0094: laser-cut (and bent) from sheet instead of stock 304 angle 1 x 1 x 1/8 in, cut 1.97 in, tap-drill holes laser cut, tapped (0138)",
    "design_temp_c": 100,
    "bbox_mm": [
     458.8,
@@ -6655,7 +6654,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the rear plate (0083); 0094: laser-cut (and bent) from sheet instead of stock 304 angle 1 x 1 x 1/8 in, cut 1.97 in, drilled and tapped",
+   "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the rear plate (0083); 0094: laser-cut (and bent) from sheet instead of stock 304 angle 1 x 1 x 1/8 in, cut 1.97 in, tap-drill holes laser cut, tapped (0138)",
    "design_temp_c": 100,
    "bbox_mm": [
     458.8,
@@ -7147,11 +7146,11 @@
    "design_temp_c": 222,
    "bbox_mm": [
     208.0,
-    424.1,
+    423.8,
     962.9,
     403.2,
     516.2,
-    1135.4
+    1135.8
    ],
    "mass_kg": 0.18,
    "mass_items": [],
@@ -7172,8 +7171,8 @@
    "design_temp_c": 222,
    "bbox_mm": [
     208.0,
-    194.0,
-    1067.7,
+    193.6,
+    1067.4,
     403.2,
     366.5,
     1159.8
@@ -7198,9 +7197,9 @@
    "bbox_mm": [
     208.0,
     169.6,
-    837.6,
+    837.2,
     403.2,
-    261.7,
+    262.0,
     1010.1
    ],
    "mass_kg": 0.18,
@@ -7225,8 +7224,8 @@
     319.3,
     813.1,
     403.2,
-    491.8,
-    905.3
+    492.2,
+    905.6
    ],
    "mass_kg": 0.18,
    "mass_items": [],
@@ -7371,10 +7370,10 @@
    "note": "1/8 in 304 angle post, one 84 deg bend along its length (the line where its blade's and its ribbon's planes meet): one leg lapped on the outer blade, 2 x M4 x 12; the other on the ribbon, 1 x M4 x 12 (ISO 7380-1 button heads, DIN 980 V lock nuts; 0119)",
    "design_temp_c": 222,
    "bbox_mm": [
-    255.3,
-    448.4,
-    1003.9,
-    283.5,
+    255.2,
+    448.0,
+    1003.6,
+    283.4,
     502.8,
     1045.4
    ],
@@ -7446,11 +7445,11 @@
    "note": "1/8 in 304 angle post, one 84 deg bend along its length (the line where its blade's and its ribbon's planes meet): one leg lapped on the outer blade, 2 x M4 x 12; the other on the ribbon, 1 x M4 x 12 (ISO 7380-1 button heads, DIN 980 V lock nuts; 0119)",
    "design_temp_c": 222,
    "bbox_mm": [
-    255.3,
+    255.2,
     284.0,
-    1092.0,
-    283.5,
-    325.5,
+    1091.6,
+    283.4,
+    325.8,
     1146.4
    ],
    "mass_kg": 0.03,
@@ -7496,12 +7495,12 @@
    "note": "1/8 in 304 angle post, one 84 deg bend along its length (the line where its blade's and its ribbon's planes meet): one leg lapped on the outer blade, 2 x M4 x 12; the other on the ribbon, 1 x M4 x 12 (ISO 7380-1 button heads, DIN 980 V lock nuts; 0119)",
    "design_temp_c": 222,
    "bbox_mm": [
-    255.3,
+    255.2,
     183.0,
     927.6,
-    283.5,
-    237.4,
-    969.1
+    283.4,
+    237.8,
+    969.4
    ],
    "mass_kg": 0.03,
    "mass_items": [],
@@ -7546,12 +7545,12 @@
    "note": "1/8 in 304 angle post, one 84 deg bend along its length (the line where its blade's and its ribbon's planes meet): one leg lapped on the outer blade, 2 x M4 x 12; the other on the ribbon, 1 x M4 x 12 (ISO 7380-1 button heads, DIN 980 V lock nuts; 0119)",
    "design_temp_c": 222,
    "bbox_mm": [
-    255.3,
-    360.3,
+    255.2,
+    360.0,
     826.5,
-    283.5,
+    283.4,
     401.8,
-    881.0
+    881.4
    ],
    "mass_kg": 0.03,
    "mass_items": [],
@@ -7568,7 +7567,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "11 ga 304 spider: plasma-cut disc with an arm to each centre blade, arm ends bent to the blade; 4 screws into its clamp collar (0080)",
+   "note": "11 ga 304 spider: plasma-cut disc with an arm to each centre blade, arm ends bent to the blade, two short lugs; held to its collar by two 14 ga clips on the collar's flats (0080, 0138)",
    "design_temp_c": 222,
    "bbox_mm": [
     264.3,
@@ -7576,9 +7575,59 @@
     932.7,
     284.7,
     388.7,
-    1021.0
+    1021.4
    ],
-   "mass_kg": 0.06,
+   "mass_kg": 0.07,
+   "mass_items": [],
+   "catalog": null,
+   "temp_source": "thermal model, empty machine, 250 C inlet, design air"
+  },
+  "drum_paddle_clip_0_0": {
+   "name": "drum_paddle_clip_0_0",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "14 ga 304 collar clip: an L, the foot on the spider's lug on one ISO 7380-1 M4 + DIN 980 V lock nut, the leg down the OF-SP collar's flat on a 1/4-28 x 5/16 in socket cap screw into the flat's tapped hole (0138)",
+   "design_temp_c": 222,
+   "bbox_mm": [
+    280.0,
+    344.8,
+    1001.6,
+    295.9,
+    363.4,
+    1020.3
+   ],
+   "mass_kg": 0.0,
+   "mass_items": [],
+   "catalog": null,
+   "temp_source": "thermal model, empty machine, 250 C inlet, design air"
+  },
+  "drum_paddle_clip_0_1": {
+   "name": "drum_paddle_clip_0_1",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "14 ga 304 collar clip: an L, the foot on the spider's lug on one ISO 7380-1 M4 + DIN 980 V lock nut, the leg down the OF-SP collar's flat on a 1/4-28 x 5/16 in socket cap screw into the flat's tapped hole (0138)",
+   "design_temp_c": 222,
+   "bbox_mm": [
+    280.0,
+    322.4,
+    952.6,
+    295.9,
+    341.0,
+    971.4
+   ],
+   "mass_kg": 0.0,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air"
@@ -7593,13 +7642,13 @@
    "evidence": "",
    "material": "stainless",
    "source": "buy",
-   "note": "Ruland OF-SP-16-SS mountable two-piece clamp collar, as the drum hub (0080); two 1/4-28 clamp screws across its splits (0113)",
+   "note": "Ruland OF-SP-16-SS mountable two-piece clamp collar, as the drum hub (0080); two 1/4-28 clamp screws across its splits (0113); held by its two flats' tapped holes (0138)",
    "design_temp_c": 222,
    "bbox_mm": [
-    280.0,
+    282.5,
     320.7,
     964.3,
-    292.7,
+    295.2,
     365.1,
     1008.7
    ],
@@ -7624,7 +7673,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "11 ga 304 spider: plasma-cut disc with an arm to each centre blade, arm ends bent to the blade; 4 screws into its clamp collar (0080)",
+   "note": "11 ga 304 spider: plasma-cut disc with an arm to each centre blade, arm ends bent to the blade, two short lugs; held to its collar by two 14 ga clips on the collar's flats (0080, 0138)",
    "design_temp_c": 222,
    "bbox_mm": [
     339.3,
@@ -7634,7 +7683,57 @@
     374.0,
     1035.8
    ],
-   "mass_kg": 0.06,
+   "mass_kg": 0.07,
+   "mass_items": [],
+   "catalog": null,
+   "temp_source": "thermal model, empty machine, 250 C inlet, design air"
+  },
+  "drum_paddle_clip_1_0": {
+   "name": "drum_paddle_clip_1_0",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "14 ga 304 collar clip: an L, the foot on the spider's lug on one ISO 7380-1 M4 + DIN 980 V lock nut, the leg down the OF-SP collar's flat on a 1/4-28 x 5/16 in socket cap screw into the flat's tapped hole (0138)",
+   "design_temp_c": 222,
+   "bbox_mm": [
+    328.1,
+    336.3,
+    1006.2,
+    344.0,
+    350.6,
+    1020.6
+   ],
+   "mass_kg": 0.0,
+   "mass_items": [],
+   "catalog": null,
+   "temp_source": "thermal model, empty machine, 250 C inlet, design air"
+  },
+  "drum_paddle_clip_1_1": {
+   "name": "drum_paddle_clip_1_1",
+   "subsystem": "drum",
+   "layers": [
+    "drum"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "14 ga 304 collar clip: an L, the foot on the spider's lug on one ISO 7380-1 M4 + DIN 980 V lock nut, the leg down the OF-SP collar's flat on a 1/4-28 x 5/16 in socket cap screw into the flat's tapped hole (0138)",
+   "design_temp_c": 222,
+   "bbox_mm": [
+    328.1,
+    335.2,
+    952.4,
+    344.0,
+    349.5,
+    966.8
+   ],
+   "mass_kg": 0.0,
    "mass_items": [],
    "catalog": null,
    "temp_source": "thermal model, empty machine, 250 C inlet, design air"
@@ -7649,15 +7748,15 @@
    "evidence": "",
    "material": "stainless",
    "source": "buy",
-   "note": "Ruland OF-SP-16-SS mountable two-piece clamp collar, as the drum hub (0080); two 1/4-28 clamp screws across its splits (0113)",
+   "note": "Ruland OF-SP-16-SS mountable two-piece clamp collar, as the drum hub (0080); two 1/4-28 clamp screws across its splits (0113); held by its two flats' tapped holes (0138)",
    "design_temp_c": 222,
    "bbox_mm": [
-    331.3,
+    328.8,
     320.7,
-    964.3,
-    344.0,
+    966.5,
+    341.5,
     365.1,
-    1008.7
+    1006.5
    ],
    "mass_kg": 0.08,
    "mass_items": [],
@@ -7866,7 +7965,7 @@
     509.0,
     1152.6
    ],
-   "mass_kg": 0.83,
+   "mass_kg": 0.82,
    "mass_items": [],
    "catalog": null,
    "perforated": {
@@ -7891,17 +7990,17 @@
     "drum"
    ],
    "fidelity": "L2",
-   "evidence": "Ruland OF-SP-16-SS (Zoro G7102510): 1 in bore, 1.75 in OD, 0.5 in wide; OF-SP-16-F listing: mount holes 1/4-28. 0132: Ruland's OF datasheet puts them in the OD flats, not the face: the face screws' circle is assumed (DRUM-8)",
+   "evidence": "Ruland OF-SP-16-SS product page (ruland.com/of-sp-16-ss.html): 1.0000 in bore, 1 3/4 in OD, 0.500 in wide, flat to bore 0.28 in, screw location 0.678 in, 3/16 in hex, OD flats and tapped holes; mount thread 1/4-28 (Zoro OF-SP-16-F listing); the flats' layout from Ruland's OF-MSP-16-SS data sheet drawing (0138)",
    "material": "stainless",
    "source": "buy",
-   "note": "Ruland OF-SP-16-SS mountable two-piece clamp collar (303), 1 in bore, on the plain shaft; 4 x 1/4-28 cap screws through the rear plate (0046)",
+   "note": "Ruland OF-SP-16-SS mountable two-piece clamp collar (303), 1 in bore, on the plain shaft; held by the rear plate's two bent tabs on its OD flats, a 1/4-28 x 7/16 in socket cap screw into each flat's tapped hole (0046, 0138)",
    "design_temp_c": 222,
    "bbox_mm": [
-    390.5,
-    320.7,
+    385.2,
+    323.1,
     964.3,
-    403.2,
-    365.1,
+    397.9,
+    362.7,
     1008.7
    ],
    "mass_kg": 0.08,
@@ -7935,7 +8034,7 @@
     514.2,
     1157.8
    ],
-   "mass_kg": 0.29,
+   "mass_kg": 0.28,
    "mass_items": [],
    "catalog": "fasteners",
    "temp_source": "thermal model, empty machine, 250 C inlet, design air",
@@ -8043,7 +8142,7 @@
    "material": "cast_iron",
    "source": "buy",
    "note": "UCP205-16 (ISO 3228 P205); value AMI UCP205-16C4HR5 (392 F), upgrade NTN SUCP205-16",
-   "design_temp_c": 90,
+   "design_temp_c": 200,
    "bbox_mm": [
     527.1,
     272.9,
@@ -8061,6 +8160,7 @@
     }
    ],
    "catalog": "pillow_block",
+   "design_temp_source": "0139: AMI C4HR5 high-temperature units 'up to 400 F', HR5 grease (Yuken Super-Lube #3) -20..200 C (amibearings.com/high-temperature-units, /lubrication)",
    "surface_temp_c": 104.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "AMI",
@@ -8136,7 +8236,7 @@
    "material": "cast_iron",
    "source": "buy",
    "note": "UCP205-16 (ISO 3228 P205); value AMI UCP205-16C4HR5 (392 F), upgrade NTN SUCP205-16",
-   "design_temp_c": 90,
+   "design_temp_c": 200,
    "bbox_mm": [
     641.4,
     272.9,
@@ -8154,6 +8254,7 @@
     }
    ],
    "catalog": "pillow_block",
+   "design_temp_source": "0139: AMI C4HR5 high-temperature units 'up to 400 F', HR5 grease (Yuken Super-Lube #3) -20..200 C (amibearings.com/high-temperature-units, /lubrication)",
    "surface_temp_c": 104.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "AMI",
@@ -8331,7 +8432,7 @@
    "evidence": "",
    "material": "painted",
    "source": "make",
-   "note": "HSS 6 x 6 x 1/4 in, cut 6.47 in, + 1/2 x 6 in flat-bar spacer (+ 0.7 mm shims) under both pillow blocks; 4 x M8 to the base plate (0047) (painted)",
+   "note": "HSS 6 x 6 x 1/4 in, cut 6.47 in, + a 1/2 in spacer of two 1/4 in mild steel plates (+ 0.7 mm shims) under both pillow blocks; 4 x M8 to the base plate (0047) (painted)",
    "design_temp_c": 80,
    "bbox_mm": [
     521.9,
@@ -8524,7 +8625,7 @@
     }
    ],
    "catalog": "fiber_board",
-   "surface_temp_c": 36.6,
+   "surface_temp_c": 36.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Lynn Manufacturing",
    "cat_model": "1021 Kaowool board 1 x 24 x 36 in",
@@ -8983,7 +9084,7 @@
    "note": "10 ga 304 laser clamp ring over the bead, slid on before the top end is opened; 6 x M5 through the spacer, gasket and top plate (0110)",
    "design_temp_c": 202,
    "bbox_mm": [
-    610.5,
+    610.3,
     508.7,
     1322.8,
     768.1,
@@ -9124,7 +9225,7 @@
    "material": "stainless",
    "source": "buy",
    "note": "3 x 304 tight-hold draw latch with safety catch and keeper, 3-1/4 x 1-5/16 in (McMaster 1794A63 [datasheet, verify]): the can's rim pulled up on the can ring (0114)",
-   "design_temp_c": 120,
+   "design_temp_c": 250,
    "bbox_mm": [
     670.5,
     480.0,
@@ -9136,6 +9237,7 @@
    "mass_kg": 0.46,
    "mass_items": [],
    "catalog": "can_latch",
+   "design_temp_source": "0139: all-metal 304 latch (McMaster 1794A63, no plastic part); its compression spring's material is not listed: a 302 / 304 stainless spring holds its temper to ~250 C [datasheet, verify]",
    "surface_temp_c": 168.9,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "McMaster-Carr",
@@ -9629,7 +9731,7 @@
    "mass_kg": 0.3,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 39.8,
+   "surface_temp_c": 39.7,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "cyclone_bracket": {
@@ -10522,7 +10624,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "pull-out chaff drawer, front of the plenum: 16 ga 304, one blank with four sides bent up, a finger hole in the front, a 90 mm hole round the agitator drive",
+   "note": "pull-out chaff drawer, front of the plenum: 16 ga 304, one blank with four sides bent up, a 22 mm finger hole in the front, a 90 mm hole round the agitator drive and a 30 mm slot from it out through the rear side, so it slides out past the agitator shaft (0138)",
    "design_temp_c": null,
    "bbox_mm": [
     -327.0,
@@ -10532,10 +10634,10 @@
     446.9,
     670.3
    ],
-   "mass_kg": 1.14,
+   "mass_kg": 1.12,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 32.6,
+   "surface_temp_c": 32.8,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "cooling_tray": {
@@ -10602,6 +10704,33 @@
    "surface_temp_c": 139.5,
    "surface_temp_source": "heat network (PHY-63)"
   },
+  "cooling_tray_floor_bar": {
+   "name": "cooling_tray_floor_bar",
+   "subsystem": "cooling",
+   "layers": [
+    "cooling"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "16 ga 304 hat-section cross-bar under the tray floor: 30 mm top against the floor, two 10 mm legs, a 16 mm tab bent down at each end to the skirt's foot, one radial M4 through each tab and the skirt; carries the perforated floor at mid-span (floor sag 2.3 -> 0.6 mm under a 5 lb bed; Diedrich's cross-bar) (0138)",
+   "design_temp_c": 220,
+   "bbox_mm": [
+    -314.8,
+    327.9,
+    688.8,
+    188.8,
+    357.9,
+    700.8
+   ],
+   "mass_kg": 0.27,
+   "mass_items": [],
+   "catalog": null,
+   "corners_rounded_mm": 6.0,
+   "surface_temp_c": 170.8,
+   "surface_temp_source": "heat network (PHY-63)"
+  },
   "tray_gate_guides": {
    "name": "tray_gate_guides",
    "subsystem": "cooling",
@@ -10615,11 +10744,11 @@
    "note": "2 x 16 ga 304 gate guide, each one bent strip rolled to the wall: a back against the wall running down as a foot into the skirt zone, a jog, a lip over the gate's edge; 2 x M5 through the skirt each, below the floor (0115)",
    "design_temp_c": 220,
    "bbox_mm": [
-    -318.1,
-    271.6,
+    -289.8,
+    116.1,
     689.8,
-    -307.2,
-    414.2,
+    -186.4,
+    219.5,
     777.0
    ],
    "mass_kg": 0.09,
@@ -10641,11 +10770,11 @@
    "note": "16 ga 304 curved sliding discharge gate over a 3.5 in opening at the tray floor, sliding in the two bolted guides; bent-out handle tab with an 18 mm finger hole (0073, 0115)",
    "design_temp_c": 220,
    "bbox_mm": [
-    -348.5,
-    287.9,
+    -279.8,
+    126.1,
     702.3,
-    -313.1,
-    397.9,
+    -201.2,
+    204.7,
     770.5
    ],
    "mass_kg": 0.1,
@@ -10668,16 +10797,17 @@
    "note": "16 ga 304 discharge chute, one bent blank: a level lip at floor height under the gate, a 35 deg floor with 40 mm side walls (mouth corners R 12), a 56 mm flange bent down off the lip against the tray's skirt, standing on the plenum's seat ring, 3 x M5 below the floor (lifts off with the tray, 0124); into a bucket on the floor in front (0073); bends over a 1/8 in radius nose (0106)",
    "design_temp_c": 220,
    "bbox_mm": [
-    -463.9,
-    291.9,
+    -382.5,
+    23.4,
     617.0,
-    -317.0,
-    393.8,
+    -186.8,
+    219.1,
     740.8
    ],
    "mass_kg": 0.34,
    "mass_items": [],
    "catalog": null,
+   "corners_rounded_mm": 6.0,
    "surface_temp_c": 177.6,
    "surface_temp_source": "heat network (PHY-63)"
   },
@@ -10876,7 +11006,7 @@
    "note": "16 ga 304 agitator paddle, one laser blank bent 90 deg: a tab bolted under the spider's arm at 180 deg (2 x M5), a 70 mm blade 36 mm deep, 3 mm off the floor, -35 deg off radial at r 200 mm (turns the beans in) (0124)",
    "design_temp_c": null,
    "bbox_mm": [
-    -303.1,
+    -300.8,
     321.6,
     705.3,
     -233.5,
@@ -10886,6 +11016,7 @@
    "mass_kg": 0.05,
    "mass_items": [],
    "catalog": null,
+   "corners_rounded_mm": 6.0,
    "surface_temp_c": 20.9,
    "surface_temp_source": "heat network (PHY-63)"
   },
@@ -10958,13 +11089,12 @@
     95.1,
     705.3,
     -41.7,
-    162.4,
+    164.8,
     742.3
    ],
    "mass_kg": 0.04,
    "mass_items": [],
    "catalog": null,
-   "corners_rounded_mm": 6.0,
    "surface_temp_c": 20.9,
    "surface_temp_source": "heat network (PHY-63)"
   },
@@ -11051,7 +11181,7 @@
    "mass_kg": 0.23,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 25.5,
+   "surface_temp_c": 25.4,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "agitator_gearmotor": {
@@ -11780,8 +11910,8 @@
    "group": "cart_base",
    "surface_temp_c": 20.3,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.03,
-   "frame_stress_mpa": 39.5,
+   "frame_sf": 8.0,
+   "frame_stress_mpa": 39.6,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -11881,8 +12011,8 @@
    "group": "cart_base",
    "surface_temp_c": 23.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 8.7,
-   "frame_stress_mpa": 36.4,
+   "frame_sf": 8.69,
+   "frame_stress_mpa": 36.5,
    "frame_case": "transport",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -11967,7 +12097,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "power box, made: 14 ga steel, 455 x 480 x 150 mm, back panel on press-in studs, closed-cell gasket, door-interlocked Q1 handle, filtered inlet fan and exhaust grille, PE stud; holds Q1, the Class T and CC fuses, three GS13N drives, T1, PS1, K1 (E-301, 0104)",
+   "note": "power box, made: 14 ga steel, 455 x 480 x 150 mm, back panel on press-in studs, closed-cell gasket, door-interlocked Q1 handle, filtered inlet fan and exhaust grille, PE stud; holds Q1, the Class T and CC fuses, three GS10 drives (GS11N 1-ph input, 0140), T1, PS1, K1 (E-301, 0104)",
    "design_temp_c": 40,
    "bbox_mm": [
     950.3,
@@ -12042,7 +12172,7 @@
    ],
    "catalog": "enclosure",
    "need": [
-    425.0,
+    419.0,
     408.0
    ],
    "surface_temp_c": 20.0,
@@ -12173,10 +12303,10 @@
    "mass_kg": 1.86,
    "mass_items": [],
    "catalog": "frame_tube",
-   "surface_temp_c": 20.2,
+   "surface_temp_c": 20.1,
    "surface_temp_source": "heat network (PHY-63)",
-   "frame_sf": 13.99,
-   "frame_stress_mpa": 22.7,
+   "frame_sf": 13.93,
+   "frame_stress_mpa": 22.8,
    "frame_case": "brake",
    "cat_maker": "local metal supplier",
    "cat_model": "A500 HSS 1.5 x 1.5",
@@ -12293,14 +12423,14 @@
    "note": "16 ga mild steel perforated drive guard (5 mm holes) over the shaft, pillow blocks and coupling; bolted to the drive stand, lifts off for service (0041) (painted)",
    "design_temp_c": 90,
    "bbox_mm": [
-    520.6,
+    519.9,
     236.9,
     774.7,
     691.2,
     445.9,
     1038.0
    ],
-   "mass_kg": 2.53,
+   "mass_kg": 2.54,
    "mass_items": [],
    "catalog": null,
    "surface_temp_c": 26.0,
@@ -12317,7 +12447,7 @@
    "evidence": "",
    "material": "painted",
    "source": "make",
-   "note": "2 x 2 x 1/8 in stock steel angle cable ledge (floor + outer wall, 0047) under the deck's -Y long rail on flat-bar straps bolted through the rail (0013, 0117) (painted); HS-406, TSH-403, W-JB1-1 pass through laser-cut holes with snap-in grommets (0120, 0127: cut in the blank)",
+   "note": "2 x 2 x 1/8 in stock steel angle cable ledge (floor + outer wall, 0047) under the deck's -Y long rail on flat-bar straps bolted through the rail (0013, 0117) (painted); HS-406, TSH-403, W-JB1-2 pass through laser-cut holes with snap-in grommets (0120, 0127: cut in the blank)",
    "design_temp_c": null,
    "bbox_mm": [
     160.0,
@@ -12349,7 +12479,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "2 x 2 x 1/8 in stock steel angle cable ledge (floor + outer wall, 0047) under the deck's +Y long rail on flat-bar straps bolted through the rail (0013, 0117) (painted); PDSL-402, W-JB1-1 pass through laser-cut holes with snap-in grommets (0120, 0127: cut in the blank); 0094: laser-cut (and bent) from sheet instead of stock angle 2 x 2 x 1/8 in + 1 x 1/8 in flat-bar straps, saw-cut and drilled",
+   "note": "2 x 2 x 1/8 in stock steel angle cable ledge (floor + outer wall, 0047) under the deck's +Y long rail on flat-bar straps bolted through the rail (0013, 0117) (painted); PDSL-402, W-JB1-2 pass through laser-cut holes with snap-in grommets (0120, 0127: cut in the blank); 0094: laser-cut (and bent) from sheet instead of stock angle 2 x 2 x 1/8 in + 1 x 1/8 in flat-bar straps, chop-sawn, holes laser cut (longer than the 19 in brake: stays stock, 0138)",
    "design_temp_c": null,
    "bbox_mm": [
     160.0,
@@ -12381,7 +12511,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "2 x 2 x 1/8 in stock steel angle cable ledge (floor + outer wall, 0047): the +Y ledge's rear piece, behind the cyclone's cone, spliced under its floor to the cross ledge's +Y end (0122) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2 x 2 x 1/8 in, saw-cut and drilled",
+   "note": "2 x 2 x 1/8 in stock steel angle cable ledge (floor + outer wall, 0047): the +Y ledge's rear piece, behind the cyclone's cone, spliced under its floor to the cross ledge's +Y end (0122) (painted); 0094: laser-cut (and bent) from sheet instead of stock angle 2 x 2 x 1/8 in, chop-sawn, holes laser cut (0138)",
    "design_temp_c": null,
    "bbox_mm": [
     736.6,
@@ -12500,7 +12630,7 @@
     }
    ],
    "catalog": "ignition_box",
-   "surface_temp_c": 23.4,
+   "surface_temp_c": 23.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "make",
    "cat_model": "laser + brake",
@@ -12532,7 +12662,7 @@
    "mass_kg": 0.35,
    "mass_items": [],
    "catalog": null,
-   "surface_temp_c": 22.9,
+   "surface_temp_c": 23.0,
    "surface_temp_source": "heat network (PHY-63)"
   },
   "ignition_box_hanger": {
@@ -12743,7 +12873,7 @@
    "evidence": "",
    "material": "painted",
    "source": "laser",
-   "note": "2 x 2 x 3/16 in stock angle on the deck rail: operator station, faceplate switch and their cables (0086); 0094: laser-cut (and bent) from sheet instead of stock steel angle 2 x 2 x 3/16 in, cut 13.70 in, drilled",
+   "note": "2 x 2 x 3/16 in stock angle on the deck rail: operator station, faceplate switch and their cables (0086); 0094: laser-cut (and bent) from sheet instead of stock steel angle 2 x 2 x 3/16 in, cut 13.70 in, holes laser cut (0138)",
    "design_temp_c": null,
    "bbox_mm": [
     205.0,
@@ -12955,26 +13085,52 @@
    "evidence": "",
    "material": "controls",
    "source": "buy",
-   "note": "keyed safety switch on the oven shell: firebrick door open stops the gas (0085, 0086); Omron D4NS-3BF: its 1/2-14 NPT conduit opening in the bottom face (catalogue G-138)",
+   "note": "keyed safety switch on a glass-mica pad on the oven shell: firebrick door open stops the gas (0085, 0086, 0139); Omron D4NS ambient -30..70 C; Omron D4NS-3BF: its 1/2-14 NPT conduit opening in the bottom face (catalogue G-138)",
    "design_temp_c": 70,
    "bbox_mm": [
     496.3,
-    495.3,
+    501.6,
     523.5,
     527.3,
-    525.3,
+    531.7,
     613.5
    ],
    "mass_kg": 0.12,
    "mass_items": [],
    "catalog": "door_switch",
-   "surface_temp_c": 83.5,
+   "surface_temp_c": 82.3,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Omron",
    "cat_model": "D4NS-3BF + D4DS-K1 key",
    "cat_desc": "Safety door switch (firebrick door)",
    "cat_usd": 80,
    "cat_verified": false
+  },
+  "door_switch_pad": {
+   "name": "door_switch_pad",
+   "subsystem": "controls",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "ceramic",
+   "source": "buy",
+   "note": "1/4 in glass-mica insulating pad under the firebrick door switch, cut to its 31 x 90 mm footprint with two 5.5 mm holes: a heat break off the oven shell, as under the pillow blocks (0139)",
+   "design_temp_c": null,
+   "bbox_mm": [
+    496.3,
+    495.3,
+    523.5,
+    527.3,
+    501.6,
+    613.5
+   ],
+   "mass_kg": 0.04,
+   "mass_items": [],
+   "catalog": null,
+   "surface_temp_c": 75.1,
+   "surface_temp_source": "heat network (PHY-63)"
   },
   "door_switch_screws": {
    "name": "door_switch_screws",
@@ -12986,14 +13142,14 @@
    "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
    "material": "stainless",
    "source": "buy",
-   "note": "2 x M5 x 35 button head, tapped into the oven shell (0086)",
+   "note": "2 x M5 x 40 button head through the glass-mica pad, tapped into the oven shell (0086, 0139)",
    "design_temp_c": null,
    "bbox_mm": [
     507.0,
     492.3,
     530.7,
     516.5,
-    528.1,
+    534.4,
     566.2
    ],
    "mass_kg": 0.01,
@@ -13019,10 +13175,10 @@
    "design_temp_c": 120,
    "bbox_mm": [
     428.3,
-    512.3,
+    518.6,
     584.5,
     519.8,
-    529.3,
+    535.6,
     606.5
    ],
    "mass_kg": 0.05,
@@ -13053,10 +13209,10 @@
     494.1,
     590.5,
     462.3,
-    532.1,
+    538.4,
     600.5
    ],
-   "mass_kg": 0.04,
+   "mass_kg": 0.05,
    "mass_items": [],
    "catalog": "fasteners",
    "cat_maker": "ISO standard fasteners (Bolt Depot, McMaster-Carr stock)",
@@ -14041,11 +14197,11 @@
     838.2,
     407.1,
     214.3,
-    872.2,
+    884.2,
     447.1,
     553.9
    ],
-   "mass_kg": 0.54,
+   "mass_kg": 0.56,
    "mass_items": [],
    "catalog": "drain_pot",
    "surface_temp_c": 20.2,
@@ -14219,11 +14375,11 @@
     "controls"
    ],
    "fidelity": "L2",
-   "evidence": "Omega SMPW catalogue pp. G-27/28",
+   "evidence": "Omega SMPW catalogue pp. G-27/28; SMPW / HMPW data sheet (service temperatures)",
    "material": "controls",
    "source": "buy",
    "note": "TE-103: Omega SMPW-K-F miniature female on the probe's male; the field cable in its screw clamp (strain relief) (0128)",
-   "design_temp_c": 120,
+   "design_temp_c": 180.0,
    "bbox_mm": [
     373.8,
     349.5,
@@ -14312,11 +14468,11 @@
     "controls"
    ],
    "fidelity": "L2",
-   "evidence": "Omega SMPW catalogue pp. G-27/28",
+   "evidence": "Omega SMPW catalogue pp. G-27/28; SMPW / HMPW data sheet (service temperatures)",
    "material": "controls",
    "source": "buy",
    "note": "TSH-407: Omega SMPW-K-F miniature female on the probe's male; the field cable in its screw clamp (strain relief) (0128)",
-   "design_temp_c": 120,
+   "design_temp_c": 180.0,
    "bbox_mm": [
     242.5,
     368.3,
@@ -14405,11 +14561,11 @@
     "controls"
    ],
    "fidelity": "L2",
-   "evidence": "Omega SMPW catalogue pp. G-27/28",
+   "evidence": "Omega SMPW catalogue pp. G-27/28; SMPW / HMPW data sheet (service temperatures)",
    "material": "controls",
    "source": "buy",
-   "note": "TE-102: Omega SMPW-K-F miniature female on the probe's male; the field cable in its screw clamp (strain relief) (0128)",
-   "design_temp_c": 120,
+   "note": "TE-102: Omega HMPW-K-F miniature female on the probe's male; the field cable in its screw clamp (strain relief) (0128; 0139: the 260 C liquid crystal polymer body, same size)",
+   "design_temp_c": 260.0,
    "bbox_mm": [
     437.7,
     480.5,
@@ -14420,13 +14576,13 @@
    ],
    "mass_kg": 0.0,
    "mass_items": [],
-   "catalog": "tc_connector",
+   "catalog": "tc_connector_ht",
    "surface_temp_c": 184.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Omega",
-   "cat_model": "SMPW-K-F",
-   "cat_desc": "Miniature Type K female on each probe's moulded male, cable in its screw clamp",
-   "cat_usd": 9,
+   "cat_model": "HMPW-K-F",
+   "cat_desc": "High-temperature miniature Type K female (liquid crystal polymer, -29..260 C) on the hot probes' moulded males: TE-102, TE-902 (TSH-902), TSH-404 (0139)",
+   "cat_usd": 15,
    "cat_verified": false
   },
   "tc_union_te105": {
@@ -14452,7 +14608,7 @@
    "mass_kg": 0.04,
    "mass_items": [],
    "catalog": "tc_bulkhead",
-   "surface_temp_c": 36.5,
+   "surface_temp_c": 36.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Swagelok",
    "cat_model": "SS-200-61BT",
@@ -14483,7 +14639,7 @@
    "mass_kg": 0.03,
    "mass_items": [],
    "catalog": "probes",
-   "surface_temp_c": 35.0,
+   "surface_temp_c": 34.9,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Omega",
    "cat_model": "KMQXL-125U-6 / -12 / -18",
@@ -14498,11 +14654,11 @@
     "controls"
    ],
    "fidelity": "L2",
-   "evidence": "Omega SMPW catalogue pp. G-27/28",
+   "evidence": "Omega SMPW catalogue pp. G-27/28; SMPW / HMPW data sheet (service temperatures)",
    "material": "controls",
    "source": "buy",
    "note": "TE-105: Omega SMPW-K-F miniature female on the probe's male; the field cable in its screw clamp (strain relief) (0128)",
-   "design_temp_c": 120,
+   "design_temp_c": 180.0,
    "bbox_mm": [
     336.6,
     526.5,
@@ -14514,7 +14670,7 @@
    "mass_kg": 0.0,
    "mass_items": [],
    "catalog": "tc_connector",
-   "surface_temp_c": 34.4,
+   "surface_temp_c": 34.3,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Omega",
    "cat_model": "SMPW-K-F",
@@ -14529,11 +14685,11 @@
     "controls"
    ],
    "fidelity": "L2",
-   "evidence": "Omega SMPW catalogue pp. G-27/28",
+   "evidence": "Omega SMPW catalogue pp. G-27/28; SMPW / HMPW data sheet (service temperatures)",
    "material": "controls",
    "source": "buy",
-   "note": "TSH-404: Omega SMPW-K-F miniature female on the probe's male; the field cable in its screw clamp (strain relief) (0128)",
-   "design_temp_c": 120,
+   "note": "TSH-404: Omega HMPW-K-F miniature female on the probe's male; the field cable in its screw clamp (strain relief) (0128; 0139: the 260 C liquid crystal polymer body, same size)",
+   "design_temp_c": 260.0,
    "bbox_mm": [
     851.3,
     551.7,
@@ -14544,13 +14700,13 @@
    ],
    "mass_kg": 0.0,
    "mass_items": [],
-   "catalog": "tc_connector",
+   "catalog": "tc_connector_ht",
    "surface_temp_c": 151.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Omega",
-   "cat_model": "SMPW-K-F",
-   "cat_desc": "Miniature Type K female on each probe's moulded male, cable in its screw clamp",
-   "cat_usd": 9,
+   "cat_model": "HMPW-K-F",
+   "cat_desc": "High-temperature miniature Type K female (liquid crystal polymer, -29..260 C) on the hot probes' moulded males: TE-102, TE-902 (TSH-902), TSH-404 (0139)",
+   "cat_usd": 15,
    "cat_verified": false
   },
   "tc_probe_te101": {
@@ -14593,11 +14749,11 @@
     "controls"
    ],
    "fidelity": "L2",
-   "evidence": "Omega SMPW catalogue pp. G-27/28",
+   "evidence": "Omega SMPW catalogue pp. G-27/28; SMPW / HMPW data sheet (service temperatures)",
    "material": "controls",
    "source": "buy",
    "note": "TE-101: Omega SMPW-K-F miniature female on the probe's male; the field cable in its screw clamp (strain relief) (0128)",
-   "design_temp_c": 120,
+   "design_temp_c": 180.0,
    "bbox_mm": [
     157.8,
     542.9,
@@ -14794,7 +14950,7 @@
    "mass_kg": 0.0,
    "mass_items": [],
    "catalog": "qc_receptacle",
-   "surface_temp_c": 88.1,
+   "surface_temp_c": 87.8,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "TE Connectivity",
    "cat_model": "2-520183-2",
@@ -14812,20 +14968,20 @@
    "evidence": "",
    "material": "controls",
    "source": "buy",
-   "note": "Lapp SKINTOP ST-NPT 1/2 in 53016230 cord grip in the door switch's conduit opening (0128)",
-   "design_temp_c": 70,
+   "note": "Lapp SKINTOP ST-NPT 1/2 in 53016230 cord grip in the door switch's conduit opening (0128); polyamide, fixed -40..+100 C (Lapp 53016030 data sheet, 0139)",
+   "design_temp_c": 100,
    "bbox_mm": [
     499.8,
-    495.6,
+    502.0,
     491.5,
     523.8,
-    523.4,
+    529.7,
     523.5
    ],
    "mass_kg": 0.02,
    "mass_items": [],
    "catalog": "cord_grip_npt",
-   "surface_temp_c": 77.0,
+   "surface_temp_c": 76.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Lapp",
    "cat_model": "SKINTOP ST-NPT 1/2 in 53016230",
@@ -14888,7 +15044,7 @@
    "mass_kg": 0.01,
    "mass_items": [],
    "catalog": "cable_ignition",
-   "surface_temp_c": 30.9,
+   "surface_temp_c": 30.8,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Fenwal",
    "cat_model": "05-125948-030",
@@ -14985,7 +15141,7 @@
    "mass_items": [],
    "catalog": "tray_angle",
    "corners_rounded_mm": 6.0,
-   "surface_temp_c": 39.8,
+   "surface_temp_c": 38.9,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "local metal supplier",
    "cat_model": "A36 angle + flat bar",
@@ -15049,7 +15205,7 @@
    "mass_kg": 0.71,
    "mass_items": [],
    "catalog": "flame_safeguard",
-   "surface_temp_c": 22.8,
+   "surface_temp_c": 22.5,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Fenwal",
    "cat_model": "35-605601-101 + relay",
@@ -15072,17 +15228,17 @@
    "design_temp_c": null,
    "bbox_mm": [
     438.2,
-    77.8,
+    78.6,
     547.6,
     621.4,
     125.0,
     587.6
    ],
-   "mass_kg": 0.22,
+   "mass_kg": 0.21,
    "mass_items": [],
    "catalog": "tray_angle",
    "corners_rounded_mm": 6.0,
-   "surface_temp_c": 23.2,
+   "surface_temp_c": 23.1,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "local metal supplier",
    "cat_model": "A36 angle + flat bar",
@@ -15159,11 +15315,11 @@
     "controls"
    ],
    "fidelity": "L2",
-   "evidence": "Omega SMPW catalogue pp. G-27/28",
+   "evidence": "Omega SMPW catalogue pp. G-27/28; SMPW / HMPW data sheet (service temperatures)",
    "material": "controls",
    "source": "buy",
    "note": "TE-901 (fire limit TSH-901): Omega SMPW-K-F miniature female on the probe's male; the field cable in its screw clamp (strain relief) (0128)",
-   "design_temp_c": 120,
+   "design_temp_c": 180.0,
    "bbox_mm": [
     237.3,
     262.0,
@@ -15252,11 +15408,11 @@
     "controls"
    ],
    "fidelity": "L2",
-   "evidence": "Omega SMPW catalogue pp. G-27/28",
+   "evidence": "Omega SMPW catalogue pp. G-27/28; SMPW / HMPW data sheet (service temperatures)",
    "material": "controls",
    "source": "buy",
-   "note": "TE-902 (fire limit TSH-902): Omega SMPW-K-F miniature female on the probe's male; the field cable in its screw clamp (strain relief) (0128)",
-   "design_temp_c": 120,
+   "note": "TE-902 (fire limit TSH-902): Omega HMPW-K-F miniature female on the probe's male; the field cable in its screw clamp (strain relief) (0128; 0139: the 260 C liquid crystal polymer body, same size)",
+   "design_temp_c": 260.0,
    "bbox_mm": [
     678.6,
     416.9,
@@ -15267,13 +15423,13 @@
    ],
    "mass_kg": 0.0,
    "mass_items": [],
-   "catalog": "tc_connector",
+   "catalog": "tc_connector_ht",
    "surface_temp_c": 151.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Omega",
-   "cat_model": "SMPW-K-F",
-   "cat_desc": "Miniature Type K female on each probe's moulded male, cable in its screw clamp",
-   "cat_usd": 9,
+   "cat_model": "HMPW-K-F",
+   "cat_desc": "High-temperature miniature Type K female (liquid crystal polymer, -29..260 C) on the hot probes' moulded males: TE-102, TE-902 (TSH-902), TSH-404 (0139)",
+   "cat_usd": 15,
    "cat_verified": false
   },
   "cable_bar_fire": {
@@ -15351,7 +15507,7 @@
    "evidence": "",
    "material": "stainless",
    "source": "make",
-   "note": "bypass ledge (0121): 2 x 2 x 1/8 in angle under the drum deck plate, from the cross ledge forward between the firewall board and the cyclone's cone to behind the door switch; spliced to the cross ledge and to the jog; TE-104, TE-105, TSH-401, W-JB1-1, ZSC-405 pass through laser-cut holes with snap-in grommets (0120, 0127: cut in the blank)",
+   "note": "bypass ledge (0121): 2 x 2 x 1/8 in angle under the drum deck plate, from the cross ledge forward between the firewall board and the cyclone's cone to behind the door switch; spliced to the cross ledge and to the jog; TE-104, TE-105, TSH-401, ZSC-405 pass through laser-cut holes with snap-in grommets (0120, 0127: cut in the blank)",
    "design_temp_c": null,
    "bbox_mm": [
     320.0,
@@ -15361,7 +15517,7 @@
     549.1,
     708.7
    ],
-   "mass_kg": 1.23,
+   "mass_kg": 1.24,
    "mass_items": [],
    "catalog": "tray_angle",
    "surface_temp_c": 24.4,
@@ -15459,7 +15615,7 @@
    "mass_kg": 0.09,
    "mass_items": [],
    "catalog": "tray_angle",
-   "surface_temp_c": 39.9,
+   "surface_temp_c": 39.8,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "local metal supplier",
    "cat_model": "A36 angle + flat bar",
@@ -15587,7 +15743,7 @@
    "mass_kg": 0.72,
    "mass_items": [],
    "catalog": "tray_angle",
-   "surface_temp_c": 24.7,
+   "surface_temp_c": 24.8,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "local metal supplier",
    "cat_model": "A36 angle + flat bar",
@@ -15672,17 +15828,17 @@
    "evidence": "",
    "material": "stainless",
    "source": "laser",
-   "note": "M-801's cable post (0122, 0128): 3 mm 304 leaf in front of the drum motor's fan end, laser-cut and bent to a foot screwed to the drum deck plate (2 x M5, tapped); the drum motor lead climbs beside it to the terminal box's gland and is clamped to it within 100 mm of the gland",
+   "note": "M-801's cable post (0122, 0128): 3 mm 304 leaf in front of the drum motor's fan end, laser-cut and bent to a foot screwed to the drum deck plate (2 x M5, tapped); the drum motor lead climbs beside it to the terminal box's gland and is clamped to it within 100 mm of the gland (0139: on the mast, the leaf runs on past the drum motor's end for the lead's jog and climb, >= 6 in from the trunk's drop)",
    "design_temp_c": null,
    "bbox_mm": [
     724.7,
     38.1,
-    942.9,
-    768.7,
+    833.6,
+    841.8,
     41.1,
-    1012.9
+    1032.9
    ],
-   "mass_kg": 0.07,
+   "mass_kg": 0.47,
    "mass_items": [],
    "catalog": "tray_angle",
    "corners_rounded_mm": 6.0,
@@ -15792,6 +15948,72 @@
    "cat_usd": 30,
    "cat_verified": false
   },
+  "cable_post_bz501": {
+   "name": "cable_post_bz501",
+   "subsystem": "controls",
+   "layers": [
+    "controls",
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "BZ-501's lead clip (0139): 3 mm 304, laser-cut and bent once: a foot on two PEM FH4-M5 studs in the oven shell's -Y face between the secondary-air shutter and the lead's run, a leaf beside the lead out to its boot that takes its last loop clamp",
+   "design_temp_c": null,
+   "bbox_mm": [
+    230.0,
+    134.8,
+    526.5,
+    257.3,
+    190.5,
+    554.2
+   ],
+   "mass_kg": 0.04,
+   "mass_items": [],
+   "catalog": "tray_angle",
+   "corners_rounded_mm": 6.0,
+   "surface_temp_c": 91.4,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "local metal supplier",
+   "cat_model": "A36 angle + flat bar",
+   "cat_desc": "Stock steel angle 2 x 2 x 1/8 in (~10 ft) + 1 x 1/8 in flat bar for the cable ledges, wireways and their hangers (0047: were bent 18 ga 304)",
+   "cat_usd": 30,
+   "cat_verified": false
+  },
+  "cable_post_be502": {
+   "name": "cable_post_be502",
+   "subsystem": "controls",
+   "layers": [
+    "controls",
+    "structure"
+   ],
+   "fidelity": "L1",
+   "evidence": "",
+   "material": "stainless",
+   "source": "laser",
+   "note": "BE-502's lead clip (0139): 3 mm 304, laser-cut and bent once: a foot on two PEM FH4-M5 studs in the oven shell's -Y face between the secondary-air shutter and the lead's run, a leaf beside the lead out to its boot that takes its last loop clamp",
+   "design_temp_c": null,
+   "bbox_mm": [
+    414.3,
+    134.8,
+    526.9,
+    449.3,
+    190.5,
+    554.2
+   ],
+   "mass_kg": 0.04,
+   "mass_items": [],
+   "catalog": "tray_angle",
+   "corners_rounded_mm": 6.0,
+   "surface_temp_c": 91.3,
+   "surface_temp_source": "heat network (PHY-63)",
+   "cat_maker": "local metal supplier",
+   "cat_model": "A36 angle + flat bar",
+   "cat_desc": "Stock steel angle 2 x 2 x 1/8 in (~10 ft) + 1 x 1/8 in flat bar for the cable ledges, wireways and their hangers (0047: were bent 18 ga 304)",
+   "cat_usd": 30,
+   "cat_verified": false
+  },
   "m804_splice_box": {
    "name": "m804_splice_box",
    "subsystem": "controls",
@@ -15803,20 +16025,20 @@
    "evidence": "Hubbell/Raco 670 catalogue page [verify]",
    "material": "steel",
    "source": "buy",
-   "note": "M-804's splice box: Raco 670 drawn-steel handy box 4 x 2-1/8 x 1-7/8 in + Raco 864 blank cover, back on 2 x M4 to the front cable bar under the agitator motor; the motor's 300 mm leads spliced to the field cable in it (Wago 221), spare lead coiled inside (0128)",
+   "note": "M-804's splice box: Raco 670 drawn-steel handy box 4 x 2-1/8 x 1-7/8 in + Raco 864 blank cover, back on 2 x M4 to the front cable bar's +X face under the agitator motor (0141); the motor's 300 mm leads spliced to the field cable in it (Wago 221), spare lead coiled inside (0128)",
    "design_temp_c": 60,
    "bbox_mm": [
-    -79.6,
-    114.9,
+    -29.0,
+    128.7,
     381.2,
-    -32.0,
-    174.9,
+    18.6,
+    188.7,
     488.8
    ],
    "mass_kg": 0.2,
    "mass_items": [],
    "catalog": "splice_box",
-   "surface_temp_c": 24.2,
+   "surface_temp_c": 23.8,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Hubbell Raco",
    "cat_model": "670 + 864",
@@ -15838,17 +16060,17 @@
    "note": "M-804's two Lapp SKINTOP ST-NPT 1/2 in cord grips in the handy box's end knockouts (0128)",
    "design_temp_c": 60,
    "bbox_mm": [
-    -67.8,
-    131.1,
+    -17.2,
+    144.8,
     352.2,
-    -43.8,
-    158.8,
+    6.8,
+    172.6,
     517.8
    ],
    "mass_kg": 0.04,
    "mass_items": [],
    "catalog": "cord_grip_npt",
-   "surface_temp_c": 25.3,
+   "surface_temp_c": 25.0,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Lapp",
    "cat_model": "SKINTOP ST-NPT 1/2 in 53016230",
@@ -15871,16 +16093,16 @@
    "design_temp_c": 80,
    "bbox_mm": [
     -83.5,
-    142.4,
+    119.9,
     515.3,
-    -53.3,
+    -2.7,
     172.9,
     554.3
    ],
    "mass_kg": 0.0,
    "mass_items": [],
    "catalog": "agitator_motor",
-   "surface_temp_c": 27.4,
+   "surface_temp_c": 27.1,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Oriental Motor",
    "cat_model": "5IK40GN-AW2U + 5GN150KA",
@@ -15912,7 +16134,7 @@
    "mass_kg": 0.07,
    "mass_items": [],
    "catalog": "terminal_strip",
-   "surface_temp_c": 23.0,
+   "surface_temp_c": 22.8,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Phoenix Contact",
    "cat_model": "3044076 x 4 + 3047028 + 0801733",
@@ -15944,7 +16166,7 @@
    "mass_kg": 0.01,
    "mass_items": [],
    "catalog": "cable_mgt",
-   "surface_temp_c": 22.3,
+   "surface_temp_c": 22.2,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Sycor + Techflex",
    "cat_model": "A1M1816 (18 AWG MGT, UL 5107, 2.79 mm) x 2 in SSL0.25SV Flexo Stainless XC (0127)",
@@ -16006,7 +16228,7 @@
    "mass_kg": 0.08,
    "mass_items": [],
    "catalog": "cable_glands",
-   "surface_temp_c": 22.3,
+   "surface_temp_c": 22.4,
    "surface_temp_source": "heat network (PHY-63)",
    "cat_maker": "Lapp",
    "cat_model": "SKINTOP ST-M 20x1.5 53111020 / 16x1.5 53111010",
@@ -16257,7 +16479,7 @@
    "evidence": "",
    "material": "controls",
    "source": "buy",
-   "note": "TE-105: cable_tc (4.0 mm), 1772 mm routed, from the control box (0120)",
+   "note": "TE-105: cable_tc (4.0 mm), 1768 mm routed, from the control box (0120)",
    "design_temp_c": null,
    "bbox_mm": [
     343.0,
@@ -16607,7 +16829,7 @@
    "evidence": "Sycor A1M1816 MGT 18 AWG, OD 0.110 in (2.79 mm), two leads in Techflex SSL0.25SV (wall 0.013 in): 6.2 mm",
    "material": "controls",
    "source": "buy",
-   "note": "ZSC-405: cable_mgt (6.2 mm), 1862 mm routed, from the control box (0120)",
+   "note": "ZSC-405: cable_mgt (6.2 mm), 1856 mm routed, from the control box (0120)",
    "design_temp_c": null,
    "bbox_mm": [
     508.7,
@@ -17062,7 +17284,7 @@
    "evidence": "",
    "material": "controls",
    "source": "buy",
-   "note": "M-801: cable_vfd (9.6 mm), 858 mm routed, from the power box (0120)",
+   "note": "M-801: cable_vfd (9.6 mm), 1009 mm routed, from the power box (0120)",
    "design_temp_c": null,
    "bbox_mm": [
     741.9,
@@ -17072,11 +17294,11 @@
     242.2,
     1025.7
    ],
-   "mass_kg": 0.16,
+   "mass_kg": 0.19,
    "mass_items": [
     {
-     "label": "cable_vfd: 0.86 m routed",
-     "kg": 0.16,
+     "label": "cable_vfd: 1.01 m routed",
+     "kg": 0.188,
      "source": "net"
     }
    ],
@@ -17132,7 +17354,7 @@
    "evidence": "",
    "material": "controls",
    "source": "buy",
-   "note": "M-803: cable_vfd (9.6 mm), 1255 mm routed, from the power box (0120)",
+   "note": "M-803: cable_vfd (9.6 mm), 1254 mm routed, from the power box (0120)",
    "design_temp_c": null,
    "bbox_mm": [
     -28.2,
@@ -17167,11 +17389,11 @@
    "evidence": "Lapp \u00d6LFLEX HEAT 180 SiHF 3G1.0 (0046008): OD 7.0 mm",
    "material": "controls",
    "source": "buy",
-   "note": "M-804: cable_power (7.0 mm), 1275 mm routed, from the power box (0120)",
+   "note": "M-804: cable_power (7.0 mm), 1231 mm routed, from the power box (0120)",
    "design_temp_c": null,
    "bbox_mm": [
-    -59.3,
-    118.5,
+    -28.2,
+    141.4,
     213.0,
     950.3,
     171.2,
@@ -17180,8 +17402,8 @@
    "mass_kg": 0.1,
    "mass_items": [
     {
-     "label": "cable_power: 1.28 m routed",
-     "kg": 0.101,
+     "label": "cable_power: 1.23 m routed",
+     "kg": 0.097,
      "source": "net"
     }
    ],
@@ -17269,32 +17491,32 @@
     "controls"
    ],
    "fidelity": "L2",
-   "evidence": "Lapp \u00d6LFLEX HEAT 180 SiHF 7G0.75 (0046006): OD 9.2 mm",
+   "evidence": "Lapp \u00d6LFLEX HEAT 260 MC 5G1.5 (0091317): OD 7.0 mm (0139)",
    "material": "controls",
    "source": "buy",
-   "note": "W-JB1-1: cable_heat7 (9.2 mm), 2026 mm routed, from the control box (0120)",
+   "note": "W-JB1-1: cable_ptfe5 (7.0 mm), 2026 mm routed, from the control box (0120)",
    "design_temp_c": null,
    "bbox_mm": [
-    357.6,
-    47.4,
-    661.2,
-    865.5,
-    635.2,
+    358.7,
+    48.5,
+    662.3,
+    864.4,
+    634.1,
     1146.3
    ],
-   "mass_kg": 0.28,
+   "mass_kg": 0.24,
    "mass_items": [
     {
-     "label": "cable_heat7: 2.03 m routed",
-     "kg": 0.276,
+     "label": "cable_ptfe5: 2.03 m routed",
+     "kg": 0.239,
      "source": "net"
     }
    ],
-   "catalog": "cable_heat7",
+   "catalog": "cable_ptfe5",
    "cat_maker": "Lapp",
-   "cat_model": "\u00d6LFLEX HEAT 180 SiHF 7G0.75, 0046006 (RS 714-2287)",
-   "cat_desc": "Silicone control cable 7G0.75 mm2, -50 to +180 C, unshielded (Class 2 24 VAC feeder to the ignition box: it leaves the power box under the blower's 165 C scroll, 0117)",
-   "cat_usd": 4.0,
+   "cat_model": "\u00d6LFLEX HEAT 260 MC 5G1.5, 0091317",
+   "cat_desc": "PTFE control cable 5G1.5 mm2, -190..+260 C, unshielded: JB-1's field I/O home run past the cyclone (0139)",
+   "cat_usd": 6.0,
    "cat_verified": false
   },
   "cable_w_W-JB1-2": {
@@ -17303,33 +17525,33 @@
    "layers": [
     "controls"
    ],
-   "fidelity": "L1",
-   "evidence": "",
+   "fidelity": "L2",
+   "evidence": "Lapp \u00d6LFLEX HEAT 260 C MC 5G1.5 (0091336): OD 7.8 mm (0139)",
    "material": "controls",
    "source": "buy",
-   "note": "W-JB1-2: cable_sihf (7.4 mm), 2079 mm routed, from the control box (0120)",
+   "note": "W-JB1-2: cable_ptfe5s (7.8 mm), 2079 mm routed, from the control box (0120)",
    "design_temp_c": null,
    "bbox_mm": [
-    263.5,
-    58.8,
-    662.1,
-    854.1,
-    623.8,
+    263.3,
+    58.6,
+    661.9,
+    854.3,
+    624.0,
     1146.3
    ],
-   "mass_kg": 0.19,
+   "mass_kg": 0.34,
    "mass_items": [
     {
-     "label": "cable_sihf: 2.08 m routed",
-     "kg": 0.185,
+     "label": "cable_ptfe5s: 2.08 m routed",
+     "kg": 0.337,
      "source": "net"
     }
    ],
-   "catalog": "cable_sihf",
+   "catalog": "cable_ptfe5s",
    "cat_maker": "Lapp",
-   "cat_model": "\u00d6LFLEX HEAT 180 C SiHF 4G0.75 (PN TBC)",
-   "cat_desc": "Silicone control cable, Cu-braid shield, 180 C, 4 x 0.75 mm2 (signals, 24 V)",
-   "cat_usd": 3.0,
+   "cat_model": "\u00d6LFLEX HEAT 260 C MC 5G1.5, 0091336",
+   "cat_desc": "PTFE control cable 5G1.5 mm2, nickel-plated Cu braid screen, -190..+260 C: JB-1's analog home run past the cyclone (0139)",
+   "cat_usd": 8.0,
    "cat_verified": false
   },
   "cable_clamps": {
@@ -17342,12 +17564,12 @@
    "evidence": "McMaster 3177T44 / 3177T7 / 3177T71 / 3177T72 drawings: 3/8 in wide, 1/32 in strap, 13/64 in hole; mass: the drawn strap and tab x 321 density (no weight listed)",
    "material": "stainless",
    "source": "buy",
-   "note": "McMaster-Carr 3177T loop clamps (321 stainless, silicone cushion) holding the cables on cable_bar_air_switch, cable_bar_fire, cable_bar_front, cable_bar_psh409, cable_bar_rollout, cable_post_inlet, cable_post_m802, cable_post_te103, cable_post_tsh407, cable_straps_power, cable_tray_signal_splice, drop_door_actuator_bracket, drum_deck_plate, exhaust_hood, faceplate, fire_box, housing_skin, oven_shell, rear_bulkhead, rear_deck_plate, station_post, wireway_cover: through-bolted, on PEM studs or screwed (on a McMaster 92510A M5 spacer where the cable stands off the face), at most 12 in apart and within 100 mm of every gland and device (0121)",
+   "note": "McMaster-Carr 3177T loop clamps (321 stainless, silicone cushion) holding the cables on cable_bar_air_switch, cable_bar_fire, cable_bar_front, cable_bar_psh409, cable_bar_rollout, cable_post_be502, cable_post_bz501, cable_post_inlet, cable_post_m802, cable_post_te103, cable_post_tsh407, cable_straps_power, cable_tray_signal_splice, drop_door_actuator_bracket, drum_deck_plate, exhaust_hood, faceplate, fire_box, housing_skin, oven_shell, rear_bulkhead, rear_deck_plate, station_post, wireway_cover: through-bolted, on PEM studs or screwed (on a McMaster 92510A M5 spacer where the cable stands off the face), at most 12 in apart and within 100 mm of every gland and device (0121)",
    "design_temp_c": null,
    "bbox_mm": [
-    -40.6,
+    -29.0,
     29.1,
-    285.9,
+    290.9,
     1067.8,
     613.5,
     1400.6
@@ -18027,10 +18249,10 @@
    "design_temp_c": null,
    "bbox_mm": [
     172.2,
-    377.5,
+    375.5,
     814.4,
     191.2,
-    407.5,
+    403.5,
     824.4
    ],
    "mass_kg": 0.01,
@@ -19042,6 +19264,35 @@
    "cat_usd": 120,
    "cat_verified": false
   },
+  "asm_bolts_tray_floor_bar": {
+   "name": "asm_bolts_tray_floor_bar",
+   "subsystem": "cooling",
+   "layers": [
+    "cooling"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x M4 x 10 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
+   "design_temp_c": null,
+   "bbox_mm": [
+    -319.8,
+    338.4,
+    689.3,
+    193.8,
+    347.4,
+    698.3
+   ],
+   "mass_kg": 0.01,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "ISO standard fasteners (Bolt Depot, McMaster-Carr stock)",
+   "cat_model": "ISO 4014 / ISO 4017 / ISO 10642 screws, ISO 4032 nuts, ISO 7089 washers, DIN 976 rod, A2-70; size x length per part",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk: each drawn fastener part names its own size, length, grade and standard (cad/joinery)",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
   "asm_bolts_tray_gate_guides": {
    "name": "asm_bolts_tray_gate_guides",
    "subsystem": "cooling",
@@ -19055,11 +19306,11 @@
    "note": "4 x M5 x 12 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    -319.7,
-    277.8,
+    -286.2,
+    119.7,
     690.3,
-    -299.3,
-    408.0,
+    -187.9,
+    218.0,
     700.3
    ],
    "mass_kg": 0.02,
@@ -19084,11 +19335,11 @@
    "note": "3 x M5 A2-70 ISO 4014 bolt + ISO 7089 washer + ISO 7042 A2 all-metal lock nut x 12 mm",
    "design_temp_c": null,
    "bbox_mm": [
-    -322.0,
-    321.9,
+    -260.6,
+    145.3,
     690.3,
-    -306.5,
-    363.9,
+    -222.4,
+    183.5,
     700.3
    ],
    "mass_kg": 0.01,
@@ -20054,7 +20305,7 @@
    "note": "6 x M6 A2-70 ISO 4017 screw, tapped x 8 mm",
    "design_temp_c": null,
    "bbox_mm": [
-    565.0,
+    564.5,
     249.9,
     768.2,
     682.0,
@@ -20820,11 +21071,11 @@
    "note": "2 x M6 x 20 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    849.0,
-    409.1,
+    848.0,
+    417.1,
     199.1,
-    861.0,
-    435.1,
+    879.0,
+    429.1,
     223.1
    ],
    "mass_kg": 0.02,
@@ -21511,10 +21762,10 @@
    "bbox_mm": [
     726.1,
     -8.9,
-    949.9,
+    969.9,
     736.1,
     44.6,
-    1005.9
+    1025.9
    ],
    "mass_kg": 0.02,
    "mass_items": [],
@@ -21615,6 +21866,66 @@
    "cat_usd": 120,
    "cat_verified": false
   },
+  "asm_bolts_lead_clip_bz501": {
+   "name": "asm_bolts_lead_clip_bz501",
+   "subsystem": "controls",
+   "layers": [
+    "controls",
+    "structure"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x PEM FH4-M5-15 flush-head stud (300 stainless) + ISO 7089 washer + M5 A2-70 ISO 4032 nut x 15 mm",
+   "design_temp_c": null,
+   "bbox_mm": [
+    231.0,
+    177.5,
+    542.1,
+    251.0,
+    193.5,
+    552.1
+   ],
+   "mass_kg": 0.01,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "ISO standard fasteners (Bolt Depot, McMaster-Carr stock)",
+   "cat_model": "ISO 4014 / ISO 4017 / ISO 10642 screws, ISO 4032 nuts, ISO 7089 washers, DIN 976 rod, A2-70; size x length per part",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk: each drawn fastener part names its own size, length, grade and standard (cad/joinery)",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_lead_clip_be502": {
+   "name": "asm_bolts_lead_clip_be502",
+   "subsystem": "controls",
+   "layers": [
+    "controls",
+    "structure"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "2 x PEM FH4-M5-15 flush-head stud (300 stainless) + ISO 7089 washer + M5 A2-70 ISO 4032 nut x 15 mm",
+   "design_temp_c": null,
+   "bbox_mm": [
+    428.3,
+    177.5,
+    541.9,
+    448.3,
+    193.5,
+    551.9
+   ],
+   "mass_kg": 0.01,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "ISO standard fasteners (Bolt Depot, McMaster-Carr stock)",
+   "cat_model": "ISO 4014 / ISO 4017 / ISO 10642 screws, ISO 4032 nuts, ISO 7089 washers, DIN 976 rod, A2-70; size x length per part",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk: each drawn fastener part names its own size, length, grade and standard (cad/joinery)",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
   "asm_bolts_m804_box": {
    "name": "asm_bolts_m804_box",
    "subsystem": "controls",
@@ -21629,11 +21940,11 @@
    "note": "2 x M4 x 10 A2-70 ISO 4014 + ISO 7089 washer + ISO 4032 nut",
    "design_temp_c": null,
    "bbox_mm": [
-    -35.6,
-    140.4,
+    -38.2,
+    154.2,
     399.0,
-    -22.8,
-    149.4,
+    -25.4,
+    163.2,
     471.0
    ],
    "mass_kg": 0.01,
@@ -21776,7 +22087,7 @@
    "design_temp_c": null,
    "bbox_mm": [
     181.0,
-    482.8,
+    489.9,
     858.1,
     197.0,
     561.4,
@@ -21975,17 +22286,17 @@
    "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
    "material": "stainless",
    "source": "buy",
-   "note": "6 x PEM FH4-M5-25 flush-head stud (300 stainless) + ISO 7089 washer + M5 A2-70 ISO 4032 nut x 12/15/25 mm",
+   "note": "4 x PEM FH4-M5-30 flush-head stud (300 stainless) + ISO 7089 washer + M5 A2-70 ISO 4032 nut x 12/15/30 mm",
    "design_temp_c": null,
    "bbox_mm": [
     232.6,
     177.5,
     475.2,
     542.6,
-    518.3,
+    523.3,
     650.5
    ],
-   "mass_kg": 0.03,
+   "mass_kg": 0.02,
    "mass_items": [],
    "catalog": "fasteners",
    "cat_maker": "ISO standard fasteners (Bolt Depot, McMaster-Carr stock)",
@@ -22066,10 +22377,10 @@
    "design_temp_c": null,
    "bbox_mm": [
     448.3,
-    67.8,
+    68.6,
     548.9,
     598.6,
-    80.8,
+    81.6,
     582.8
    ],
    "mass_kg": 0.01,
@@ -22197,6 +22508,64 @@
    "cat_usd": 120,
    "cat_verified": false
   },
+  "asm_bolts_cbl_cable_post_bz501": {
+   "name": "asm_bolts_cbl_cable_post_bz501",
+   "subsystem": "controls",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "1 x PEM FH4-M5-12 flush-head stud (300 stainless) + ISO 7089 washer + M5 A2-70 ISO 4032 nut x 12 mm",
+   "design_temp_c": null,
+   "bbox_mm": [
+    254.3,
+    137.4,
+    539.5,
+    267.3,
+    147.4,
+    549.5
+   ],
+   "mass_kg": 0.0,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "ISO standard fasteners (Bolt Depot, McMaster-Carr stock)",
+   "cat_model": "ISO 4014 / ISO 4017 / ISO 10642 screws, ISO 4032 nuts, ISO 7089 washers, DIN 976 rod, A2-70; size x length per part",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk: each drawn fastener part names its own size, length, grade and standard (cad/joinery)",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
+  "asm_bolts_cbl_cable_post_be502": {
+   "name": "asm_bolts_cbl_cable_post_be502",
+   "subsystem": "controls",
+   "layers": [
+    "controls"
+   ],
+   "fidelity": "L2",
+   "evidence": "ISO 4014 / ISO 4032 / ISO 7089 geometry (bd_warehouse)",
+   "material": "stainless",
+   "source": "buy",
+   "note": "1 x PEM FH4-M5-12 flush-head stud (300 stainless) + ISO 7089 washer + M5 A2-70 ISO 4032 nut x 12 mm",
+   "design_temp_c": null,
+   "bbox_mm": [
+    404.3,
+    139.8,
+    539.1,
+    417.3,
+    149.8,
+    549.1
+   ],
+   "mass_kg": 0.0,
+   "mass_items": [],
+   "catalog": "fasteners",
+   "cat_maker": "ISO standard fasteners (Bolt Depot, McMaster-Carr stock)",
+   "cat_model": "ISO 4014 / ISO 4017 / ISO 10642 screws, ISO 4032 nuts, ISO 7089 washers, DIN 976 rod, A2-70; size x length per part",
+   "cat_desc": "A2-70 (304) screws, nuts, washers, bulk: each drawn fastener part names its own size, length, grade and standard (cad/joinery)",
+   "cat_usd": 120,
+   "cat_verified": false
+  },
   "asm_bolts_cbl_cable_straps_power": {
    "name": "asm_bolts_cbl_cable_straps_power",
    "subsystem": "controls",
@@ -22297,11 +22666,11 @@
    "note": "2 x PEM FH4-M5-12 flush-head stud (300 stainless) + ISO 7089 washer + M5 A2-70 ISO 4032 nut x 12 mm",
    "design_temp_c": null,
    "bbox_mm": [
-    -42.0,
+    -32.0,
     129.2,
-    295.7,
+    290.6,
     -19.0,
-    140.7,
+    160.4,
     338.8
    ],
    "mass_kg": 0.01,
@@ -23964,9 +24333,9 @@
     "part": "cable_clamps",
     "member": "faceplate",
     "pos": [
-     189.06,
-     477.74,
-     893.95
+     188.34,
+     505.0,
+     871.76
     ],
     "cables": [
      "ZS-303"
@@ -23975,8 +24344,8 @@
     "spacer": 0.0,
     "bolt": [
      192.24,
-     487.84,
-     893.95
+     494.9,
+     871.76
     ],
     "axis": 0
    },
@@ -24045,17 +24414,17 @@
     "member": "oven_shell",
     "pos": [
      511.76,
-     509.5,
+     515.85,
      480.22
     ],
     "cables": [
      "ZSC-405"
     ],
     "kind": "stud",
-    "spacer": 10.0,
+    "spacer": 16.0,
     "bolt": [
      521.86,
-     505.3,
+     511.3,
      480.22
     ],
     "axis": 1
@@ -24175,7 +24544,7 @@
     "spacer": 0.0,
     "bolt": [
      593.64,
-     77.76,
+     78.61,
      577.75
     ],
     "axis": 1
@@ -24195,7 +24564,7 @@
     "spacer": 0.0,
     "bolt": [
      453.35,
-     77.76,
+     78.61,
      553.89
     ],
     "axis": 1
@@ -24442,10 +24811,10 @@
    },
    {
     "part": "cable_clamps",
-    "member": "oven_shell",
+    "member": "cable_post_bz501",
     "pos": [
-     243.49,
-     186.2,
+     261.62,
+     142.44,
      534.05
     ],
     "cables": [
@@ -24454,11 +24823,11 @@
     "kind": "stud",
     "spacer": 0.0,
     "bolt": [
-     243.49,
-     190.5,
+     257.32,
+     142.44,
      544.55
     ],
-    "axis": 1
+    "axis": 0
    },
    {
     "part": "cable_clamps",
@@ -24482,23 +24851,23 @@
    },
    {
     "part": "cable_clamps",
-    "member": "oven_shell",
+    "member": "cable_post_be502",
     "pos": [
-     426.07,
-     183.6,
+     410.42,
+     144.84,
      534.05
     ],
     "cables": [
      "BE-502"
     ],
     "kind": "stud",
-    "spacer": 3.0,
+    "spacer": 0.0,
     "bolt": [
-     426.07,
-     187.5,
+     414.32,
+     144.84,
      544.15
     ],
-    "axis": 1
+    "axis": 0
    },
    {
     "part": "cable_clamps",
@@ -24584,9 +24953,9 @@
     "part": "cable_clamps",
     "member": "cable_bar_front",
     "pos": [
-     -36.3,
-     135.71,
-     290.2
+     -24.7,
+     144.95,
+     295.61
     ],
     "cables": [
      "M-804"
@@ -24594,9 +24963,9 @@
     "kind": "stud",
     "spacer": 0.0,
     "bolt": [
-     -32.0,
-     135.71,
-     300.7
+     -29.0,
+     155.45,
+     295.61
     ],
     "axis": 0
    },
@@ -24641,53 +25010,8 @@
     "axis": 1
    }
   ],
-  "unfixed": [
-   [
-    "BZ-501",
-    533,
-    640
-   ],
-   [
-    "BE-502",
-    230,
-    336
-   ]
-  ],
-  "unfixed_why": [
-   [
-    "BZ-501",
-    [
-     "no face at (270, 129, 534)",
-     "no face at (262, 142, 534)",
-     "no face at (262, 147, 534)",
-     "no face at (262, 152, 534)",
-     "no face at (262, 157, 534)",
-     "no face at (262, 162, 534)",
-     "no face at (262, 167, 534)",
-     "no face at (262, 172, 534)",
-     "no face at (262, 177, 534)",
-     "clamp body at (248, 186, 534): secondary_air_slot",
-     "clamp body at (248, 186, 534): burner_port_sleeves"
-    ]
-   ],
-   [
-    "BE-502",
-    [
-     "no face at (397, 129, 534)",
-     "no face at (402, 129, 534)",
-     "no face at (410, 140, 534)",
-     "no face at (410, 145, 534)",
-     "no face at (410, 150, 534)",
-     "no face at (410, 155, 534)",
-     "no face at (410, 160, 534)",
-     "no face at (410, 165, 534)",
-     "no face at (410, 170, 534)",
-     "no face at (410, 175, 534)",
-     "clamp body at (421, 184, 534): secondary_air_slot",
-     "clamp body at (421, 184, 534): burner_port_sleeves"
-    ]
-   ]
-  ],
+  "unfixed": [],
+  "unfixed_why": [],
   "cables": [
    {
     "tag": "TE-101",
@@ -24901,11 +25225,6 @@
      [
       424.2,
       477.8,
-      1207.4
-     ],
-     [
-      424.2,
-      477.8,
       1352.7
      ],
      [
@@ -25029,11 +25348,6 @@
      ],
      [
       345.0,
-      504.3,
-      686.8
-     ],
-     [
-      345.0,
       530.5,
       686.8
      ],
@@ -25078,11 +25392,6 @@
     "pts": [
      [
       236.0,
-      600.2,
-      911.0
-     ],
-     [
-      196.0,
       600.2,
       911.0
      ],
@@ -25236,11 +25545,6 @@
       878.0
      ],
      [
-      196.0,
-      600.2,
-      878.0
-     ],
-     [
       188.3,
       600.2,
       878.0
@@ -25279,11 +25583,6 @@
     "pts": [
      [
       236.0,
-      600.2,
-      845.0
-     ],
-     [
-      196.0,
       600.2,
       845.0
      ],
@@ -25644,22 +25943,22 @@
      ],
      [
       511.8,
-      533.4,
+      539.8,
       654.0
      ],
      [
       511.8,
-      533.4,
+      539.8,
       466.5
      ],
      [
       511.8,
-      509.5,
+      515.9,
       466.5
      ],
      [
       511.8,
-      509.5,
+      515.9,
       491.5
      ]
     ]
@@ -26346,6 +26645,21 @@
      [
       746.7,
       56.8,
+      852.4
+     ],
+     [
+      822.2,
+      56.8,
+      852.4
+     ],
+     [
+      822.2,
+      56.8,
+      1020.9
+     ],
+     [
+      746.7,
+      56.8,
       1020.9
      ],
      [
@@ -26433,11 +26747,6 @@
       217.8
      ],
      [
-      30.0,
-      172.9,
-      218.2
-     ],
-     [
       -23.4,
       172.9,
       218.2
@@ -26500,11 +26809,6 @@
       216.5
      ],
      [
-      45.0,
-      144.9,
-      216.9
-     ],
-     [
       -24.7,
       144.9,
       216.9
@@ -26512,31 +26816,21 @@
      [
       -24.7,
       144.9,
-      290.2
+      307.2
      ],
      [
       -24.7,
-      122.0,
-      290.2
+      158.7,
+      307.2
      ],
      [
-      -36.3,
-      122.0,
-      290.2
+      -5.2,
+      158.7,
+      307.2
      ],
      [
-      -36.3,
-      144.9,
-      290.2
-     ],
-     [
-      -55.8,
-      144.9,
-      290.2
-     ],
-     [
-      -55.8,
-      144.9,
+      -5.2,
+      158.7,
       352.2
      ]
     ]
@@ -26622,9 +26916,9 @@
    },
    {
     "tag": "W-JB1-1",
-    "cable": "cable_heat7",
-    "cls": "signal",
-    "od": 9.2,
+    "cable": "cable_ptfe5",
+    "cls": "control",
+    "od": 7.0,
     "stage": 1,
     "part": "jb1_box",
     "from": "control box",
@@ -26661,12 +26955,12 @@
       665.8
      ],
      [
-      487.6,
+      578.0,
       538.2,
       665.8
      ],
      [
-      487.6,
+      578.0,
       630.6,
       665.8
      ],
@@ -26684,9 +26978,9 @@
    },
    {
     "tag": "W-JB1-2",
-    "cable": "cable_sihf",
+    "cable": "cable_ptfe5s",
     "cls": "signal",
-    "od": 7.4,
+    "od": 7.8,
     "stage": 1,
     "part": "jb1_box",
     "from": "control box",
@@ -26723,12 +27017,12 @@
       665.8
      ],
      [
-      477.1,
+      567.5,
       527.7,
       665.8
      ],
      [
-      477.1,
+      567.5,
       620.1,
       665.8
      ],
@@ -27295,7 +27589,7 @@
   {
    "label": "Overall length",
    "a": [
-    -463.86995103183483,
+    -382.4849512499842,
     839.0078653472694,
     0
    ],
@@ -27309,7 +27603,7 @@
     1,
     0
    ],
-   "value_mm": 1702.3
+   "value_mm": 1620.9
   },
   {
    "label": "Overall width",
@@ -27352,12 +27646,12 @@
   {
    "label": "Deck top",
    "a": [
-    -583.8699510318348,
+    -502.4849512499842,
     -72.14000000000001,
     0
    ],
    "b": [
-    -583.8699510318348,
+    -502.4849512499842,
     -72.14000000000001,
     1546.2669999999998
    ],
@@ -27371,12 +27665,12 @@
   {
    "label": "Drum axis",
    "a": [
-    -653.8699510318348,
+    -572.4849512499842,
     -72.14000000000001,
     0
    ],
    "b": [
-    -653.8699510318348,
+    -572.4849512499842,
     -72.14000000000001,
     986.4852000000001
    ],
@@ -27390,12 +27684,12 @@
   {
    "label": "Cooling tray rim",
    "a": [
-    -723.8699510318348,
+    -642.4849512499842,
     -72.14000000000001,
     0
    ],
    "b": [
-    -723.8699510318348,
+    -642.4849512499842,
     -72.14000000000001,
     777.0000001
    ],
@@ -27409,12 +27703,12 @@
   {
    "label": "Hopper top",
    "a": [
-    -793.8699510318348,
+    -712.4849512499842,
     -72.14000000000001,
     0
    ],
    "b": [
-    -793.8699510318348,
+    -712.4849512499842,
     -72.14000000000001,
     1520.6831326724719
    ],
@@ -27429,19 +27723,19 @@
  "fidelity": {
   "by_level": {
    "L0": 0,
-   "L1": 379,
-   "L2": 346,
+   "L1": 386,
+   "L2": 352,
    "L3": 1
   },
   "mass_by_level": {
    "L0": 0.0,
-   "L1": 304.2,
-   "L2": 91.3,
+   "L1": 304.9,
+   "L2": 91.6,
    "L3": 1.9
   },
-  "typed_masses": 18,
+  "typed_masses": 19,
   "catalog_verified": 14,
-  "catalog_total": 182,
+  "catalog_total": 185,
   "params_assumed": 88,
   "physics": [
    {
@@ -27783,6 +28077,14 @@
    "note": "0.18 SCFM through 8 mm^2 at 194 Pa plenum suction; a bare 3 mm clearance hole would leak 12 % (0054)"
   },
   {
+   "name": "Cooling floor sag under a max batch vs the blades' floor gap",
+   "value": 0.603304017899226,
+   "unit": "mm",
+   "limit": "<= 1.0 mm",
+   "passed": true,
+   "note": "163 Pa (beans + floor); 16 ga hat cross-bar under the floor (its own sag 0.24 mm); blades 3 mm off the floor (0138)"
+  },
+  {
    "name": "Cooling fan delivers its minimum flow into a max batch",
    "value": 313.3352172443631,
    "unit": "CFM",
@@ -27888,17 +28190,9 @@
   },
   {
    "name": "Circuit A nameplate load",
-   "value": 10.649999999999999,
-   "unit": "A",
-   "limit": "<= 24 A (80 % of 30 A)",
-   "passed": true,
-   "note": "drum_vfd 1.9, exhaust_vfd 3.4, cooling_vfd 3.4, agitator 0.45, controls 0.5, fire_ups 1"
-  },
-  {
-   "name": "Same loads on 240 V single phase (phase parked, DAD-3)",
    "value": 21.65,
    "unit": "A",
-   "limit": "<= 24 A",
+   "limit": "<= 24 A (80 % of 30 A)",
    "passed": true,
    "note": "drum_vfd 5.1, exhaust_vfd 7.3, cooling_vfd 7.3, agitator 0.45, controls 0.5, fire_ups 1"
   },
@@ -27912,11 +28206,11 @@
   },
   {
    "name": "Panel air at the design room temperature vs the drives' full-current limit",
-   "value": 42.45885932579564,
+   "value": 42.705553116726634,
    "unit": "C",
    "limit": "<= 50 C (GS10 IP20)",
    "passed": true,
-   "note": "103 W inside; sealed it would be 101 C; room 35 C"
+   "note": "106 W inside; sealed it would be 104 C; room 35 C"
   },
   {
    "name": "Panel devices fit the enclosure's back plate",
@@ -27924,11 +28218,11 @@
    "unit": "% of the tightest box dimension",
    "limit": "<= 100 %",
    "passed": true,
-   "note": "power box inside 451 x 476 x 148 mm holds 425 x 408 mm of layout and the 114 mm deep drives; control box inside 375 x 406 mm holds 284 x 385 mm (0104)"
+   "note": "power box inside 451 x 476 x 148 mm holds 419 x 408 mm of layout and the 129 mm deep drives; control box inside 375 x 406 mm holds 284 x 385 mm (0104)"
   },
   {
    "name": "drum_deck_plate: bending at the transport factor (plate model)",
-   "value": 12.768503629336525,
+   "value": 12.761568178454494,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
@@ -27936,7 +28230,7 @@
   },
   {
    "name": "drum_deck_plate: deflection at 1 g (plate model)",
-   "value": 0.36913761975184667,
+   "value": 0.36927854184785,
    "unit": "mm",
    "limit": "<= 2.5 mm (span/250)",
    "passed": 1.0,
@@ -27944,7 +28238,7 @@
   },
   {
    "name": "hot_subplate: bending at the transport factor (plate model)",
-   "value": 8.665890548620183,
+   "value": 8.665529950650452,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
@@ -27952,7 +28246,7 @@
   },
   {
    "name": "hot_subplate: deflection at 1 g (plate model)",
-   "value": 0.4455294123044394,
+   "value": 0.4455479520824421,
    "unit": "mm",
    "limit": "<= 2.1 mm (span/250)",
    "passed": 1.0,
@@ -27976,7 +28270,7 @@
   },
   {
    "name": "front_shelf_plate: bending at the transport factor (plate model)",
-   "value": 42.624422213425404,
+   "value": 42.67819336811685,
    "unit": "x vs yield",
    "limit": ">= 3",
    "passed": true,
@@ -27984,7 +28278,7 @@
   },
   {
    "name": "front_shelf_plate: deflection at 1 g (plate model)",
-   "value": 0.09742543382874776,
+   "value": 0.09728275497651356,
    "unit": "mm",
    "limit": "<= 2.0 mm (span/250)",
    "passed": 1.0,
@@ -27992,19 +28286,19 @@
   },
   {
    "name": "Caster load with dynamic factor, roasting",
-   "value": 131.78829711995837,
+   "value": 132.41031490521226,
    "unit": "kg",
    "limit": "<= 299 kg rating",
    "passed": true,
-   "note": "static 99 kg x 1.33; CoM 20.1 in from the front"
+   "note": "static 100 kg x 1.33; CoM 20.1 in from the front"
   },
   {
    "name": "Caster load with dynamic factor, travel",
-   "value": 124.26641011493643,
+   "value": 124.74866467683788,
    "unit": "kg",
    "limit": "<= 299 kg rating",
    "passed": true,
-   "note": "static 93 kg x 1.33; CoM 19.7 in from the front"
+   "note": "static 94 kg x 1.33; CoM 19.7 in from the front"
   },
   {
    "name": "Every lift-off group is a one-person lift",
@@ -28016,27 +28310,27 @@
   },
   {
    "name": "Tip-over margin, rolling",
-   "value": 14.992866802141545,
+   "value": 14.949458274798108,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 29.0 in high, 400 kg; push-to-tip 834 N at the handle"
+   "note": "worst left (-Y); CoM 29.0 in high, 401 kg; push-to-tip 834 N at the handle"
   },
   {
    "name": "Tip-over margin, roasting",
-   "value": 14.992866802141545,
+   "value": 14.949458274798108,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 29.0 in high, 400 kg; push-to-tip 834 N at the handle"
+   "note": "worst left (-Y); CoM 29.0 in high, 401 kg; push-to-tip 834 N at the handle"
   },
   {
    "name": "Tip-over margin, travel",
-   "value": 15.166962531458053,
+   "value": 15.13642233070411,
    "unit": "deg",
    "limit": ">= 10 deg in every direction",
    "passed": true,
-   "note": "worst left (-Y); CoM 27.3 in high, 369 kg; push-to-tip 735 N at the handle"
+   "note": "worst left (-Y); CoM 27.3 in high, 370 kg; push-to-tip 735 N at the handle"
   },
   {
    "name": "Overall width rolling (incl. caster swivel)",
@@ -28188,7 +28482,7 @@
    "unit": "parts outside",
    "limit": "0",
    "passed": false,
-   "note": "257 made parts; outside: drum_shaft; accepted shop work: drum_pipe (0079)"
+   "note": "264 made parts; outside: drum_shaft; accepted shop work: drum_pipe (0079)"
   },
   {
    "name": "Housing rods: spring travel vs the hot shell's growth",
@@ -28200,23 +28494,23 @@
   },
   {
    "name": "Flat parts can be cut as drawn (edges, webs, gauges, holes)",
-   "value": 13,
+   "value": 3,
    "unit": "parts",
    "limit": "0",
    "passed": false,
-   "note": "115 flat profiles; drop_door: 5.4 mm hole 3.8 mm from the edge (needs 4.8); drop_door_hinge_spacer: 5.5 mm hole 4.2 mm from the edge (needs 4.8); drum_paddle_outer_0: 4.5 mm hole 2.2 mm from the edge (needs 2.7); drum_paddle_ribbon_0: 4.5 mm hole 2.5 mm from the edge (needs 2.7); drum_paddle_spider_0: 2.0 mm of metal between two holes (needs 3.2); cyclone_finder_ring: 115.3 mm hole 2.9 mm from the edge (needs 3.4); rear_deck_plate: 12.0 mm hole 5.9 mm from the edge (needs 6.0); chaff_drawer: 25.0 mm hole 0.8 mm from the edge (needs 1.5); controls_bracket_1: 6.6 mm hole 2.7 mm from the edge (needs 4.8); cable_tray_signal: 3 bolt holes drawn, the joints need 4; ignition_box: 10 bolt holes drawn, the joints need 18; drain_pot_stand: 6.6 mm hole 2.7 mm from the edge (needs 4.8); cable_bar_front: 6 bolt holes drawn, the joints need 8 (0082)"
+   "note": "117 flat profiles; oven_shell: 1.7 mm of metal between two holes (needs 3.0); rear_deck_plate: 12.0 mm hole 5.9 mm from the edge (needs 6.0); cable_tray_signal: 3 bolt holes drawn, the joints need 4 (0082)"
   },
   {
    "name": "Every part is drawn as it will be on the finished machine",
-   "value": 184,
+   "value": 181,
    "unit": "to do",
    "limit": "0",
    "passed": false,
-   "note": "556 parts final, 165 unfinished, 5 stand-ins, 14 things not in the model at all (roaster-twin vet, 0084)"
+   "note": "572 parts final, 162 unfinished, 5 stand-ins, 14 things not in the model at all (roaster-twin vet, 0084)"
   },
   {
    "name": "Housing skin: heat network agrees with the thermal model",
-   "value": 38.70284682757411,
+   "value": 38.70208974703444,
    "unit": "C",
    "limit": "51 +/- 20 C",
    "passed": true,
@@ -28224,15 +28518,15 @@
   },
   {
    "name": "Touchable frame and guard surfaces below the brief-contact limit",
-   "value": 201.6629481697566,
+   "value": 154.93264137784877,
    "unit": "C",
    "limit": "<= 60 C",
    "passed": false,
-   "note": "hottest: hopper_chute"
+   "note": "hottest: hopper_gate_spacer"
   },
   {
    "name": "Push handle below the grip limit",
-   "value": 20.262992406272677,
+   "value": 20.262902687280935,
    "unit": "C",
    "limit": "<= 43 C",
    "passed": true,
@@ -28240,7 +28534,7 @@
   },
   {
    "name": "Casters below their temperature limit",
-   "value": 20.297016806413666,
+   "value": 20.30067668211888,
    "unit": "C",
    "limit": "<= 70 C",
    "passed": true,
@@ -28248,7 +28542,7 @@
   },
   {
    "name": "Drum bearings below the grease limit (heat network)",
-   "value": 104.5221227380508,
+   "value": 104.52067533345426,
    "unit": "C",
    "limit": "<= 120 C",
    "passed": true,
@@ -28264,27 +28558,27 @@
   },
   {
    "name": "Bought parts within their design temperatures (heat network)",
-   "value": 0,
+   "value": 1,
    "unit": "parts",
    "limit": "0",
-   "passed": true,
-   "note": "none (10 more let off in DESIGN_TEMP_EXCEPTIONS)"
+   "passed": false,
+   "note": "door_switch_body 82 C vs 70 C (1 more let off in DESIGN_TEMP_EXCEPTIONS)"
   },
   {
    "name": "Heat-sensitive bought parts below their makers' ratings",
-   "value": -6.333091154452049,
+   "value": 12.864215465794487,
    "unit": "C over",
    "limit": "<= 0 C over",
-   "passed": true,
-   "note": "closest: drum_motor 34 C vs 40 C (IEC motor rated ambient 40 C [datasheet])"
+   "passed": false,
+   "note": "closest: drum_gearbox 73 C vs 60 C (Motovario NMRV: 'over 60 C it is necessary to use oil seals with special properties' (technical catalogue 2017, 2.12.1); no housing limit published (0139: was 90 C, unsourced))"
   },
   {
    "name": "Cables clear hot surfaces above their rating",
-   "value": 12,
+   "value": 0,
    "unit": "runs",
    "limit": "0 within 6 in",
-   "passed": false,
-   "note": "W-JB1-1 (cable_heat7, 180 C) 31 mm from chaff_can (202 C); W-JB1-1 (cable_heat7, 180 C) 26 mm from cyclone_screws (220 C); W-JB1-1 (cable_heat7, 180 C) 104 mm from tc_probe_te102 (195 C); W-JB1-1 (cable_heat7, 180 C) 92 mm from tc_plug_te102 (184 C)"
+   "passed": true,
+   "note": ""
   },
   {
    "name": "Cables do not pass through parts",
@@ -28304,15 +28598,15 @@
   },
   {
    "name": "Thermocouple / analog runs separated from VFD and spark leads",
-   "value": 3.2042806189265898,
+   "value": 59.99999999999999,
    "unit": "in",
    "limit": ">= 6 in",
-   "passed": false,
-   "note": "TSH-404 vs M-801 (310 mm alongside)"
+   "passed": true,
+   "note": ""
   },
   {
    "name": "Every bend fits the cable's minimum radius",
-   "value": 129,
+   "value": 122,
    "unit": "segments",
    "limit": "0 (R >= 6 x OD)",
    "passed": false,
@@ -28592,7 +28886,7 @@
   },
   {
    "name": "Frame members at the transport factor (3D frame model)",
-   "value": 4.409520481922226,
+   "value": 4.404440026137023,
    "unit": "x vs yield",
    "limit": ">= 3.0",
    "passed": 1.0,
@@ -28600,7 +28894,7 @@
   },
   {
    "name": "First frame mode above road / trailer excitation (3D frame model)",
-   "value": 10.227990039934298,
+   "value": 10.21618855734529,
    "unit": "Hz",
    "limit": ">= 10 Hz",
    "passed": true,
@@ -28608,7 +28902,7 @@
   },
   {
    "name": "Frame static deflection (3D frame model)",
-   "value": 0.4910672299376711,
+   "value": 0.4920690786364034,
    "unit": "mm",
    "limit": "<= 3 mm",
    "passed": 1.0,
