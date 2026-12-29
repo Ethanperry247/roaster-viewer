@@ -1,24 +1,24 @@
 {
  "design": "5lb-low",
  "totals": {
-  "stage1": 18976.72,
-  "stage2": 20542.72
+  "stage1": 17344.6,
+  "stage2": 19010.55
  },
- "unverified_frac": 0.9,
+ "unverified_frac": 0.891,
  "by_category": {
-  "safety": 5928.0,
-  "air": 3827.42,
-  "wiring": 1707.9,
-  "cooling": 1590.99,
-  "controls": 1415.66,
-  "drive": 933.0,
-  "heat": 760.0,
-  "hardware": 740.76,
-  "sensors": 460.0,
-  "drum": 441.05,
-  "gas": 415.0,
+  "safety": 5460.55,
+  "air": 3963.72,
+  "wiring": 1527.72,
+  "controls": 1332.56,
+  "drive": 911.09,
+  "heat": 736.92,
+  "hardware": 684.32,
+  "gas": 672.0,
+  "cooling": 494.0,
+  "sensors": 463.0,
+  "drum": 335.78,
   "mobility": 332.94,
-  "structure": 324.0,
+  "structure": 330.0,
   "commissioning": 100.0
  },
  "lines": [
@@ -27,7 +27,7 @@
    "category": "air",
    "description": "Pressure blower, steel wheel, 400 F build; needs bleed + fan-inlet trip",
    "maker": "Cincinnati Fan",
-   "model": "PB-8 arr. 4, 151-400 F (price: the PB-9 quote, PB-8 TBC)",
+   "model": "PB-8 arr. 4, 151-400 F (price: the owned PB-9's quote; no PB-8 price is published, 0161)",
    "qty": 1,
    "usd": 1050,
    "line_usd": 1050,
@@ -38,12 +38,12 @@
   {
    "key": "tc_bulkhead",
    "category": "air",
-   "description": "1/8 in bored-through bulkhead union, 316: carries each 1/8 in Type K probe through its wall, its bulkhead nut inside (21/64 in laser-cut hole, panel <= 1/2 in) (0114, 0128) [5lb-low: + the two fire thermocouples (0129, 0128)]",
+   "description": "1/8 in bored-through bulkhead union, 316: carries each 1/8 in Type K probe through its wall, its bulkhead nut inside (21/64 in laser-cut hole, panel <= 1/2 in) (0114, 0128) [5lb-low: + the two fire thermocouples (0129, 0128); + the spare bean port's, capped with an SS-200-C (0165)]",
    "maker": "Swagelok",
    "model": "SS-200-61BT",
-   "qty": 8,
+   "qty": 9,
    "usd": 45,
-   "line_usd": 360,
+   "line_usd": 405,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -57,6 +57,19 @@
    "qty": 2,
    "usd": 130,
    "line_usd": 260,
+   "stage": 1,
+   "status": "value",
+   "verified": false
+  },
+  {
+   "key": "lap_clamp_5in",
+   "category": "air",
+   "description": "AP Exhaust TorcTite 5 in bright 304 lap clamp, 3 in band, plated bolts (0110, 0164)",
+   "maker": "AP Exhaust (Summit Racing)",
+   "model": "9624",
+   "qty": 7,
+   "usd": 32.99,
+   "line_usd": 230.93,
    "stage": 1,
    "status": "value",
    "verified": false
@@ -101,6 +114,19 @@
    "verified": false
   },
   {
+   "key": "lap_clamp_4in",
+   "category": "air",
+   "description": "AP Exhaust TorcTite 4 in bright 304 lap clamp, 3 in band, plated bolts (0110, 0164)",
+   "maker": "AP Exhaust (Summit Racing)",
+   "model": "9623",
+   "qty": 9,
+   "usd": 16.99,
+   "line_usd": 152.91,
+   "stage": 1,
+   "status": "value",
+   "verified": false
+  },
+  {
    "key": "damper",
    "category": "air",
    "description": "2.0 in 304 sanitary tri-clamp butterfly valve, multi-position locking handle (room-air dilution inlet; sized in 0010, was a 4 in Nordfab QF)",
@@ -116,7 +142,7 @@
   {
    "key": "bend_5in",
    "category": "air",
-   "description": "5 in OD 16 ga T304 mandrel bend, 90 deg on a 7.5 in CLR (1.5 D); the two 45s cut from one (0110)",
+   "description": "5 in OD 16 ga T304 mandrel bend, 90 deg on a 7.5 in CLR (1.5 D); the two 39s of the jog cut from one (0164) (0110)",
    "maker": "Vibrant Performance",
    "model": "13045 (5.00 in OD x 0.065 in, 7.5 in CLR, 7 / 10 in legs; Vibrant fitment table, Tegiwa listing)",
    "qty": 2,
@@ -153,19 +179,6 @@
    "verified": false
   },
   {
-   "key": "lap_clamp_4in",
-   "category": "air",
-   "description": "4 in 304 lap-joint band clamp (0110)",
-   "maker": "Summit Racing",
-   "model": "SUM-692400-1",
-   "qty": 9,
-   "usd": 15,
-   "line_usd": 135,
-   "stage": 1,
-   "status": "value",
-   "verified": false
-  },
-  {
    "key": "exhaust_stack",
    "category": "air",
    "description": "5 in 304 single-wall telescoping stack + locking collar, 4-to-5 in V-band base",
@@ -176,32 +189,6 @@
    "line_usd": 120,
    "stage": 1,
    "status": "base",
-   "verified": false
-  },
-  {
-   "key": "lap_clamp_5in",
-   "category": "air",
-   "description": "5 in 304 lap-joint band clamp (0110)",
-   "maker": "Summit Racing",
-   "model": "5 in lap-joint band clamp, same line as SUM-692400-1 [datasheet, verify]",
-   "qty": 7,
-   "usd": 17,
-   "line_usd": 119,
-   "stage": 1,
-   "status": "value",
-   "verified": false
-  },
-  {
-   "key": "pipe_finder",
-   "category": "air",
-   "description": "4.5 in OD x 16 ga 304 straight tube: the vortex finder and its outlet stub, one piece (0110)",
-   "maker": "Stainless Works",
-   "model": "4.5 in 304 16 ga straight tube [datasheet, verify]",
-   "qty": 1,
-   "usd": 110,
-   "line_usd": 110,
-   "stage": 1,
-   "status": "value",
    "verified": false
   },
   {
@@ -233,7 +220,7 @@
   {
    "key": "reducer_4_5",
    "category": "air",
-   "description": "4 to 5 in SS304 16 ga transition reducer: blower outlet to the stack, cooling outlet to the vent (0110)",
+   "description": "4 to 5 in SS304 16 ga transition reducer, 2.5 in (63.5 mm) long: blower outlet to the stack, cooling outlet to the vent (0110, 0164)",
    "maker": "Stainless Bros",
    "model": "607-12702-0000",
    "qty": 2,
@@ -257,11 +244,24 @@
    "verified": false
   },
   {
+   "key": "finder_gasket",
+   "category": "air",
+   "description": "1/16 in flexible graphite sheet, cut to a ring under the finder's bead (0110)",
+   "maker": "McMaster-Carr",
+   "model": "95715K62 graphite gasket sheet 12 x 12 x 1/16 in (-400 to 850 F)",
+   "qty": 1,
+   "usd": 69.53,
+   "line_usd": 69.53,
+   "stage": 1,
+   "status": "value",
+   "verified": false
+  },
+  {
    "key": "reducer_45_4",
    "category": "air",
-   "description": "4.5 to 4 in 304 16 ga concentric reducer: the finder stub to the fan-inlet run (0110)",
+   "description": "4.5 to 4 in 304 16 ga transition reducer, 1-3/16 in (30.2 mm) long: the finder stub to the fan-inlet run (0110, 0164)",
    "maker": "Stainless Bros",
-   "model": "4.5 to 4 in SS304 transition reducer [datasheet, verify]",
+   "model": "607-11402-0000",
    "qty": 1,
    "usd": 45,
    "line_usd": 45,
@@ -270,16 +270,16 @@
    "verified": false
   },
   {
-   "key": "chaff_can",
+   "key": "pipe_finder",
    "category": "air",
-   "description": "8 in 304 bain marie (8-1/4 qt, 8 in dia x 9-3/4 in deep, NSF) as the chaff can, latched up to the cyclone's can ring (0114)",
-   "maker": "Vollrath",
-   "model": "78780 (+ our bails)",
+   "description": "4.5 in OD x 16 ga 304 straight tube: the vortex finder and its outlet stub, one piece (0110); 0160: 4.5 in OD x 0.065 in, 1 ft, $42.75 (frsport.com listing, shown sold out; 3 ft 4.5SS-3 $123.04)",
+   "maker": "Stainless Works",
+   "model": "4.5SS-1",
    "qty": 1,
-   "usd": 44,
-   "line_usd": 44,
+   "usd": 42.75,
+   "line_usd": 42.75,
    "stage": 1,
-   "status": "base",
+   "status": "value",
    "verified": false
   },
   {
@@ -296,16 +296,16 @@
    "verified": false
   },
   {
-   "key": "finder_gasket",
+   "key": "chaff_can",
    "category": "air",
-   "description": "1/16 in flexible graphite sheet, cut to a ring under the finder's bead (0110)",
-   "maker": "generic",
-   "model": "flexible graphite sheet 1/16 in, 12 x 12 in [datasheet, verify]",
+   "description": "3.5 qt 300-series stainless bain marie (6.81 in over the bead, 6.12 in body, 7.25 in deep, 3.3 L, NSF) as the chaff can, latched up to the cyclone's can ring (0114; 0164: was the 78780, too big for the space)",
+   "maker": "Vollrath",
+   "model": "78730 (+ our bails)",
    "qty": 1,
-   "usd": 25,
-   "line_usd": 25,
+   "usd": 25.69,
+   "line_usd": 25.69,
    "stage": 1,
-   "status": "value",
+   "status": "base",
    "verified": false
   },
   {
@@ -313,7 +313,7 @@
    "category": "air",
    "description": "Fan-inlet bleed: 1 in 304 ball valve on a bolt-on saddle, no weld (room air into the fan inlet to hold <= 165 C; needs ~0.2-0.3 in^2 open)",
    "maker": "Proflow Dynamics",
-   "model": "1 in 2-piece full-port 304 ball valve",
+   "model": "BV100-SS-2-304-C (1 in 2-piece full-port 304 ball valve)",
    "qty": 1,
    "usd": 19.32,
    "line_usd": 19.32,
@@ -324,12 +324,12 @@
   {
    "key": "lap_clamp_45in",
    "category": "air",
-   "description": "4.5 in 304 lap-joint band clamp: the finder stub on the reducer (0110)",
-   "maker": "Summit Racing",
-   "model": "4.5 in lap-joint band clamp, same line as SUM-692400-1 [datasheet, verify]",
+   "description": "AP Exhaust TorcTite 4-1/2 in bright 304 lap clamp, 3 in band, plated bolts: the finder stub on the reducer (0110, 0164)",
+   "maker": "AP Exhaust (Summit Racing)",
+   "model": "9670",
    "qty": 1,
-   "usd": 16,
-   "line_usd": 16,
+   "usd": 16.99,
+   "line_usd": 16.99,
    "stage": 1,
    "status": "value",
    "verified": false
@@ -338,11 +338,11 @@
    "key": "ceramic_rope",
    "category": "air",
    "description": "Ceramic fibre rope 1/8 in (2300 F) + high-temperature cement: the hot-air neck's slip joint in the housing slot (0087)",
-   "maker": "any refractory supplier",
-   "model": "1/8 in ceramic fibre rope, 10 ft (PN TBC)",
-   "qty": 1,
-   "usd": 15,
-   "line_usd": 15,
+   "maker": "McMaster-Carr",
+   "model": "88265K4 ceramic fibre rope seal 1/8 in, 10 ft (-300 to 1,100 F)",
+   "qty": 10,
+   "usd": 1.65,
+   "line_usd": 16.5,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -452,37 +452,11 @@
    "verified": false
   },
   {
-   "key": "door_reed_switch",
-   "category": "controls",
-   "description": "Stainless reed switch + magnet: drop door closed (0088) [5lb-low: drop door closed (0088); 0129: a coded magnetic safety sensor, 1 NO + 1 NC: one contact to FC1 (no water unless shut), one to the controller]",
-   "maker": "any",
-   "model": "Schmersal BNS 16-12ZR + BPS 12 actuator (cULus; file to confirm, FIRE-2)",
-   "qty": 1,
-   "usd": 70.0,
-   "line_usd": 70.0,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
    "key": "panel_fan",
    "category": "controls",
    "description": "150 mm 24 VDC filter fan (>= 25 CFM through the filter) + exhaust grille and filter mats (enclosure ventilation, 0052/0053)",
    "maker": "Pfannenberg / nVent / generic",
    "model": "filter fan kit 150 mm",
-   "qty": 1,
-   "usd": 60,
-   "line_usd": 60,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
-   "key": "supply_cord",
-   "category": "controls",
-   "description": "Supply cord: 10 AWG SOOW, 6 ft, 3-conductor (L1, L2, ground) + a NEMA L6-30P locking plug for the shop's 240 V single-phase 30 A L6-30R (0140; 0100's 10/4 + L15-30P was for 3-phase), strain-relief cord grip [5lb-low: 0096]",
-   "maker": "any (UL listed cord set)",
-   "model": "10/3 SOOW + L6-30P",
    "qty": 1,
    "usd": 60,
    "line_usd": 60,
@@ -530,6 +504,19 @@
    "verified": false
   },
   {
+   "key": "supply_cord",
+   "category": "controls",
+   "description": "Supply cord: 6 ft of UL-listed 10/3 SOOW 600 V (L1, L2, ground; NEC 400.5 30 A; ~0.68 in OD) with a UL-listed Hubbell HBL2621 NEMA L6-30P locking plug (cord range 0.36-0.93 in) for the shop's 240 V single-phase 30 A L6-30R, into the power box through a strain-relief cord grip (0140, 0145: $2.90/ft x 6 Home Depot Southwire by-the-foot + $29.50 Zoro HBL2621; a factory cord set with a pigtail end was not found in SOOW) [5lb-low: 0096]",
+   "maker": "Southwire / Hubbell",
+   "model": "Southwire 55809799 10/3 SOOW x 6 ft + Hubbell HBL2621 L6-30P",
+   "qty": 1,
+   "usd": 46.9,
+   "line_usd": 46.9,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "pe_bar",
    "category": "controls",
    "description": "Ground bar, bonding jumpers and star washers through the paint at each bonding point [5lb-low: 0096]",
@@ -543,14 +530,27 @@
    "verified": false
   },
   {
-   "key": "cooling_fan",
-   "category": "cooling",
-   "description": "Radial blower, 8 x 2.75 in wheel, arr. 4, 151-400 F build (heat slinger, motor out of the airstream), 1/2 hp 56-frame 230 V 3-ph TEFC on its own VFD: same motor and wheel as the exhaust blower (0035, 0037)",
-   "maker": "Cincinnati Fan",
-   "model": "PB-8 arr. 4, opposite hand (price: the PB-9 quote, PB-8 TBC)",
+   "key": "door_reed_switch",
+   "category": "controls",
+   "description": "Reed sensor, flange mount, IP67, -40 to +150 C, N.O., 20 AWG FEP leads: drop door closed (0088; 0156: drawn to its drawing) [5lb-low: drop door closed (0088): ZS-303 to the controller and, stacked on it (0152, FIRE-5), ZS-912, FC1's door proof (its pair in W-FIRE-2). 0145: the coded BNS 16-12ZR (and the compact BNS 260) are rejected: -25..+70 C at a 120 C spot on the faceplate, and 90 x 52 x 39 mm in a 9 mm gap; not priced]",
+   "maker": "Littelfuse",
+   "model": "Littelfuse 59135-1-T-05-A",
+   "qty": 2,
+   "usd": null,
+   "line_usd": 0.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "door_reed_magnet",
+   "category": "controls",
+   "description": "Reed actuator magnet for the drop door's reed switches, on the door lever's arm (0156) [5lb-low: one 57135 on the lever's arm works both reeds (0156)]",
+   "maker": "Littelfuse",
+   "model": "57135-000",
    "qty": 1,
-   "usd": 1050,
-   "line_usd": 1050,
+   "usd": null,
+   "line_usd": 0.0,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -558,9 +558,9 @@
   {
    "key": "agitator_motor",
    "category": "cooling",
-   "description": "120 V 40 W gearmotor ~12 rpm + shear pin (0053: was 180 W; torque check) [5lb-low: 220/230 V winding (0096) [datasheet, verify]]",
+   "description": "120 V 40 W gearmotor ~12 rpm (0053: was 180 W; torque check). No shear pin (0167): the made clamp hub's slip (~9-12 N m) and the motor's thermal protection are the accepted overload protection [5lb-low: 220/230 V winding (0096) [datasheet, verify]]",
    "maker": "Oriental Motor",
-   "model": "5IK40GN-CW2E + 5GN150KA",
+   "model": "5IK40GN-CW2E + 5GN150RH",
    "qty": 1,
    "usd": 250,
    "line_usd": 250,
@@ -595,19 +595,6 @@
    "verified": false
   },
   {
-   "key": "agitator_hub",
-   "category": "cooling",
-   "description": "304 flanged shaft collar, 16 mm bore (set-screw type), cross-drilled for the shear pin",
-   "maker": "Ruland or any",
-   "model": "16 mm flange-mount collar [datasheet, verify]",
-   "qty": 1,
-   "usd": 25,
-   "line_usd": 25,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
    "key": "mesh_basket",
    "category": "cooling",
    "description": "304 stainless mesh basket (strainer) in the plenum's outlet slot: catches fine chaff before the cooling blower (0071) [5lb-low: chaff basket in the plenum outlet (0071)]",
@@ -621,22 +608,9 @@
    "verified": false
   },
   {
-   "key": "hvac_boot",
-   "category": "cooling",
-   "description": "90 deg HVAC end boot, rectangular top to a 4 in round collar, galvanized (the cooling air peaks ~160 C for ~10 s): plenum slot to the cooling blower's inlet (0071) [5lb-low: stock boot instead of a made inlet box (0071)]",
-   "maker": "Imperial",
-   "model": "GV0651",
-   "qty": 1,
-   "usd": 21.99,
-   "line_usd": 21.99,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
    "key": "hose_clamp_64",
    "category": "cooling",
-   "description": "All-304 worm-drive hose clamp, SAE #64, 2-1/2 to 4-1/2 in, 1/2 in band: the inlet boot's 4 in collar on the cooling fan's inlet collar (0115) [5lb-low: the boot's collar on the fan's inlet (0115)]",
+   "description": "All-300-series stainless worm-drive hose clamp (0160: Ideal catalogue p.12 '300 stainless'; web page 301 band and housing, 305 screw), SAE #64, 2-1/2 to 4-1/2 in, 1/2 in band: the inlet box's 24 petals on the cooling fan's inlet collar (0115, 0167) [5lb-low: the inlet box's petals on the fan's inlet collar (0115, 0167)]",
    "maker": "Ideal Tridon",
    "model": "67004-0064 (SAE #64, 2-1/2 to 4-1/2 in, 1/2 in all-304 band; Waytek / Del City listings)",
    "qty": 1,
@@ -647,11 +621,37 @@
    "verified": false
   },
   {
+   "key": "cooling_fan",
+   "category": "cooling",
+   "description": "Radial blower, 8 x 2.75 in wheel, arr. 4, 151-400 F build (heat slinger, motor out of the airstream), 1/2 hp 56-frame 230 V 3-ph TEFC on its own VFD: same motor and wheel as the exhaust blower (0035, 0037)",
+   "maker": "Cincinnati Fan",
+   "model": "PB-8 arr. 4, opposite hand, 151-400 F",
+   "qty": 1,
+   "usd": null,
+   "line_usd": 0.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "agitator_shaft_stock",
+   "category": "cooling",
+   "description": "15 mm 304 shaft, h9 (0 / -0.043: never oversize for the gearhead's 15 H7 bore), bought cut to length with one 5 x 3 mm keyway 35 mm long at the gearhead end (COOL-11, 0156; 0157: Misumi keyways are 5-100 mm long, so not full length, and no filler strip)",
+   "maker": "Misumi",
+   "model": "SSFMKR15-L<len>-KA0-A35 (SUS304 h9 cold-drawn, straight with keyway; L from the build, see the part's stock note)",
+   "qty": 1,
+   "usd": null,
+   "line_usd": 0.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "drum_gearmotor",
    "category": "drive",
-   "description": "Worm gearbox NMRV040 30:1 + 0.25 kW IEC 71 3-ph motor",
+   "description": "Worm gearbox NMRV050 30:1 (25 mm H8 hollow output, 8 mm keyway) + 0.25 kW IEC 71 3-ph motor (0149: was NMRV040; same motor, the NMRV050 takes 71B14 at i=30)",
    "maker": "Motovario + NORD",
-   "model": "NMRV040 i=30 PAM 71B14 18 mm hollow + NORD 71 S/4 IEC B14 C105 (32010053)",
+   "model": "NMRV050 i=30 PAM 71B14 25 mm hollow + NORD 71 S/4 IEC B14 C105 (32010053)",
    "qty": 1,
    "usd": 550,
    "line_usd": 550,
@@ -673,17 +673,17 @@
    "verified": true
   },
   {
-   "key": "pillow_block",
+   "key": "glass_mica_pad",
    "category": "drive",
-   "description": "High-temp pillow block 1 in (392 F), behind heat break",
-   "maker": "AMI",
-   "model": "UCP205-16C4HR5",
-   "qty": 2,
-   "usd": 45,
-   "line_usd": 90,
+   "description": "1/4 in rigid mica insulating sheet, 10 x 12 in, 930 F continuous (bearing heat break pads cut from it)",
+   "maker": "McMaster-Carr",
+   "model": "8779K52 muscovite mica sheet 1/4 x 10 x 12 in",
+   "qty": 1,
+   "usd": 98.09,
+   "line_usd": 98.09,
    "stage": 1,
-   "status": "value",
-   "verified": true
+   "status": "base",
+   "verified": false
   },
   {
    "key": "pedestal_stock",
@@ -712,19 +712,6 @@
    "verified": false
   },
   {
-   "key": "glass_mica_pad",
-   "category": "drive",
-   "description": "1/4 in glass-mica insulating sheet (bearing heat break)",
-   "maker": "any",
-   "model": "glass-mica 1/4 in",
-   "qty": 1,
-   "usd": 30,
-   "line_usd": 30,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
    "key": "crank",
    "category": "drive",
    "description": "Hand crank for the drum in a power cut: laser-cut 1/4 in steel arm, bought revolving handle, socket on the motor's second shaft end; stowed on a keyed safety switch (ZSC-911) [5lb-low: 0130]",
@@ -738,56 +725,30 @@
    "verified": false
   },
   {
-   "key": "drum_collar",
-   "category": "drum",
-   "description": "Mountable two-piece clamp collar, 1 in bore, 303 stainless: the drum hub (0046) [5lb-low: the drum hub + the centre blades' two spiders (0080)]",
-   "maker": "Ruland",
-   "model": "OF-SP-16-SS",
-   "qty": 3,
-   "usd": 45.35,
-   "line_usd": 136.05,
+   "key": "pillow_block",
+   "category": "drive",
+   "description": "High-temp pillow block 25 mm (392 F), behind heat break (0149: metric for the 25 mm keyed shaft; same P205 housing; not priced: no listing for the 25 mm C4HR5 found; the 1 in -16C4HR5 was $45)",
+   "maker": "AMI",
+   "model": "UCP205C4HR5",
+   "qty": 2,
+   "usd": null,
+   "line_usd": 0.0,
    "stage": 1,
-   "status": "base",
+   "status": "value",
    "verified": true
   },
   {
-   "key": "housing_rod_kit",
+   "key": "drum_collar",
    "category": "drum",
-   "description": "Housing rods: M6 A2 rod, coupling nuts, 70 stainless disc springs, spacers, graphite sheet [5lb-low: the bolted drum housing; price [assumed] (0083)]",
-   "maker": "any",
-   "model": "M6 DIN 976 / DIN 6334 / DIN 2093 12.5 x 6.2 x 0.7",
-   "qty": 1,
-   "usd": 110,
-   "line_usd": 110,
+   "description": "Two-piece clamp collar, 25 mm bore, 316 stainless with 316 screws: the gearbox's two, outside the housing at ~23 C (0149, 0153: nothing used the OF-MSP's flats; 0155: the bean chamber's three are made, Ruland rates this one -40..176 C) [5lb-low: the gearbox's two (0149; 0153: MSP-25-ST); 0155: the bean chamber's three are made (Ruland rates the MSP-25-ST to 176 C, the drum runs ~222 C)]",
+   "maker": "Ruland",
+   "model": "MSP-25-ST",
+   "qty": 2,
+   "usd": 129.52,
+   "line_usd": 259.04,
    "stage": 1,
    "status": "base",
-   "verified": false
-  },
-  {
-   "key": "drum_shaft_stock",
-   "category": "drum",
-   "description": "1 in 304 precision-ground shafting (h6), 18 in length, cut to size (0046) [5lb-low: 24 in length: the shaft runs on into the drum (0080) [assumed]]",
-   "maker": "any",
-   "model": "1 in 304 precision shaft",
-   "qty": 1,
-   "usd": 60.0,
-   "line_usd": 60.0,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
-   "key": "shaft_seal_kit",
-   "category": "drum",
-   "description": "Rear shaft face seal: graphite sheet washer, 304 machinery bushing 1 x 1-1/2 in 10 ga, 1 in stainless wave spring, Ruland SP-16-SS collar (0054)",
-   "maker": "McMaster / Ruland",
-   "model": "stock items",
-   "qty": 1,
-   "usd": 45,
-   "line_usd": 45,
-   "stage": 1,
-   "status": "base",
-   "verified": false
+   "verified": true
   },
   {
    "key": "perf_sheet",
@@ -803,14 +764,79 @@
    "verified": false
   },
   {
+   "key": "shaft_seal_kit",
+   "category": "drum",
+   "description": "Rear shaft face seal: graphite sheet washer, 1 in 17-7 PH wave spring, Ruland MSP-25-SS collar; the running ring is laser cut (0054, 0149, 0161)",
+   "maker": "McMaster-Carr",
+   "model": "95715K112 graphite sheet 6 x 6 x 1/16 in ($26.10) + 3741N297 wave spring ($5.64)",
+   "qty": 1,
+   "usd": 31.74,
+   "line_usd": 31.74,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "drum_shaft_stock",
+   "category": "drum",
+   "description": "25 mm 304 fully keyed rotary shaft (keyway 8 x 4 mm, full length; dia -0.0635/0 mm, straight 0.33 mm per 300 mm), 1000 mm, saw-cut to size: no turning (0149; 304 not 303 - it runs through the bean chamber; was 1 in 304 ground stock turned and keyseated, 0078) [5lb-low: one 1000 mm bar (400 mm is too short for the 561 mm cut): the shaft runs on into the drum (0080) and through the gearbox (0149)]",
+   "maker": "McMaster-Carr",
+   "model": "7398K226",
+   "qty": 1,
+   "usd": null,
+   "line_usd": 0.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "rope_seal",
    "category": "drum",
-   "description": "Braided PTFE packing 3/8 in square, FDA 21 CFR 177.1550, 550 F (288 C), for the drum's rear seal: it touches the drum shell the beans ride in (0106, NSF/ANSI 4 4.1: was Palmetto 1382 graphite/PTFE, which has no food-contact documentation)",
+   "description": "Braided PTFE-fibre packing 3/8 in square, 500 F (260 C), 10 ft, for the drum's rear seal: it touches the drum shell the beans ride in (0106, NSF/ANSI 4 4.1: was Palmetto 1382 graphite/PTFE, which has no food-contact documentation). 0161: 0106's 9441K15 is McMaster's 3/32 in wide packing, not 3/8 in square; its FDA 21 CFR 177.1550 note was that line's. 0163: 9469K105 (McMaster's 'Chemical-Resistant Packing Seals') carries no FDA or food note and names no lubricant; 94695K89 ('Food and Beverage Chemical-Resistant Packing Seals': FDA-listed PTFE, mineral-oil lubricated, 21 CFR 177.1550) is the same 3/8 in square at -400..500 F",
    "maker": "McMaster-Carr",
-   "model": "9441K15",
+   "model": "94695K89 (3/8 in square, 10 ft)",
    "qty": 1,
-   "usd": 45,
-   "line_usd": 45,
+   "usd": null,
+   "line_usd": 0.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "housing_rod_kit",
+   "category": "drum",
+   "description": "Housing rods (0162: each item named): 5 rods saw-cut from 2 x McMaster 94185A155 (316 M6 x 1 threaded rod, 1 m, class 6g); 5 x McMaster 93590A106 DIN 6334 M6 coupling nut (18 long, 10 AF); 70 x McMaster 96475K221 17-7 PH disc spring 12.5 x 6.2 x 0.7, free height 1.0; 10 x RAF 1225-25-SS 304 round spacer 1/2 in OD x 0.252 in ID x 3/4 in (DigiKey / IBS listings); M6 x 12 ISO 10642 screws, washers and lock nuts from the fastener line. Not priced (McMaster pages show no price; RAF ~$3.73 each at 10) [5lb-low: the bolted drum housing; not priced (0083, 0162)]",
+   "maker": "McMaster-Carr / RAF Electronic Hardware",
+   "model": "94185A155 + 93590A106 + 96475K221 + 1225-25-SS",
+   "qty": 1,
+   "usd": null,
+   "line_usd": 0.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "graphite_sheet",
+   "category": "drum",
+   "description": "Flexible graphite sheet 1/16 in, 39 x 39 in, no insert, -400..850 F, 2,000 psi: the housing's two shell gaskets (rings ~16 in across: a 24 in sheet takes one) and the sight glass's two washers, cut in the shop (0162: were on the rod kit's line)",
+   "maker": "McMaster-Carr",
+   "model": "95715K82",
+   "qty": 1,
+   "usd": null,
+   "line_usd": 0.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "gas_qd_hose",
+   "category": "gas",
+   "description": "Gas connector kit, 48 in: BJ hose 1/2 in ID / 5/8 in OD (304 tube and braid, yellow PVC coat), brass quick disconnect, full-port valve (building side), elbow, restraining cable; max 1/2 psi; certified ANSI Z21.69 / CSA 6.16 (connector), Z21.41 / CSA 6.9 (QD), Z21.15 / CSA 9.1 (valve); 106,000 BTU/h at 0.5 in WC (48 in, 1/2 in)",
+   "maker": "Fisher Manufacturing",
+   "model": "75498",
+   "qty": 1,
+   "usd": 377.0,
+   "line_usd": 377.0,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -827,19 +853,6 @@
    "stage": 1,
    "status": "base",
    "verified": true
-  },
-  {
-   "key": "gas_qd_hose",
-   "category": "gas",
-   "description": "Quick-disconnect gas hose, 48 in",
-   "maker": "Dormont",
-   "model": "1650KITCF48",
-   "qty": 1,
-   "usd": 120,
-   "line_usd": 120,
-   "stage": 1,
-   "status": "base",
-   "verified": false
   },
   {
    "key": "gas_fittings",
@@ -920,19 +933,6 @@
    "verified": false
   },
   {
-   "key": "sight_glass",
-   "category": "hardware",
-   "description": "Roaster sight-glass disc (in our 304 bezel)",
-   "maker": "McMaster-Carr",
-   "model": "8477K78 borosilicate 2-1/2 in (faceplate) + 84815K41 glass-ceramic (oven port)",
-   "qty": 2,
-   "usd": 40,
-   "line_usd": 80,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
    "key": "anti_seize",
    "category": "hardware",
    "description": "Food-grade anti-seize, NSF H1",
@@ -959,6 +959,19 @@
    "verified": false
   },
   {
+   "key": "sight_glass",
+   "category": "hardware",
+   "description": "Roaster sight glasses in our 304 bezels (0160: the faceplate's 2.500 x 1/8 in borosilicate disc, 445 F, $17.00; the oven port's 2 x 2 x 0.197 in glass-ceramic square, 1,255 F, $9.08; mcmaster.com)",
+   "maker": "McMaster-Carr",
+   "model": "8477K54 borosilicate disc 2-1/2 x 1/8 in (faceplate) + 84815K41 glass-ceramic square (oven port)",
+   "qty": 2,
+   "usd": 13.04,
+   "line_usd": 26.08,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "sealant_nsf51",
    "category": "hardware",
    "description": "High-temperature RTV silicone listed to NSF/ANSI 51 (500 F per the NSF listing), for food-zone seams narrower than 1/8 in (NSF/ANSI 4 5.4.4): the tray's and plenum's seam butt lines (0111), the paddle posts' twisted tabs in the ribbons, the spout's rivets (0106)",
@@ -974,12 +987,38 @@
   {
    "key": "pem_fh4_m5",
    "category": "hardware",
-   "description": "Flush-head self-clinching stud M5 x 12, 400-series stainless (for stainless sheet, >= 1.0 mm), head 8.0 x 1.0 mm, mounting hole 5.4 mm: the exhaust duct's studs in the stem's back wall (0109), and the loop clamps on the housing, faceplate and oven sheet (0121); pressed in our shop (arbor press)",
+   "description": "Flush-head self-clinching stud M5 x 12, 400-series stainless (for stainless sheet, >= 1.0 mm), head 8.0 x 1.0 mm, mounting hole 5.4 mm: the exhaust duct's studs in the stem's back wall (0109), and the loop clamps on the housing, faceplate and oven sheet (0121); pressed in our shop (arbor press); 0160: PEM Bulletin FH p. FH-6 confirms H 6.5, hole 5.0 +0.08, sheet 1.0-2.4, edge 7.2 (the hopper chute's six are FH4-M5-10); $0.18 (Bossard listing)",
    "maker": "PennEngineering (PEM)",
-   "model": "FH4-M5-12 [datasheet, verify]",
+   "model": "FH4-M5-12",
    "qty": 6,
-   "usd": 0.6,
-   "line_usd": 3.6,
+   "usd": 0.18,
+   "line_usd": 1.08,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "pem_fhp_m5",
+   "category": "hardware",
+   "description": "Flush-head self-clinching stud M5 x 12 / x 10, A286 stainless: the FH4's geometry (PEM Bulletin FH p. FH-6 tables FH4 and FHP together: head H 6.5, hole 5.0 +0.08, sheet 1.0-2.4, edge 7.2), for the studs whose heads hot gas touches: the exhaust duct's, the hopper's and the hopper chute's in the stem (0162; CLAUDE.md: stainless where hot gas touches, and the FH4 is 400-series); not priced (no FHP-M5 listing found)",
+   "maker": "PennEngineering (PEM)",
+   "model": "FHP-M5-12 / FHP-M5-10",
+   "qty": 16,
+   "usd": null,
+   "line_usd": 0.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "key_spacer",
+   "category": "hardware",
+   "description": "Unthreaded round spacer, stainless, 8 mm OD x 5.3 mm ID x 16 mm (M5): three on each of the firebrick door switch key bracket's screws (0152, 0164). Not priced in USD (DigiKey 1772-3861-ND lists it in EUR)",
+   "maker": "RAF Electronic Hardware",
+   "model": "M0605-5-SS",
+   "qty": 6,
+   "usd": null,
+   "line_usd": 0.0,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1024,6 +1063,19 @@
    "verified": false
   },
   {
+   "key": "ceramic_standoff",
+   "category": "heat",
+   "description": "Electrical-insulating female threaded standoff, high-temperature grade L5 ceramic, glazed: 1.250 in OD x 2.000 in, 1/4-20 tapped 0.625 in deep both ends, 1,700 F (0162: no metric ceramic standoff with a published drawing; the sub-plate's screws and the oven posts' rods are 1/4-20)",
+   "maker": "McMaster-Carr",
+   "model": "94335A332",
+   "qty": 4,
+   "usd": 16.23,
+   "line_usd": 64.92,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "burner_inshot",
    "category": "heat",
    "description": "Inshot burner, 4.5 in, 1.538 in square stamped aluminized C1008, carry-over flaps, 0.5 in orifice cap; <= 15,000 BTU/h each (we fire 13,000; 3 fitted + 1 spare)",
@@ -1032,32 +1084,6 @@
    "qty": 4,
    "usd": 15,
    "line_usd": 60,
-   "stage": 1,
-   "status": "base",
-   "verified": true
-  },
-  {
-   "key": "ceramic_standoff",
-   "category": "heat",
-   "description": "Steatite ceramic standoff 30 mm OD x 2 in, M8 female both ends",
-   "maker": "generic",
-   "model": "steatite standoff M8",
-   "qty": 6,
-   "usd": 8,
-   "line_usd": 48,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
-   "key": "igniter_flame_rod",
-   "category": "heat",
-   "description": "Single-rod spark electrode (sparks to the burner, 0.125 in gap) + remote flame sense rod for the Fenwal 35-60 remote-sense control; CSA certified, alumina insulators, rods to 1190 C (Fenwal F-22-100)",
-   "maker": "Fenwal",
-   "model": "22-100001-062 + 22-100001-080",
-   "qty": 1,
-   "usd": 40,
-   "line_usd": 40,
    "stage": 1,
    "status": "base",
    "verified": true
@@ -1076,6 +1102,19 @@
    "verified": false
   },
   {
+   "key": "igniter_flame_rod",
+   "category": "heat",
+   "description": "Single-rod spark electrode (sparks to the burner, 0.125 in gap) + remote flame sense rod for the Fenwal 35-60 remote-sense control; CSA certified, alumina insulators, rods to 1190 C (Fenwal F-22-100)",
+   "maker": "Fenwal",
+   "model": "2 x 22-100001-062 (0161: was + 22-100001-080, which has no published drawing; F-22-100 gives the -062 as the remote flame-sense rod too)",
+   "qty": 2,
+   "usd": null,
+   "line_usd": 0.0,
+   "stage": 1,
+   "status": "base",
+   "verified": true
+  },
+  {
    "key": "caster",
    "category": "mobility",
    "description": "5 x 2 in total-lock plate caster, polyurethane on polypropylene core, ball bearing, 660 lb, ~6-1/2 in high, 4 x 4-1/2 in plate, slots 2-5/8 x 3-5/8 in. NSF/ANSI 2 (NSF/ANSI 4 5.22): the Pegasus P21 series is listed as a whole (model P21(1)(2)-(3)...) on listings.nsf.org, checked 2026-12-22. The P12S (0106) is not: only special -CF-001 builds are (0107)",
@@ -1091,51 +1130,12 @@
   {
    "key": "fire_limit",
    "category": "safety",
-   "description": "FM 3545 thermocouple limit (the TSH-401/404/407 family), latching, sensor-break output: the two fire limits TSH-901 / TSH-902 [5lb-low: 0129]",
+   "description": "FM 3545 thermocouple limit (the TSH-401/404/407 model), latching, 24 VDC from the fire UPS, set point password-locked, output 2 the limit relay to FC1, output 1 (form C) its sensor-break warning: the two fire limits TSH-901 / TSH-902 [5lb-low: 0129]",
    "maker": "Watlow",
-   "model": "LVG6LU00001000A",
+   "model": "PM3L3EJ-AAAAGWP (PM LEGACY limit, 1/32 DIN, 20-28 VAC / 12-40 VDC)",
    "qty": 2,
-   "usd": 422,
-   "line_usd": 844,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
-   "key": "exhaust_limit",
-   "category": "safety",
-   "description": "Exhaust high limit, manual reset, own sensor, about 270 C [5lb-low: FM 3545 limit, own Type K, set 520 F (0096)]",
-   "maker": "TBD",
-   "model": "Watlow LVG6LU00001000A + Type K (0102: FM23FPUS0027)",
-   "qty": 1,
-   "usd": 422.0,
-   "line_usd": 422.0,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
-   "key": "high_limit",
-   "category": "safety",
-   "description": "FM 3545 thermocouple limit + dedicated Type K (oven/inlet) [5lb-low: FM 3545, cULus, 100-240 VAC from L1-L2, Type K to 2372 F, latching (0096)]",
-   "maker": "Watlow / Love / West",
-   "model": "Watlow LVG6LU00001000A + Type K (0102: FM23FPUS0027)",
-   "qty": 1,
-   "usd": 422.0,
-   "line_usd": 422.0,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
-   "key": "fan_inlet_trip",
-   "category": "safety",
-   "description": "Manual-reset capillary safety limit (STB), set 175-180 C, + thermowell [5lb-low: a third FM limit with its own Type K instead of a capillary STB (no UL 350 F STB on a US shelf) (0096)]",
-   "maker": "Jumo / E.G.O. / IMIT",
-   "model": "Watlow LVG6LU00001000A + Type K (0102: FM23FPUS0027)",
-   "qty": 1,
-   "usd": 422.0,
-   "line_usd": 422.0,
+   "usd": 386,
+   "line_usd": 772,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1167,14 +1167,53 @@
    "verified": false
   },
   {
+   "key": "exhaust_limit",
+   "category": "safety",
+   "description": "Exhaust high limit, manual reset, own sensor, about 270 C [5lb-low: FM 3545 limit, own Type K, set 520 F (0096); 0157: the PM3 in the control box's door, 24 VAC from T1]",
+   "maker": "Watlow",
+   "model": "Watlow PM3L3EJ-AAAAGWP + Type K",
+   "qty": 1,
+   "usd": 386.0,
+   "line_usd": 386.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "high_limit",
+   "category": "safety",
+   "description": "FM 3545 thermocouple limit + dedicated Type K (oven/inlet) [5lb-low: FM 3545, cULus Listed E185611, 24 VAC from T1 (Class 2), Type K, latching, set point password-locked; in the control box's door (0096; 0157: the LV is 24 VAC DIN-rail with no set-point lock); Instrumart configured price 2026-12-26]",
+   "maker": "Watlow",
+   "model": "Watlow PM3L3EJ-AAAAGWP + Type K",
+   "qty": 1,
+   "usd": 386.0,
+   "line_usd": 386.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "fan_inlet_trip",
+   "category": "safety",
+   "description": "Fan-inlet limit: an FM 3545 thermocouple limit with its own Type K (0096: no UL 350 F capillary STB on a US shelf), latching, in the control box's door [5lb-low: a third FM limit with its own Type K instead of a capillary STB (no UL 350 F STB on a US shelf) (0096); 0157: the PM3 in the control box's door, 24 VAC from T1]",
+   "maker": "Watlow",
+   "model": "Watlow PM3L3EJ-AAAAGWP + Type K",
+   "qty": 1,
+   "usd": 386.0,
+   "line_usd": 386.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "gas_pressure_switch",
    "category": "safety",
    "description": "Gas pressure switch for propane and natural gas, manual reset (one low, one high) [5lb-low: UL 353, FM, CSA, manual reset, 1-20 in WC (NG and LP); silver contacts: they switch the limits relay's coil (gold is limited to 20 mA) (0102)]",
-   "maker": "Honeywell",
+   "maker": "Karl Dungs",
    "model": "Dungs GML-A4-4-4 #266945 (low) + GMH-A4-4-4 #266927 (high), 24 V lamps 244157",
    "qty": 2,
-   "usd": 165.0,
-   "line_usd": 330.0,
+   "usd": 166.0,
+   "line_usd": 332.0,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1191,6 +1230,19 @@
    "stage": 1,
    "status": "base",
    "verified": true
+  },
+  {
+   "key": "fire_battery",
+   "category": "safety",
+   "description": "24 VDC VRLA battery module 7 Ah for the TRIO UPS, strapped down in its own box on the -Y deck rail (0158: off the mast, FIRE-4) [5lb-low: 0129]",
+   "maker": "Phoenix Contact",
+   "model": "TRIO-BAT/PB/24DC/7AH (1384031)",
+   "qty": 1,
+   "usd": 260.39,
+   "line_usd": 260.39,
+   "stage": 1,
+   "status": "base",
+   "verified": false
   },
   {
    "key": "backflow_rp",
@@ -1221,25 +1273,12 @@
   {
    "key": "door_switch",
    "category": "safety",
-   "description": "Safety door switch (firebrick door) [5lb-low: brick door + faceplate (0085) + crank holder (0130)]",
+   "description": "Safety door switch (firebrick door, faceplate, crank holder): Omron D4NS 1-conduit, 1/2-14 NPT, + operation key (0164: the D4DS-K2 bent key at the door and the faceplate, both entering square to their brackets) [5lb-low: brick door + faceplate (0085) + crank holder (0130)]",
    "maker": "Omron",
-   "model": "D4NS-3BF + D4DS-K1 key",
+   "model": "D4NS-4BF + D4DS-K2 key (0164: was D4NS-3BF + D4DS-K1)",
    "qty": 3,
    "usd": 80,
    "line_usd": 240,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
-   "key": "fire_battery",
-   "category": "safety",
-   "description": "24 VDC VRLA battery module 4 Ah for the TRIO UPS [5lb-low: 0129]",
-   "maker": "Phoenix Contact",
-   "model": "TRIO-BAT/PB/24DC/4AH (1394730)",
-   "qty": 1,
-   "usd": 210,
-   "line_usd": 210,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1273,8 +1312,8 @@
   {
    "key": "airflow_switch",
    "category": "safety",
-   "description": "Air-proving switch on the oven-box tap (box depression vs. room), 0.07-0.15 in WC, set 0.075 in WC falling (0010) [5lb-low: UL 353 / CSA / FM; across the cyclone (0.25 in WC falling); 140 F limit: mounted cool on stainless sensing tubes (0102)]",
-   "maker": "Dwyer",
+   "description": "Air-proving switch across the cyclone, 0.25 in WC falling (0102; 0010's Dwyer 1910-00 on the oven-box tap is superseded) [5lb-low: UL 353 / CSA / FM; across the cyclone (0.25 in WC falling); 140 F limit: mounted cool on stainless sensing tubes (0102)]",
+   "maker": "Karl Dungs",
    "model": "Dungs AA-A2-4-2 #266910",
    "qty": 1,
    "usd": 120.0,
@@ -1286,9 +1325,9 @@
   {
    "key": "fire_horn",
    "category": "safety",
-   "description": "24 VDC beacon with an audible element for the fire alarm (XA-907) [5lb-low: 0129]",
+   "description": "24 VDC beacon with an audible element for the fire alarm (XA-907): 1-colour red, sealed omnidirectional pulsed audible, IP67, 12-30 VDC, M12 4-pin [5lb-low: 0129]",
    "maker": "Banner",
-   "model": "TL50 tower light with audible (model TBC, FIRE-2)",
+   "model": "TL50BLR1AOS3 (0156: was 'TL50 with audible, model TBC')",
    "qty": 1,
    "usd": 120,
    "line_usd": 120,
@@ -1297,40 +1336,14 @@
    "verified": false
   },
   {
-   "key": "drain_fittings",
+   "key": "fire_box",
    "category": "safety",
-   "description": "Drain: 1/2 in 316 bulkhead union (rear bulkhead) + 1/2 in x 0.035 in 304 tube + a bulkhead male connector into the pot [5lb-low: 0130]",
-   "maker": "Swagelok",
-   "model": "SS-810-61 + SS-T8-S-035 + SS-810-1-8",
-   "qty": 1,
-   "usd": 120,
+   "description": "Fire box: shop-made 14 ga steel box like the control box (0104), FC1, UPS, battery, the two fire limits, fuse and terminals; FIRE button, key and beacon on its door [5lb-low: 0129; 0158: + the battery's own box on the -Y deck rail (FIRE-4)]",
+   "maker": "shop",
+   "model": "custom DXF",
+   "qty": 2,
+   "usd": 60,
    "line_usd": 120,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
-   "key": "quench_hose",
-   "category": "safety",
-   "description": "1/4 in braided 304 hose, 24 in, with a 1/4 in quick-connect pair: valve block to the faceplate (the faceplate comes off by hand) [5lb-low: 0130]",
-   "maker": "Swagelok",
-   "model": "SS-4BHT-24 + SS-QC4-B-400 + SS-QC4-S-400",
-   "qty": 1,
-   "usd": 110,
-   "line_usd": 110,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
-   "key": "drain_pot",
-   "category": "safety",
-   "description": "Catch pot: 3 in 304 tri-clamp spool 12 in + 2 blank end caps (top one tapped 1/2 in NPT) + 2 clamps + EPDM gaskets; a 1/4 in ball valve in the bottom cap to empty it [5lb-low: 0130]",
-   "maker": "any",
-   "model": "3 in TC spool 12 in + caps",
-   "qty": 1,
-   "usd": 110,
-   "line_usd": 110,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1338,8 +1351,8 @@
   {
    "key": "operator_station",
    "category": "safety",
-   "description": "3-hole 22 mm pushbutton enclosure for the e-stop and two resets [5lb-low: e-stop below + two blue resets (0086, 0096)]",
-   "maker": "TBD",
+   "description": "4-hole 22 mm surface box for the e-stop, a blank and two resets (0163: the M22-I3's 33 mm pitch can't take the 40 mm e-stop beside a 29.7 mm bezel; the blank leaves 66 mm) [5lb-low: e-stop below + two blue resets (0086, 0096)]",
+   "maker": "Eaton",
    "model": "Eaton M22-I3 + 2 x M22-D-B/M22-A/M22-K10",
    "qty": 1,
    "usd": 70.0,
@@ -1353,20 +1366,7 @@
    "category": "safety",
    "description": "FIRE button: 22 mm yellow mushroom, guard ring, 1 NO + 1 NC (two channels), legend FIRE - QUENCH; unlike the red-on-yellow e-stop (IEC 60204-1: yellow = abnormal condition, intervene) [5lb-low: 0129]",
    "maker": "Eaton",
-   "model": "M22-DP-Y + M22-XGPV + M22-A + M22-K10 + M22-K01 (UL E29184)",
-   "qty": 1,
-   "usd": 60,
-   "line_usd": 60,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
-   "key": "fire_box",
-   "category": "safety",
-   "description": "Fire box: shop-made 14 ga steel box like the control box (0104), FC1, UPS, battery, the two fire limits, fuse and terminals; FIRE button, key and beacon on its door [5lb-low: 0129]",
-   "maker": "shop",
-   "model": "custom DXF",
+   "model": "M22-DP-Y + M22-A + M22-K10 + M22-K01 (UL E29184); 0163: guard made (laser-cut, bolted), Eaton lists the M22-XGPV for its e-stop heads only",
    "qty": 1,
    "usd": 60,
    "line_usd": 60,
@@ -1394,8 +1394,8 @@
    "maker": "IDEC",
    "model": "IDEC XW1E-BV413M-R",
    "qty": 1,
-   "usd": 50,
-   "line_usd": 50,
+   "usd": 42.67,
+   "line_usd": 42.67,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1427,19 +1427,6 @@
    "verified": false
   },
   {
-   "key": "quench_port",
-   "category": "safety",
-   "description": "Water quench port: 1/4 in NPT 304 bulkhead + ball valve + sprayer quick-connect (0040) [5lb-low: the faceplate bulkhead now carries the nozzle and the hose's quick-connect (0130)]",
-   "maker": "any",
-   "model": "1/4 NPT 304",
-   "qty": 1,
-   "usd": 35,
-   "line_usd": 35,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
    "key": "water_hose",
    "category": "safety",
    "description": "1/2 in braided stainless water hose, 6 ft, the RP to the machine's inlet [5lb-low: 0130]",
@@ -1453,19 +1440,6 @@
    "verified": false
   },
   {
-   "key": "rollout_switch",
-   "category": "safety",
-   "description": "Manual-reset flame rollout switch (furnace type), over the secondary-air slot [5lb-low: 300 F manual reset, UL (0096)]",
-   "maker": "White-Rodgers",
-   "model": "Therm-O-Disc 36TX16 #611870 (alt. Supco SRL300)",
-   "qty": 1,
-   "usd": 25.0,
-   "line_usd": 25.0,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
    "key": "quench_nozzle",
    "category": "safety",
    "description": "Full-cone spray nozzle 1/4 in NPT male, 303 SS, 0.28 gpm at 40 psi, 65 deg [5lb-low: 0130]",
@@ -1474,6 +1448,71 @@
    "qty": 1,
    "usd": 25,
    "line_usd": 25,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "rollout_switch",
+   "category": "safety",
+   "description": "Manual-reset flame rollout switch (furnace type), over the secondary-air slot [5lb-low: 300 F manual reset, UL (0096); 0161: the White-Rodgers 3L12-300 the model is drawn to is this Therm-O-Disc 36TX16 #611870 (3L12 sheet); Zoro $7.49]",
+   "maker": "White-Rodgers",
+   "model": "White-Rodgers 3L12-300 (Therm-O-Disc 36TX16 #611870)",
+   "qty": 1,
+   "usd": 7.49,
+   "line_usd": 7.49,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "quench_port",
+   "category": "safety",
+   "description": "Water quench port: 1/4 in 316 bulkhead female connector through the faceplate (the nozzle's elbow in its FNPT inside), a 1/4 in tube stub, a QC4 full-flow quick-connect body for the hose's stem (0040, 0165) [5lb-low: the faceplate bulkhead now carries the nozzle and the hose's quick-connect (0130); 0165: Swagelok SS-400-71-4 + QC4 body, not priced]",
+   "maker": "Swagelok",
+   "model": "SS-400-71-4 + SS-T4-S-035 (33.6 mm cut) + SS-QC4-B-400",
+   "qty": 1,
+   "usd": null,
+   "line_usd": 0.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "quench_hose",
+   "category": "safety",
+   "description": "1/4 in PTFE hose, 304 braid, 38 in, tube-adapter ends: tee 2 (a male elbow) to the faceplate's quick-connect (its SESO stem on the hose; the faceplate comes off by hand) (0130, 0165) [5lb-low: 0130]",
+   "maker": "Swagelok",
+   "model": "SS-4BHT-36 + SS-QC4-S-400 + SS-400-2-4",
+   "qty": 1,
+   "usd": null,
+   "line_usd": 0.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "drain_fittings",
+   "category": "safety",
+   "description": "Drain: a 1/2 in 316 bulkhead female connector in the drain box's back wall (0165: the box takes the floor water through a slot in the rear bulkhead) + 1/2 in x 0.035 in 304 tube + a male connector into the pot [5lb-low: 0130]",
+   "maker": "Swagelok",
+   "model": "SS-810-71-8 + SS-T8-S-035 + SS-810-1-8",
+   "qty": 1,
+   "usd": null,
+   "line_usd": 0.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "drain_pot",
+   "category": "safety",
+   "description": "Catch pot: 3 in 304 quick-clamp spool 12 in + two 3 in thermometer caps (3/4 NPT through) with hex bushings (to 1/2 NPT on top for the tube's connector, to 1/4 NPT below for the valve) + 2 clamps + EPDM gaskets; a 1/4 in 316 ball valve on a close nipple to empty it; hung on 2 loop clamps. 0163: neither Glacier Tanks (0161) nor McMaster (0160) lists a 3 in cap with a 1/2 NPT port. 0166: Dixon's 1/2 and 1/4 NPT taps (-R30050 $290.81, -R30025 no listing) are 'call Dixon' specials (DPL426 p.622); the stocked 3/4 NPT -R300 plus a McMaster bushing does the same; the Apollo 76F-101-01 valve is discontinued (its 76-101-01A sibling too) [5lb-low: 0130]",
+   "maker": "McMaster-Carr + Dixon",
+   "model": "4322K34 spool 12 in (not priced) + 2 x Dixon B23BMP-R300 cap ($59.71, Cooney Brothers) + McMaster 4464K271 (3/4 x 1/2) and 4464K268 (3/4 x 1/4) 304 hex bushings (not priced: McMaster shows no price) + 2 x 4322K155 clamp ($20.03) + 2 x 1100N17 gasket ($2.54) + 2 x 3225T57 loop clamp ($3.27) + McMaster 46325K26 1/4 in 316 ball valve ($37.77) + 1/4 in 304 close nipple",
+   "qty": 1,
+   "usd": null,
+   "line_usd": 0.0,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1507,12 +1546,12 @@
   {
    "key": "sensor_port",
    "category": "sensors",
-   "description": "1/2 in NPT 304 weldless bulkhead + cap, PTFE gasket: the exhaust humidity port",
-   "maker": "any",
-   "model": "TBD",
+   "description": "1/2 in NPT 304 weldless bulkhead (1-1/2 in hex, 7/8 in hole, two silicone O-rings, lock nut) + a 1/2 NPT plug: the exhaust humidity port (0161: no PTFE-gasketed one is listed)",
+   "maker": "Brewers Hardware",
+   "model": "WLFM12F12",
    "qty": 1,
-   "usd": 25,
-   "line_usd": 25,
+   "usd": 28.0,
+   "line_usd": 28.0,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1523,9 +1562,9 @@
    "description": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
    "maker": "SendCutSend / OSH Cut",
    "model": "custom DXF",
-   "qty": 33,
+   "qty": 35,
    "usd": 3.0,
-   "line_usd": 99.0,
+   "line_usd": 105.0,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1583,14 +1622,14 @@
    "verified": false
   },
   {
-   "key": "cable_sihf",
+   "key": "cable_tc",
    "category": "wiring",
-   "description": "Silicone control cable, Cu-braid shield, 180 C, 4 x 0.75 mm2 (signals, 24 V)",
-   "maker": "Lapp",
-   "model": "\u00d6LFLEX HEAT 180 C SiHF 4G0.75 (PN TBC)",
-   "qty": 75,
-   "usd": 3.0,
-   "line_usd": 225.0,
+   "description": "Type K thermocouple-grade wire 20 AWG duplex, glass braid + stainless overbraid, 482 C, as the extension (0127: Omega's glass-braid extension grade EXGG-K stops at 16 AWG); 0160: 2.3 x 3.0 mm flat, 14 lb / 1000 ft (Omega XC_K_TC_WIRE sheet p.1); $570.75 / 200 ft (zotsupply.com listing)",
+   "maker": "Omega",
+   "model": "GG-K-20-SB",
+   "qty": 90,
+   "usd": 2.85,
+   "line_usd": 256.5,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1622,19 +1661,6 @@
    "verified": false
   },
   {
-   "key": "cable_tc",
-   "category": "wiring",
-   "description": "Type K thermocouple-grade wire 20 AWG duplex, glass braid + stainless overbraid, 482 C, as the extension (0127: Omega's glass-braid extension grade EXGG-K stops at 16 AWG; its overbraided OD is not published)",
-   "maker": "Omega",
-   "model": "GG-K-20-SB",
-   "qty": 90,
-   "usd": 1.6,
-   "line_usd": 144.0,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
    "key": "cable_mgt",
    "category": "wiring",
    "description": "MGT 450 C 18 AWG leads in 304 braided sleeve (burner-zone and hot-side 24 V)",
@@ -1648,14 +1674,14 @@
    "verified": false
   },
   {
-   "key": "cable_vfd",
+   "key": "cable_ptfe5",
    "category": "wiring",
-   "description": "Shielded silicone cable 4G1.5 mm2, Cu braid, 180 C, as VFD motor cable (runs within 6 in of the 170 C cooling plenum; a 90 C VFD cable would not)",
+   "description": "PTFE control cable 5G1.5 mm2, -190..+260 C, unshielded: JB-1's field I/O home run past the cyclone (0139); 0145: + W-FIRE-2, JB-1 -> fire box (XV-904 + the door proof)",
    "maker": "Lapp",
-   "model": "\u00d6LFLEX HEAT 180 C SiHF 4G1.5 (PN TBC)",
+   "model": "\u00d6LFLEX HEAT 260 MC 5G1.5, 0091317",
    "qty": 20,
-   "usd": 5.0,
-   "line_usd": 100.0,
+   "usd": 6.0,
+   "line_usd": 120.0,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1668,19 +1694,6 @@
    "model": "\u00d6LFLEX HEAT 260 C MC 5G1.5, 0091336",
    "qty": 10,
    "usd": 8.0,
-   "line_usd": 80.0,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
-   "key": "cable_glands",
-   "category": "wiring",
-   "description": "Cable glands at every drawn box entry (0117): Lapp SKINTOP ST-M 20x1.5, grey polyamide, IP68, clamps 7-13 mm (every cable but the 4 mm Type K duplex); the Type K leads in SKINTOP ST-M 16x1.5 (part number to read off Lapp's catalogue before ordering) + locknuts",
-   "maker": "Lapp",
-   "model": "SKINTOP ST-M 20x1.5 53111020 / 16x1.5 53111010",
-   "qty": 32,
-   "usd": 2.5,
    "line_usd": 80.0,
    "stage": 1,
    "status": "base",
@@ -1739,14 +1752,14 @@
    "verified": false
   },
   {
-   "key": "cable_ptfe5",
+   "key": "cable_glands",
    "category": "wiring",
-   "description": "PTFE control cable 5G1.5 mm2, -190..+260 C, unshielded: JB-1's field I/O home run past the cyclone (0139)",
+   "description": "Cable glands at every drawn box entry (0117): Lapp SKINTOP ST-M 20x1.5, grey polyamide, IP68, clamps 6-13 mm; the Type K leads in SKINTOP ST-M 16x1.5 53111010 (clamps 4-10: 0160, the 2.3 x 3.0 mm flat GG-K-20-SB is under its range: 0162, sealed in a DIX-M 16230 insert, gland_insert) + locknuts; -40..+100 C (Lapp table); 53111020 $0.79-1.51 listings",
    "maker": "Lapp",
-   "model": "\u00d6LFLEX HEAT 260 MC 5G1.5, 0091317",
-   "qty": 10,
-   "usd": 6.0,
-   "line_usd": 60.0,
+   "model": "SKINTOP ST-M 20x1.5 53111020 / 16x1.5 53111010",
+   "qty": 32,
+   "usd": 1.51,
+   "line_usd": 48.32,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1817,6 +1830,19 @@
    "verified": true
   },
   {
+   "key": "cord_grip_npt",
+   "category": "wiring",
+   "description": "1/2 in NPT cord grip, 5-12 mm, polyamide + locknut: the door switch's conduit opening, the blowers' motor conduit boxes (0128) [5lb-low: + the crank switch's conduit opening (0130, 0128); + the quench solenoid's hub (0145)]",
+   "maker": "Lapp",
+   "model": "SKINTOP ST-NPT 1/2 in 53016230",
+   "qty": 5,
+   "usd": 4,
+   "line_usd": 20,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "cable_vfd90",
    "category": "wiring",
    "description": "Shielded VFD motor cable 4G1.5 mm2 (14/4), 90 C, for runs the twin shows never get hot (exhaust blower lead: hottest neighbour 60 C)",
@@ -1825,19 +1851,6 @@
    "qty": 12,
    "usd": 1.6,
    "line_usd": 19.2,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
-   "key": "cord_grip_npt",
-   "category": "wiring",
-   "description": "1/2 in NPT cord grip, 5-12 mm, polyamide + locknut: the door switch's conduit opening, the blowers' motor conduit boxes (0128) [5lb-low: + the crank switch's conduit opening (0130, 0128)]",
-   "maker": "Lapp",
-   "model": "SKINTOP ST-NPT 1/2 in 53016230",
-   "qty": 4,
-   "usd": 4,
-   "line_usd": 16,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1871,9 +1884,9 @@
   {
    "key": "splice_box",
    "category": "wiring",
-   "description": "Drawn-steel handy box 4 x 2-1/8 x 1-7/8 in with 1/2 in knockouts + blank cover: the agitator motor's flying leads spliced to its field cable (0128)",
+   "description": "Drawn-steel handy box 4 x 2-1/8 x 2-1/8 in deep (16.5 cu in) with 1/2 in knockouts + blank cover: the agitator motor's flying leads spliced to its field cable (0128; 0160: the 860 is the blank cover, the 864 named before is a duplex-receptacle cover; 670 $4.79, 860 $0.94-1.54 listings)",
    "maker": "Hubbell Raco",
-   "model": "670 + 864",
+   "model": "670 + 860",
    "qty": 1,
    "usd": 6,
    "line_usd": 6,
@@ -1897,12 +1910,64 @@
   {
    "key": "qc_receptacle",
    "category": "wiring",
-   "description": "1/4 in FASTON 250 fully insulated nylon receptacles, 16-14 AWG, on the rollout switch's tabs (0128)",
+   "description": "1/4 in FASTON 250 fully insulated nylon receptacles, 22-18 AWG (red; 0160: TE data sheet, was described as 16-14), 21.75 mm long, -40..110 C, on the rollout switch's tabs (0128)",
    "maker": "TE Connectivity",
    "model": "2-520183-2",
    "qty": 2,
    "usd": 0.5,
    "line_usd": 1.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "laser_304",
+   "category": "wiring",
+   "description": "Laser-cut 304 stainless sheet parts, 1.5 and 3 mm, holes cut in the blank, brake-bent: the cable posts, cable drop bars, lead clips, JB-1's bracket, the gland plate, the wireway drop and its cover, the bypass ledge's splices and the riser bracket (0148: were listed under the A36 angle line)",
+   "maker": "SendCutSend / OSH Cut (or the home shop's laser)",
+   "model": "custom DXF",
+   "qty": 1,
+   "usd": null,
+   "line_usd": 0.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "cable_sihf",
+   "category": "wiring",
+   "description": "Silicone control cable, Cu-braid screen, -60..+180 C, 4G0.75 mm2 (signals, 24 V); 0160: the '180 C SiHF' named before is unscreened, Lapp's screened 4G0.75 is the EWKF C: OD 10.2 mm, 152 kg/km, bend 6 x OD fixed (Lapp data sheet p.4); not priced",
+   "maker": "Lapp",
+   "model": "\u00d6LFLEX HEAT 180 EWKF C 4G0.75, 00463033",
+   "qty": 75,
+   "usd": null,
+   "line_usd": 0.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "cable_vfd",
+   "category": "wiring",
+   "description": "Shielded silicone cable 4G1.5 mm2, Cu braid, 180 C, as VFD motor cable (runs within 6 in of the 170 C cooling plenum; a 90 C VFD cable would not); 0160: Lapp's screened 180 C 4G1.5 is the C MS (the SiHF is unscreened): OD 10.9 mm, 186 kg/km, -60..+180 C (UL 150 C), bend 6 x OD fixed (Lapp data sheet p.4); not priced",
+   "maker": "Lapp",
+   "model": "\u00d6LFLEX HEAT 180 C MS 4G1.5, 0046718",
+   "qty": 20,
+   "usd": null,
+   "line_usd": 0.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
+   "key": "gland_insert",
+   "category": "wiring",
+   "description": "Multiple sealing insert for the M16 SKINTOP, NBR, 2 x 3.0 mm cable bores, in place of the gland's own seal; -40..+100 C; IP68 with every bore used, so the unused bore takes a DIX-DV 3 x 9 polyamide plug (53100003, -30..+100 C): the 3.0 mm Type K leads TSH-901 / TSH-902 under the M16's 4-10 mm range (0162). EUR 54.93 per 100 (lapp.com list); not priced in USD",
+   "maker": "Lapp",
+   "model": "SKINTOP DIX-M 16230 53316230 + DIX-DV 3 x 9 53100003",
+   "qty": 2,
+   "usd": null,
+   "line_usd": 0.0,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1963,11 +2028,11 @@
    "key": "crack_pickup",
    "category": "sensors",
    "description": "Industrial accelerometer, 100 mV/g, 1/4-28 stud, to 121 C, + a 1-channel USB IEPE interface at the controller: first / second crack",
-   "maker": "CTC (class)",
-   "model": "AC102-1A + USB IEPE interface (TBD)",
+   "maker": "CTC + Virtins",
+   "model": "AC102-1A + VT IEPE-2G05 (2-channel USB IEPE, 128 x 57 x 24 mm)",
    "qty": 1,
-   "usd": 300,
-   "line_usd": 300,
+   "usd": 399.95,
+   "line_usd": 399.95,
    "stage": 2,
    "status": "base",
    "verified": false
@@ -2055,22 +2120,22 @@
   {
    "process": "laser",
    "material": "stainless",
-   "parts": 136
+   "parts": 150
   },
   {
    "process": "laser",
    "material": "painted",
-   "parts": 67
+   "parts": 70
   },
   {
    "process": "make",
    "material": "painted",
-   "parts": 36
+   "parts": 37
   },
   {
    "process": "make",
    "material": "stainless",
-   "parts": 19
+   "parts": 21
   },
   {
    "process": "make",
@@ -2091,6 +2156,11 @@
    "process": "make",
    "material": "blanket",
    "parts": 1
+  },
+  {
+   "process": "laser",
+   "material": "safety_yellow",
+   "parts": 1
   }
  ],
  "made_parts": [
@@ -2100,6 +2170,22 @@
     "process": "laser",
     "material": "stainless",
     "note": "10 ga 304 agitator spider, one flat laser-cut plate: 4 arms 55 mm wide with round tips 242 mm out (10 mm off the wall), 40 mm over the floor, above the bean bed"
+   }
+  ],
+  [
+   "agitator_capacitor_bracket",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "16 ga 304 bracket, one bend: its top under the shelf on a flush PEM FH4-M4 stud, the leg down beside the CH23BFAUL capacitor, the capacitor's tab bolted to it ("
+   }
+  ],
+  [
+   "agitator_hub",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "made agitator hub: 0155's laminated two-piece clamp collar on the 15 mm shaft, 3 x 3/16 in 304 layers a half (RTV-bonded), ring 35 OD, lugs at the split; 2 x M4"
    }
   ],
   [
@@ -2187,7 +2273,7 @@
    {
     "process": "make",
     "material": "stainless",
-    "note": "16 mm 304 shaft through a sealed bushing in the plenum floor"
+    "note": "15 mm 304 shaft, h9, bought to length (SSFMKR15-L218-KA0-A35): one 5 x 3 mm keyway 35 mm long at its gearhead end, on the gearhead's 5 x 5 x 25 key in its 15 H7"
    }
   ],
   [
@@ -2431,6 +2517,14 @@
    }
   ],
   [
+   "cable_post_bz501_standoff",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "the spark lead's stand-off bar (0148): 3 mm 304, laser-cut and bent (4 bends): a strip in front of the oven shell over the secondary-air shutter's full travel, "
+   }
+  ],
+  [
    "cable_post_inlet",
    {
     "process": "laser",
@@ -2547,7 +2641,7 @@
    {
     "process": "laser",
     "material": "painted",
-    "note": "2 x 2 x 1/8 in stock steel angle cable ledge (floor + outer wall, 0047) under the deck's +Y long rail on flat-bar straps bolted through the rail (0013, 0117) (p"
+    "note": "2 x 2 x 1/8 in stock steel angle cable ledge (floor + outer wall, 0047) under the deck's +Y long rail on separate flat-bar straps bolted through the rail (0013,"
    }
   ],
   [
@@ -2564,6 +2658,14 @@
     "process": "laser",
     "material": "stainless",
     "note": "splice plate (0122): 3 x 36 x 50 mm 304 under the floors of the cross ledge and the +Y ledge's rear piece, 2 + 2 M5 flat heads flush in the floors"
+   }
+  ],
+  [
+   "cable_tray_signal_strap_0",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "1 x 1/8 in flat-bar strap: the +Y cable ledge's outer wall to the deck rail, one M5 through both walls of the rail, its foot on one M5 flat head flush inside th"
    }
   ],
   [
@@ -2595,7 +2697,7 @@
    {
     "process": "laser",
     "material": "painted",
-    "note": "control box, made: 14 ga steel, 379 x 410 x 150 mm, Class 2 only: safety relays, Watlow limits, timer, flame safeguard, controller I/O, terminals (E-302); door "
+    "note": "control box, made: 14 ga steel, 379 x 410 x 150 mm, Class 2 only: safety relays, timer, flame safeguard, controller I/O, terminals (E-302); the three limits in "
    }
   ],
   [
@@ -2627,7 +2729,7 @@
    {
     "process": "laser",
     "material": "painted",
-    "note": "3/16 in bent bar across base cross 3 and the rear end rail under the power box, flange down between the tubes, M8 each end into a rivnut (0104)"
+    "note": "3/16 in bent bar across base cross 3 and the rear end rail under the power box, flange down between the tubes, M8 each end down through the tube's top wall, nut"
    }
   ],
   [
@@ -2635,7 +2737,7 @@
    {
     "process": "laser",
     "material": "painted",
-    "note": "3/16 in bent bar across base cross 3 and the rear end rail under the power box, flange down between the tubes, M8 each end into a rivnut (0104)"
+    "note": "3/16 in bent bar across base cross 3 and the rear end rail under the power box, flange down between the tubes, M8 each end down through the tube's top wall, nut"
    }
   ],
   [
@@ -2644,6 +2746,14 @@
     "process": "laser",
     "material": "painted",
     "note": "power box, made: 14 ga steel, 455 x 480 x 150 mm, back panel on press-in studs, closed-cell gasket, door-interlocked Q1 handle, filtered inlet fan and exhaust g"
+   }
+  ],
+  [
+   "cooling_fan_inlet_box",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "made inlet box (0167; was 0071's Imperial GV0651 boot): 16 ga 304, one laser blank 694 x 639 mm with every hole cut in it, brake-bent: floor, two side walls, tw"
    }
   ],
   [
@@ -2659,7 +2769,7 @@
    {
     "process": "make",
     "material": "stainless",
-    "note": "4 in 304 16 ga tube cut 96 mm, both ends opened: over the cooling blower's side outlet collar and round the reducer (0110)"
+    "note": "4 in 304 16 ga tube cut 154 mm, both ends opened: over the cooling blower's side outlet collar and round the reducer (0110)"
    }
   ],
   [
@@ -2715,7 +2825,7 @@
    {
     "process": "make",
     "material": "stainless",
-    "note": "5 in 304 16 ga tube cut 283 mm, its upstream end opened (0110)"
+    "note": "5 in 304 16 ga tube cut 167 mm, its upstream end opened (0110)"
    }
   ],
   [
@@ -2723,7 +2833,7 @@
    {
     "process": "make",
     "material": "stainless",
-    "note": "5 in 304 16 ga tube cut 729 mm, its upstream end opened (0110)"
+    "note": "5 in 304 16 ga tube cut 628 mm, its upstream end opened (0110)"
    }
   ],
   [
@@ -2991,11 +3101,27 @@
    }
   ],
   [
+   "door_switch_key_plate",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "14 ga 304 key bracket, laser cut, flat: on three 16 mm spacers off the door plate, the D4DS-K2's flange on its outer face, its tongue through a laser-cut slot ("
+   }
+  ],
+  [
+   "drain_box",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "drain box: 16 ga 304, one laser-cut blank folded on the box and pan brake (closed folded corners: watertight without a seam), a 10 mm flange on a graphite gaske"
+   }
+  ],
+  [
    "drain_pot_stand",
    {
     "process": "laser",
     "material": "painted",
-    "note": "3/16 in plate bent to an L: the catch pot's stand on the power box's bar (0130)"
+    "note": "3/16 in plate bent to an L: the catch pot's stand on the power box's bar, its upright off the pot's -Y side for the loop clamps' tabs (0130, 0163)"
    }
   ],
   [
@@ -3003,7 +3129,7 @@
    {
     "process": "make",
     "material": "stainless",
-    "note": "1/2 in x 0.035 in 304 tube, bent by hand round a former: falls all the way from the plenum to the catch pot (0130)"
+    "note": "1/2 in x 0.035 in 304 tube, bent by hand round a former: from the drain box's connector along the drive guard's +Y side, down through the deck past the firewall"
    }
   ],
   [
@@ -3035,7 +3161,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "3/16 in torque arm bent into a C: bottom flange 2 x M8 into the stand plate, top flange 1 x M6 up into the gearbox foot through a rubber bush (0065, VET-1)"
+    "note": "3/16 in 304 torque arm, laser-cut and bent once (an L): on the gearbox's rear output face, 1 x M8 x 16 through a 3 mm spacer into its lower KE face hole (NMRV05"
    }
   ],
   [
@@ -3052,6 +3178,14 @@
     "process": "laser",
     "material": "stainless",
     "note": "3/16 in 304 L bracket (1 bend): its foot on the faceplate's front (2 x M5 into tapped holes), the arm beside the actuator's top lug (0088)"
+   }
+  ],
+  [
+   "drop_door_actuator_spacers",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "2 spacer tubes on the actuator's pins: the lever's arm to the rod eye, the rear tab to the bracket's arm; 3/8 x 0.035 in 304 tube, chop-sawn (0088, 0152)"
    }
   ],
   [
@@ -3103,6 +3237,54 @@
    }
   ],
   [
+   "drum_hub",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "made two-piece clamp collar, 25 mm bore, 50 mm OD: each half three laser-cut 3/16 in 304 layers bonded with NSF/ANSI 51 RTV (the middle one cut back into a chan"
+   }
+  ],
+  [
+   "drum_hub_retainer",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "14 ga 304 hub retainer: a 40 mm strip with a 27 mm hole, bent to a hat (4 bends): its top on the hub collar's front face, its feet on the perforated disc on two"
+   }
+  ],
+  [
+   "drum_key_plate_0",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "3/16 in 304 key plate behind the rear plate: its tongue in the shaft's keyway carries the drive torque into the plate with the plate's own tongue; the retainer'"
+   }
+  ],
+  [
+   "drum_key_plate_1",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "3/16 in 304 key plate behind the rear plate: its tongue in the shaft's keyway carries the drive torque into the plate with the plate's own tongue; the retainer'"
+   }
+  ],
+  [
+   "drum_keyway_filler_0",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "keyway filler strip, 10 ga 304, 7.9 x 94 mm, laser-cut, edges deburred: in the shaft's keyway from its front end to the rear spider's tongue, clamped by the two"
+   }
+  ],
+  [
+   "drum_keyway_filler_1",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "keyway filler strip, 10 ga 304, 7.9 x 56 mm, laser-cut, edges deburred: in the shaft's keyway between the rear spider's and the rear plate's tongues, clamped by"
+   }
+  ],
+  [
    "drum_paddle_centre_0",
    {
     "process": "laser",
@@ -3127,35 +3309,19 @@
    }
   ],
   [
-   "drum_paddle_clip_0_0",
+   "drum_paddle_collar_0",
    {
     "process": "laser",
     "material": "stainless",
-    "note": "14 ga 304 collar clip: an L, the foot on the spider's lug on one ISO 7380-1 M4 + DIN 980 V lock nut, the leg down the OF-SP collar's flat on a 1/4-28 x 5/16 in "
+    "note": "made two-piece clamp collar, 25 mm bore, 50 mm OD: each half three laser-cut 3/16 in 304 layers bonded with NSF/ANSI 51 RTV (the middle one cut back into a chan"
    }
   ],
   [
-   "drum_paddle_clip_0_1",
+   "drum_paddle_collar_1",
    {
     "process": "laser",
     "material": "stainless",
-    "note": "14 ga 304 collar clip: an L, the foot on the spider's lug on one ISO 7380-1 M4 + DIN 980 V lock nut, the leg down the OF-SP collar's flat on a 1/4-28 x 5/16 in "
-   }
-  ],
-  [
-   "drum_paddle_clip_1_0",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "14 ga 304 collar clip: an L, the foot on the spider's lug on one ISO 7380-1 M4 + DIN 980 V lock nut, the leg down the OF-SP collar's flat on a 1/4-28 x 5/16 in "
-   }
-  ],
-  [
-   "drum_paddle_clip_1_1",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "14 ga 304 collar clip: an L, the foot on the spider's lug on one ISO 7380-1 M4 + DIN 980 V lock nut, the leg down the OF-SP collar's flat on a 1/4-28 x 5/16 in "
+    "note": "made two-piece clamp collar, 25 mm bore, 50 mm OD: each half three laser-cut 3/16 in 304 layers bonded with NSF/ANSI 51 RTV (the middle one cut back into a chan"
    }
   ],
   [
@@ -3331,7 +3497,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "11 ga 304 spider: plasma-cut disc with an arm to each centre blade, arm ends bent to the blade, two short lugs; held to its collar by two 14 ga clips on the col"
+    "note": "1/8 in 304 spider: laser-cut disc with an arm to each centre blade, arm ends bent to the blade; round bore over the keyway filler; its collar on its inner face "
    }
   ],
   [
@@ -3339,7 +3505,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "11 ga 304 spider: plasma-cut disc with an arm to each centre blade, arm ends bent to the blade, two short lugs; held to its collar by two 14 ga clips on the col"
+    "note": "1/8 in 304 spider: laser-cut disc with an arm to each centre blade, arm ends bent to the blade; a tongue in its bore into the shaft's keyway drives the blades ("
    }
   ],
   [
@@ -3419,7 +3585,7 @@
    {
     "process": "make",
     "material": "stainless",
-    "note": "304 shaft machined from 1.000 in precision-ground stock (h6), 21.05 in long: the gearbox end turned to 18 mm g6 for 77 mm with a 0.4 mm shoulder fillet, DIN 688"
+    "note": "25 mm 304 fully keyed rotary shaft (McMaster 7398K226, 1000 mm; keyway 8 x 4 mm its whole length; dia -0.0635/0), saw-cut to 561 mm and deburred; no turning, no"
    }
   ],
   [
@@ -3503,15 +3669,31 @@
    }
   ],
   [
+   "faceplate_switch_bracket",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "14 ga 304 key bracket, laser cut, two 90 deg brake bends: its front leg on the faceplate's front face (2 PEM M4 studs), round the faceplate's -Y edge, the D4DS-"
+   }
+  ],
+  [
    "faceplate_switch_strap",
    {
     "process": "laser",
     "material": "painted",
-    "note": "3/16 in flat strap: faceplate switch to the station post (0086)"
+    "note": "3/16 in flat strap: faceplate switch to the station post (0086); 0164: up past the D4NS's M4 line, its two locating studs in 4.2 mm holes"
    }
   ],
   [
-   "fan_inlet_duct_2",
+   "fan_inlet_duct_0",
+   {
+    "process": "make",
+    "material": "stainless",
+    "note": "4 in 304 16 ga tube cut 64 mm; its upstream end opened on the pipe expander (0110)"
+   }
+  ],
+  [
+   "fan_inlet_duct_3",
    {
     "process": "make",
     "material": "stainless",
@@ -3527,11 +3709,51 @@
    }
   ],
   [
+   "fire_battery_box",
+   {
+    "process": "laser",
+    "material": "painted",
+    "note": "fire battery box, made like the fire box (0129): 14 ga steel, 192 x 119 x 173 mm, its +X wall on up as a tab beside W-FIRE-B, its -Y face the cover (one solid w"
+   }
+  ],
+  [
+   "fire_battery_post",
+   {
+    "process": "make",
+    "material": "painted",
+    "note": "1.5 in square tube post for the fire battery box, chop-sawn, holes on the laser, on the -Y deck rail like control mast 0 (0104, 0158)"
+   }
+  ],
+  [
+   "fire_battery_post_clip",
+   {
+    "process": "laser",
+    "material": "painted",
+    "note": "3/16 in clip, laser-cut and brake-bent to an L: the battery box's post to the -Y deck rail's top, 4 x M8 (0158)"
+   }
+  ],
+  [
+   "fire_battery_strap",
+   {
+    "process": "laser",
+    "material": "painted",
+    "note": "3/16 in strap bent to a U over the battery, its two legs on M5 bolts through the box's end walls, nuts outside (0158)"
+   }
+  ],
+  [
    "fire_box",
    {
     "process": "laser",
     "material": "painted",
-    "note": "fire box, made like the control box (0104): 14 ga steel, 150 x 230 x 280 mm, door to the operator on two hinges; FC1, the UPS and battery inside, the fire limit"
+    "note": "fire box, made like the control box (0104): 14 ga steel, 150 x 313 x 280 mm, door to the operator on two hinges; FC1 and the UPS inside (0158: the battery in it"
+   }
+  ],
+  [
+   "fire_button_guard",
+   {
+    "process": "laser",
+    "material": "safety_yellow",
+    "note": "FIRE button guard: 14 ga steel laser cut and bent to a U, yellow; its base under the button's bezel and 2 x M4 to the door, walls 50 out either side of the head"
    }
   ],
   [
@@ -3671,6 +3893,14 @@
    }
   ],
   [
+   "hopper_neck",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "20 ga 304 hopper neck, 1.00 in tall (0151, HOP-1): one laser blank, bent 5 x 62 deg, 4 x 77 deg, 2 x 90 deg, 5 x 118 deg: four tapered walls (90 mm square insid"
+   }
+  ],
+  [
    "hot_air_duct",
    {
     "process": "make",
@@ -3683,7 +3913,7 @@
    {
     "process": "laser",
     "material": "painted",
-    "note": "3/16 in steel sub-plate, 780 x 560 mm, 6 x 9 mm holes on the ceramic standoffs (0059: two under the drum-deck legs), 2 in air gap to the deck (painted)"
+    "note": "3/16 in steel sub-plate, 780 x 560 mm, 7.1 mm holes on the ceramic standoffs (0059: two under the drum-deck legs), 2 in air gap to the deck (painted)"
    }
   ],
   [
@@ -3771,7 +4001,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "ignition box lid, 16 ga, edges turned down 15 mm over the body, gasketed, 4 x M4 (VET-1)"
+    "note": "ignition box lid, 16 ga, edges turned down 15 mm over the body, gasketed, 4 x M4 through the body's sides, washers and nuts inside (VET-1, 0144)"
    }
   ],
   [
@@ -4063,6 +4293,14 @@
    }
   ],
   [
+   "shaft_seal_ring",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "11 ga 304 running ring, laser cut: 38.1 mm OD, the shaft's bore with a tongue into its keyway (turns with the shaft, closes the keyway's leak path); runs on the"
+   }
+  ],
+  [
    "sight_glass_bezel",
    {
     "process": "laser",
@@ -4099,7 +4337,7 @@
    {
     "process": "make",
     "material": "stainless",
-    "note": "4 in 304 16 ga tube cut 126 mm, both ends opened on the expander: over the blower's up-blast collar and round the reducer (0110)"
+    "note": "4 in 304 16 ga tube cut 154 mm, both ends opened on the expander: over the blower's up-blast collar and round the reducer (0110)"
    }
   ],
   [
