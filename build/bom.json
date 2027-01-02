@@ -1,24 +1,24 @@
 {
  "design": "5lb-low",
  "totals": {
-  "stage1": 17344.6,
-  "stage2": 19010.55
+  "stage1": 17003.58,
+  "stage2": 18669.53
  },
- "unverified_frac": 0.891,
+ "unverified_frac": 0.889,
  "by_category": {
   "safety": 5460.55,
-  "air": 3963.72,
-  "wiring": 1527.72,
+  "air": 3936.7,
+  "wiring": 1581.72,
   "controls": 1332.56,
   "drive": 911.09,
   "heat": 736.92,
   "hardware": 684.32,
   "gas": 672.0,
-  "cooling": 494.0,
-  "sensors": 463.0,
+  "sensors": 348.0,
   "drum": 335.78,
   "mobility": 332.94,
-  "structure": 330.0,
+  "structure": 327.0,
+  "cooling": 244.0,
   "commissioning": 100.0
  },
  "lines": [
@@ -31,6 +31,19 @@
    "qty": 1,
    "usd": 1050,
    "line_usd": 1050,
+   "stage": 1,
+   "status": "value",
+   "verified": false
+  },
+  {
+   "key": "pipe_4in",
+   "category": "air",
+   "description": "4 in OD x 16 ga (0.065 in) T304 straight tube, 5 ft: the fan inlet's straights, the stack's base piece, the cooling outlet's (0110); 0170: + the 4 in stack and the cooling vent's straights, 3 sticks",
+   "maker": "Vibrant Performance",
+   "model": "2644",
+   "qty": 3,
+   "usd": 162.99,
+   "line_usd": 488.97,
    "stage": 1,
    "status": "value",
    "verified": false
@@ -49,32 +62,6 @@
    "verified": false
   },
   {
-   "key": "pipe_5in",
-   "category": "air",
-   "description": "5 in OD x 16 ga T304 straight tube, 5 ft: the stack and the cooling vent's straights (0110)",
-   "maker": "Vibrant Performance",
-   "model": "2649",
-   "qty": 2,
-   "usd": 130,
-   "line_usd": 260,
-   "stage": 1,
-   "status": "value",
-   "verified": false
-  },
-  {
-   "key": "lap_clamp_5in",
-   "category": "air",
-   "description": "AP Exhaust TorcTite 5 in bright 304 lap clamp, 3 in band, plated bolts (0110, 0164)",
-   "maker": "AP Exhaust (Summit Racing)",
-   "model": "9624",
-   "qty": 7,
-   "usd": 32.99,
-   "line_usd": 230.93,
-   "stage": 1,
-   "status": "value",
-   "verified": false
-  },
-  {
    "key": "duct_4in",
    "category": "air",
    "description": "4.0 in OD T304 tube + mandrel bends + cleanout ports [5lb-low: only the U-bend, one elbow, the hot riser and the stem's pipe with its bend are left (0081, 0090) [assumed]]",
@@ -83,6 +70,19 @@
    "qty": 1,
    "usd": 215.0,
    "line_usd": 215.0,
+   "stage": 1,
+   "status": "value",
+   "verified": false
+  },
+  {
+   "key": "lap_clamp_4in",
+   "category": "air",
+   "description": "AP Exhaust TorcTite 4 in bright 304 lap clamp, 3 in band, plated bolts (0110, 0164)",
+   "maker": "AP Exhaust (Summit Racing)",
+   "model": "9623",
+   "qty": 12,
+   "usd": 16.99,
+   "line_usd": 203.88,
    "stage": 1,
    "status": "value",
    "verified": false
@@ -114,14 +114,14 @@
    "verified": false
   },
   {
-   "key": "lap_clamp_4in",
+   "key": "bend_4in_45",
    "category": "air",
-   "description": "AP Exhaust TorcTite 4 in bright 304 lap clamp, 3 in band, plated bolts (0110, 0164)",
-   "maker": "AP Exhaust (Summit Racing)",
-   "model": "9623",
-   "qty": 9,
-   "usd": 16.99,
-   "line_usd": 152.91,
+   "description": "4 in OD 16 ga T304 mandrel bend, 45 deg on a 6 in CLR (1.5 D), 6 x 6 in legs: the cooling vent's jog (0170)",
+   "maker": "Vibrant Performance",
+   "model": "13104 (4.000 in OD x 0.065 in, 6.0 in CLR, 6 / 6 in legs; summitracing.com/parts/vpe-13104, fiperformance.com listing)",
+   "qty": 2,
+   "usd": 76.99,
+   "line_usd": 153.98,
    "stage": 1,
    "status": "value",
    "verified": false
@@ -137,19 +137,6 @@
    "line_usd": 150,
    "stage": 1,
    "status": "base",
-   "verified": false
-  },
-  {
-   "key": "bend_5in",
-   "category": "air",
-   "description": "5 in OD 16 ga T304 mandrel bend, 90 deg on a 7.5 in CLR (1.5 D); the two 39s of the jog cut from one (0164) (0110)",
-   "maker": "Vibrant Performance",
-   "model": "13045 (5.00 in OD x 0.065 in, 7.5 in CLR, 7 / 10 in legs; Vibrant fitment table, Tegiwa listing)",
-   "qty": 2,
-   "usd": 70,
-   "line_usd": 140,
-   "stage": 1,
-   "status": "value",
    "verified": false
   },
   {
@@ -205,27 +192,14 @@
    "verified": false
   },
   {
-   "key": "pipe_4in",
+   "key": "bend_4in_15d",
    "category": "air",
-   "description": "4 in OD x 16 ga (0.065 in) T304 straight tube, 5 ft: the fan inlet's straights, the stack's base piece, the cooling outlet's (0110)",
+   "description": "4 in OD 16 ga T304 mandrel bend, 90 deg on a 6 in CLR (1.5 D), 6 x 6 in legs: the cooling vent's riser elbow (0170)",
    "maker": "Vibrant Performance",
-   "model": "2644",
+   "model": "13044 (4.000 in OD x 0.065 in, 6.0 in CLR, 6 / 6 in legs; summitracing.com/parts/vpe-13044)",
    "qty": 1,
-   "usd": 95,
-   "line_usd": 95,
-   "stage": 1,
-   "status": "value",
-   "verified": false
-  },
-  {
-   "key": "reducer_4_5",
-   "category": "air",
-   "description": "4 to 5 in SS304 16 ga transition reducer, 2.5 in (63.5 mm) long: blower outlet to the stack, cooling outlet to the vent (0110, 0164)",
-   "maker": "Stainless Bros",
-   "model": "607-12702-0000",
-   "qty": 2,
-   "usd": 45,
-   "line_usd": 90,
+   "usd": 94.99,
+   "line_usd": 94.99,
    "stage": 1,
    "status": "value",
    "verified": false
@@ -556,19 +530,6 @@
    "verified": false
   },
   {
-   "key": "agitator_motor",
-   "category": "cooling",
-   "description": "120 V 40 W gearmotor ~12 rpm (0053: was 180 W; torque check). No shear pin (0167): the made clamp hub's slip (~9-12 N m) and the motor's thermal protection are the accepted overload protection [5lb-low: 220/230 V winding (0096) [datasheet, verify]]",
-   "maker": "Oriental Motor",
-   "model": "5IK40GN-CW2E + 5GN150RH",
-   "qty": 1,
-   "usd": 250,
-   "line_usd": 250,
-   "stage": 1,
-   "status": "value",
-   "verified": false
-  },
-  {
    "key": "cooling_vfd",
    "category": "cooling",
    "description": "VFD for the cooling blower: same as the exhaust's (soft start, speed trim, one spare covers both) [5lb-low: 230 V 1-ph input, CT 7.3 A in, 2.8 A out (0140)]",
@@ -631,6 +592,19 @@
    "line_usd": 0.0,
    "stage": 1,
    "status": "base",
+   "verified": false
+  },
+  {
+   "key": "agitator_motor",
+   "category": "cooling",
+   "description": "230 V 40 W terminal-box gearmotor ~12 rpm (0053: was 180 W; torque check; 0096 230 V winding; 0170 terminal box). No shear pin (0167): the made clamp hub's slip (~9-12 N m) and the motor's thermal protection are the accepted overload protection [5lb-low: 220/230 V winding (0096); 0170: the terminal-box motor ($176.00 web price; gearhead not priced), its capacitor still separate]",
+   "maker": "Oriental Motor",
+   "model": "5IK40GN-CW2TE + 5GN150RH",
+   "qty": 1,
+   "usd": null,
+   "line_usd": 0.0,
+   "stage": 1,
+   "status": "value",
    "verified": false
   },
   {
@@ -805,9 +779,9 @@
   {
    "key": "housing_rod_kit",
    "category": "drum",
-   "description": "Housing rods (0162: each item named): 5 rods saw-cut from 2 x McMaster 94185A155 (316 M6 x 1 threaded rod, 1 m, class 6g); 5 x McMaster 93590A106 DIN 6334 M6 coupling nut (18 long, 10 AF); 70 x McMaster 96475K221 17-7 PH disc spring 12.5 x 6.2 x 0.7, free height 1.0; 10 x RAF 1225-25-SS 304 round spacer 1/2 in OD x 0.252 in ID x 3/4 in (DigiKey / IBS listings); M6 x 12 ISO 10642 screws, washers and lock nuts from the fastener line. Not priced (McMaster pages show no price; RAF ~$3.73 each at 10) [5lb-low: the bolted drum housing; not priced (0083, 0162)]",
-   "maker": "McMaster-Carr / RAF Electronic Hardware",
-   "model": "94185A155 + 93590A106 + 96475K221 + 1225-25-SS",
+   "description": "Housing rods (0162: each item named): 5 rods saw-cut from 2 x McMaster 94185A155 (316 M6 x 1 threaded rod, 1 m, class 6g); 5 x McMaster 93590A106 DIN 6334 M6 coupling nut (18 long, 10 AF); 5 x Lee Spring LC 080G 08 S stainless compression spring (0.48 in OD, 1.75 in free, 75.9 lb/in; $10.22 each at 1-19, leespring.com, 0169: was 70 McMaster 96475K221 disc springs); 10 x RAF 1225-25-SS 304 round spacer 1/2 in OD x 0.252 in ID x 3/4 in (DigiKey / IBS listings); M6 x 12 ISO 10642 screws, washers and lock nuts from the fastener line. Not priced (McMaster pages show no price; RAF ~$3.73 each at 10) [5lb-low: the bolted drum housing; not priced (0083, 0162)]",
+   "maker": "McMaster-Carr / Lee Spring / RAF Electronic Hardware",
+   "model": "94185A155 + 93590A106 + LC 080G 08 S + 1225-25-SS",
    "qty": 1,
    "usd": null,
    "line_usd": 0.0,
@@ -1531,19 +1505,6 @@
    "verified": false
   },
   {
-   "key": "gauges",
-   "category": "sensors",
-   "description": "Magnehelic 0-2 in WC + 0-35 in WC gas gauge (stage 1)",
-   "maker": "Dwyer",
-   "model": "2002 + gas gauge",
-   "qty": 1,
-   "usd": 115,
-   "line_usd": 115,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
    "key": "sensor_port",
    "category": "sensors",
    "description": "1/2 in NPT 304 weldless bulkhead (1-1/2 in hex, 7/8 in hole, two silicone O-rings, lock nut) + a 1/2 NPT plug: the exhaust humidity port (0161: no PTFE-gasketed one is listed)",
@@ -1562,9 +1523,9 @@
    "description": "Laser-cut gussets / joint plates / adapter plates, A36 / A1011 steel (0045)",
    "maker": "SendCutSend / OSH Cut",
    "model": "custom DXF",
-   "qty": 35,
+   "qty": 34,
    "usd": 3.0,
-   "line_usd": 105.0,
+   "line_usd": 102.0,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1635,6 +1596,19 @@
    "verified": false
   },
   {
+   "key": "cable_ptfe5",
+   "category": "wiring",
+   "description": "PTFE control cable 5G1.5 mm2, -190..+260 C, unshielded: JB-1's field I/O home run past the cyclone (0139); 0145: + W-FIRE-2, JB-1 -> fire box (XV-904 + the door proof); 0170: + M-804, the agitator motor's 230 V feed into its terminal box under the hot tray",
+   "maker": "Lapp",
+   "model": "\u00d6LFLEX HEAT 260 MC 5G1.5, 0091317",
+   "qty": 30,
+   "usd": 6.0,
+   "line_usd": 180.0,
+   "stage": 1,
+   "status": "base",
+   "verified": false
+  },
+  {
    "key": "field_jb",
    "category": "wiring",
    "description": "Field junction box JB-1 at the machine's head (0120): 6 x 6 x 4 in 304 stainless NEMA 4X, continuous hinge, clamped cover, mounting feet; DIN rail, terminal blocks and the Dwyer 616KD dP transmitter inside",
@@ -1669,19 +1643,6 @@
    "qty": 90,
    "usd": 1.5,
    "line_usd": 135.0,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
-   "key": "cable_ptfe5",
-   "category": "wiring",
-   "description": "PTFE control cable 5G1.5 mm2, -190..+260 C, unshielded: JB-1's field I/O home run past the cyclone (0139); 0145: + W-FIRE-2, JB-1 -> fire box (XV-904 + the door proof)",
-   "maker": "Lapp",
-   "model": "\u00d6LFLEX HEAT 260 MC 5G1.5, 0091317",
-   "qty": 20,
-   "usd": 6.0,
-   "line_usd": 120.0,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -1877,19 +1838,6 @@
    "qty": 12,
    "usd": 0.6,
    "line_usd": 7.2,
-   "stage": 1,
-   "status": "base",
-   "verified": false
-  },
-  {
-   "key": "splice_box",
-   "category": "wiring",
-   "description": "Drawn-steel handy box 4 x 2-1/8 x 2-1/8 in deep (16.5 cu in) with 1/2 in knockouts + blank cover: the agitator motor's flying leads spliced to its field cable (0128; 0160: the 860 is the blank cover, the 864 named before is a duplex-receptacle cover; 670 $4.79, 860 $0.94-1.54 listings)",
-   "maker": "Hubbell Raco",
-   "model": "670 + 860",
-   "qty": 1,
-   "usd": 6,
-   "line_usd": 6,
    "stage": 1,
    "status": "base",
    "verified": false
@@ -2120,22 +2068,22 @@
   {
    "process": "laser",
    "material": "stainless",
-   "parts": 150
+   "parts": 128
   },
   {
    "process": "laser",
    "material": "painted",
-   "parts": 70
+   "parts": 69
   },
   {
    "process": "make",
    "material": "painted",
-   "parts": 37
+   "parts": 35
   },
   {
    "process": "make",
    "material": "stainless",
-   "parts": 21
+   "parts": 18
   },
   {
    "process": "make",
@@ -2181,91 +2129,43 @@
    }
   ],
   [
+   "agitator_carrier_0",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "16 ga 304 agitator paddle carrier, one laser blank under the spider's arm at 0 deg: 2 blades 70 mm long folded 36 mm down off their own bend lines (r 93 mm -35 "
+   }
+  ],
+  [
+   "agitator_carrier_1",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "16 ga 304 agitator paddle carrier, one laser blank under the spider's arm at 90 deg: 3 blades 70 mm long folded 36 mm down off their own bend lines (r 36 mm +20"
+   }
+  ],
+  [
+   "agitator_carrier_2",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "16 ga 304 agitator paddle carrier, one laser blank under the spider's arm at 180 deg: 2 blades 70 mm long folded 36 mm down off their own bend lines (r 93 mm -3"
+   }
+  ],
+  [
+   "agitator_carrier_3",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "16 ga 304 agitator paddle carrier, one laser blank under the spider's arm at 270 deg: 3 blades 70 mm long folded 36 mm down off their own bend lines (r 36 mm +2"
+   }
+  ],
+  [
    "agitator_hub",
    {
     "process": "laser",
     "material": "stainless",
     "note": "made agitator hub: 0155's laminated two-piece clamp collar on the 15 mm shaft, 3 x 3/16 in 304 layers a half (RTV-bonded), ring 35 OD, lugs at the split; 2 x M4"
-   }
-  ],
-  [
-   "agitator_paddle_0",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "16 ga 304 agitator paddle, one laser blank bent 90 deg: a tab bolted under the spider's arm at 0 deg (2 x M5), a 70 mm blade 36 mm deep, 3 mm off the floor, -35"
-   }
-  ],
-  [
-   "agitator_paddle_1",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "16 ga 304 agitator paddle, one laser blank bent 90 deg: a tab bolted under the spider's arm at 0 deg (2 x M5), a 70 mm blade 36 mm deep, 3 mm off the floor, -35"
-   }
-  ],
-  [
-   "agitator_paddle_2",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "16 ga 304 agitator paddle, one laser blank bent 90 deg: a tab bolted under the spider's arm at 90 deg (2 x M5), a 70 mm blade 36 mm deep, 3 mm off the floor, +2"
-   }
-  ],
-  [
-   "agitator_paddle_3",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "16 ga 304 agitator paddle, one laser blank bent 90 deg: a tab bolted under the spider's arm at 90 deg (2 x M5), a 70 mm blade 36 mm deep, 3 mm off the floor, +3"
-   }
-  ],
-  [
-   "agitator_paddle_4",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "16 ga 304 agitator paddle, one laser blank bent 90 deg: a tab bolted under the spider's arm at 90 deg (2 x M5), a 70 mm blade 36 mm deep, 3 mm off the floor, +3"
-   }
-  ],
-  [
-   "agitator_paddle_5",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "16 ga 304 agitator paddle, one laser blank bent 90 deg: a tab bolted under the spider's arm at 180 deg (2 x M5), a 70 mm blade 36 mm deep, 3 mm off the floor, -"
-   }
-  ],
-  [
-   "agitator_paddle_6",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "16 ga 304 agitator paddle, one laser blank bent 90 deg: a tab bolted under the spider's arm at 180 deg (2 x M5), a 70 mm blade 36 mm deep, 3 mm off the floor, -"
-   }
-  ],
-  [
-   "agitator_paddle_7",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "16 ga 304 agitator paddle, one laser blank bent 90 deg: a tab bolted under the spider's arm at 270 deg (2 x M5), a 70 mm blade 36 mm deep, 3 mm off the floor, +"
-   }
-  ],
-  [
-   "agitator_paddle_8",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "16 ga 304 agitator paddle, one laser blank bent 90 deg: a tab bolted under the spider's arm at 270 deg (2 x M5), a 70 mm blade 36 mm deep, 3 mm off the floor, +"
-   }
-  ],
-  [
-   "agitator_paddle_9",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "16 ga 304 agitator paddle, one laser blank bent 90 deg: a tab bolted under the spider's arm at 270 deg (2 x M5), a 70 mm blade 36 mm deep, 3 mm off the floor, +"
    }
   ],
   [
@@ -2485,6 +2385,14 @@
    }
   ],
   [
+   "cable_bar_link",
+   {
+    "process": "laser",
+    "material": "stainless",
+    "note": "the power box <-> control box link's cable bar (0171): 16 ga 304, laser-cut and bent twice, its foot on the rear deck plate (2 x M5), its head under the control"
+   }
+  ],
+  [
    "cable_bar_psh409",
    {
     "process": "laser",
@@ -2697,7 +2605,7 @@
    {
     "process": "laser",
     "material": "painted",
-    "note": "control box, made: 14 ga steel, 379 x 410 x 150 mm, Class 2 only: safety relays, timer, flame safeguard, controller I/O, terminals (E-302); the three limits in "
+    "note": "control box, made: 0.0598 in (16 ga) steel, 379 x 410 x 150 mm, Class 2 only: safety relays, timer, flame safeguard, controller I/O, terminals (E-302); the thre"
    }
   ],
   [
@@ -2745,7 +2653,7 @@
    {
     "process": "laser",
     "material": "painted",
-    "note": "power box, made: 14 ga steel, 455 x 480 x 150 mm, back panel on press-in studs, closed-cell gasket, door-interlocked Q1 handle, filtered inlet fan and exhaust g"
+    "note": "power box, made: 0.0598 in (16 ga, 0171) steel, 455 x 480 x 150 mm, back panel on press-in studs, closed-cell gasket, door-interlocked Q1 handle, filtered inlet"
    }
   ],
   [
@@ -2762,14 +2670,6 @@
     "process": "make",
     "material": "painted",
     "note": "two 1.5 in mild steel tubes across the base extension, flush with the rail tops, angle clips at each end; the cooling fan's pedestal bolts on (4 x M10) (painted"
-   }
-  ],
-  [
-   "cooling_outlet_pipe",
-   {
-    "process": "make",
-    "material": "stainless",
-    "note": "4 in 304 16 ga tube cut 154 mm, both ends opened: over the cooling blower's side outlet collar and round the reducer (0110)"
    }
   ],
   [
@@ -2825,7 +2725,7 @@
    {
     "process": "make",
     "material": "stainless",
-    "note": "5 in 304 16 ga tube cut 167 mm, its upstream end opened (0110)"
+    "note": "4 in 304 16 ga tube cut 437 mm, its upstream end opened (0110)"
    }
   ],
   [
@@ -2833,7 +2733,7 @@
    {
     "process": "make",
     "material": "stainless",
-    "note": "5 in 304 16 ga tube cut 628 mm, its upstream end opened (0110)"
+    "note": "4 in 304 16 ga tube cut 516 mm, its upstream end opened (0110)"
    }
   ],
   [
@@ -2849,7 +2749,7 @@
    {
     "process": "make",
     "material": "stainless",
-    "note": "5 in 304 16 ga tube cut 744 mm, its upstream end opened (0110); beside the main stack, lifts off with it for travel (0091)"
+    "note": "4 in 304 16 ga tube cut 919 mm, its upstream end opened (0110); beside the main stack, lifts off with it for travel (0091)"
    }
   ],
   [
@@ -3137,23 +3037,15 @@
    {
     "process": "laser",
     "material": "painted",
-    "note": "16 ga mild steel perforated drive guard (5 mm holes) over the shaft, pillow blocks and coupling; bolted to the drive stand, lifts off for service (0041) (painte"
+    "note": "16 ga mild steel perforated drive guard (5 mm holes) over the shaft, pillow blocks and coupling; bolted down through the hat pedestal's feet into the deck plate"
    }
   ],
   [
    "drive_pedestal_bearing",
    {
-    "process": "make",
-    "material": "painted",
-    "note": "HSS 6 x 6 x 1/4 in, cut 6.47 in, + a 1/2 in spacer of two 1/4 in mild steel plates (+ 0.7 mm shims) under both pillow blocks; 4 x M8 to the base plate (0047) (p"
-   }
-  ],
-  [
-   "drive_stand",
-   {
     "process": "laser",
     "material": "painted",
-    "note": "1/4 in base plate; two formed pedestals bolt on (0028, no welds); bolted to the drum deck (painted)"
+    "note": "3/16 in painted mild-steel hat pedestal under both pillow blocks: one laser-cut blank 530 x 164 mm, 4 brake bends (legs down, feet out), 181.6 mm tall to the bl"
    }
   ],
   [
@@ -3161,7 +3053,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "3/16 in 304 torque arm, laser-cut and bent once (an L): on the gearbox's rear output face, 1 x M8 x 16 through a 3 mm spacer into its lower KE face hole (NMRV05"
+    "note": "3/16 in 304 torque arm, laser-cut and bent once (an L): on the gearbox's rear output face, 1 x M8 x 16 through an 11 ga spacer into its lower KE face hole (NMRV"
    }
   ],
   [
@@ -3169,7 +3061,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "3/16 in 304 drop door with silicone gasket on the stepped lower face, top hinge, lift tab bent out at the bottom + latch (0049)"
+    "note": "3/16 in 304 drop door, one blank: the lift tongue bent out at the bottom and the actuator's lever arm bent forward off a tongue past its right edge (0169: was a"
    }
   ],
   [
@@ -3210,14 +3102,6 @@
     "process": "laser",
     "material": "stainless",
     "note": "1 x 11 ga 304 laser-cut spacer under the fixed leaf of a Sugatsune S-6173-2 hinge, R6 corners, 4 stud holes 5.5 mm (0125)"
-   }
-  ],
-  [
-   "drop_door_lever",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "3/16 in 304 lever, one bend: a strap screwed to the drop door's front (2 x M5), bent forward past its right edge to the rod eye 43 mm from the hinges' pin; a ma"
    }
   ],
   [
@@ -3365,70 +3249,6 @@
    }
   ],
   [
-   "drum_paddle_post_0",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "1/8 in 304 angle post, one 84 deg bend along its length (the line where its blade's and its ribbon's planes meet): one leg lapped on the outer blade, 2 x M4 x 1"
-   }
-  ],
-  [
-   "drum_paddle_post_1",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "1/8 in 304 flat post lapped on an outer blade, 2 x M4 x 12 through the blade; its top end folded 67 deg on the brake (the bend line marked) to lie on the ribbon"
-   }
-  ],
-  [
-   "drum_paddle_post_2",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "1/8 in 304 flat post lapped on an outer blade, 2 x M4 x 12 through the blade; its top end folded 67 deg on the brake (the bend line marked) to lie on the ribbon"
-   }
-  ],
-  [
-   "drum_paddle_post_3",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "1/8 in 304 angle post, one 84 deg bend along its length (the line where its blade's and its ribbon's planes meet): one leg lapped on the outer blade, 2 x M4 x 1"
-   }
-  ],
-  [
-   "drum_paddle_post_4",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "1/8 in 304 flat post lapped on an outer blade, 2 x M4 x 12 through the blade; its top end folded 67 deg on the brake (the bend line marked) to lie on the ribbon"
-   }
-  ],
-  [
-   "drum_paddle_post_5",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "1/8 in 304 angle post, one 84 deg bend along its length (the line where its blade's and its ribbon's planes meet): one leg lapped on the outer blade, 2 x M4 x 1"
-   }
-  ],
-  [
-   "drum_paddle_post_6",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "1/8 in 304 flat post lapped on an outer blade, 2 x M4 x 12 through the blade; its top end folded 67 deg on the brake (the bend line marked) to lie on the ribbon"
-   }
-  ],
-  [
-   "drum_paddle_post_7",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "1/8 in 304 angle post, one 84 deg bend along its length (the line where its blade's and its ribbon's planes meet): one leg lapped on the outer blade, 2 x M4 x 1"
-   }
-  ],
-  [
    "drum_paddle_ribbon_0",
    {
     "process": "laser",
@@ -3497,7 +3317,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "1/8 in 304 spider: laser-cut disc with an arm to each centre blade, arm ends bent to the blade; round bore over the keyway filler; its collar on its inner face "
+    "note": "11 ga 304 spider (0169: was 1/8 in): laser-cut disc with an arm to each centre blade, arm ends bent to the blade; round bore over the keyway filler; its collar "
    }
   ],
   [
@@ -3505,7 +3325,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "1/8 in 304 spider: laser-cut disc with an arm to each centre blade, arm ends bent to the blade; a tongue in its bore into the shaft's keyway drives the blades ("
+    "note": "11 ga 304 spider (0169: was 1/8 in): laser-cut disc with an arm to each centre blade, arm ends bent to the blade; a tongue in its bore into the shaft's keyway d"
    }
   ],
   [
@@ -3537,7 +3357,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "3/16 in 304 laser layer, back (rope side): 3 x M2.5 tapped blind; with its twin a third of the 3/8 in ring that backs the rear rope seal, screwed together by 3 "
+    "note": "3/16 in 304 laser layer, back (rope side): 3 x M2.5 tapped blind; with its twin one half of the 3/8 in ring that backs the rear rope seal, screwed together by 3"
    }
   ],
   [
@@ -3545,7 +3365,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "3/16 in 304 laser layer, front: 3 x M2.5 countersunk; with its twin a third of the 3/8 in ring that backs the rear rope seal, screwed together by 3 x M2.5 flat "
+    "note": "3/16 in 304 laser layer, front: 3 x M2.5 countersunk; with its twin one half of the 3/8 in ring that backs the rear rope seal, screwed together by 3 x M2.5 flat"
    }
   ],
   [
@@ -3553,7 +3373,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "3/16 in 304 laser layer, back (rope side): 3 x M2.5 tapped blind; with its twin a third of the 3/8 in ring that backs the rear rope seal, screwed together by 3 "
+    "note": "3/16 in 304 laser layer, back (rope side): 3 x M2.5 tapped blind; with its twin one half of the 3/8 in ring that backs the rear rope seal, screwed together by 3"
    }
   ],
   [
@@ -3561,23 +3381,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "3/16 in 304 laser layer, front: 3 x M2.5 countersunk; with its twin a third of the 3/8 in ring that backs the rear rope seal, screwed together by 3 x M2.5 flat "
-   }
-  ],
-  [
-   "drum_rear_seal_ring_2",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "3/16 in 304 laser layer, back (rope side): 3 x M2.5 tapped blind; with its twin a third of the 3/8 in ring that backs the rear rope seal, screwed together by 3 "
-   }
-  ],
-  [
-   "drum_rear_seal_ring_2_front",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "3/16 in 304 laser layer, front: 3 x M2.5 countersunk; with its twin a third of the 3/8 in ring that backs the rear rope seal, screwed together by 3 x M2.5 flat "
+    "note": "3/16 in 304 laser layer, front: 3 x M2.5 countersunk; with its twin one half of the 3/8 in ring that backs the rear rope seal, screwed together by 3 x M2.5 flat"
    }
   ],
   [
@@ -3593,15 +3397,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "16 ga 304 exhaust duct (0109), piece 1 of 2, its top and one side: one laser blank, bent 2 x 45 deg, 1 x 79 deg, 1 x 89 deg, 3 x 90 deg; seams and joints bolted"
-   }
-  ],
-  [
-   "exhaust_duct_0_b",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "16 ga 304 exhaust duct (0109), piece 1 of 2, its floor and other side: one laser blank, bent 2 x 45 deg, 3 x 90 deg, 1 x 91 deg, 1 x 101 deg; seams and joints b"
+    "note": "16 ga 304 exhaust duct (0109), piece 1 of 2, one wrap blank, one standing seam on the top corner (0170): one laser blank, bent 2 x 45 deg, 1 x 79 deg, 1 x 89 de"
    }
   ],
   [
@@ -3609,15 +3405,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "16 ga 304 exhaust duct (0109), piece 2 of 2, its top and one side: one laser blank, bent 2 x 45 deg, 1 x 79 deg, 3 x 90 deg, 1 x 91 deg; seams and joints bolted"
-   }
-  ],
-  [
-   "exhaust_duct_1_b",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "16 ga 304 exhaust duct (0109), piece 2 of 2, its floor and other side: one laser blank, bent 2 x 45 deg, 1 x 89 deg, 3 x 90 deg, 1 x 101 deg; seams and joints b"
+    "note": "16 ga 304 exhaust duct (0109), piece 2 of 2, one wrap blank, one standing seam on the top corner (0170): one laser blank, bent 2 x 45 deg, 1 x 79 deg, 1 x 89 de"
    }
   ],
   [
@@ -3685,19 +3473,11 @@
    }
   ],
   [
-   "fan_inlet_duct_0",
+   "fan_inlet_duct_2",
    {
     "process": "make",
     "material": "stainless",
-    "note": "4 in 304 16 ga tube cut 64 mm; its upstream end opened on the pipe expander (0110)"
-   }
-  ],
-  [
-   "fan_inlet_duct_3",
-   {
-    "process": "make",
-    "material": "stainless",
-    "note": "4 in 304 16 ga tube cut 340 mm; its upstream end opened on the pipe expander (0110)"
+    "note": "4 in 304 16 ga tube cut 312 mm; its upstream end opened on the pipe expander (0110)"
    }
   ],
   [
@@ -3713,23 +3493,7 @@
    {
     "process": "laser",
     "material": "painted",
-    "note": "fire battery box, made like the fire box (0129): 14 ga steel, 192 x 119 x 173 mm, its +X wall on up as a tab beside W-FIRE-B, its -Y face the cover (one solid w"
-   }
-  ],
-  [
-   "fire_battery_post",
-   {
-    "process": "make",
-    "material": "painted",
-    "note": "1.5 in square tube post for the fire battery box, chop-sawn, holes on the laser, on the -Y deck rail like control mast 0 (0104, 0158)"
-   }
-  ],
-  [
-   "fire_battery_post_clip",
-   {
-    "process": "laser",
-    "material": "painted",
-    "note": "3/16 in clip, laser-cut and brake-bent to an L: the battery box's post to the -Y deck rail's top, 4 x M8 (0158)"
+    "note": "fire battery box, made like the fire box (0129): 16 ga steel (0171), 191 x 118 x 172 mm, its +X wall on up as a tab beside W-FIRE-B, its -Y face the cover (one "
    }
   ],
   [
@@ -3745,7 +3509,7 @@
    {
     "process": "laser",
     "material": "painted",
-    "note": "fire box, made like the control box (0104): 14 ga steel, 150 x 313 x 280 mm, door to the operator on two hinges; FC1 and the UPS inside (0158: the battery in it"
+    "note": "fire box, made like the control box (0104): 16 ga steel (0171), 150 x 313 x 280 mm, door to the operator on two hinges; FC1 and the UPS inside (0158: the batter"
    }
   ],
   [
@@ -3753,7 +3517,7 @@
    {
     "process": "laser",
     "material": "safety_yellow",
-    "note": "FIRE button guard: 14 ga steel laser cut and bent to a U, yellow; its base under the button's bezel and 2 x M4 to the door, walls 50 out either side of the head"
+    "note": "FIRE button guard: 16 ga steel laser cut and bent to a U, yellow; its base under the button's bezel and 2 x M4 to the door, walls 50 out either side of the head"
    }
   ],
   [
@@ -3793,7 +3557,7 @@
    {
     "process": "laser",
     "material": "painted",
-    "note": "3.0 mm mild steel shelf plate: agitator shaft hole and fan-inlet cut-out (painted)"
+    "note": "1.9 mm shelf plate: agitator shaft hole and fan-inlet cut-out (painted)"
    }
   ],
   [
@@ -3921,7 +3685,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "3/16 in 304 ring, all countersunk from the front: 5 x M6 to the rods, 4 x M5 to the skin clips; 4 x M8 faceplate studs; two feet bent rearward off its bottom ed"
+    "note": "3/16 in 304 ring, all countersunk from the front: 5 x M6 to the rods; two skin tabs bent rearward off its side edges, tapped 2 x M5 each (0169); 4 x M8 faceplat"
    }
   ],
   [
@@ -3938,38 +3702,6 @@
     "process": "laser",
     "material": "stainless",
     "note": "18 ga brushed 304 upper cover, 4 bends: 4 x M5 off and it lifts away from the insulation (0083)"
-   }
-  ],
-  [
-   "housing_skin_clip_0",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the front ring (0083); 0094: laser-cut (and bent) from sheet instead of stock 304 angle 1 x 1"
-   }
-  ],
-  [
-   "housing_skin_clip_1",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the front ring (0083); 0094: laser-cut (and bent) from sheet instead of stock 304 angle 1 x 1"
-   }
-  ],
-  [
-   "housing_skin_clip_2",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the rear plate (0083); 0094: laser-cut (and bent) from sheet instead of stock 304 angle 1 x 1"
-   }
-  ],
-  [
-   "housing_skin_clip_3",
-   {
-    "process": "laser",
-    "material": "stainless",
-    "note": "1 x 1 x 1/8 in stock 304 angle, 4 x M5 tapped: both skin halves to the rear plate (0083); 0094: laser-cut (and bent) from sheet instead of stock 304 angle 1 x 1"
    }
   ],
   [
@@ -4249,7 +3981,7 @@
    {
     "process": "laser",
     "material": "painted",
-    "note": "3/16 in plate bent to an L: the quench valves to the +Y deck rail, 2 x M8 down through the rail (0130)"
+    "note": "11 ga plate (0171; was 3/16 in) bent to an L: the quench valves to the +Y deck rail, 2 x M8 down through the rail (0130)"
    }
   ],
   [
@@ -4265,7 +3997,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "3/16 in 304 rear plate, plain shaft clearance hole; floating face seal outside (0054); 5 x M6 rods, 4 x M5 skin clips; two feet bent rearward off its bottom edg"
+    "note": "3/16 in 304 rear plate, plain shaft clearance hole; floating face seal outside (0054); 5 x M6 rods; two skin tabs bent forward off its side edges, tapped 2 x M5"
    }
   ],
   [
@@ -4329,15 +4061,7 @@
    {
     "process": "make",
     "material": "stainless",
-    "note": "5 in 304 16 ga tube cut 704 mm, its foot opened over the reducer; lifts off for travel (0110)"
-   }
-  ],
-  [
-   "stack_base",
-   {
-    "process": "make",
-    "material": "stainless",
-    "note": "4 in 304 16 ga tube cut 154 mm, both ends opened on the expander: over the blower's up-blast collar and round the reducer (0110)"
+    "note": "4 in 304 16 ga tube cut 879 mm, its foot opened over the blower's up-blast collar; lifts off for travel (0110, 0170)"
    }
   ],
   [
@@ -4425,7 +4149,7 @@
    {
     "process": "laser",
     "material": "stainless",
-    "note": "the control box's wireway cover (0121): 1.5 mm 304, flat L with one flange on PEM studs in the gland plate, M5 bolts through the U's lips; off for laying the ca"
+    "note": "the control box's wireway cover (0121): 1.5 mm 304, flat L with one flange on PEM studs in the gland plate, three joggled hooks round the front lip's edge, 4 M5"
    }
   ],
   [

@@ -224,7 +224,7 @@ for (const [key, list] of Object.entries(buckets)) {
 }
 const batchOf = p => batches[p.group];
 const meshCount = Object.values(buckets).reduce((a, l) => a + l.length, 0);
-status.textContent = `${parts.size} parts`;
+status.textContent = meta.counts ? `${meta.counts.made_parts} made parts · ${meta.counts.bought_lines} bought lines · ${meta.counts.physical_fasteners} fasteners` : `${parts.size} parts`;
 setTimeout(() => status.style.display = "none", 1800);
 
 // part bounding boxes (three coords) from the CAD envelopes
@@ -852,7 +852,8 @@ const sz = modelBox.getSize(new THREE.Vector3());
 $("heights").innerHTML = `<dl>
   <dt>Height</dt><dd>${fmt(meta.heights_in.overall, 1)} in assembled · ${fmt(meta.heights_in.without_top_parts, 1)} in with the lift-off parts off</dd>
   <dt>Footprint</dt><dd>${fmt(sz.x / 0.0254, 0)} × ${fmt(sz.z / 0.0254, 0)} in</dd>
-  <dt>Weight</dt><dd>${fmt(totalKg, 0)} kg (${fmt(totalKg * 2.2046, 0)} lb), ${parts.size} parts</dd></dl>`;
+  <dt>Weight</dt><dd>${fmt(totalKg, 0)} kg (${fmt(totalKg * 2.2046, 0)} lb), ${parts.size} model entries</dd>${meta.counts ? `
+  <dt>Parts</dt><dd>${meta.counts.made_parts} made · ${meta.counts.bought_lines} bought lines · ${meta.counts.physical_fasteners} fasteners (in ${meta.counts.fastener_groups} groups) · ${meta.counts.cables} cables</dd>` : ""}</dl>`;
 if (meta.fidelity) {
   const f = meta.fidelity;
   $("fidelity").innerHTML = `<div>${Object.keys(FIDELITY_COLORS).map(k => `<span class="pill" style="background:#${new THREE.Color(FIDELITY_COLORS[k]).getHexString()};color:#fff">${FIDELITY_TEXT[k][0]} ${f.by_level[k] ?? 0}</span>`).join("")}</div>
